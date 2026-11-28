@@ -6,7 +6,12 @@ t = (D / 'template.html').read_text(encoding='utf-8')
 eng = (D / 'sim-engine.js').read_text(encoding='utf-8')
 mods = json.loads((R / 'data/sim/modules-draft.json').read_text(encoding='utf-8'))
 pp = R / 'data/sim/q4-photos-draft.json'
+for m in mods:
+    if 'rest' in (m.get('tags') or []): m['rest'] = True
+    if m['id'] == 'slow-last-morning': m['only_last'] = True
+    if m.get('walk') is None: m['walk'] = 1
 photos = json.loads(pp.read_text(encoding='utf-8')) if pp.exists() else []
+if isinstance(photos, dict): photos = photos.get('photos', [])
 cl = json.loads((D / 'clusters.json').read_text(encoding='utf-8')) if (D / 'clusters.json').exists() else {}
 def js(o): return json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
 out = t.replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))

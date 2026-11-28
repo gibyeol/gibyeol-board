@@ -1,0 +1,35 @@
+같은 일수 쌍 50개 중 기준 통과 43개
+미달:
+#3 vs #11 (일수 4, 다른 답 2개): 25% 다름 (기준 50%)
+#3 vs #15 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
+#3 vs #20 (일수 4, 다른 답 3개): 42% 다름 (기준 50%)
+#4 vs #5 (일수 4, 다른 답 2개): 33% 다름 (기준 50%)
+#9 vs #18 (일수 4, 다른 답 3개): 44% 다름 (기준 50%)
+#11 vs #15 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
+#15 vs #20 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
+한 사람의 일정 3개끼리 다른 비율(①-② / ①-③ / ②-③):
+#1: 33% / 67% / 67%
+#2: 83% / 33% / 83%
+#3: 42% / 25% / 42%
+#4: 17% / 67% / 83%
+#5: 17% / 83% / 83%
+#6: 67% / 67% / 67%
+#7: 33% / 42% / 50%
+#8: 25% / 100% / 100%
+#9: 67% / 56% / 67%
+#10: 50% / 50% / 75%
+#11: 42% / 50% / 67%
+#12: 100% / 100% / 100%
+#13: 13% / 63% / 63%
+#14: 50% / 75% / 100%
+#15: 33% / 42% / 42%
+#16: 6% / 19% / 19%
+#17: 50% / 50% / 100%
+#18: 67% / 50% / 67%
+#19: 50% / 67% / 83%
+#20: 44% / 56% / 89%
+재료별 사용 횟수(60개 일정): [["bukchon-hanok-village",40],["myeongdong-duty-free",30],["seongsu-yeonmujang-popups",30],["changdeokgung-secret-garden",30],["hanbok-palace",28],["myeongdong-beauty",27],["gyeongbokgung-morning",26],["jongmyo-shrine",24],["seongsu-olive-young-n",23],["gwangjang-market-food",18],["evening-palace",18],["hongdae-r3-fashion",18],["hangang-ramyeon",18],["korean-bbq-evening",17],["insadong-ikseon-lunch",17],["national-museum-of-korea",17],["euljiro-hipjiro-evening",15],["myeongdong-night-food-stalls",14],["n-seoul-tower-evening",14],["hongdae-kpop-square",11],["dongdaemun-night-fashion",10],["cu-ramyun-library-hongdae",8],["midday-hotel-break",4],["slow-last-morning",4]]
+안 쓰인 재료: kspo-dome-concert
+#1 ① 1:myeongdong-beauty+myeongdong-night-food-stalls | 2:bukchon-hanok-village+gwangjang-market-food+seongsu-olive-young-n | 3:myeongdong-duty-free
+#2 ① 1:insadong-ikseon-lunch+evening-palace | 2:changdeokgung-secret-garden+hanbok-palace+korean-bbq-evening | 3:gyeongbokgung-morning
+#3 ① 1:hongdae-kpop-square+myeongdong-beauty+hongdae-r3-fashion | 2:seongsu-olive-young-n+seongsu-yeonmujang-popups+myeongdong-duty-free+dongdaemun-night-fashion | 3:changdeokgung-secret-garden+insadong-ikseon-lunch+bukchon-hanok-village+evening-palace | 4:gyeongbokgung-morning

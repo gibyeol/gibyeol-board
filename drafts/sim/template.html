@@ -74,6 +74,7 @@ var Q = [
  {k:'tags', q:'끌리는 사진을 3~7장 골라 주세요', photo:true},
  {k:'pace', q:'하루에 얼마나 돌아다닐래요?', o:[['slow','느긋하게','하루 2곳 정도'],['normal','보통','하루 3곳 정도'],['full','꽉 채워서','하루 4곳 이상']]}
 ];
+var PAGEN = {'palaces':'고궁 가이드','shopping-streets':'쇼핑 거리','seoul-areas':'숙소 동네','first-trip':'첫 서울 4일','food':'밥 먹기','everyday':'생활 매너','olive-young':'올리브영','daiso':'다이소','convenience-store':'편의점','concert-trip':'콘서트 여행','winter':'서울의 겨울','getting-around':'서울 이동','seoul-subway':'지하철','duty-free':'면세점','kbeauty-how-to-choose':'K뷰티 고르기','tax-refund':'택스리펀드'};
 var WHO = {solo:'혼자',couple:'연인·부부',friends:'친구',kids:'아이와 가족',seniors:'어르신과 가족'};
 var DAYN = {day:'당일','2':'1박 2일','3':'3일','4':'4일','5-6':'5~6일','7-9':'7~9일','10+':'10일 이상'};
 var VIS = {first:'처음',again:'2~3번째',many:'여러 번'}, PACE = {slow:'느긋하게',normal:'보통',full:'꽉 채워서'};
@@ -91,11 +92,12 @@ var LESSONS = [
 var OPTS = {
  arriveEarly:['첫날 오전부터 다녀요','도착이 이른 경우'], leaveLate:['마지막 날도 오후까지','출발이 늦은 경우'],
  rest:['쉬는 시간 넣기','하루에 한 곳 줄여요'], lessWalk:['많이 걷기 싫어요','많이 걷는 곳을 뒤로'],
- crowdAvoid:['사람 많은 곳 피하기',''], night:['밤에도 나가기','저녁 일정을 앞으로'], rain:['비 와도 괜찮게','실내 위주로']
+ crowdAvoid:['사람 많은 곳 피하기',''], concert:['공연 표가 있어요','공연장 일정을 넣어요'], night:['밤에도 나가기','저녁 일정을 앞으로'], rain:['비 와도 괜찮게','실내 위주로']
 };
 var TAILOR = {kids:['rest','lessWalk','rain'], seniors:['lessWalk','rest','arriveEarly'], solo:['night','rest'], couple:['night','crowdAvoid'], friends:['night','crowdAvoid'],
  first:['arriveEarly','leaveLate'], again:['crowdAvoid'], many:['crowdAvoid'], full:['night'], slow:['rest','crowdAvoid']};
-var NODATA = ['crowdAvoid']; // options with no data behind them yet: shown, but switched off
+var NODATA = ['crowdAvoid'];
+TAILOR.kpop=['concert']; // options with no data behind them yet: shown, but switched off
 
 var S = {step:-1, a:{days:null,who:null,visit:null,tags:[],pace:null}, opt:{avoid:[],skip:[],must:[]}, plan:0, all:false};
 function load(){ try{ var h=decodeURIComponent(location.hash.slice(1)); if(h){ var o=JSON.parse(h); if(o.a){S.a=o.a;S.opt=o.opt||S.opt;S.step=9;} } }catch(e){} }
@@ -147,6 +149,7 @@ function reasonText(why){
   if(w.k==='who') return WHO[S.a.who]+'에게 맞는 곳';
   if(w.k==='near') return '고르진 않았지만 바로 근처라 하나 섞었어요';
   if(w.k==='must') return '꼭 가겠다고 고르신 곳';
+  if(w.k==='rest') return '느긋한 일정이라 쉬는 시간을 넣었어요';
   return '';
  }).filter(Boolean).slice(0,2).join(' · ');
 }
@@ -161,7 +164,7 @@ function renderResult(app){
  app.appendChild(ch);
  // 더 맞추기
  var more=el('details','more'); more.appendChild(el('summary',null,'더 맞추기 <small style="font-weight:400;color:#5b6476">— 필요한 분만</small>'));
- var first=[]; [a.who,a.visit,a.pace].forEach(function(k){(TAILOR[k]||[]).forEach(function(o){if(first.indexOf(o)<0)first.push(o);});});
+ var first=[]; [a.who,a.visit,a.pace].concat(a.tags).forEach(function(k){(TAILOR[k]||[]).forEach(function(o){if(first.indexOf(o)<0)first.push(o);});});
  var keys=S.all?Object.keys(OPTS):first.slice(0,4);
  more.appendChild(el('div','optl',S.all?'전체 옵션':'답에 맞춘 옵션 <small>(전체는 아래)</small>'));
  var ob=el('div','opt');
@@ -202,7 +205,7 @@ function renderResult(app){
    det.appendChild(el('summary',null,'<div class="when">'+esc(SLOTN[Math.round(b.order)]||'')+' · '+esc(m.area||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':'')));
    var body=el('div','body'), h='';
    if(m.story_ko) h+='<p>'+esc(m.story_ko)+'</p>';
-   if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){return '<li>'+esc(f.text_ko)+' <span class="src">('+esc(f.source_page)+')</span></li>';}).join('')+'</ul>'; }
+   if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){var pg=(String(f.source_page||'').match(/content\/\w+(?:-\w+)?\/([\w-]+)\.md/)||[])[1]; return '<li>'+esc(f.text_ko)+(pg?' <a class="src" target="_blank" href="'+BASE+'/'+pg+'/">근거: '+esc(PAGEN[pg]||pg)+'</a>':'')+'</li>';}).join('')+'</ul>'; }
    if((m.unverified||[]).length) h+='<div class="uv">출발 전 확인: '+esc(m.unverified.join(', '))+'</div>';
    if(m.caution_ko) h+='<p>⚠️ '+esc(m.caution_ko)+'</p>';
    if((m.links||[]).length) h+='<div class="links">'+m.links.map(function(l){return '<a target="_blank" href="'+BASE+esc(l)+'/">'+esc(l.replace('/',''))+' 가이드 →</a>';}).join('')+'</div>';
@@ -220,7 +223,7 @@ function renderResult(app){
  cn.querySelectorAll('a').forEach(function(x){x.target='_blank';});
  app.appendChild(cn);
  app.appendChild(el('div','card','<b>이 일정에서 겪은 실수가 있나요?</b><p class="empty">사이트 각 페이지 맨 아래 의견 창에 \'기타\'로 남겨 주시면 다음 사람의 일정에 \'조심할 점\'으로 넣어요. (프로토타입에서는 연결 전)</p>'));
- app.appendChild(el('footer',null,'일정의 사실(시간·요금·출구)은 Nadri 가이드 페이지에 이미 확인해 둔 것만 썼고, 괄호 안이 그 위치예요. 확인 못 한 건 \'출발 전 확인\'으로 표시했어요. 사진 출처는 각 사진 아래에 있어요.'));
+ app.appendChild(el('footer',null,'일정의 사실(시간·요금·출구)은 Nadri 가이드 페이지에 이미 확인해 둔 것만 썼고, 줄마다 \'근거\' 링크가 그 페이지예요. 확인 못 한 건 \'출발 전 확인\'으로 표시했어요. 사진 출처는 각 사진 아래에 있어요.'));
 }
 load(); render();
 </script>
