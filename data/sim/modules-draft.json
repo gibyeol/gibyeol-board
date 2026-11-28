@@ -1,2187 +1,2316 @@
 [
-  {
-    "id": "gyeongbokgung-morning",
-    "name": {
-      "en": "A morning at Gyeongbokgung",
-      "ko": "경복궁의 아침",
-      "ja": "景福宮の朝",
-      "zh-tw": "景福宮的一個早上"
-    },
-    "area": "광화문·경복궁(종로)",
-    "tags": [
-      "palace_history"
-    ],
-    "walk": 2,
-    "slot": [
-      "morning"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": true,
-        "reason": "외국인 18세 이하 무료 입장(palaces.md:52)"
-      },
-      "seniors": {
-        "value": true,
-        "reason": "외국인 65세 이상 무료 입장(palaces.md:52)"
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "궁 하나만 볼 시간이면 경복궁(palaces.md:22), 첫 여행 2일차 오전 궁궐(first-trip.md:51)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "전에 궁을 봤다면 다른 궁은 겉보기 비슷하다고 페이지가 씀(palaces.md:27)",
-    "facts": [
-      {
-        "text_ko": "9:00에 문을 엶. 9:35 수문군 공개 훈련, 10:00 광화문 앞 수문장 교대식(약 20분, 14:00에 한 번 더), 11:00·13:00에 짧은 의식. 무료, 표 필요 없음",
-        "source_page": "content/en/palaces.md:10",
-        "quote": "the palace opens at 9:00",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2017802"
-      },
-      {
-        "text_ko": "광화문 → 흥례문 → 근정문 → 근정전(왕좌가 있는 전각) 순서로 북쪽으로 걸음",
-        "source_page": "content/en/palaces.md:12",
-        "quote": "Gwanghwamun, Heungnyemun, Geunjeongmun, then the throne hall, Geunjeongjeon",
-        "source_url": "https://en.wikipedia.org/wiki/Gyeongbokgung"
-      },
-      {
-        "text_ko": "화요일 휴궁(경복궁·종묘). 화요일이면 창덕궁이나 덕수궁으로",
-        "source_page": "content/en/palaces.md:23",
-        "quote": "Gyeongbokgung and Jongmyo close on Tuesdays",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
-      },
-      {
-        "text_ko": "휴궁일이 공휴일이면 그날은 열고 다음 평일에 쉼(국가유산청 관람 규정, 2026.2.5 개정)",
-        "source_page": "content/en/palaces.md:35",
-        "quote": "the site opens and closes on the next working day instead",
-        "source_url": null
-      },
-      {
-        "text_ko": "닫는 시간: 11~2월 17:00, 봄·가을 18:00, 여름 18:30. 입장 마감은 닫기 1시간 전",
-        "source_page": "content/en/palaces.md:37",
-        "quote": "Gyeongbokgung closes at 17:00 from November to February",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
-      },
-      {
-        "text_ko": "겨울엔 16:00 전에 경복궁 문을 통과",
-        "source_page": "content/en/palaces.md:41",
-        "quote": "be through Gyeongbokgung's gate by 16:00",
-        "source_url": null
-      },
-      {
-        "text_ko": "성인 3,000원",
-        "source_page": "content/en/palaces.md:47",
-        "quote": "Gyeongbokgung, Changdeokgung | 3,000 won each",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
-      },
-      {
-        "text_ko": "외국인 18세 이하·65세 이상, 한복 입은 사람은 무료",
-        "source_page": "content/en/palaces.md:52",
-        "quote": "Free for foreign visitors aged 18 or under or 65 and over, and for anyone in hanbok",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
-      },
-      {
-        "text_ko": "요금은 2027.1.1 인상 예정이었으나 2026.10.8 연합뉴스 보도로 시기 '미정'. 11.26까지 새 요금표 못 봄",
-        "source_page": "content/en/palaces.md:58",
-        "quote": "Yonhap reported the timing as \"undecided\"",
-        "source_url": null
-      }
-    ],
-    "story_ko": "흥례문은 보기보다 젊어요. 1914년 조선총독부 청사를 짓느라 헐렸다가 1997~2001년에 다시 지었어요.",
-    "story_source": "content/en/palaces.md:12",
-    "caution_ko": "화요일 휴궁. 겨울엔 16시 전에 들어가야 함.",
-    "caution_source": "content/en/palaces.md:23, content/en/palaces.md:41",
-    "links": [
-      "/palaces",
-      "/first-trip",
-      "/winter"
-    ],
-    "unverified": [
-      "가까운 역·출구(페이지에 없음)",
-      "2027년 이후 요금(인상 시기 미정)"
-    ]
+ {
+  "id": "gyeongbokgung-morning",
+  "name": {
+   "en": "A morning at Gyeongbokgung",
+   "ko": "경복궁의 아침",
+   "ja": "景福宮の朝",
+   "zh-tw": "景福宮的一個早上"
   },
-  {
-    "id": "changdeokgung-secret-garden",
-    "name": {
-      "en": "The Secret Garden (Changdeokgung)",
-      "ko": "창덕궁 후원",
-      "ja": "昌徳宮の後苑",
-      "zh-tw": "昌德宮後苑"
-    },
-    "area": "안국·창덕궁(종로)",
-    "tags": [
-      "palace_history",
-      "nature_walk"
-    ],
-    "tag_note": "nature_walk는 페이지의 '조용하고 푸른 곳'(palaces.md:24)과 연못 정원 해설 산책(palaces.md:72)을 근거로 한 판단. 산·공원 산책과 같은 종류인지는 원두 확인 필요",
-    "walk": 3,
-    "slot": [
-      "morning",
-      "afternoon"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 계획의 중심 날이 창덕궁 아침(first-trip.md:11), 후원만 미리 예약할 것(first-trip.md:33)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "궁을 이미 봤어도 후원만은 확실히 다르다고 페이지가 씀(palaces.md:27)",
-    "facts": [
-      {
-        "text_ko": "안국역 3번 출구에서 걸어서 약 5분. 9:00에 문을 엶",
-        "source_page": "content/en/first-trip.md:11",
-        "quote": "You come up exit 3 of Anguk Station and walk about five minutes to Changdeokgung, which opens at 9:00",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2019140"
-      },
-      {
-        "text_ko": "월요일 휴궁. 11~1월 09:00–17:30, 입장 마감 16:30. 후원은 따로 예약하는 관람이고 5,000원 추가",
-        "source_page": "content/en/first-trip.md:52",
-        "quote": "Closed Mondays. From November to January it opens 09:00–17:30, last entry 16:30",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2019140"
-      },
-      {
-        "text_ko": "창덕궁 성인 3,000원, 후원 관람 5,000원 별도",
-        "source_page": "content/en/palaces.md:48",
-        "quote": "Changdeokgung Secret Garden tour | 5,000 won extra",
-        "source_url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399"
-      },
-      {
-        "text_ko": "후원은 해설사와 함께 약 70~90분 걷는 관람만 가능: 부용지, 애련지, 사대부 집처럼 지은 연경당, 한반도 모양 연못의 반도지",
-        "source_page": "content/en/palaces.md:72",
-        "quote": "seen only on a guided walk of about 70–90 minutes",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
-      },
-      {
-        "text_ko": "회차당 100명 중 50명은 온라인: 관람 6일 전(관람일 제외) 10:00부터 전날까지 선착순",
-        "source_page": "content/en/palaces.md:76",
-        "quote": "50 of the 100 places per session, from 10:00 six days before your visit",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
-      },
-      {
-        "text_ko": "나머지 50명은 당일 현장 판매. 봄에는 매표소 열기 전부터 줄",
-        "source_page": "content/en/palaces.md:77",
-        "quote": "the other 50, sold on the day",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
-      },
-      {
-        "text_ko": "당일엔 창덕궁 관람권도 필요. 회차 시간에 후원으로. 영어 회차는 많고 일본어·중국어 회차는 적음",
-        "source_page": "content/en/palaces.md:78",
-        "quote": "English sessions are frequent; Japanese and Chinese ones few",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
-      },
-      {
-        "text_ko": "통합관람권(6,000원)에 후원은 포함되지 않음",
-        "source_page": "content/en/palaces.md:56",
-        "quote": "It excludes the Secret Garden",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2011526"
-      }
-    ],
-    "story_ko": "창덕궁은 1405년 이궁으로 지어졌다가 약 270년 동안 조선 왕들이 가장 많이 쓴 궁이 됐어요.",
-    "story_source": "content/en/palaces.md:72",
-    "caution_ko": "월요일 휴궁. 후원은 관람 6일 전 10시(한국 시각)에 온라인 예약이 열림.",
-    "caution_source": "content/en/first-trip.md:52, content/en/palaces.md:99",
-    "links": [
-      "/palaces",
-      "/first-trip"
-    ],
-    "unverified": [
-      "후원 회차 시간(계절마다 바뀜, palaces.md:104)",
-      "후원 관람에도 18세 이하·65세 이상 무료가 적용되는지",
-      "수요일 무료 시행 여부(페이지도 '예상'으로만 씀, palaces.md:60)"
-    ]
+  "area": "광화문·경복궁(종로)",
+  "tags": [
+   "palace_history"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "bukchon-hanok-village",
-    "name": {
-      "en": "Bukchon Hanok Village",
-      "ko": "북촌 한옥마을",
-      "ja": "北村韓屋村",
-      "zh-tw": "北村韓屋村"
-    },
-    "area": "북촌(종로, 경복궁과 창덕궁 사이)",
-    "tags": [
-      "palace_history",
-      "cafe_alley"
-    ],
-    "tag_note": "cafe_alley는 '한옥 골목'(first-trip.md:58) 근거. 북촌의 카페 정보는 페이지에 없음",
-    "walk": 2,
-    "slot": [
-      "morning",
-      "afternoon"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 2일차 늦은 오전에 넣음(first-trip.md:58)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "판단: 첫 여행 계획의 핵심 코스라 재방문자에겐 새롭지 않을 가능성(페이지에 직접 근거 없음)",
-    "facts": [
-      {
-        "text_ko": "사람이 사는 동네(서울시 안내문도 '주거지역'). 2025.3.1부터 북촌로11길 일대 레드존은 17:00~다음 날 10:00 관광 방문 금지, 경고 후 과태료 10만 원. 주민과 그곳 가게 손님은 예외",
-        "source_page": "content/en/palaces.md:86",
-        "quote": "closed to tourist visits from 17:00 to 10:00, with a **100,000 won fine** after a warning",
-        "source_url": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
-      },
-      {
-        "text_ko": "경복궁과 창덕궁 사이: 오전에 궁 하나, 낮에 북촌, 그다음 다른 궁",
-        "source_page": "content/en/palaces.md:90",
-        "quote": "one palace in the morning, Bukchon at midday, the other palace after",
-        "source_url": null
-      },
-      {
-        "text_ko": "17:00가 되면 '북촌 지킴이'가 골목을 돌며 떠날 시간이라고 알림",
-        "source_page": "content/en/first-trip.md:11",
-        "quote": "officials called Bukchon Guardians walk the alleys",
-        "source_url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/"
-      },
-      {
-        "text_ko": "한옥 골목은 사람들의 집. 궁 다음에 가고, 아침 일찍·해 진 뒤엔 가지 않기. 목소리 낮추고 대문 안에 들어가지 않기",
-        "source_page": "content/en/first-trip.md:58",
-        "quote": "Keep your voice down and don't step into doorways",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "사람이 사는 동네. 레드존은 10~17시만 방문 가능, 어기면 경고 후 과태료 10만 원.",
-    "caution_source": "content/en/palaces.md:86",
-    "links": [
-      "/palaces",
-      "/first-trip",
-      "/seoul-areas"
-    ],
-    "unverified": [
-      "가까운 역·출구(북촌 기준은 페이지에 없음)",
-      "북촌 카페·가게 정보"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "궁 하나만 볼 시간이면 경복궁(palaces.md:22), 첫 여행 2일차 오전 궁궐(first-trip.md:51)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "전에 궁을 봤다면 다른 궁은 겉보기 비슷하다고 페이지가 씀(palaces.md:27)",
+  "facts": [
+   {
+    "text_ko": "9:00에 문을 엶. 9:35 수문군 공개 훈련, 10:00 광화문 앞 수문장 교대식(약 20분, 14:00에 한 번 더), 11:00·13:00에 짧은 의식. 무료, 표 필요 없음",
+    "source_page": "content/en/palaces.md:10",
+    "quote": "the palace opens at 9:00",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2017802"
+   },
+   {
+    "text_ko": "광화문 → 흥례문 → 근정문 → 근정전(왕좌가 있는 전각) 순서로 북쪽으로 걸음",
+    "source_page": "content/en/palaces.md:12",
+    "quote": "Gwanghwamun, Heungnyemun, Geunjeongmun, then the throne hall, Geunjeongjeon",
+    "source_url": "https://en.wikipedia.org/wiki/Gyeongbokgung"
+   },
+   {
+    "text_ko": "화요일 휴궁(경복궁·종묘). 화요일이면 창덕궁이나 덕수궁으로",
+    "source_page": "content/en/palaces.md:23",
+    "quote": "Gyeongbokgung and Jongmyo close on Tuesdays",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+   },
+   {
+    "text_ko": "휴궁일이 공휴일이면 그날은 열고 다음 평일에 쉼(국가유산청 관람 규정, 2026.2.5 개정)",
+    "source_page": "content/en/palaces.md:35",
+    "quote": "the site opens and closes on the next working day instead",
+    "source_url": null
+   },
+   {
+    "text_ko": "닫는 시간: 11~2월 17:00, 봄·가을 18:00, 여름 18:30. 입장 마감은 닫기 1시간 전",
+    "source_page": "content/en/palaces.md:37",
+    "quote": "Gyeongbokgung closes at 17:00 from November to February",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+   },
+   {
+    "text_ko": "겨울엔 16:00 전에 경복궁 문을 통과",
+    "source_page": "content/en/palaces.md:41",
+    "quote": "be through Gyeongbokgung's gate by 16:00",
+    "source_url": null
+   },
+   {
+    "text_ko": "성인 3,000원",
+    "source_page": "content/en/palaces.md:47",
+    "quote": "Gyeongbokgung, Changdeokgung | 3,000 won each",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+   },
+   {
+    "text_ko": "외국인 18세 이하·65세 이상, 한복 입은 사람은 무료",
+    "source_page": "content/en/palaces.md:52",
+    "quote": "Free for foreign visitors aged 18 or under or 65 and over, and for anyone in hanbok",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740"
+   },
+   {
+    "text_ko": "요금은 2027.1.1 인상 예정이었으나 2026.10.8 연합뉴스 보도로 시기 '미정'. 11.26까지 새 요금표 못 봄",
+    "source_page": "content/en/palaces.md:58",
+    "quote": "Yonhap reported the timing as \"undecided\"",
+    "source_url": null
+   }
+  ],
+  "story_ko": "흥례문은 보기보다 젊어요. 1914년 조선총독부 청사를 짓느라 헐렸다가 1997~2001년에 다시 지었어요.",
+  "story_source": "content/en/palaces.md:12",
+  "caution_ko": "화요일 휴궁. 겨울엔 16시 전에 들어가야 함.",
+  "caution_source": "content/en/palaces.md:23, content/en/palaces.md:41",
+  "links": [
+   "/palaces",
+   "/first-trip",
+   "/winter"
+  ],
+  "unverified": [
+   "가까운 역·출구(페이지에 없음)",
+   "2027년 이후 요금(인상 시기 미정)"
+  ],
+  "area_display": "광화문·경복궁",
+  "unverified_display": [
+   "가까운 역·출구",
+   "2027년 이후 요금"
+  ]
+ },
+ {
+  "id": "changdeokgung-secret-garden",
+  "name": {
+   "en": "The Secret Garden (Changdeokgung)",
+   "ko": "창덕궁 후원",
+   "ja": "昌徳宮の後苑",
+   "zh-tw": "昌德宮後苑"
   },
-  {
-    "id": "evening-palace",
-    "name": {
-      "en": "An evening palace: Deoksugung or Changgyeonggung",
-      "ko": "저녁 궁궐: 덕수궁·창경궁",
-      "ja": "夜の王宮:徳寿宮・昌慶宮",
-      "zh-tw": "傍晚的古宮:德壽宮・昌慶宮"
-    },
-    "name_note": "이름은 페이지의 장소 표기(palaces.md:16 각 언어)를 묶어 만든 모듈 이름",
-    "area": "덕수궁 또는 창경궁(위치는 페이지에 없음)",
-    "tags": [
-      "palace_history",
-      "night_view"
-    ],
-    "tag_note": "night_view는 '해 진 뒤 궁을 걷는다'(palaces.md:16) 근거. 전망대식 야경과는 다름",
-    "walk": 2,
-    "slot": [
-      "evening"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": true,
-        "reason": "외국인 18세 이하 무료 입장(palaces.md:52)"
-      },
-      "seniors": {
-        "value": true,
-        "reason": "외국인 65세 이상 무료 입장(palaces.md:52)"
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "궁궐 페이지가 고른 세 곳 중 '마무리는 저녁 궁'(palaces.md:27)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "전에 궁을 봤다면 다른 궁은 겉보기 비슷하다고 페이지가 씀(palaces.md:27)",
-    "facts": [
-      {
-        "text_ko": "덕수궁·창경궁은 21:00까지(입장 마감 20:00). 야간 관람 예약 없이 해 진 뒤 궁을 걸을 수 있음",
-        "source_page": "content/en/palaces.md:16",
-        "quote": "Deoksugung and Changgyeonggung stay open until 21:00 (last entry 20:00)",
-        "source_url": null
-      },
-      {
-        "text_ko": "창덕궁·창경궁·덕수궁은 월요일 휴궁(휴궁일이 공휴일이면 열고 다음 평일에 쉼)",
-        "source_page": "content/en/winter.md:65",
-        "quote": "Changdeokgung, Changgyeonggung and Deoksugung on Mondays",
-        "source_url": null
-      },
-      {
-        "text_ko": "화요일이면 창덕궁이나 덕수궁(경복궁·종묘가 쉼)",
-        "source_page": "content/en/palaces.md:23",
-        "quote": "| It's a Tuesday | Changdeokgung or Deoksugung |",
-        "source_url": null
-      },
-      {
-        "text_ko": "창경궁·덕수궁 성인 각 1,000원",
-        "source_page": "content/en/palaces.md:49",
-        "quote": "Changgyeonggung, Deoksugung, Jongmyo | 1,000 won each",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "월요일 휴궁. 입장 마감 20:00.",
-    "caution_source": "content/en/winter.md:65, content/en/palaces.md:16",
-    "links": [
-      "/palaces",
-      "/winter"
-    ],
-    "unverified": [
-      "덕수궁·창경궁 가까운 역·출구",
-      "덕수궁 수문장 교대식 시간(palaces.md:105, 공식 일정 못 찾음)",
-      "수요일 무료 시행 여부(palaces.md:60, '예상'으로만 씀)",
-      "계절별 야간 특별관람(palaces.md:106)"
-    ]
+  "area": "안국·창덕궁(종로)",
+  "tags": [
+   "palace_history",
+   "nature_walk"
+  ],
+  "tag_note": "nature_walk는 페이지의 '조용하고 푸른 곳'(palaces.md:24)과 연못 정원 해설 산책(palaces.md:72)을 근거로 한 판단. 산·공원 산책과 같은 종류인지는 원두 확인 필요",
+  "walk": 3,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": false,
+    "reason": "해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6"
+   },
+   "seniors": {
+    "value": false,
+    "reason": "해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6"
+   }
   },
-  {
-    "id": "jongmyo-shrine",
-    "name": {
-      "en": "Jongmyo",
-      "ko": "종묘",
-      "ja": "宗廟",
-      "zh-tw": "宗廟"
-    },
-    "area": "종묘(종로, 위치 세부는 페이지에 없음)",
-    "tags": [
-      "palace_history"
-    ],
-    "walk": 2,
-    "slot": [
-      "morning",
-      "afternoon"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": true,
-        "reason": "외국인 18세 이하 무료 입장(palaces.md:52)"
-      },
-      "seniors": {
-        "value": true,
-        "reason": "외국인 65세 이상 무료 입장(palaces.md:52)"
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "궁궐 페이지가 고른 대표 세 곳(palaces.md:27)과 첫 여행 계획(first-trip.md)에 없음",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 궁이 아닌 왕실 사당이고 2025.4에 정전을 다시 엶(palaces.md:82)",
-    "facts": [
-      {
-        "text_ko": "월·수·목·금은 정해진 시간에 해설사와 함께 입장(개인은 현장에서 합류). 주말·공휴일·매달 마지막 수요일은 자유 관람",
-        "source_page": "content/en/palaces.md:82",
-        "quote": "On Monday, Wednesday, Thursday and Friday you go in with a guide at set times",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2019035"
-      },
-      {
-        "text_ko": "화요일 휴무",
-        "source_page": "content/en/palaces.md:23",
-        "quote": "Gyeongbokgung and Jongmyo close on Tuesdays",
-        "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
-      },
-      {
-        "text_ko": "11~1월 17:30에 닫음. 입장 마감은 1시간 전",
-        "source_page": "content/en/palaces.md:37",
-        "quote": "Changdeokgung and Jongmyo at 17:30 from November to January",
-        "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
-      },
-      {
-        "text_ko": "성인 1,000원",
-        "source_page": "content/en/palaces.md:49",
-        "quote": "Changgyeonggung, Deoksugung, Jongmyo | 1,000 won each",
-        "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
-      },
-      {
-        "text_ko": "매달 마지막 수요일 무료",
-        "source_page": "content/en/palaces.md:60",
-        "quote": "Jongmyo is also free on the last Wednesday of each month",
-        "source_url": null
-      }
-    ],
-    "story_ko": "조선 왕과 왕비의 신주를 모신 왕실 사당이에요. 약 5년 수리 끝에 2025년 4월 정전을 다시 열고 신주 49위를 돌려 모셨어요.",
-    "story_source": "content/en/palaces.md:82",
-    "caution_ko": "평일(월·수·목·금)은 해설 시간에 맞춰야 들어갈 수 있음. 화요일 휴무.",
-    "caution_source": "content/en/palaces.md:82, content/en/palaces.md:23",
-    "links": [
-      "/palaces"
-    ],
-    "unverified": [
-      "해설 관람 시간(계절마다 바뀜, palaces.md:104)",
-      "가까운 역·출구"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 계획의 중심 날이 창덕궁 아침(first-trip.md:11), 후원만 미리 예약할 것(first-trip.md:33)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "궁을 이미 봤어도 후원만은 확실히 다르다고 페이지가 씀(palaces.md:27)",
+  "facts": [
+   {
+    "text_ko": "안국역 3번 출구에서 걸어서 약 5분. 9:00에 문을 엶",
+    "source_page": "content/en/first-trip.md:11",
+    "quote": "You come up exit 3 of Anguk Station and walk about five minutes to Changdeokgung, which opens at 9:00",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2019140"
+   },
+   {
+    "text_ko": "월요일 휴궁. 11~1월 09:00–17:30, 입장 마감 16:30. 후원은 따로 예약하는 관람이고 5,000원 추가",
+    "source_page": "content/en/first-trip.md:52",
+    "quote": "Closed Mondays. From November to January it opens 09:00–17:30, last entry 16:30",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2019140"
+   },
+   {
+    "text_ko": "창덕궁 성인 3,000원, 후원 관람 5,000원 별도",
+    "source_page": "content/en/palaces.md:48",
+    "quote": "Changdeokgung Secret Garden tour | 5,000 won extra",
+    "source_url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399"
+   },
+   {
+    "text_ko": "후원은 해설사와 함께 약 70~90분 걷는 관람만 가능: 부용지, 애련지, 사대부 집처럼 지은 연경당, 한반도 모양 연못의 반도지",
+    "source_page": "content/en/palaces.md:72",
+    "quote": "seen only on a guided walk of about 70–90 minutes",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
+   },
+   {
+    "text_ko": "회차당 100명 중 50명은 온라인: 관람 6일 전(관람일 제외) 10:00부터 전날까지 선착순",
+    "source_page": "content/en/palaces.md:76",
+    "quote": "50 of the 100 places per session, from 10:00 six days before your visit",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
+   },
+   {
+    "text_ko": "나머지 50명은 당일 현장 판매. 봄에는 매표소 열기 전부터 줄",
+    "source_page": "content/en/palaces.md:77",
+    "quote": "the other 50, sold on the day",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
+   },
+   {
+    "text_ko": "당일엔 창덕궁 관람권도 필요. 회차 시간에 후원으로. 영어 회차는 많고 일본어·중국어 회차는 적음",
+    "source_page": "content/en/palaces.md:78",
+    "quote": "English sessions are frequent; Japanese and Chinese ones few",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2014075"
+   },
+   {
+    "text_ko": "통합관람권(6,000원)에 후원은 포함되지 않음",
+    "source_page": "content/en/palaces.md:56",
+    "quote": "It excludes the Secret Garden",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2011526"
+   }
+  ],
+  "story_ko": "창덕궁은 1405년 이궁으로 지어졌다가 약 270년 동안 조선 왕들이 가장 많이 쓴 궁이 됐어요.",
+  "story_source": "content/en/palaces.md:72",
+  "caution_ko": "월요일 휴궁. 후원은 관람 6일 전 10시(한국 시각)에 온라인 예약이 열림.",
+  "caution_source": "content/en/first-trip.md:52, content/en/palaces.md:99",
+  "links": [
+   "/palaces",
+   "/first-trip"
+  ],
+  "unverified": [
+   "후원 회차 시간(계절마다 바뀜, palaces.md:104)",
+   "후원 관람에도 18세 이하·65세 이상 무료가 적용되는지",
+   "수요일 무료 시행 여부(페이지도 '예상'으로만 씀, palaces.md:60)"
+  ],
+  "area_display": "안국·창덕궁",
+  "getting_there": "안국역 3번 출구에서 걸어서 약 5분. 9:00에 문을 엶",
+  "unverified_display": [
+   "후원 회차 시간",
+   "후원 관람에도 18세 이하·65세 이상 무료가 적용되는지",
+   "수요일 무료 시행 여부"
+  ]
+ },
+ {
+  "id": "bukchon-hanok-village",
+  "name": {
+   "en": "Bukchon Hanok Village",
+   "ko": "북촌 한옥마을",
+   "ja": "北村韓屋村",
+   "zh-tw": "北村韓屋村"
   },
-  {
-    "id": "hanbok-palace",
-    "name": {
-      "en": "Hanbok at a palace",
-      "ko": "한복 입고 궁궐",
-      "ja": "韓服で王宮へ",
-      "zh-tw": "穿韓服逛古宮"
-    },
-    "name_note": "페이지 소제목 'Hanbok: is renting worth it?'(palaces.md:62)을 바탕으로 만든 모듈 이름",
-    "area": "궁궐 한 곳 주변(경복궁 등)",
-    "tags": [
-      "experience",
-      "palace_history"
-    ],
-    "walk": 2,
-    "slot": [
-      "morning",
-      "afternoon"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "판단: 궁궐 한 곳과 묶는 모듈(palaces.md:68)이라 궁궐을 처음 보는 사람에게 맞음",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 궁을 이미 봤어도 사진이 목적이면 다른 경험(palaces.md:68 '사진이 중요하면')",
-    "facts": [
-      {
-        "text_ko": "한복을 입으면 무료 입장. 저고리 + 치마나 바지, 고름·단추를 채우고 다리를 가려야 함. 생활한복 인정. 저고리+청바지, 티셔츠형 '한복'은 안 됨. 철릭 같은 원피스형은 거절된 적 있음(2026.4 재검토 발표)",
-        "source_page": "content/en/palaces.md:64",
-        "quote": "It has to be a top (jeogori) plus a skirt or trousers",
-        "source_url": "https://www.koreaherald.com/article/10726703"
-      },
-      {
-        "text_ko": "우리 판단: 사진이 중요하면 궁 한 곳 주변에서 2~3시간 빌리기. 아끼는 돈은 1,000~3,000원뿐이고 입고 반납하는 데 시간이 듦. 여러 곳 도는 날엔 빼기. 한복 무료 규칙도 요금 개편 검토 대상",
-        "source_page": "content/en/palaces.md:68",
-        "quote": "rent for two or three hours around one palace if the photos matter",
-        "source_url": null
-      },
-      {
-        "text_ko": "빌린다면 겨울엔 안에 따뜻하게 껴입기",
-        "source_page": "content/en/palaces.md:100",
-        "quote": "plan warm layers underneath",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "한복 무료 입장 규칙은 검토 중이라 바뀔 수 있음. 여러 곳을 도는 날엔 맞지 않음.",
-    "caution_source": "content/en/palaces.md:68",
-    "links": [
-      "/palaces",
-      "/first-trip"
-    ],
-    "unverified": [
-      "한복 대여 가격(palaces.md:106, 확인 못 함)",
-      "대여점 위치·영업시간"
-    ]
+  "area": "북촌(종로, 경복궁과 창덕궁 사이)",
+  "tags": [
+   "palace_history",
+   "cafe_alley"
+  ],
+  "tag_note": "cafe_alley는 '한옥 골목'(first-trip.md:58) 근거. 북촌의 카페 정보는 페이지에 없음",
+  "walk": 2,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "national-museum-of-korea",
-    "name": {
-      "en": "National Museum of Korea",
-      "ko": "국립중앙박물관",
-      "ja": "国立中央博物館",
-      "zh-tw": "國立中央博物館"
-    },
-    "area": null,
-    "tags": [
-      "museum_exhibit"
-    ],
-    "walk": 2,
-    "slot": [
-      "morning",
-      "afternoon",
-      "evening"
-    ],
-    "slot_note": "evening은 수·토요일만(21:00까지, palaces.md:94)",
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "페이지에서 '비 오는 날' 대안으로만 소개(palaces.md:92)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 첫 여행 계획(first-trip.md)에 없는 곳이라 재방문자에게도 새로울 수 있음",
-    "facts": [
-      {
-        "text_ko": "상설전시 무료. 9:30–17:30, 수·토요일은 21:00까지",
-        "source_page": "content/en/palaces.md:94",
-        "quote": "permanent galleries are free: 9:30–17:30, until 21:00 on Wednesdays and Saturdays",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891"
-      },
-      {
-        "text_ko": "1월 1일·설날·추석 휴관. 상설전시관은 3·6·9·12월 첫째 월요일도 휴관(다음: 2026년 12월 7일 월요일)",
-        "source_page": "content/en/palaces.md:94",
-        "quote": "next: **Monday 7 December 2026**",
-        "source_url": "https://www.museum.go.kr"
-      },
-      {
-        "text_ko": "2027년 설: 2월 7일(일) 휴관, 나머지 연휴는 엶",
-        "source_page": "content/en/winter.md:73",
-        "quote": "closed on **Sunday 7 February**",
-        "source_url": "https://www.museum.go.kr/ENG/contents/E0101010000.do"
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "3·6·9·12월 첫째 월요일, 1월 1일·설날·추석은 휴관.",
-    "caution_source": "content/en/palaces.md:94",
-    "links": [
-      "/palaces",
-      "/winter"
-    ],
-    "unverified": [
-      "위치·가까운 역·출구(페이지에 없음)",
-      "특별전 요금"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 2일차 늦은 오전에 넣음(first-trip.md:58)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "판단: 첫 여행 계획의 핵심 코스라 재방문자에겐 새롭지 않을 가능성(페이지에 직접 근거 없음)",
+  "facts": [
+   {
+    "text_ko": "사람이 사는 동네(서울시 안내문도 '주거지역'). 2025.3.1부터 북촌로11길 일대 레드존은 17:00~다음 날 10:00 관광 방문 금지, 경고 후 과태료 10만 원. 주민과 그곳 가게 손님은 예외",
+    "source_page": "content/en/palaces.md:86",
+    "quote": "closed to tourist visits from 17:00 to 10:00, with a **100,000 won fine** after a warning",
+    "source_url": "https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/"
+   },
+   {
+    "text_ko": "경복궁과 창덕궁 사이: 오전에 궁 하나, 낮에 북촌, 그다음 다른 궁",
+    "source_page": "content/en/palaces.md:90",
+    "quote": "one palace in the morning, Bukchon at midday, the other palace after",
+    "source_url": null
+   },
+   {
+    "text_ko": "17:00가 되면 '북촌 지킴이'가 골목을 돌며 떠날 시간이라고 알림",
+    "source_page": "content/en/first-trip.md:11",
+    "quote": "officials called Bukchon Guardians walk the alleys",
+    "source_url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/"
+   },
+   {
+    "text_ko": "한옥 골목은 사람들의 집. 궁 다음에 가고, 아침 일찍·해 진 뒤엔 가지 않기. 목소리 낮추고 대문 안에 들어가지 않기",
+    "source_page": "content/en/first-trip.md:58",
+    "quote": "Keep your voice down and don't step into doorways",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "사람이 사는 동네. 레드존은 10~17시만 방문 가능, 어기면 경고 후 과태료 10만 원.",
+  "caution_source": "content/en/palaces.md:86",
+  "links": [
+   "/palaces",
+   "/first-trip",
+   "/seoul-areas"
+  ],
+  "unverified": [
+   "가까운 역·출구(북촌 기준은 페이지에 없음)",
+   "북촌 카페·가게 정보"
+  ],
+  "area_display": "북촌",
+  "unverified_display": [
+   "가까운 역·출구",
+   "북촌 카페·가게 정보"
+  ]
+ },
+ {
+  "id": "evening-palace",
+  "name": {
+   "en": "An evening palace: Deoksugung or Changgyeonggung",
+   "ko": "저녁 궁궐: 덕수궁·창경궁",
+   "ja": "夜の王宮:徳寿宮・昌慶宮",
+   "zh-tw": "傍晚的古宮:德壽宮・昌慶宮"
   },
-  {
-    "id": "n-seoul-tower-evening",
-    "name": {
-      "en": "N Seoul Tower",
-      "ko": "N서울타워",
-      "ja": "Nソウルタワー",
-      "zh-tw": "N首爾塔"
-    },
-    "area": "남산",
-    "tags": [
-      "night_view"
-    ],
-    "walk": 1,
-    "slot": [
-      "evening"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 4일 계획의 2일차 저녁 선택 일정(first-trip.md:62)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "판단: 첫 여행용 대표 일정으로 소개됨(first-trip.md:62)",
-    "facts": [
-      {
-        "text_ko": "전망대 운영: 평일 10:00–22:30, 주말 10:00–23:00 — 서울시가 마지막으로 안내한 2025년 8월 기준",
-        "source_page": "content/en/first-trip.md:62",
-        "quote": "The observatory opened 10:00–22:30 on weekdays and 10:00–23:00 at weekends when Seoul city last listed it (August 2025)",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2015206"
-      },
-      {
-        "text_ko": "올라가는 쉬운 방법: 충무로역 2번 출구 또는 동대입구역 6번 출구에서 01번 남산순환버스",
-        "source_page": "content/en/first-trip.md:62",
-        "quote": "01 Namsan circular bus from Chungmuro Station exit 2 or Dongguk Univ. Station exit 6",
-        "source_url": "https://mediahub.seoul.go.kr/archives/2015206"
-      },
-      {
-        "text_ko": "3일 일정이면 타워는 뺌",
-        "source_page": "content/en/first-trip.md:20",
-        "quote": "Cut the tower and the second neighborhood",
-        "source_url": null
-      },
-      {
-        "text_ko": "남산 같은 공원은 금연(과태료 최대 10만 원)",
-        "source_page": "content/en/everyday.md:94",
-        "quote": "in city parks such as Namsan and Yeouido",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "피곤하면 가장 먼저 뺄 일정.",
-    "caution_source": "content/en/first-trip.md:62",
-    "links": [
-      "/first-trip"
-    ],
-    "unverified": [
-      "전망대 요금",
-      "2026년 현재 운영 시간(페이지는 2025년 8월 안내 기준)",
-      "남산 걸어서 오르는 길"
-    ]
+  "name_note": "이름은 페이지의 장소 표기(palaces.md:16 각 언어)를 묶어 만든 모듈 이름",
+  "area": "덕수궁 또는 창경궁(위치는 페이지에 없음)",
+  "tags": [
+   "palace_history",
+   "night_view"
+  ],
+  "tag_note": "night_view는 '해 진 뒤 궁을 걷는다'(palaces.md:16) 근거. 전망대식 야경과는 다름",
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "myeongdong-beauty",
-    "name": {
-      "en": "Myeongdong: beauty, and a first trip",
-      "ko": "명동: 뷰티, 그리고 첫 서울",
-      "ja": "明洞: コスメ、そして初めてのソウル",
-      "zh-tw": "明洞: 美妝,也是第一次來首爾"
-    },
-    "area": "명동",
-    "tags": [
-      "beauty_shopping"
-    ],
-    "walk": 2,
-    "slot": [
-      "afternoon",
-      "evening"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 기본 숙소·쇼핑 거리(seoul-areas.md:31), 'K-뷰티, 서울 처음: 명동'(shopping-streets.md:19)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "현지인이 쇼핑하는 거리를 원하면 건너뛰라고 페이지가 씀(shopping-streets.md:54)",
-    "facts": [
-      {
-        "text_ko": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
-        "source_page": "content/en/shopping-streets.md:46",
-        "quote": "Euljiro 1-ga Station (Line 2) exit 5 or Myeongdong Station (Line 4) exit 8",
-        "source_url": "https://myeongdongtown.oliveyoung.com/en/"
-      },
-      {
-        "text_ko": "백화점 두 곳, 쇼핑센터, 브랜드 매장, 노점. 큰길 양쪽 먹거리 노점. 명동 지하쇼핑센터에 K팝 상품·기념품",
-        "source_page": "content/en/shopping-streets.md:47",
-        "quote": "Myeongdong Underground Shopping Center has K-pop items and souvenirs",
-        "source_url": "https://english.visitseoul.net/editorspicks/myeongdong-dasi-seoul-yeohaengyi-jungsimi-doeda/ENNlwcnrh"
-      },
-      {
-        "text_ko": "랜드마크: 명동 한가운데 '명동예술극장 사거리'. 명동성당은 유네스코길 끝",
-        "source_page": "content/en/shopping-streets.md:48",
-        "quote": "the **Myeongdong Theater crossroads** in the middle of Myeongdong",
-        "source_url": "https://english.visitseoul.net/editorspicks/myeongdong-dasi-seoul-yeohaengyi-jungsimi-doeda/ENNlwcnrh"
-      },
-      {
-        "text_ko": "올리브영 명동 글로벌 매장: 명동길 53, 매일 10:00–22:30(바뀔 수 있음), 2개 층, 계산대 즉시 환급, 위챗페이·알리페이, 선물 포장, 외국어 도움. 화장실 없음(가까운 지하철역 안내)",
-        "source_page": "content/en/shopping-streets.md:52",
-        "quote": "53 Myeongdong-gil. Daily 10:00–22:30 (may change)",
-        "source_url": "https://myeongdongtown.oliveyoung.com/en/"
-      },
-      {
-        "text_ko": "길 잃었을 때: 명동 관광정보센터(을지로 66, 하나금융그룹 명동사옥 별관 1층, 을지로입구역 5번 출구에서 211m, 올리브영 명동타운에서 70m). 매장 50m 거리 곰탕집 하동관, 70m 로얄호텔서울",
-        "source_page": "content/en/olive-young.md:39",
-        "quote": "Myeong-dong Tourist Information Center",
-        "source_url": null
-      },
-      {
-        "text_ko": "다이소 명동역점: 명동역 1번과 4번 출구 사이 길, 퇴계로 134-1, B1~12층, 10:00–22:00, 택스리펀드 매장, 영·일·중 층별 안내",
-        "source_page": "content/en/daiso.md:36",
-        "quote": "134-1 Toegye-ro, Jung-gu",
-        "source_url": "https://www.daiso.co.kr/cs/shop"
-      },
-      {
-        "text_ko": "계산대 즉시 환급은 여권 실물 필요(사진 안 됨). 한 매장 영수증 1장 15,000~1,000,000원",
-        "source_page": "content/en/shopping-streets.md:93",
-        "quote": "The instant refund at the till needs your physical passport; a photo won't do",
-        "source_url": null
-      },
-      {
-        "text_ko": "2026년 5월 외국 카드 사용액의 27.8%가 명동에서 쓰임(한국관광공사 자료, 코리아헤럴드 보도). 2년 동안 대형 패션·뷰티 매장 20곳 넘게 문 엶",
-        "source_page": "content/en/seoul-areas.md:33",
-        "quote": "Foreign cards spent 27.8% of their national total there in May 2026",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "방문객 위주로 만들어진 거리. 여권 사진으로는 즉시 환급이 안 됨.",
-    "caution_source": "content/en/seoul-areas.md:36, content/en/shopping-streets.md:93",
-    "links": [
-      "/shopping-streets",
-      "/olive-young",
-      "/daiso",
-      "/tax-refund",
-      "/kbeauty-how-to-choose"
-    ],
-    "unverified": [
-      "올리브영 센트럴 명동타운 주소(olive-young.md:39, 공식 출처로 확인 못 함)"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "궁궐 페이지가 고른 세 곳 중 '마무리는 저녁 궁'(palaces.md:27)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "전에 궁을 봤다면 다른 궁은 겉보기 비슷하다고 페이지가 씀(palaces.md:27)",
+  "facts": [
+   {
+    "text_ko": "덕수궁·창경궁은 21:00까지(입장 마감 20:00). 야간 관람 예약 없이 해 진 뒤 궁을 걸을 수 있음",
+    "source_page": "content/en/palaces.md:16",
+    "quote": "Deoksugung and Changgyeonggung stay open until 21:00 (last entry 20:00)",
+    "source_url": null
+   },
+   {
+    "text_ko": "창덕궁·창경궁·덕수궁은 월요일 휴궁(휴궁일이 공휴일이면 열고 다음 평일에 쉼)",
+    "source_page": "content/en/winter.md:65",
+    "quote": "Changdeokgung, Changgyeonggung and Deoksugung on Mondays",
+    "source_url": null
+   },
+   {
+    "text_ko": "화요일이면 창덕궁이나 덕수궁(경복궁·종묘가 쉼)",
+    "source_page": "content/en/palaces.md:23",
+    "quote": "| It's a Tuesday | Changdeokgung or Deoksugung |",
+    "source_url": null
+   },
+   {
+    "text_ko": "창경궁·덕수궁 성인 각 1,000원",
+    "source_page": "content/en/palaces.md:49",
+    "quote": "Changgyeonggung, Deoksugung, Jongmyo | 1,000 won each",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "월요일 휴궁. 입장 마감 20:00.",
+  "caution_source": "content/en/winter.md:65, content/en/palaces.md:16",
+  "links": [
+   "/palaces",
+   "/winter"
+  ],
+  "unverified": [
+   "덕수궁·창경궁 가까운 역·출구",
+   "덕수궁 수문장 교대식 시간(palaces.md:105, 공식 일정 못 찾음)",
+   "수요일 무료 시행 여부(palaces.md:60, '예상'으로만 씀)",
+   "계절별 야간 특별관람(palaces.md:106)"
+  ],
+  "area_display": "덕수궁 또는 창경궁",
+  "unverified_display": [
+   "덕수궁·창경궁 가까운 역·출구",
+   "덕수궁 수문장 교대식 시간",
+   "수요일 무료 시행 여부",
+   "계절별 야간 특별관람"
+  ]
+ },
+ {
+  "id": "jongmyo-shrine",
+  "name": {
+   "en": "Jongmyo",
+   "ko": "종묘",
+   "ja": "宗廟",
+   "zh-tw": "宗廟"
   },
-  {
-    "id": "myeongdong-night-food-stalls",
-    "name": {
-      "en": "Myeongdong at night",
-      "ko": "명동의 밤",
-      "ja": "夜の明洞",
-      "zh-tw": "明洞的夜晚"
-    },
-    "area": "명동",
-    "tags": [
-      "food_market"
-    ],
-    "walk": 2,
-    "slot": [
-      "evening"
-    ],
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "명동은 첫 여행 기본 동네(seoul-areas.md:31)",
-    "repeat_ok": false,
-    "repeat_ok_basis": "현지인 거리를 원하면 건너뛰라고 페이지가 씀(shopping-streets.md:54)",
-    "facts": [
-      {
-        "text_ko": "밤의 명동: 큰길 양쪽엔 화장품 가게, 가운데엔 먹거리 노점",
-        "source_page": "content/en/shopping-streets.md:11",
-        "quote": "Cosmetics shops line both sides of the main street, food stalls run down the middle",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg"
-      },
-      {
-        "text_ko": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
-        "source_page": "content/en/shopping-streets.md:46",
-        "quote": "Euljiro 1-ga Station (Line 2) exit 5 or Myeongdong Station (Line 4) exit 8",
-        "source_url": null
-      },
-      {
-        "text_ko": "시장 먹거리·노점은 현금(작은 노점은 해외 카드가 안 되는 곳이 있음)",
-        "source_page": "content/en/money.md:13",
-        "quote": "Some small stalls cannot take foreign cards",
-        "source_url": null
-      },
-      {
-        "text_ko": "환전할 때 1만 원권으로 받아 두기(노점이 거스름돈을 줄 수 있게)",
-        "source_page": "content/en/money.md:37",
-        "quote": "Ask for ₩10,000 notes,** so market stalls can make change",
-        "source_url": null
-      },
-      {
-        "text_ko": "길거리 음식 예: 떡볶이, 어묵, 튀김(떡볶이 국물에 찍어 먹기), 호떡, 계란빵, 붕어빵(생선 없음) — 음식 페이지의 일반 목록이며 명동 노점 메뉴를 확인한 것은 아님",
-        "source_page": "content/en/food.md:35",
-        "quote": "**Market and street food.** Tteokbokki",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "사람 붐비는 시장·관광지는 소매치기 주의. 노점은 현금 준비.",
-    "caution_source": "content/en/everyday.md:66, content/en/money.md:13",
-    "links": [
-      "/shopping-streets",
-      "/food",
-      "/money"
-    ],
-    "unverified": [
-      "노점 운영 시간(몇 시부터 서는지)",
-      "노점 메뉴·가격"
-    ]
+  "area": "종묘(종로, 위치 세부는 페이지에 없음)",
+  "tags": [
+   "palace_history"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "myeongdong-duty-free",
-    "name": {
-      "en": "Lotte Duty Free main store (Myeongdong)",
-      "ko": "롯데면세점 본점(명동)",
-      "ja": "ロッテ免税店本店(明洞)",
-      "zh-tw": "樂天免稅店總店(明洞)"
-    },
-    "area": "명동(을지로입구)",
-    "tags": [
-      "beauty_shopping"
-    ],
-    "tag_note": "면세점 페이지가 향수·수입 화장품을 대표 품목으로 듦(duty-free.md:19). 명품·주류 등 다른 품목도 있음",
-    "walk": 1,
-    "slot": [
-      "morning",
-      "afternoon"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음(첫·재방문과 무관하게 살 물건이 있을 때)",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "facts": [
-      {
-        "text_ko": "롯데면세점 본점: 롯데백화점 9~12층, 을지로입구역(2호선) 7·8번 출구에서 50m, 매일 09:30–20:00",
-        "source_page": "content/en/duty-free.md:91",
-        "quote": "50 m from Euljiro 1-ga Station (Line 2), exits 7 and 8. Daily 09:30–20:00",
-        "source_url": "https://english.visitseoul.net/shopping/Lotte-Duty-Free-Shop-Main-Store/ENP009641"
-      },
-      {
-        "text_ko": "신세계면세점 명동: 신세계백화점 본점 8~12층, 회현역(4호선) 5번 출구에서 145m, 월~목 10:30–20:00, 금~일 10:30–20:30",
-        "source_page": "content/en/duty-free.md:91",
-        "quote": "145 m from Hoehyeon Station (Line 4), exit 5",
-        "source_url": "https://english.visitseoul.net/area/Shinsegae-Duty-Free-en/ENP024463"
-      },
-      {
-        "text_ko": "여권 실물과 출국 날짜·시간·편명이 나온 항공권(전자항공권, 휴대폰 화면 가능) 필요. 여권 사본·사진 안 됨",
-        "source_page": "content/en/duty-free.md:87",
-        "quote": "Passport copies or photos are not accepted",
-        "source_url": null
-      },
-      {
-        "text_ko": "계산 뒤 물건은 매장에 남고, 출국하는 날 공항 인도장에서 받음",
-        "source_page": "content/en/duty-free.md:97",
-        "quote": "the goods stay at the store and wait for you at the airport pickup counter",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "시내에서 산 면세품은 그 자리에서 가져갈 수 없고 출국날 출국심사 뒤에 받음.",
-    "caution_source": "content/en/duty-free.md:29",
-    "links": [
-      "/duty-free",
-      "/shopping-streets",
-      "/tax-refund"
-    ],
-    "unverified": []
+  "first_timer": false,
+  "first_timer_basis": "궁궐 페이지가 고른 대표 세 곳(palaces.md:27)과 첫 여행 계획(first-trip.md)에 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 궁이 아닌 왕실 사당이고 2025.4에 정전을 다시 엶(palaces.md:82)",
+  "facts": [
+   {
+    "text_ko": "월·수·목·금은 정해진 시간에 해설사와 함께 입장(개인은 현장에서 합류). 주말·공휴일·매달 마지막 수요일은 자유 관람",
+    "source_page": "content/en/palaces.md:82",
+    "quote": "On Monday, Wednesday, Thursday and Friday you go in with a guide at set times",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2019035"
+   },
+   {
+    "text_ko": "화요일 휴무",
+    "source_page": "content/en/palaces.md:23",
+    "quote": "Gyeongbokgung and Jongmyo close on Tuesdays",
+    "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
+   },
+   {
+    "text_ko": "11~1월 17:30에 닫음. 입장 마감은 1시간 전",
+    "source_page": "content/en/palaces.md:37",
+    "quote": "Changdeokgung and Jongmyo at 17:30 from November to January",
+    "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
+   },
+   {
+    "text_ko": "성인 1,000원",
+    "source_page": "content/en/palaces.md:49",
+    "quote": "Changgyeonggung, Deoksugung, Jongmyo | 1,000 won each",
+    "source_url": "https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351"
+   },
+   {
+    "text_ko": "매달 마지막 수요일 무료",
+    "source_page": "content/en/palaces.md:60",
+    "quote": "Jongmyo is also free on the last Wednesday of each month",
+    "source_url": null
+   }
+  ],
+  "story_ko": "조선 왕과 왕비의 신주를 모신 왕실 사당이에요. 약 5년 수리 끝에 2025년 4월 정전을 다시 열고 신주 49위를 돌려 모셨어요.",
+  "story_source": "content/en/palaces.md:82",
+  "caution_ko": "평일(월·수·목·금)은 해설 시간에 맞춰야 들어갈 수 있음. 화요일 휴무.",
+  "caution_source": "content/en/palaces.md:82, content/en/palaces.md:23",
+  "links": [
+   "/palaces"
+  ],
+  "unverified": [
+   "해설 관람 시간(계절마다 바뀜, palaces.md:104)",
+   "가까운 역·출구"
+  ],
+  "area_display": "종묘",
+  "unverified_display": [
+   "해설 관람 시간",
+   "가까운 역·출구"
+  ]
+ },
+ {
+  "id": "hanbok-palace",
+  "name": {
+   "en": "Hanbok at a palace",
+   "ko": "한복 입고 궁궐",
+   "ja": "韓服で王宮へ",
+   "zh-tw": "穿韓服逛古宮"
   },
-  {
-    "id": "seongsu-olive-young-n",
-    "name": {
-      "en": "Olive Young N Seongsu",
-      "ko": "올리브영 N 성수",
-      "ja": "オリーブヤングN聖水",
-      "zh-tw": "Olive Young N 聖水"
-    },
-    "area": "성수",
-    "tags": [
-      "beauty_shopping"
-    ],
-    "walk": 1,
-    "slot": [
-      "morning",
-      "afternoon",
-      "evening"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "성수는 '두 번째 여행에'(seoul-areas.md:67). 다만 첫 여행 3일차 선택지에도 있음(first-trip.md:70)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "seoul-areas.md:67 '두 번째 여행에', 2024년 11월 말 개장한 새 매장(shopping-streets.md:64)",
-    "pair_with": [
-      "seongsu-yeonmujang-popups"
-    ],
-    "facts": [
-      {
-        "text_ko": "성수역(2호선) 4번 출구에서 118m(걸어서 약 1분), 팩토리얼 성수 건물, 연무장7길 13. 2024년 11월 말 개장",
-        "source_page": "content/en/shopping-streets.md:64",
-        "quote": "Factoryal Seongsu building, 13 Yeonmujang 7-gil, 118 m from exit 4",
-        "source_url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx"
-      },
-      {
-        "text_ko": "1층은 브랜드 팝업이 바뀌는 광장, 하루 선착순 300명 무료 네컷 사진. 2층 뷰티&컬처, 3층 스킨&웰니스, 4층 VIP 라운지. 메이크업 등 무료 서비스는 예약제, 다음 주 예약은 매주 금요일 정오에 열림",
-        "source_page": "content/en/shopping-streets.md:64",
-        "quote": "free four-cut photos for the first 300 visitors each day",
-        "source_url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx"
-      },
-      {
-        "text_ko": "매일 10:00–22:00",
-        "source_page": "content/en/olive-young.md:31",
-        "quote": "Olive Young N Seongsu daily 10:00–22:00",
-        "source_url": null
-      },
-      {
-        "text_ko": "맞게 나왔다면: 4번 출구에서 연무장길이 시작되고, 출구 밖에 팝업스토어 줄이 자주 있음",
-        "source_page": "content/en/olive-young.md:39",
-        "quote": "there is often a queue for a pop-up store outside the exit",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "성수는 주말에 붐빔(우리 판단: 평일).",
-    "caution_source": "content/en/shopping-streets.md:19",
-    "links": [
-      "/olive-young",
-      "/shopping-streets",
-      "/kbeauty-how-to-choose",
-      "/tax-refund"
-    ],
-    "unverified": []
+  "name_note": "페이지 소제목 'Hanbok: is renting worth it?'(palaces.md:62)을 바탕으로 만든 모듈 이름",
+  "area": "궁궐 한 곳 주변(경복궁 등)",
+  "tags": [
+   "experience",
+   "palace_history"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "seongsu-yeonmujang-popups",
-    "name": {
-      "en": "Seongsu: new brands and pop-ups",
-      "ko": "성수: 새 브랜드와 팝업",
-      "ja": "聖水: 新しいブランドとポップアップ",
-      "zh-tw": "聖水: 新品牌和快閃店"
-    },
-    "area": "성수(연무장길)",
-    "tags": [
-      "fashion_shopping",
-      "cafe_alley"
-    ],
-    "tag_note": "cafe_alley는 '팝업스토어와 카페가 가득'(seoul-areas.md:69) 근거. 개별 카페 정보는 페이지에 없음",
-    "walk": 2,
-    "slot": [
-      "afternoon"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "성수는 '두 번째 여행에'(seoul-areas.md:67). 다만 첫 여행 3일차 선택지에도 있음(first-trip.md:70)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "seoul-areas.md:67 '두 번째 여행에'",
-    "pair_with": [
-      "seongsu-olive-young-n"
-    ],
-    "facts": [
-      {
-        "text_ko": "성수역(2호선) 4번 출구에서 연무장길 시작. 무신사 메가스토어는 3번 출구에서 475m",
-        "source_page": "content/en/shopping-streets.md:62",
-        "quote": "Musinsa Mega Store is 475 m from exit 3",
-        "source_url": "https://english.visitseoul.net/shopping/MUSINSA-MEGA-STORE-SEONGSU/ENPxwxy2m"
-      },
-      {
-        "text_ko": "무신사 메가스토어 성수: 2026.4.24 개장, 지상 4층+지하, 약 6,600㎡, 2층은 무신사 첫 오프라인 뷰티 층. 매일 11:00–22:00",
-        "source_page": "content/en/shopping-streets.md:65",
-        "quote": "opened 24 April 2026; four floors above ground plus a basement",
-        "source_url": "https://www.koreaherald.com/article/10725111"
-      },
-      {
-        "text_ko": "평일 추천: 코리아헤럴드 성수 쇼핑 가이드(2026.7)에 따르면 주말엔 무신사 메가스토어가 붐비고 일부 매장은 대기",
-        "source_page": "content/en/shopping-streets.md:66",
-        "quote": "Musinsa Mega Store gets crowded on weekends",
-        "source_url": "https://www.koreaherald.com/article/10795872"
-      },
-      {
-        "text_ko": "매장별 면세 규칙은 확인 못 함 — 여권 지참하고 계산 전에 물어보기",
-        "source_page": "content/en/shopping-streets.md:67",
-        "quote": "we could not confirm each store's rules",
-        "source_url": null
-      },
-      {
-        "text_ko": "팝업은 기간 한정(예: 무신사 스토어 성수 조조타운 팝업 2026.10.16~31). 아직 하는지 확인",
-        "source_page": "content/en/shopping-streets.md:68",
-        "quote": "Pop-ups run for fixed dates",
-        "source_url": "https://www.koreaherald.com/article/10894150"
-      },
-      {
-        "text_ko": "공항에서: 리무진 6013번이 성수동에 섬. 기차는 공항철도로 홍대입구, 2호선 환승",
-        "source_page": "content/en/seoul-areas.md:71",
-        "quote": "limousine bus 6013 stops in Seongsu-dong",
-        "source_url": null
-      }
-    ],
-    "story_ko": "1950년대 말부터 작은 공장이 들어서고 1967년 이후 수제화 장인이 모였던 곳이, 지금은 패션·뷰티·팝업·플래그십 매장으로 가득해요.",
-    "story_source": "content/en/shopping-streets.md:63",
-    "caution_ko": "줄 서기 싫거나 온라인에서 본 팝업 하나만 보러 간다면 건너뛰기. 끝난 팝업인지 먼저 확인.",
-    "caution_source": "content/en/shopping-streets.md:68",
-    "links": [
-      "/shopping-streets",
-      "/seoul-areas",
-      "/tax-refund"
-    ],
-    "unverified": [
-      "개별 카페 이름·영업시간",
-      "지금 진행 중인 팝업"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "판단: 궁궐 한 곳과 묶는 모듈(palaces.md:68)이라 궁궐을 처음 보는 사람에게 맞음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 궁을 이미 봤어도 사진이 목적이면 다른 경험(palaces.md:68 '사진이 중요하면')",
+  "facts": [
+   {
+    "text_ko": "한복을 입으면 무료 입장. 저고리 + 치마나 바지, 고름·단추를 채우고 다리를 가려야 함. 생활한복 인정. 저고리+청바지, 티셔츠형 '한복'은 안 됨. 철릭 같은 원피스형은 거절된 적 있음(2026.4 재검토 발표)",
+    "source_page": "content/en/palaces.md:64",
+    "quote": "It has to be a top (jeogori) plus a skirt or trousers",
+    "source_url": "https://www.koreaherald.com/article/10726703"
+   },
+   {
+    "text_ko": "우리 판단: 사진이 중요하면 궁 한 곳 주변에서 2~3시간 빌리기. 아끼는 돈은 1,000~3,000원뿐이고 입고 반납하는 데 시간이 듦. 여러 곳 도는 날엔 빼기. 한복 무료 규칙도 요금 개편 검토 대상",
+    "source_page": "content/en/palaces.md:68",
+    "quote": "rent for two or three hours around one palace if the photos matter",
+    "source_url": null
+   },
+   {
+    "text_ko": "빌린다면 겨울엔 안에 따뜻하게 껴입기",
+    "source_page": "content/en/palaces.md:100",
+    "quote": "plan warm layers underneath",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "한복 무료 입장 규칙은 검토 중이라 바뀔 수 있음. 여러 곳을 도는 날엔 맞지 않음.",
+  "caution_source": "content/en/palaces.md:68",
+  "links": [
+   "/palaces",
+   "/first-trip"
+  ],
+  "unverified": [
+   "한복 대여 가격(palaces.md:106, 확인 못 함)",
+   "대여점 위치·영업시간"
+  ],
+  "area_display": "경복궁 등 궁궐 주변",
+  "unverified_display": [
+   "한복 대여 가격",
+   "대여점 위치·영업시간"
+  ]
+ },
+ {
+  "id": "national-museum-of-korea",
+  "name": {
+   "en": "National Museum of Korea",
+   "ko": "국립중앙박물관",
+   "ja": "国立中央博物館",
+   "zh-tw": "國立中央博物館"
   },
-  {
-    "id": "hongdae-r3-fashion",
-    "name": {
-      "en": "R3 fashion street, Hongdae",
-      "ko": "홍대 R3 패션 거리",
-      "ja": "弘大のR3ファッション通り",
-      "zh-tw": "弘大R3時尚街"
-    },
-    "area": "홍대",
-    "tags": [
-      "fashion_shopping"
-    ],
-    "walk": 2,
-    "slot": [
-      "afternoon",
-      "evening"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 3일차 동네 선택지(first-trip.md:69)",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "pair_with": [
-      "hongdae-kpop-square",
-      "cu-ramyun-library-hongdae"
-    ],
-    "facts": [
-      {
-        "text_ko": "R3 패션 거리는 홍대입구역(2호선·공항철도·경의중앙선) 9번 출구에서 350m. 공항철도가 서서 공항 가는 날 넣기 쉬움",
-        "source_page": "content/en/shopping-streets.md:76",
-        "quote": "R3 fashion street is 350 m from exit 9 of Hongik Univ. Station",
-        "source_url": "https://english.visitseoul.net/attractions/HONGDAE-R3/ENPc8w958"
-      },
-      {
-        "text_ko": "R3 일대는 옷·화장품 가게가 빽빽함",
-        "source_page": "content/en/shopping-streets.md:77",
-        "quote": "R3 is packed with clothing and cosmetics shops",
-        "source_url": null
-      },
-      {
-        "text_ko": "커버낫 홍대 플래그십: 9번 출구에서 걸어서 약 10분(잔다리로 24, KT&G 상상마당 근처), 매일 12:00–21:00, 외국인 관광객 카운터 택스리펀드, 알리페이",
-        "source_page": "content/en/shopping-streets.md:78",
-        "quote": "Daily 12:00–21:00; foreign tourists can get a tax refund at the counter",
-        "source_url": "https://english.visitseoul.net/shopping/COVERNAT/ENP77xns8"
-      },
-      {
-        "text_ko": "도움: 마포관광정보센터, 7번 출구에서 걸어서 3분",
-        "source_page": "content/en/shopping-streets.md:79",
-        "quote": "Mapo Tourist Information Center, a 3-minute walk from exit 7",
-        "source_url": "https://english.visitseoul.net/attractions/HONGDAE-R3/ENPc8w958"
-      },
-      {
-        "text_ko": "늦은 오후~저녁 추천 — 사람 수 자료가 아니라 영업시간으로 한 판단(일부 플래그십은 정오에 엶)",
-        "source_page": "content/en/shopping-streets.md:80",
-        "quote": "That is our call from opening hours, not crowd data",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "조용히 구경하고 싶으면 맞지 않음. 술집 많은 지역(홍대 등)은 성희롱·성폭력 신고가 드물지 않다고 캐나다 정부가 경고 — 음료를 두고 자리 비우지 않기.",
-    "caution_source": "content/en/shopping-streets.md:81, content/en/everyday.md:63",
-    "links": [
-      "/shopping-streets",
-      "/seoul-areas",
-      "/tax-refund"
-    ],
-    "unverified": []
+  "area": null,
+  "tags": [
+   "museum_exhibit"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "slot_note": "evening은 수·토요일만(21:00까지, palaces.md:94)",
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "hongdae-kpop-square",
-    "name": {
-      "en": "K-Pop Square, Hongdae",
-      "ko": "홍대 K-Pop Square",
-      "ja": "弘大のK-Pop Square",
-      "zh-tw": "弘大K-Pop Square"
-    },
-    "name_note": "매장 이름은 4개 언어 페이지 모두 'K-Pop Square'로 씀(shopping-streets.md:77)",
-    "area": "홍대",
-    "tags": [
-      "kpop"
-    ],
-    "walk": 1,
-    "slot": [
-      "afternoon",
-      "evening"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음(K팝 팬이면 방문 횟수와 무관)",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "pair_with": [
-      "hongdae-r3-fashion",
-      "cu-ramyun-library-hongdae"
-    ],
-    "facts": [
-      {
-        "text_ko": "1번 출구 쪽 옛 라인프렌즈 플래그십이 K-Pop Square로 바뀜(매일 11:00–22:00). 카카오프렌즈 플래그십은 8번 출구",
-        "source_page": "content/en/shopping-streets.md:77",
-        "quote": "is now K-Pop Square (daily 11:00–22:00)",
-        "source_url": "https://english.visitseoul.net/editorspicks/Fan-life-starts-in-Hongdae/ENN033076"
-      },
-      {
-        "text_ko": "K팝 팬 선물: 홍대, 1번 출구 쪽 K-Pop Square(우리 판단)",
-        "source_page": "content/en/shopping-streets.md:131",
-        "quote": "**K-pop fan:** Hongdae, K-Pop Square by exit 1",
-        "source_url": null
-      },
-      {
-        "text_ko": "홍대입구역은 2호선·공항철도·경의중앙선",
-        "source_page": "content/en/shopping-streets.md:76",
-        "quote": "Line 2, AREX airport railroad, Gyeongui–Jungang Line",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": null,
-    "caution_source": null,
-    "links": [
-      "/shopping-streets",
-      "/concert-trip"
-    ],
-    "unverified": [
-      "매장 안 상품 구성"
-    ]
+  "first_timer": false,
+  "first_timer_basis": "페이지에서 '비 오는 날' 대안으로만 소개(palaces.md:92)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 첫 여행 계획(first-trip.md)에 없는 곳이라 재방문자에게도 새로울 수 있음",
+  "facts": [
+   {
+    "text_ko": "상설전시 무료. 9:30–17:30, 수·토요일은 21:00까지",
+    "source_page": "content/en/palaces.md:94",
+    "quote": "permanent galleries are free: 9:30–17:30, until 21:00 on Wednesdays and Saturdays",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891"
+   },
+   {
+    "text_ko": "1월 1일·설날·추석 휴관. 상설전시관은 3·6·9·12월 첫째 월요일도 휴관(다음: 2026년 12월 7일 월요일)",
+    "source_page": "content/en/palaces.md:94",
+    "quote": "next: **Monday 7 December 2026**",
+    "source_url": "https://www.museum.go.kr"
+   },
+   {
+    "text_ko": "2027년 설: 2월 7일(일) 휴관, 나머지 연휴는 엶",
+    "source_page": "content/en/winter.md:73",
+    "quote": "closed on **Sunday 7 February**",
+    "source_url": "https://www.museum.go.kr/ENG/contents/E0101010000.do"
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "3·6·9·12월 첫째 월요일, 1월 1일·설날·추석은 휴관.",
+  "caution_source": "content/en/palaces.md:94",
+  "links": [
+   "/palaces",
+   "/winter"
+  ],
+  "unverified": [
+   "위치·가까운 역·출구(페이지에 없음)",
+   "특별전 요금"
+  ],
+  "area_display": "국립중앙박물관",
+  "unverified_display": [
+   "위치·가까운 역·출구",
+   "특별전 요금"
+  ]
+ },
+ {
+  "id": "n-seoul-tower-evening",
+  "name": {
+   "en": "N Seoul Tower",
+   "ko": "N서울타워",
+   "ja": "Nソウルタワー",
+   "zh-tw": "N首爾塔"
   },
-  {
-    "id": "dongdaemun-night-fashion",
-    "name": {
-      "en": "Dongdaemun: for clothes shopping and night owls",
-      "ko": "동대문: 옷 쇼핑과 올빼미",
-      "ja": "東大門:服の買い物と夜型の人に",
-      "zh-tw": "東大門:買衣服、夜貓子"
-    },
-    "area": "동대문",
-    "tags": [
-      "fashion_shopping"
-    ],
-    "walk": 2,
-    "slot": [
-      "evening"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "짧은 여행이면 성수·홍대로 패션은 충분하다고 페이지가 판단(shopping-streets.md:138)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 쇼핑 거리 페이지가 기본 3곳에서 뺀 곳(shopping-streets.md:138)이라 재방문자에게 새로울 수 있음",
-    "facts": [
-      {
-        "text_ko": "두타몰: 10:30~자정, 동대문역(1·4호선) 8번 출구에서 207m(비짓서울)",
-        "source_page": "content/en/shopping-streets.md:138",
-        "quote": "Doota Mall is open 10:30 to midnight and is 207 m from exit 8 of Dongdaemun Station",
-        "source_url": "https://english.visitseoul.net/shopping/Doota-Dongdaemun/ENP000416"
-      },
-      {
-        "text_ko": "무신사 메가스토어가 22:00에 닫은 뒤에도 옷을 더 보고 싶으면 동대문(우리 판단: 늦은 밤 옷 쇼핑이 동대문의 강점)",
-        "source_page": "content/en/shopping-streets.md:138",
-        "quote": "add Dongdaemun",
-        "source_url": null
-      },
-      {
-        "text_ko": "코리아타임스는 동대문을 동대문디자인플라자를 중심으로 한 '24시간 패션 중심지'라고 부름. 공항버스 6001·6702번, 늦게 도착하면 심야버스 N6701·N6002",
-        "source_page": "content/en/seoul-areas.md:63",
-        "quote": "\"24-hour fashion center\", with Dongdaemun Design Plaza at its heart",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "밤에 가장 붐빔.",
-    "caution_source": "content/en/seoul-areas.md:65",
-    "links": [
-      "/shopping-streets",
-      "/seoul-areas"
-    ],
-    "unverified": [
-      "두타몰 외 다른 상가 영업시간",
-      "택스리펀드 가능 매장"
-    ]
+  "area": "남산",
+  "tags": [
+   "night_view"
+  ],
+  "walk": 1,
+  "slot": [
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "cu-ramyun-library-hongdae",
-    "name": {
-      "en": "CU Hongdae Sangsang \"Ramyun Library\"",
-      "ko": "CU 홍대상상점 ‘라면 라이브러리’",
-      "ja": "CU弘大サンサン店「ラーメン図書館」",
-      "zh-tw": "CU 弘大想像店「泡麵圖書館」"
-    },
-    "area": "홍대(마포구 서교동)",
-    "tags": [
-      "experience"
-    ],
-    "tag_note": "짧은 체험이라 반나절을 혼자 채우지 못함 — 홍대 모듈과 묶어 쓰기(pair_with)",
-    "walk": 1,
-    "slot": [
-      "afternoon",
-      "evening"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 대표 명소가 아닌 생활 체험(convenience-store.md:105 '창가 카운터에서 라면 한 그릇도 재미')",
-    "pair_with": [
-      "hongdae-r3-fashion",
-      "hongdae-kpop-square"
-    ],
-    "facts": [
-      {
-        "text_ko": "서울 마포구 서교동. 봉지라면 약 230종, 조리기 3대. 2024년 3월 기준 브랜드 상관없이 다섯 봉지 넘게 사면 50% 할인(이 매장만)",
-        "source_page": "content/en/convenience-store.md:121",
-        "quote": "About 230 kinds of packet ramyeon and three cookers",
-        "source_url": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=249125"
-      },
-      {
-        "text_ko": "봉지라면과 일회용 조리 용기를 같이 계산. 홍대상상점 조리비(용기 포함)는 보도 당시 900원 — 지금 가격은 매장에서 확인",
-        "source_page": "content/en/convenience-store.md:111",
-        "quote": "the cooking fee, bowl included, was ₩900 when reported",
-        "source_url": "https://www.koreaherald.com/article/3279412"
-      },
-      {
-        "text_ko": "용기에 면·스프 넣기 → 조리기에 용기 바코드 찍기 → 시작. 라면 라이브러리 기계 안내는 영어·중국어·일본어도 있음",
-        "source_page": "content/en/convenience-store.md:117",
-        "quote": "At Hongdae's Ramyun Library the machine instructions are also in English, Chinese and Japanese",
-        "source_url": null
-      },
-      {
-        "text_ko": "창가 카운터에서 먹는 라면 한 그릇도 재미. CU는 2016년부터 조리기를 들여옴",
-        "source_page": "content/en/convenience-store.md:105",
-        "quote": "A bowl of ramyeon at the window counter is part of the fun",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "할인·조리비는 보도 당시 기준(2024년 3월 등) — 지금 값은 매장에서 확인.",
-    "caution_source": "content/en/convenience-store.md:111, content/en/convenience-store.md:121",
-    "links": [
-      "/convenience-store",
-      "/food"
-    ],
-    "unverified": [
-      "영업시간",
-      "가까운 역·출구",
-      "현재 조리비·할인"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 4일 계획의 2일차 저녁 선택 일정(first-trip.md:62)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "판단: 첫 여행용 대표 일정으로 소개됨(first-trip.md:62)",
+  "facts": [
+   {
+    "text_ko": "전망대 운영: 평일 10:00–22:30, 주말 10:00–23:00 — 서울시가 마지막으로 안내한 2025년 8월 기준",
+    "source_page": "content/en/first-trip.md:62",
+    "quote": "The observatory opened 10:00–22:30 on weekdays and 10:00–23:00 at weekends when Seoul city last listed it (August 2025)",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2015206"
+   },
+   {
+    "text_ko": "올라가는 쉬운 방법: 충무로역 2번 출구 또는 동대입구역 6번 출구에서 01번 남산순환버스",
+    "source_page": "content/en/first-trip.md:62",
+    "quote": "01 Namsan circular bus from Chungmuro Station exit 2 or Dongguk Univ. Station exit 6",
+    "source_url": "https://mediahub.seoul.go.kr/archives/2015206"
+   },
+   {
+    "text_ko": "3일 일정이면 타워는 뺌",
+    "source_page": "content/en/first-trip.md:20",
+    "quote": "Cut the tower and the second neighborhood",
+    "source_url": null
+   },
+   {
+    "text_ko": "남산 같은 공원은 금연(과태료 최대 10만 원)",
+    "source_page": "content/en/everyday.md:94",
+    "quote": "in city parks such as Namsan and Yeouido",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "피곤하면 가장 먼저 뺄 일정.",
+  "caution_source": "content/en/first-trip.md:62",
+  "links": [
+   "/first-trip"
+  ],
+  "unverified": [
+   "전망대 요금",
+   "2026년 현재 운영 시간(페이지는 2025년 8월 안내 기준)",
+   "남산 걸어서 오르는 길"
+  ],
+  "area_display": "남산",
+  "getting_there": "올라가는 쉬운 방법: 충무로역 2번 출구 또는 동대입구역 6번 출구에서 01번 남산순환버스",
+  "unverified_display": [
+   "전망대 요금",
+   "2026년 현재 운영 시간(페이지는 2025년 8월 안내 기준)",
+   "남산 걸어서 오르는 길"
+  ]
+ },
+ {
+  "id": "myeongdong-beauty",
+  "name": {
+   "en": "Myeongdong: beauty, and a first trip",
+   "ko": "명동: 뷰티, 그리고 첫 서울",
+   "ja": "明洞: コスメ、そして初めてのソウル",
+   "zh-tw": "明洞: 美妝,也是第一次來首爾"
   },
-  {
-    "id": "gwangjang-market-food",
-    "name": {
-      "en": "Gwangjang Market food",
-      "ko": "광장시장 먹거리",
-      "ja": "広蔵市場の食べ歩き",
-      "zh-tw": "廣藏市場小吃"
-    },
-    "name_note": "장소 표기는 money.md:13 각 언어(ko '광장시장·남대문 먹거리', ja '広蔵市場・南大門の食べ歩き', zh-tw '廣藏市場、南大門小吃')",
-    "area": "광장시장(위치 세부는 페이지에 없음)",
-    "tags": [
-      "food_market"
-    ],
-    "walk": 2,
-    "slot": [
-      "afternoon"
-    ],
-    "slot_note": "영업시간을 페이지에서 확인 못 해 slot은 임시값",
-    "indoor": null,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "facts": [
-      {
-        "text_ko": "광장시장·남대문 먹거리, 노점은 현금 — 작은 노점은 해외 카드가 안 되는 곳이 있음",
-        "source_page": "content/en/money.md:13",
-        "quote": "Gwangjang or Namdaemun market food, street stalls | Cash",
-        "source_url": null
-      },
-      {
-        "text_ko": "환전할 때 1만 원권으로 받아 두기(노점이 거스름돈을 줄 수 있게)",
-        "source_page": "content/en/money.md:37",
-        "quote": "Ask for ₩10,000 notes,** so market stalls can make change",
-        "source_url": null
-      },
-      {
-        "text_ko": "시장·길거리 음식 예: 떡볶이, 어묵, 튀김, 호떡, 계란빵, 붕어빵 — 음식 페이지의 일반 목록이며 광장시장 메뉴를 확인한 것은 아님",
-        "source_page": "content/en/food.md:35",
-        "quote": "**Market and street food.** Tteokbokki",
-        "source_url": null
-      },
-      {
-        "text_ko": "시장과 작은 가족 식당은 설 연휴 휴무를 각자 정함(공식 목록 없음) — 네이버 지도에서 영업시간 확인",
-        "source_page": "content/en/winter.md:79",
-        "quote": "Markets and small family-run restaurants set their own days",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "붐비는 시장에선 소매치기 주의. 현금(1만 원권) 준비.",
-    "caution_source": "content/en/everyday.md:66, content/en/money.md:13",
-    "links": [
-      "/money",
-      "/food"
-    ],
-    "unverified": [
-      "위치·가까운 역·출구",
-      "영업시간·휴무일",
-      "대표 메뉴·가격",
-      "실내/야외 여부"
-    ]
+  "area": "명동",
+  "tags": [
+   "beauty_shopping"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "korean-bbq-evening",
-    "name": {
-      "en": "A BBQ evening",
-      "ko": "고깃집의 저녁",
-      "ja": "焼肉の夜",
-      "zh-tw": "一個烤肉的晚上"
-    },
-    "area": "어디든(숙소 근처 등) — 특정 식당 없음",
-    "tags": [
-      "food_restaurant"
-    ],
-    "walk": 1,
-    "slot": [
-      "evening"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": false,
-        "reason": "2인분 이상만 파는 곳이 있음 — 혼자면 문 앞에서 '1인분 돼요?' 묻기(food.md:21, everyday.md:17)"
-      },
-      "couple": {
-        "value": true,
-        "reason": "2명 이상이면 2인분 규칙에 걸리지 않음(food.md:21)"
-      },
-      "friends": {
-        "value": true,
-        "reason": "2명 이상이면 2인분 규칙에 걸리지 않음(food.md:21)"
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "facts": [
-      {
-        "text_ko": "숯불 그릴이 식탁에 붙어 있기도 함. 의자 뚜껑을 열면 보관함(외투에 냄새 안 배게). 수저·냅킨은 식탁 서랍, 직원 호출 버튼(생각보다 소리가 큼)",
-        "source_page": "content/en/food.md:10",
-        "quote": "At a barbecue place the charcoal grill may be built into the table",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195"
-      },
-      {
-        "text_ko": "고기를 구워 주는 곳도 있음. 잎에 싸서(쌈) 먹기, 더 필요하면 '여기요!'. 마무리는 된장찌개나 볶음밥(한국관광공사)",
-        "source_page": "content/en/food.md:12",
-        "quote": "Call out \"Yeogiyo!\" (Excuse me!)",
-        "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195"
-      },
-      {
-        "text_ko": "메뉴 예: 삼겹살(돼지 삼겹 구이), 닭갈비(양배추·고구마·떡과 볶는 매운 닭), 부대찌개(큰 냄비 하나)",
-        "source_page": "content/en/food.md:33",
-        "quote": "Samgyeopsal is grilled pork belly",
-        "source_url": null
-      },
-      {
-        "text_ko": "팁 없음 — 메뉴 가격에 세금·봉사료 포함",
-        "source_page": "content/en/everyday.md:16",
-        "quote": "Tipping is not expected, and menu prices must already include tax and service",
-        "source_url": null
-      },
-      {
-        "text_ko": "네이버 지도: 2026.6.4부터 해외 여권 인증으로 예약·주문·결제 가능(해외 카드 받는지는 식당마다 다름)",
-        "source_page": "content/en/food.md:53",
-        "quote": "Since 4 June 2026, Naver has offered passport verification for visitors",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "혼자면 2인분 규칙 확인. 채식·할랄·알레르기는 주문 전에 한국어 문장 카드 보여 주기.",
-    "caution_source": "content/en/food.md:21, content/en/food.md:23",
-    "links": [
-      "/food",
-      "/everyday"
-    ],
-    "unverified": [
-      "특정 식당·가격"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 기본 숙소·쇼핑 거리(seoul-areas.md:31), 'K-뷰티, 서울 처음: 명동'(shopping-streets.md:19)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "현지인이 쇼핑하는 거리를 원하면 건너뛰라고 페이지가 씀(shopping-streets.md:54)",
+  "facts": [
+   {
+    "text_ko": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
+    "source_page": "content/en/shopping-streets.md:46",
+    "quote": "Euljiro 1-ga Station (Line 2) exit 5 or Myeongdong Station (Line 4) exit 8",
+    "source_url": "https://myeongdongtown.oliveyoung.com/en/"
+   },
+   {
+    "text_ko": "백화점 두 곳, 쇼핑센터, 브랜드 매장, 노점. 큰길 양쪽 먹거리 노점. 명동 지하쇼핑센터에 K팝 상품·기념품",
+    "source_page": "content/en/shopping-streets.md:47",
+    "quote": "Myeongdong Underground Shopping Center has K-pop items and souvenirs",
+    "source_url": "https://english.visitseoul.net/editorspicks/myeongdong-dasi-seoul-yeohaengyi-jungsimi-doeda/ENNlwcnrh"
+   },
+   {
+    "text_ko": "랜드마크: 명동 한가운데 '명동예술극장 사거리'. 명동성당은 유네스코길 끝",
+    "source_page": "content/en/shopping-streets.md:48",
+    "quote": "the **Myeongdong Theater crossroads** in the middle of Myeongdong",
+    "source_url": "https://english.visitseoul.net/editorspicks/myeongdong-dasi-seoul-yeohaengyi-jungsimi-doeda/ENNlwcnrh"
+   },
+   {
+    "text_ko": "올리브영 명동 글로벌 매장: 명동길 53, 매일 10:00–22:30(바뀔 수 있음), 2개 층, 계산대 즉시 환급, 위챗페이·알리페이, 선물 포장, 외국어 도움. 화장실 없음(가까운 지하철역 안내)",
+    "source_page": "content/en/shopping-streets.md:52",
+    "quote": "53 Myeongdong-gil. Daily 10:00–22:30 (may change)",
+    "source_url": "https://myeongdongtown.oliveyoung.com/en/"
+   },
+   {
+    "text_ko": "길 잃었을 때: 명동 관광정보센터(을지로 66, 하나금융그룹 명동사옥 별관 1층, 을지로입구역 5번 출구에서 211m, 올리브영 명동타운에서 70m). 매장 50m 거리 곰탕집 하동관, 70m 로얄호텔서울",
+    "source_page": "content/en/olive-young.md:39",
+    "quote": "Myeong-dong Tourist Information Center",
+    "source_url": null
+   },
+   {
+    "text_ko": "다이소 명동역점: 명동역 1번과 4번 출구 사이 길, 퇴계로 134-1, B1~12층, 10:00–22:00, 택스리펀드 매장, 영·일·중 층별 안내",
+    "source_page": "content/en/daiso.md:36",
+    "quote": "134-1 Toegye-ro, Jung-gu",
+    "source_url": "https://www.daiso.co.kr/cs/shop"
+   },
+   {
+    "text_ko": "계산대 즉시 환급은 여권 실물 필요(사진 안 됨). 한 매장 영수증 1장 15,000~1,000,000원",
+    "source_page": "content/en/shopping-streets.md:93",
+    "quote": "The instant refund at the till needs your physical passport; a photo won't do",
+    "source_url": null
+   },
+   {
+    "text_ko": "2026년 5월 외국 카드 사용액의 27.8%가 명동에서 쓰임(한국관광공사 자료, 코리아헤럴드 보도). 2년 동안 대형 패션·뷰티 매장 20곳 넘게 문 엶",
+    "source_page": "content/en/seoul-areas.md:33",
+    "quote": "Foreign cards spent 27.8% of their national total there in May 2026",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "방문객 위주로 만들어진 거리. 여권 사진으로는 즉시 환급이 안 됨.",
+  "caution_source": "content/en/seoul-areas.md:36, content/en/shopping-streets.md:93",
+  "links": [
+   "/shopping-streets",
+   "/olive-young",
+   "/daiso",
+   "/tax-refund",
+   "/kbeauty-how-to-choose"
+  ],
+  "unverified": [
+   "올리브영 센트럴 명동타운 주소(olive-young.md:39, 공식 출처로 확인 못 함)"
+  ],
+  "area_display": "명동",
+  "getting_there": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
+  "unverified_display": [
+   "올리브영 센트럴 명동타운 주소"
+  ]
+ },
+ {
+  "id": "myeongdong-night-food-stalls",
+  "name": {
+   "en": "Myeongdong at night",
+   "ko": "명동의 밤",
+   "ja": "夜の明洞",
+   "zh-tw": "明洞的夜晚"
   },
-  {
-    "id": "insadong-ikseon-lunch",
-    "name": {
-      "en": "Lunch around Insadong or Ikseon-dong",
-      "ko": "인사동이나 익선동에서 점심",
-      "ja": "仁寺洞か益善洞でお昼",
-      "zh-tw": "在仁寺洞或益善洞吃午餐"
-    },
-    "area": "인사동·익선동(종로)",
-    "tags": [
-      "food_restaurant"
-    ],
-    "walk": 1,
-    "slot": [
-      "afternoon"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 2일차 오후(first-trip.md:60)",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "pair_with": [
-      "bukchon-hanok-village",
-      "changdeokgung-secret-garden",
-      "gyeongbokgung-morning",
-      "midday-hotel-break"
-    ],
-    "facts": [
-      {
-        "text_ko": "궁궐·북촌 다음 인사동이나 익선동에서 점심, 그다음 숙소로 돌아가 1시간 쉬기",
-        "source_page": "content/en/first-trip.md:60",
-        "quote": "lunch around Insadong or Ikseon-dong, then go back to the hotel for an hour",
-        "source_url": null
-      },
-      {
-        "text_ko": "종로·인사동·을지로는 '옛 서울' 지역. 공항버스 6002번(종로)",
-        "source_page": "content/en/seoul-areas.md:57",
-        "quote": "Stay here for the palaces, Insadong",
-        "source_url": null
-      },
-      {
-        "text_ko": "빠른 점심 예: 김밥집, 밥 딸린 찌개, 국수·국밥집 — 혼자 먹어도 아무도 신경 안 씀(일반 안내, 인사동 식당을 확인한 것은 아님)",
-        "source_page": "content/en/food.md:20",
-        "quote": "Kimbap shop, a stew with rice, a noodle or rice-soup place",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": null,
-    "caution_source": null,
-    "links": [
-      "/first-trip",
-      "/food",
-      "/seoul-areas"
-    ],
-    "unverified": [
-      "특정 식당·가격",
-      "가까운 역·출구",
-      "익선동 골목 정보"
-    ]
+  "area": "명동",
+  "tags": [
+   "food_market"
+  ],
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "euljiro-hipjiro-evening",
-    "name": {
-      "en": "Euljiro's bars ('Hipjiro')",
-      "ko": "을지로 술집('힙지로')",
-      "ja": "乙支路のバー(ヒップジロ)",
-      "zh-tw": "乙支路酒吧(Hip 支路)"
-    },
-    "area": "을지로",
-    "tags": [
-      "cafe_alley"
-    ],
-    "tag_note": "'오래된 인쇄 골목 속 술집'(seoul-areas.md:57) 근거. 카페가 아니라 술집 골목",
-    "walk": 2,
-    "slot": [
-      "evening"
-    ],
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": false,
-    "first_timer_basis": "판단: 대표 명소가 아닌 동네 골목(seoul-areas.md:57)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 빠르게 바뀌는 동네(seoul-areas.md:59)",
-    "facts": [
-      {
-        "text_ko": "오래된 인쇄 골목 속 을지로 술집, 현지인 별명 '힙지로'. 공항버스 6701번(광화문·시청·을지로)",
-        "source_page": "content/en/seoul-areas.md:57",
-        "quote": "Euljiro's bars in old printing alleys, which locals nickname \"Hipjiro\"",
-        "source_url": null
-      },
-      {
-        "text_ko": "임대료가 오르고 인쇄소가 떠나면서 을지로는 빠르게 바뀌는 중",
-        "source_page": "content/en/seoul-areas.md:59",
-        "quote": "Euljiro is changing fast as rents rise and print shops move out",
-        "source_url": null
-      },
-      {
-        "text_ko": "술·담배는 태어난 해 기준: 2026년엔 2007년생 이하, 2027년엔 2008년생 이하. 신분증(여권) 지참",
-        "source_page": "content/en/everyday.md:90",
-        "quote": "you count as an adult from 1 January of the year you turn 19",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "빠르게 바뀌는 동네라 가게가 없어졌을 수 있음.",
-    "caution_source": "content/en/seoul-areas.md:59",
-    "links": [
-      "/seoul-areas",
-      "/everyday"
-    ],
-    "unverified": [
-      "가까운 역·출구",
-      "특정 가게 이름·영업시간",
-      "골목 위치"
-    ]
+  "first_timer": true,
+  "first_timer_basis": "명동은 첫 여행 기본 동네(seoul-areas.md:31)",
+  "repeat_ok": false,
+  "repeat_ok_basis": "현지인 거리를 원하면 건너뛰라고 페이지가 씀(shopping-streets.md:54)",
+  "facts": [
+   {
+    "text_ko": "밤의 명동: 큰길 양쪽엔 화장품 가게, 가운데엔 먹거리 노점",
+    "source_page": "content/en/shopping-streets.md:11",
+    "quote": "Cosmetics shops line both sides of the main street, food stalls run down the middle",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg"
+   },
+   {
+    "text_ko": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
+    "source_page": "content/en/shopping-streets.md:46",
+    "quote": "Euljiro 1-ga Station (Line 2) exit 5 or Myeongdong Station (Line 4) exit 8",
+    "source_url": null
+   },
+   {
+    "text_ko": "시장 먹거리·노점은 현금(작은 노점은 해외 카드가 안 되는 곳이 있음)",
+    "source_page": "content/en/money.md:13",
+    "quote": "Some small stalls cannot take foreign cards",
+    "source_url": null
+   },
+   {
+    "text_ko": "환전할 때 1만 원권으로 받아 두기(노점이 거스름돈을 줄 수 있게)",
+    "source_page": "content/en/money.md:37",
+    "quote": "Ask for ₩10,000 notes,** so market stalls can make change",
+    "source_url": null
+   },
+   {
+    "text_ko": "길거리 음식 예: 떡볶이, 어묵, 튀김(떡볶이 국물에 찍어 먹기), 호떡, 계란빵, 붕어빵(생선 없음) — 음식 페이지의 일반 목록이며 명동 노점 메뉴를 확인한 것은 아님",
+    "source_page": "content/en/food.md:35",
+    "quote": "**Market and street food.** Tteokbokki",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "사람 붐비는 시장·관광지는 소매치기 주의. 노점은 현금 준비.",
+  "caution_source": "content/en/everyday.md:66, content/en/money.md:13",
+  "links": [
+   "/shopping-streets",
+   "/food",
+   "/money"
+  ],
+  "unverified": [
+   "노점 운영 시간(몇 시부터 서는지)",
+   "노점 메뉴·가격"
+  ],
+  "area_display": "명동",
+  "getting_there": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
+  "unverified_display": [
+   "노점 운영 시간(몇 시부터 서는지)",
+   "노점 메뉴·가격"
+  ]
+ },
+ {
+  "id": "myeongdong-duty-free",
+  "name": {
+   "en": "Lotte Duty Free main store (Myeongdong)",
+   "ko": "롯데면세점 본점(명동)",
+   "ja": "ロッテ免税店本店(明洞)",
+   "zh-tw": "樂天免稅店總店(明洞)"
   },
-  {
-    "id": "hangang-ramyeon",
-    "name": {
-      "en": "\"Hangang ramyeon\" at a Han River store",
-      "ko": "한강 매장의 ‘한강 라면’",
-      "ja": "漢江の店の「漢江ラーメン」",
-      "zh-tw": "漢江店的「漢江泡麵」"
-    },
-    "name_note": "convenience-store.md:121 각 언어 표기를 바탕으로 만든 이름",
-    "area": "한강(어느 공원·매장인지 페이지에 없음)",
-    "tags": [
-      "han_river"
-    ],
-    "walk": null,
-    "slot": [
-      "afternoon",
-      "evening"
-    ],
-    "slot_note": "영업시간 확인 못 해 임시값",
-    "indoor": false,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "근거 없음",
-    "repeat_ok": null,
-    "repeat_ok_basis": "근거 없음",
-    "facts": [
-      {
-        "text_ko": "CU 한강 매장은 밖에서 먹는 '한강 라면'으로 유명. 일반 매장엔 조리기가 없을 수 있음",
-        "source_page": "content/en/convenience-store.md:121",
-        "quote": "Its Han River stores are famous for \"Hangang ramyeon\" eaten outside",
-        "source_url": null
-      },
-      {
-        "text_ko": "조리기 쓰는 법: 봉지라면과 일회용 용기를 같이 계산 → 용기에 면·스프 → 바코드 찍기 → 시작",
-        "source_page": "content/en/convenience-store.md:111",
-        "quote": "buy the **disposable cooking bowl** at the till",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": null,
-    "caution_source": null,
-    "links": [
-      "/convenience-store"
-    ],
-    "unverified": [
-      "어느 한강공원·매장인지",
-      "가는 역·출구",
-      "영업시간",
-      "공원 안 이동 거리(walk)",
-      "겨울 야외 이용"
-    ]
+  "area": "명동(을지로입구)",
+  "tags": [
+   "beauty_shopping"
+  ],
+  "tag_note": "면세점 페이지가 향수·수입 화장품을 대표 품목으로 듦(duty-free.md:19). 명품·주류 등 다른 품목도 있음",
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "kspo-dome-concert",
-    "name": {
-      "en": "KSPO Dome",
-      "ko": "KSPO돔",
-      "ja": "KSPO DOME",
-      "zh-tw": "KSPO DOME"
-    },
-    "area": "송파(올림픽공원)",
-    "tags": [
-      "kpop",
-      "performance"
-    ],
-    "walk": 2,
-    "slot": [
-      "evening"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": null,
-    "first_timer_basis": "공연 표가 있는 사람만 해당 — 방문 횟수와 무관",
-    "repeat_ok": null,
-    "repeat_ok_basis": "공연 표가 있는 사람만 해당",
-    "requires": "공연 표(공연 일정 자료 원천은 아직 없음)",
-    "facts": [
-      {
-        "text_ko": "콘서트 약 15,000석. 5·9호선 올림픽공원역 4번 출구에서 걸어서 약 7분. 5호선은 노선이 갈라지니 마천행",
-        "source_page": "content/en/concert-trip.md:64",
-        "quote": "Take Line 5 or 9 to Olympic Park Station, Exit 4, and walk about 7 minutes",
-        "source_url": null
-      },
-      {
-        "text_ko": "끝나고 붐빔을 피하려면 한성백제역(9호선, 걸어서 약 20분)이나 몽촌토성역(8호선, 약 23분)으로(NOL World 안내)",
-        "source_page": "content/en/concert-trip.md:64",
-        "quote": "Hanseong Baekje (Line 9, about 20 minutes) or Mongchontoseong (Line 8, about 23 minutes)",
-        "source_url": null
-      },
-      {
-        "text_ko": "표는 소속사 공지에 나온 글로벌 사이트(흔히 NOL World)에서, 여권의 영문 이름 그대로",
-        "source_page": "content/en/concert-trip.md:12",
-        "quote": "Use the global site named in the agency's notice (often NOL World)",
-        "source_url": null
-      },
-      {
-        "text_ko": "되팔이 표는 피하기 — 수령은 예매자 본인 신분증 일치 필요, 웃돈 재판매는 2026.8.28부터 불법",
-        "source_page": "content/en/concert-trip.md:13",
-        "quote": "markup reselling has been illegal since 28 August 2026",
-        "source_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95"
-      },
-      {
-        "text_ko": "공연 날 캐리어는 숙소에. 현장 수령 때 여권 실물 + 예매 확인",
-        "source_page": "content/en/concert-trip.md:25",
-        "quote": "The suitcase stays at the hotel",
-        "source_url": null
-      },
-      {
-        "text_ko": "막차는 공연 전에 네이버 지도로 확인. 심야 택시 할증 최대 40%, 23시~2시가 가장 비싸고 서울 일반 택시 기본요금 6,700원(할증 포함)",
-        "source_page": "content/en/concert-trip.md:80",
-        "quote": "a regular Seoul taxi starts at ₩6,700 with the surcharge already included",
-        "source_url": "https://www.koreaherald.com/article/10915844"
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "올림픽공원역 사물함은 크기·요금 정보 없음 — 짐은 숙소에. 숙소는 강남·잠실(같은 한강 남쪽).",
-    "caution_source": "content/en/concert-trip.md:76, content/en/concert-trip.md:86",
-    "links": [
-      "/concert-trip",
-      "/seoul-areas",
-      "/getting-around"
-    ],
-    "unverified": [
-      "공연 일정(자료 원천 미정)",
-      "티켓 가격(concert-trip.md:19)",
-      "사물함 크기·요금(concert-trip.md:76)"
-    ]
+  "first_timer": null,
+  "first_timer_basis": "근거 없음(첫·재방문과 무관하게 살 물건이 있을 때)",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "롯데면세점 본점: 롯데백화점 9~12층, 을지로입구역(2호선) 7·8번 출구에서 50m, 매일 09:30–20:00",
+    "source_page": "content/en/duty-free.md:91",
+    "quote": "50 m from Euljiro 1-ga Station (Line 2), exits 7 and 8. Daily 09:30–20:00",
+    "source_url": "https://english.visitseoul.net/shopping/Lotte-Duty-Free-Shop-Main-Store/ENP009641"
+   },
+   {
+    "text_ko": "신세계면세점 명동: 신세계백화점 본점 8~12층, 회현역(4호선) 5번 출구에서 145m, 월~목 10:30–20:00, 금~일 10:30–20:30",
+    "source_page": "content/en/duty-free.md:91",
+    "quote": "145 m from Hoehyeon Station (Line 4), exit 5",
+    "source_url": "https://english.visitseoul.net/area/Shinsegae-Duty-Free-en/ENP024463"
+   },
+   {
+    "text_ko": "여권 실물과 출국 날짜·시간·편명이 나온 항공권(전자항공권, 휴대폰 화면 가능) 필요. 여권 사본·사진 안 됨",
+    "source_page": "content/en/duty-free.md:87",
+    "quote": "Passport copies or photos are not accepted",
+    "source_url": null
+   },
+   {
+    "text_ko": "계산 뒤 물건은 매장에 남고, 출국하는 날 공항 인도장에서 받음",
+    "source_page": "content/en/duty-free.md:97",
+    "quote": "the goods stay at the store and wait for you at the airport pickup counter",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "시내에서 산 면세품은 그 자리에서 가져갈 수 없고 출국날 출국심사 뒤에 받음.",
+  "caution_source": "content/en/duty-free.md:29",
+  "links": [
+   "/duty-free",
+   "/shopping-streets",
+   "/tax-refund"
+  ],
+  "unverified": [],
+  "area_display": "명동",
+  "getting_there": "롯데면세점 본점: 롯데백화점 9~12층, 을지로입구역(2호선) 7·8번 출구에서 50m, 매일 09:30–20:00",
+  "unverified_display": []
+ },
+ {
+  "id": "seongsu-olive-young-n",
+  "name": {
+   "en": "Olive Young N Seongsu",
+   "ko": "올리브영 N 성수",
+   "ja": "オリーブヤングN聖水",
+   "zh-tw": "Olive Young N 聖水"
   },
-  {
-    "id": "midday-hotel-break",
-    "name": {
-      "en": "An hour back at the hotel",
-      "ko": "숙소에서 1시간 쉬기",
-      "ja": "ホテルで1時間休憩",
-      "zh-tw": "回飯店休息一小時"
-    },
-    "name_note": "first-trip.md:60 각 언어 문장에서 따온 이름",
-    "area": "숙소",
-    "tags": [
-      "rest"
-    ],
-    "walk": 1,
-    "slot": [
-      "afternoon"
-    ],
-    "indoor": true,
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 2일차 오후에 넣음(first-trip.md:60)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 쉬는 시간은 방문 횟수와 무관",
-    "facts": [
-      {
-        "text_ko": "점심 뒤 숙소로 돌아가 1시간. 그 쉬는 시간이 저녁 일정을 가능하게 함",
-        "source_page": "content/en/first-trip.md:60",
-        "quote": "That break is what makes the evening possible",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": null,
-    "caution_source": null,
-    "links": [
-      "/first-trip",
-      "/seoul-areas"
-    ],
-    "unverified": []
+  "area": "성수",
+  "tags": [
+   "beauty_shopping"
+  ],
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
   },
-  {
-    "id": "slow-last-morning",
-    "name": {
-      "en": "A slow morning, then the airport",
-      "ko": "느긋한 아침, 그리고 공항",
-      "ja": "ゆっくり朝ごはん、そして空港へ",
-      "zh-tw": "慢慢吃早餐,然後去機場"
-    },
-    "area": "숙소 근처",
-    "tags": [
-      "rest"
-    ],
-    "walk": 1,
-    "slot": [
-      "morning"
-    ],
-    "slot_note": "마지막 날 전용",
-    "indoor": "mixed",
-    "fit": {
-      "solo": {
-        "value": null,
-        "reason": null
-      },
-      "couple": {
-        "value": null,
-        "reason": null
-      },
-      "friends": {
-        "value": null,
-        "reason": null
-      },
-      "kids": {
-        "value": null,
-        "reason": null
-      },
-      "seniors": {
-        "value": null,
-        "reason": null
-      }
-    },
-    "first_timer": true,
-    "first_timer_basis": "첫 여행 4일차(first-trip.md:76)",
-    "repeat_ok": true,
-    "repeat_ok_basis": "판단: 출국 날 구조는 방문 횟수와 무관",
-    "facts": [
-      {
-        "text_ko": "마지막 날엔 새 지역 계획 없음. 숙소 근처에서 아침, 빠뜨린 것은 편의점에서, 일찍 공항으로. 인천공항엔 출발 3시간 전, 항공사가 되면 서울역에서 먼저 체크인",
-        "source_page": "content/en/first-trip.md:78",
-        "quote": "Do not plan a new area on your last day",
-        "source_url": null
-      },
-      {
-        "text_ko": "서울역 지하 2층 도심공항터미널: 공항철도 직통열차 표가 있으면 체크인·짐 부치기·출국심사(체크인 05:20–19:00). 마감은 1터미널 출발 3시간 전, 2터미널 3시간 20분 전. 일부 항공사만",
-        "source_page": "content/en/seoul-areas.md:42",
-        "quote": "check-in 05:20–19:00",
-        "source_url": "https://www.airport.kr/"
-      },
-      {
-        "text_ko": "공항철도 직통열차: 서울역에서 공항까지 논스톱 약 43분, 13,000원",
-        "source_page": "content/en/seoul-areas.md:40",
-        "quote": "nonstop to the airport in about 43 minutes for ₩13,000",
-        "source_url": null
-      },
-      {
-        "text_ko": "떠나는 아침 편의점: 빠뜨린 것 사기, T-money 잔액 돌려받기",
-        "source_page": "content/en/convenience-store.md:146",
-        "quote": "the morning you fly home, for whatever you forgot and to get your T-money balance back",
-        "source_url": null
-      },
-      {
-        "text_ko": "동전은 떠나기 전에 쓰기(집에서 원화를 바꾸면 손해)",
-        "source_page": "content/en/money.md:65",
-        "quote": "Spend your coins before you fly",
-        "source_url": null
-      }
-    ],
-    "story_ko": null,
-    "story_source": null,
-    "caution_ko": "마지막 날엔 새 동네를 넣지 않음.",
-    "caution_source": "content/en/first-trip.md:78",
-    "links": [
-      "/departure-day",
-      "/convenience-store",
-      "/money",
-      "/seoul-areas"
-    ],
-    "unverified": []
-  }
+  "first_timer": false,
+  "first_timer_basis": "성수는 '두 번째 여행에'(seoul-areas.md:67). 다만 첫 여행 3일차 선택지에도 있음(first-trip.md:70)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "seoul-areas.md:67 '두 번째 여행에', 2024년 11월 말 개장한 새 매장(shopping-streets.md:64)",
+  "pair_with": [
+   "seongsu-yeonmujang-popups"
+  ],
+  "facts": [
+   {
+    "text_ko": "성수역(2호선) 4번 출구에서 118m(걸어서 약 1분), 팩토리얼 성수 건물, 연무장7길 13. 2024년 11월 말 개장",
+    "source_page": "content/en/shopping-streets.md:64",
+    "quote": "Factoryal Seongsu building, 13 Yeonmujang 7-gil, 118 m from exit 4",
+    "source_url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx"
+   },
+   {
+    "text_ko": "1층은 브랜드 팝업이 바뀌는 광장, 하루 선착순 300명 무료 네컷 사진. 2층 뷰티&컬처, 3층 스킨&웰니스, 4층 VIP 라운지. 메이크업 등 무료 서비스는 예약제, 다음 주 예약은 매주 금요일 정오에 열림",
+    "source_page": "content/en/shopping-streets.md:64",
+    "quote": "free four-cut photos for the first 300 visitors each day",
+    "source_url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx"
+   },
+   {
+    "text_ko": "매일 10:00–22:00",
+    "source_page": "content/en/olive-young.md:31",
+    "quote": "Olive Young N Seongsu daily 10:00–22:00",
+    "source_url": null
+   },
+   {
+    "text_ko": "맞게 나왔다면: 4번 출구에서 연무장길이 시작되고, 출구 밖에 팝업스토어 줄이 자주 있음",
+    "source_page": "content/en/olive-young.md:39",
+    "quote": "there is often a queue for a pop-up store outside the exit",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "성수는 주말에 붐빔(우리 판단: 평일).",
+  "caution_source": "content/en/shopping-streets.md:19",
+  "links": [
+   "/olive-young",
+   "/shopping-streets",
+   "/kbeauty-how-to-choose",
+   "/tax-refund"
+  ],
+  "unverified": [],
+  "area_display": "성수",
+  "getting_there": "성수역(2호선) 4번 출구에서 118m(걸어서 약 1분), 팩토리얼 성수 건물, 연무장7길 13. 2024년 11월 말 개장",
+  "unverified_display": []
+ },
+ {
+  "id": "seongsu-yeonmujang-popups",
+  "name": {
+   "en": "Seongsu: new brands and pop-ups",
+   "ko": "성수: 새 브랜드와 팝업",
+   "ja": "聖水: 新しいブランドとポップアップ",
+   "zh-tw": "聖水: 新品牌和快閃店"
+  },
+  "area": "성수(연무장길)",
+  "tags": [
+   "fashion_shopping",
+   "cafe_alley"
+  ],
+  "tag_note": "cafe_alley는 '팝업스토어와 카페가 가득'(seoul-areas.md:69) 근거. 개별 카페 정보는 페이지에 없음",
+  "walk": 2,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": false,
+  "first_timer_basis": "성수는 '두 번째 여행에'(seoul-areas.md:67). 다만 첫 여행 3일차 선택지에도 있음(first-trip.md:70)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "seoul-areas.md:67 '두 번째 여행에'",
+  "pair_with": [
+   "seongsu-olive-young-n"
+  ],
+  "facts": [
+   {
+    "text_ko": "성수역(2호선) 4번 출구에서 연무장길 시작. 무신사 메가스토어는 3번 출구에서 475m",
+    "source_page": "content/en/shopping-streets.md:62",
+    "quote": "Musinsa Mega Store is 475 m from exit 3",
+    "source_url": "https://english.visitseoul.net/shopping/MUSINSA-MEGA-STORE-SEONGSU/ENPxwxy2m"
+   },
+   {
+    "text_ko": "무신사 메가스토어 성수: 2026.4.24 개장, 지상 4층+지하, 약 6,600㎡, 2층은 무신사 첫 오프라인 뷰티 층. 매일 11:00–22:00",
+    "source_page": "content/en/shopping-streets.md:65",
+    "quote": "opened 24 April 2026; four floors above ground plus a basement",
+    "source_url": "https://www.koreaherald.com/article/10725111"
+   },
+   {
+    "text_ko": "평일 추천: 코리아헤럴드 성수 쇼핑 가이드(2026.7)에 따르면 주말엔 무신사 메가스토어가 붐비고 일부 매장은 대기",
+    "source_page": "content/en/shopping-streets.md:66",
+    "quote": "Musinsa Mega Store gets crowded on weekends",
+    "source_url": "https://www.koreaherald.com/article/10795872"
+   },
+   {
+    "text_ko": "매장별 면세 규칙은 확인 못 함 — 여권 지참하고 계산 전에 물어보기",
+    "source_page": "content/en/shopping-streets.md:67",
+    "quote": "we could not confirm each store's rules",
+    "source_url": null
+   },
+   {
+    "text_ko": "팝업은 기간 한정(예: 무신사 스토어 성수 조조타운 팝업 2026.10.16~31). 아직 하는지 확인",
+    "source_page": "content/en/shopping-streets.md:68",
+    "quote": "Pop-ups run for fixed dates",
+    "source_url": "https://www.koreaherald.com/article/10894150"
+   },
+   {
+    "text_ko": "공항에서: 리무진 6013번이 성수동에 섬. 기차는 공항철도로 홍대입구, 2호선 환승",
+    "source_page": "content/en/seoul-areas.md:71",
+    "quote": "limousine bus 6013 stops in Seongsu-dong",
+    "source_url": null
+   }
+  ],
+  "story_ko": "1950년대 말부터 작은 공장이 들어서고 1967년 이후 수제화 장인이 모였던 곳이, 지금은 패션·뷰티·팝업·플래그십 매장으로 가득해요.",
+  "story_source": "content/en/shopping-streets.md:63",
+  "caution_ko": "줄 서기 싫거나 온라인에서 본 팝업 하나만 보러 간다면 건너뛰기. 끝난 팝업인지 먼저 확인.",
+  "caution_source": "content/en/shopping-streets.md:68",
+  "links": [
+   "/shopping-streets",
+   "/seoul-areas",
+   "/tax-refund"
+  ],
+  "unverified": [
+   "개별 카페 이름·영업시간",
+   "지금 진행 중인 팝업"
+  ],
+  "area_display": "성수",
+  "getting_there": "성수역(2호선) 4번 출구에서 연무장길 시작. 무신사 메가스토어는 3번 출구에서 475m",
+  "unverified_display": [
+   "개별 카페 이름·영업시간",
+   "지금 진행 중인 팝업"
+  ]
+ },
+ {
+  "id": "hongdae-r3-fashion",
+  "name": {
+   "en": "R3 fashion street, Hongdae",
+   "ko": "홍대 R3 패션 거리",
+   "ja": "弘大のR3ファッション通り",
+   "zh-tw": "弘大R3時尚街"
+  },
+  "area": "홍대",
+  "tags": [
+   "fashion_shopping"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 3일차 동네 선택지(first-trip.md:69)",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "pair_with": [
+   "hongdae-kpop-square",
+   "cu-ramyun-library-hongdae"
+  ],
+  "facts": [
+   {
+    "text_ko": "R3 패션 거리는 홍대입구역(2호선·공항철도·경의중앙선) 9번 출구에서 350m. 공항철도가 서서 공항 가는 날 넣기 쉬움",
+    "source_page": "content/en/shopping-streets.md:76",
+    "quote": "R3 fashion street is 350 m from exit 9 of Hongik Univ. Station",
+    "source_url": "https://english.visitseoul.net/attractions/HONGDAE-R3/ENPc8w958"
+   },
+   {
+    "text_ko": "R3 일대는 옷·화장품 가게가 빽빽함",
+    "source_page": "content/en/shopping-streets.md:77",
+    "quote": "R3 is packed with clothing and cosmetics shops",
+    "source_url": null
+   },
+   {
+    "text_ko": "커버낫 홍대 플래그십: 9번 출구에서 걸어서 약 10분(잔다리로 24, KT&G 상상마당 근처), 매일 12:00–21:00, 외국인 관광객 카운터 택스리펀드, 알리페이",
+    "source_page": "content/en/shopping-streets.md:78",
+    "quote": "Daily 12:00–21:00; foreign tourists can get a tax refund at the counter",
+    "source_url": "https://english.visitseoul.net/shopping/COVERNAT/ENP77xns8"
+   },
+   {
+    "text_ko": "도움: 마포관광정보센터, 7번 출구에서 걸어서 3분",
+    "source_page": "content/en/shopping-streets.md:79",
+    "quote": "Mapo Tourist Information Center, a 3-minute walk from exit 7",
+    "source_url": "https://english.visitseoul.net/attractions/HONGDAE-R3/ENPc8w958"
+   },
+   {
+    "text_ko": "늦은 오후~저녁 추천 — 사람 수 자료가 아니라 영업시간으로 한 판단(일부 플래그십은 정오에 엶)",
+    "source_page": "content/en/shopping-streets.md:80",
+    "quote": "That is our call from opening hours, not crowd data",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "조용히 구경하고 싶으면 맞지 않음. 술집 많은 지역(홍대 등)은 성희롱·성폭력 신고가 드물지 않다고 캐나다 정부가 경고 — 음료를 두고 자리 비우지 않기.",
+  "caution_source": "content/en/shopping-streets.md:81, content/en/everyday.md:63",
+  "links": [
+   "/shopping-streets",
+   "/seoul-areas",
+   "/tax-refund"
+  ],
+  "unverified": [],
+  "area_display": "홍대",
+  "getting_there": "R3 패션 거리는 홍대입구역(2호선·공항철도·경의중앙선) 9번 출구에서 350m. 공항철도가 서서 공항 가는 날 넣기 쉬움",
+  "unverified_display": []
+ },
+ {
+  "id": "hongdae-kpop-square",
+  "name": {
+   "en": "K-Pop Square, Hongdae",
+   "ko": "홍대 K-Pop Square",
+   "ja": "弘大のK-Pop Square",
+   "zh-tw": "弘大K-Pop Square"
+  },
+  "name_note": "매장 이름은 4개 언어 페이지 모두 'K-Pop Square'로 씀(shopping-streets.md:77)",
+  "area": "홍대",
+  "tags": [
+   "kpop"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음(K팝 팬이면 방문 횟수와 무관)",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "pair_with": [
+   "hongdae-r3-fashion",
+   "cu-ramyun-library-hongdae"
+  ],
+  "facts": [
+   {
+    "text_ko": "1번 출구 쪽 옛 라인프렌즈 플래그십이 K-Pop Square로 바뀜(매일 11:00–22:00). 카카오프렌즈 플래그십은 8번 출구",
+    "source_page": "content/en/shopping-streets.md:77",
+    "quote": "is now K-Pop Square (daily 11:00–22:00)",
+    "source_url": "https://english.visitseoul.net/editorspicks/Fan-life-starts-in-Hongdae/ENN033076"
+   },
+   {
+    "text_ko": "K팝 팬 선물: 홍대, 1번 출구 쪽 K-Pop Square(우리 판단)",
+    "source_page": "content/en/shopping-streets.md:131",
+    "quote": "**K-pop fan:** Hongdae, K-Pop Square by exit 1",
+    "source_url": null
+   },
+   {
+    "text_ko": "홍대입구역은 2호선·공항철도·경의중앙선",
+    "source_page": "content/en/shopping-streets.md:76",
+    "quote": "Line 2, AREX airport railroad, Gyeongui–Jungang Line",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [
+   "/shopping-streets",
+   "/concert-trip"
+  ],
+  "unverified": [
+   "매장 안 상품 구성"
+  ],
+  "area_display": "홍대",
+  "getting_there": "1번 출구 쪽 옛 라인프렌즈 플래그십이 K-Pop Square로 바뀜(매일 11:00–22:00). 카카오프렌즈 플래그십은 8번 출구",
+  "unverified_display": [
+   "매장 안 상품 구성"
+  ]
+ },
+ {
+  "id": "dongdaemun-night-fashion",
+  "name": {
+   "en": "Dongdaemun: for clothes shopping and night owls",
+   "ko": "동대문: 옷 쇼핑과 올빼미",
+   "ja": "東大門:服の買い物と夜型の人に",
+   "zh-tw": "東大門:買衣服、夜貓子"
+  },
+  "area": "동대문",
+  "tags": [
+   "fashion_shopping"
+  ],
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": false,
+  "first_timer_basis": "짧은 여행이면 성수·홍대로 패션은 충분하다고 페이지가 판단(shopping-streets.md:138)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 쇼핑 거리 페이지가 기본 3곳에서 뺀 곳(shopping-streets.md:138)이라 재방문자에게 새로울 수 있음",
+  "facts": [
+   {
+    "text_ko": "두타몰: 10:30~자정, 동대문역(1·4호선) 8번 출구에서 207m(비짓서울)",
+    "source_page": "content/en/shopping-streets.md:138",
+    "quote": "Doota Mall is open 10:30 to midnight and is 207 m from exit 8 of Dongdaemun Station",
+    "source_url": "https://english.visitseoul.net/shopping/Doota-Dongdaemun/ENP000416"
+   },
+   {
+    "text_ko": "무신사 메가스토어가 22:00에 닫은 뒤에도 옷을 더 보고 싶으면 동대문(우리 판단: 늦은 밤 옷 쇼핑이 동대문의 강점)",
+    "source_page": "content/en/shopping-streets.md:138",
+    "quote": "add Dongdaemun",
+    "source_url": null
+   },
+   {
+    "text_ko": "코리아타임스는 동대문을 동대문디자인플라자를 중심으로 한 '24시간 패션 중심지'라고 부름. 공항버스 6001·6702번, 늦게 도착하면 심야버스 N6701·N6002",
+    "source_page": "content/en/seoul-areas.md:63",
+    "quote": "\"24-hour fashion center\", with Dongdaemun Design Plaza at its heart",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "밤에 가장 붐빔.",
+  "caution_source": "content/en/seoul-areas.md:65",
+  "links": [
+   "/shopping-streets",
+   "/seoul-areas"
+  ],
+  "unverified": [
+   "두타몰 외 다른 상가 영업시간",
+   "택스리펀드 가능 매장"
+  ],
+  "area_display": "동대문",
+  "getting_there": "두타몰: 10:30~자정, 동대문역(1·4호선) 8번 출구에서 207m(비짓서울)",
+  "unverified_display": [
+   "두타몰 외 다른 상가 영업시간",
+   "택스리펀드 가능 매장"
+  ]
+ },
+ {
+  "id": "cu-ramyun-library-hongdae",
+  "name": {
+   "en": "CU Hongdae Sangsang \"Ramyun Library\"",
+   "ko": "CU 홍대상상점 ‘라면 라이브러리’",
+   "ja": "CU弘大サンサン店「ラーメン図書館」",
+   "zh-tw": "CU 弘大想像店「泡麵圖書館」"
+  },
+  "area": "홍대(마포구 서교동)",
+  "tags": [
+   "experience"
+  ],
+  "tag_note": "짧은 체험이라 반나절을 혼자 채우지 못함 — 홍대 모듈과 묶어 쓰기(pair_with)",
+  "walk": 1,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 대표 명소가 아닌 생활 체험(convenience-store.md:105 '창가 카운터에서 라면 한 그릇도 재미')",
+  "pair_with": [
+   "hongdae-r3-fashion",
+   "hongdae-kpop-square"
+  ],
+  "facts": [
+   {
+    "text_ko": "서울 마포구 서교동. 봉지라면 약 230종, 조리기 3대. 2024년 3월 기준 브랜드 상관없이 다섯 봉지 넘게 사면 50% 할인(이 매장만)",
+    "source_page": "content/en/convenience-store.md:121",
+    "quote": "About 230 kinds of packet ramyeon and three cookers",
+    "source_url": "https://www.korea.net/NewsFocus/FoodTravel/view?articleId=249125"
+   },
+   {
+    "text_ko": "봉지라면과 일회용 조리 용기를 같이 계산. 홍대상상점 조리비(용기 포함)는 보도 당시 900원 — 지금 가격은 매장에서 확인",
+    "source_page": "content/en/convenience-store.md:111",
+    "quote": "the cooking fee, bowl included, was ₩900 when reported",
+    "source_url": "https://www.koreaherald.com/article/3279412"
+   },
+   {
+    "text_ko": "용기에 면·스프 넣기 → 조리기에 용기 바코드 찍기 → 시작. 라면 라이브러리 기계 안내는 영어·중국어·일본어도 있음",
+    "source_page": "content/en/convenience-store.md:117",
+    "quote": "At Hongdae's Ramyun Library the machine instructions are also in English, Chinese and Japanese",
+    "source_url": null
+   },
+   {
+    "text_ko": "창가 카운터에서 먹는 라면 한 그릇도 재미. CU는 2016년부터 조리기를 들여옴",
+    "source_page": "content/en/convenience-store.md:105",
+    "quote": "A bowl of ramyeon at the window counter is part of the fun",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "할인·조리비는 보도 당시 기준(2024년 3월 등) — 지금 값은 매장에서 확인.",
+  "caution_source": "content/en/convenience-store.md:111, content/en/convenience-store.md:121",
+  "links": [
+   "/convenience-store",
+   "/food"
+  ],
+  "unverified": [
+   "영업시간",
+   "가까운 역·출구",
+   "현재 조리비·할인"
+  ],
+  "area_display": "홍대",
+  "unverified_display": [
+   "영업시간",
+   "가까운 역·출구",
+   "현재 조리비·할인"
+  ]
+ },
+ {
+  "id": "gwangjang-market-food",
+  "name": {
+   "en": "Gwangjang Market food",
+   "ko": "광장시장 먹거리",
+   "ja": "広蔵市場の食べ歩き",
+   "zh-tw": "廣藏市場小吃"
+  },
+  "name_note": "장소 표기는 money.md:13 각 언어(ko '광장시장·남대문 먹거리', ja '広蔵市場・南大門の食べ歩き', zh-tw '廣藏市場、南大門小吃')",
+  "area": "광장시장(위치 세부는 페이지에 없음)",
+  "tags": [
+   "food_market"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon"
+  ],
+  "slot_note": "영업시간을 페이지에서 확인 못 해 slot은 임시값",
+  "indoor": null,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "광장시장·남대문 먹거리, 노점은 현금 — 작은 노점은 해외 카드가 안 되는 곳이 있음",
+    "source_page": "content/en/money.md:13",
+    "quote": "Gwangjang or Namdaemun market food, street stalls | Cash",
+    "source_url": null
+   },
+   {
+    "text_ko": "환전할 때 1만 원권으로 받아 두기(노점이 거스름돈을 줄 수 있게)",
+    "source_page": "content/en/money.md:37",
+    "quote": "Ask for ₩10,000 notes,** so market stalls can make change",
+    "source_url": null
+   },
+   {
+    "text_ko": "시장·길거리 음식 예: 떡볶이, 어묵, 튀김, 호떡, 계란빵, 붕어빵 — 음식 페이지의 일반 목록이며 광장시장 메뉴를 확인한 것은 아님",
+    "source_page": "content/en/food.md:35",
+    "quote": "**Market and street food.** Tteokbokki",
+    "source_url": null
+   },
+   {
+    "text_ko": "시장과 작은 가족 식당은 설 연휴 휴무를 각자 정함(공식 목록 없음) — 네이버 지도에서 영업시간 확인",
+    "source_page": "content/en/winter.md:79",
+    "quote": "Markets and small family-run restaurants set their own days",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "붐비는 시장에선 소매치기 주의. 현금(1만 원권) 준비.",
+  "caution_source": "content/en/everyday.md:66, content/en/money.md:13",
+  "links": [
+   "/money",
+   "/food"
+  ],
+  "unverified": [
+   "위치·가까운 역·출구",
+   "영업시간·휴무일",
+   "대표 메뉴·가격",
+   "실내/야외 여부"
+  ],
+  "area_display": "광장시장",
+  "unverified_display": [
+   "위치·가까운 역·출구",
+   "영업시간·휴무일",
+   "대표 메뉴·가격",
+   "실내/야외 여부"
+  ]
+ },
+ {
+  "id": "korean-bbq-evening",
+  "name": {
+   "en": "A BBQ evening",
+   "ko": "고깃집의 저녁",
+   "ja": "焼肉の夜",
+   "zh-tw": "一個烤肉的晚上"
+  },
+  "area": "어디든(숙소 근처 등) — 특정 식당 없음",
+  "tags": [
+   "food_restaurant"
+  ],
+  "walk": 1,
+  "slot": [
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": false,
+    "reason": "2인분 이상만 파는 곳이 있음 — 혼자면 문 앞에서 '1인분 돼요?' 묻기(food.md:21, everyday.md:17)"
+   },
+   "couple": {
+    "value": true,
+    "reason": "2명 이상이면 2인분 규칙에 걸리지 않음(food.md:21)"
+   },
+   "friends": {
+    "value": true,
+    "reason": "2명 이상이면 2인분 규칙에 걸리지 않음(food.md:21)"
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "숯불 그릴이 식탁에 붙어 있기도 함. 의자 뚜껑을 열면 보관함(외투에 냄새 안 배게). 수저·냅킨은 식탁 서랍, 직원 호출 버튼(생각보다 소리가 큼)",
+    "source_page": "content/en/food.md:10",
+    "quote": "At a barbecue place the charcoal grill may be built into the table",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195"
+   },
+   {
+    "text_ko": "고기를 구워 주는 곳도 있음. 잎에 싸서(쌈) 먹기, 더 필요하면 '여기요!'. 마무리는 된장찌개나 볶음밥(한국관광공사)",
+    "source_page": "content/en/food.md:12",
+    "quote": "Call out \"Yeogiyo!\" (Excuse me!)",
+    "source_url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195"
+   },
+   {
+    "text_ko": "메뉴 예: 삼겹살(돼지 삼겹 구이), 닭갈비(양배추·고구마·떡과 볶는 매운 닭), 부대찌개(큰 냄비 하나)",
+    "source_page": "content/en/food.md:33",
+    "quote": "Samgyeopsal is grilled pork belly",
+    "source_url": null
+   },
+   {
+    "text_ko": "팁 없음 — 메뉴 가격에 세금·봉사료 포함",
+    "source_page": "content/en/everyday.md:16",
+    "quote": "Tipping is not expected, and menu prices must already include tax and service",
+    "source_url": null
+   },
+   {
+    "text_ko": "네이버 지도: 2026.6.4부터 해외 여권 인증으로 예약·주문·결제 가능(해외 카드 받는지는 식당마다 다름)",
+    "source_page": "content/en/food.md:53",
+    "quote": "Since 4 June 2026, Naver has offered passport verification for visitors",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "혼자면 2인분 규칙 확인. 채식·할랄·알레르기는 주문 전에 한국어 문장 카드 보여 주기.",
+  "caution_source": "content/en/food.md:21, content/en/food.md:23",
+  "links": [
+   "/food",
+   "/everyday"
+  ],
+  "unverified": [
+   "특정 식당·가격"
+  ],
+  "area_display": "숙소 근처 등",
+  "unverified_display": [
+   "특정 식당·가격"
+  ]
+ },
+ {
+  "id": "insadong-ikseon-lunch",
+  "name": {
+   "en": "Lunch around Insadong or Ikseon-dong",
+   "ko": "인사동이나 익선동에서 점심",
+   "ja": "仁寺洞か益善洞でお昼",
+   "zh-tw": "在仁寺洞或益善洞吃午餐"
+  },
+  "area": "인사동·익선동(종로)",
+  "tags": [
+   "food_restaurant"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 2일차 오후(first-trip.md:60)",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "pair_with": [
+   "bukchon-hanok-village",
+   "changdeokgung-secret-garden",
+   "gyeongbokgung-morning",
+   "midday-hotel-break"
+  ],
+  "facts": [
+   {
+    "text_ko": "궁궐·북촌 다음 인사동이나 익선동에서 점심, 그다음 숙소로 돌아가 1시간 쉬기",
+    "source_page": "content/en/first-trip.md:60",
+    "quote": "lunch around Insadong or Ikseon-dong, then go back to the hotel for an hour",
+    "source_url": null
+   },
+   {
+    "text_ko": "종로·인사동·을지로는 '옛 서울' 지역. 공항버스 6002번(종로)",
+    "source_page": "content/en/seoul-areas.md:57",
+    "quote": "Stay here for the palaces, Insadong",
+    "source_url": null
+   },
+   {
+    "text_ko": "빠른 점심 예: 김밥집, 밥 딸린 찌개, 국수·국밥집 — 혼자 먹어도 아무도 신경 안 씀(일반 안내, 인사동 식당을 확인한 것은 아님)",
+    "source_page": "content/en/food.md:20",
+    "quote": "Kimbap shop, a stew with rice, a noodle or rice-soup place",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [
+   "/first-trip",
+   "/food",
+   "/seoul-areas"
+  ],
+  "unverified": [
+   "특정 식당·가격",
+   "가까운 역·출구",
+   "익선동 골목 정보"
+  ],
+  "area_display": "인사동·익선동",
+  "unverified_display": [
+   "특정 식당·가격",
+   "가까운 역·출구",
+   "익선동 골목 정보"
+  ]
+ },
+ {
+  "id": "euljiro-hipjiro-evening",
+  "name": {
+   "en": "Euljiro's bars ('Hipjiro')",
+   "ko": "을지로 술집('힙지로')",
+   "ja": "乙支路のバー(ヒップジロ)",
+   "zh-tw": "乙支路酒吧(Hip 支路)"
+  },
+  "area": "을지로",
+  "tags": [
+   "food_restaurant"
+  ],
+  "tag_note": "술집 골목(seoul-areas.md:57) — 카페 태그 뺌(검토 A5)",
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": false,
+    "reason": "술집 골목(seoul-areas.md:57)"
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": false,
+  "first_timer_basis": "판단: 대표 명소가 아닌 동네 골목(seoul-areas.md:57)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 빠르게 바뀌는 동네(seoul-areas.md:59)",
+  "facts": [
+   {
+    "text_ko": "오래된 인쇄 골목 속 을지로 술집, 현지인 별명 '힙지로'. 공항버스 6701번(광화문·시청·을지로)",
+    "source_page": "content/en/seoul-areas.md:57",
+    "quote": "Euljiro's bars in old printing alleys, which locals nickname \"Hipjiro\"",
+    "source_url": null
+   },
+   {
+    "text_ko": "임대료가 오르고 인쇄소가 떠나면서 을지로는 빠르게 바뀌는 중",
+    "source_page": "content/en/seoul-areas.md:59",
+    "quote": "Euljiro is changing fast as rents rise and print shops move out",
+    "source_url": null
+   },
+   {
+    "text_ko": "술·담배는 태어난 해 기준: 2026년엔 2007년생 이하, 2027년엔 2008년생 이하. 신분증(여권) 지참",
+    "source_page": "content/en/everyday.md:90",
+    "quote": "you count as an adult from 1 January of the year you turn 19",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "빠르게 바뀌는 동네라 가게가 없어졌을 수 있음.",
+  "caution_source": "content/en/seoul-areas.md:59",
+  "links": [
+   "/seoul-areas",
+   "/everyday"
+  ],
+  "unverified": [
+   "가까운 역·출구",
+   "특정 가게 이름·영업시간",
+   "골목 위치"
+  ],
+  "area_display": "을지로",
+  "unverified_display": [
+   "가까운 역·출구",
+   "특정 가게 이름·영업시간",
+   "골목 위치"
+  ]
+ },
+ {
+  "id": "hangang-ramyeon",
+  "name": {
+   "en": "\"Hangang ramyeon\" at a Han River store",
+   "ko": "한강 매장의 ‘한강 라면’",
+   "ja": "漢江の店の「漢江ラーメン」",
+   "zh-tw": "漢江店的「漢江泡麵」"
+  },
+  "name_note": "convenience-store.md:121 각 언어 표기를 바탕으로 만든 이름",
+  "area": "한강(어느 공원·매장인지 페이지에 없음)",
+  "tags": [
+   "han_river"
+  ],
+  "walk": null,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "slot_note": "영업시간 확인 못 해 임시값",
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "CU 한강 매장은 밖에서 먹는 '한강 라면'으로 유명. 일반 매장엔 조리기가 없을 수 있음",
+    "source_page": "content/en/convenience-store.md:121",
+    "quote": "Its Han River stores are famous for \"Hangang ramyeon\" eaten outside",
+    "source_url": null
+   },
+   {
+    "text_ko": "조리기 쓰는 법: 봉지라면과 일회용 용기를 같이 계산 → 용기에 면·스프 → 바코드 찍기 → 시작",
+    "source_page": "content/en/convenience-store.md:111",
+    "quote": "buy the **disposable cooking bowl** at the till",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [
+   "/convenience-store"
+  ],
+  "unverified": [
+   "어느 한강공원·매장인지",
+   "가는 역·출구",
+   "영업시간",
+   "공원 안 이동 거리(walk)",
+   "겨울 야외 이용"
+  ],
+  "area_display": "한강공원",
+  "unverified_display": [
+   "어느 한강공원·매장인지",
+   "가는 역·출구",
+   "영업시간",
+   "공원 안 이동 거리(walk)",
+   "겨울 야외 이용"
+  ]
+ },
+ {
+  "id": "kspo-dome-concert",
+  "name": {
+   "en": "KSPO Dome",
+   "ko": "KSPO돔",
+   "ja": "KSPO DOME",
+   "zh-tw": "KSPO DOME"
+  },
+  "area": "송파(올림픽공원)",
+  "tags": [
+   "kpop",
+   "performance"
+  ],
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "공연 표가 있는 사람만 해당 — 방문 횟수와 무관",
+  "repeat_ok": null,
+  "repeat_ok_basis": "공연 표가 있는 사람만 해당",
+  "requires": "공연 표(공연 일정 자료 원천은 아직 없음)",
+  "facts": [
+   {
+    "text_ko": "콘서트 약 15,000석. 5·9호선 올림픽공원역 4번 출구에서 걸어서 약 7분. 5호선은 노선이 갈라지니 마천행",
+    "source_page": "content/en/concert-trip.md:64",
+    "quote": "Take Line 5 or 9 to Olympic Park Station, Exit 4, and walk about 7 minutes",
+    "source_url": null
+   },
+   {
+    "text_ko": "끝나고 붐빔을 피하려면 한성백제역(9호선, 걸어서 약 20분)이나 몽촌토성역(8호선, 약 23분)으로(NOL World 안내)",
+    "source_page": "content/en/concert-trip.md:64",
+    "quote": "Hanseong Baekje (Line 9, about 20 minutes) or Mongchontoseong (Line 8, about 23 minutes)",
+    "source_url": null
+   },
+   {
+    "text_ko": "표는 소속사 공지에 나온 글로벌 사이트(흔히 NOL World)에서, 여권의 영문 이름 그대로",
+    "source_page": "content/en/concert-trip.md:12",
+    "quote": "Use the global site named in the agency's notice (often NOL World)",
+    "source_url": null
+   },
+   {
+    "text_ko": "되팔이 표는 피하기 — 수령은 예매자 본인 신분증 일치 필요, 웃돈 재판매는 2026.8.28부터 불법",
+    "source_page": "content/en/concert-trip.md:13",
+    "quote": "markup reselling has been illegal since 28 August 2026",
+    "source_url": "https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95"
+   },
+   {
+    "text_ko": "공연 날 캐리어는 숙소에. 현장 수령 때 여권 실물 + 예매 확인",
+    "source_page": "content/en/concert-trip.md:25",
+    "quote": "The suitcase stays at the hotel",
+    "source_url": null
+   },
+   {
+    "text_ko": "막차는 공연 전에 네이버 지도로 확인. 심야 택시 할증 최대 40%, 23시~2시가 가장 비싸고 서울 일반 택시 기본요금 6,700원(할증 포함)",
+    "source_page": "content/en/concert-trip.md:80",
+    "quote": "a regular Seoul taxi starts at ₩6,700 with the surcharge already included",
+    "source_url": "https://www.koreaherald.com/article/10915844"
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "올림픽공원역 사물함은 크기·요금 정보 없음 — 짐은 숙소에. 숙소는 강남·잠실(같은 한강 남쪽).",
+  "caution_source": "content/en/concert-trip.md:76, content/en/concert-trip.md:86",
+  "links": [
+   "/concert-trip",
+   "/seoul-areas",
+   "/getting-around"
+  ],
+  "unverified": [
+   "공연 일정(자료 원천 미정)",
+   "티켓 가격(concert-trip.md:19)",
+   "사물함 크기·요금(concert-trip.md:76)"
+  ],
+  "area_display": "올림픽공원",
+  "getting_there": "콘서트 약 15,000석. 5·9호선 올림픽공원역 4번 출구에서 걸어서 약 7분. 5호선은 노선이 갈라지니 마천행",
+  "unverified_display": [
+   "공연 일정",
+   "티켓 가격",
+   "사물함 크기·요금"
+  ]
+ },
+ {
+  "id": "midday-hotel-break",
+  "name": {
+   "en": "An hour back at the hotel",
+   "ko": "숙소에서 1시간 쉬기",
+   "ja": "ホテルで1時間休憩",
+   "zh-tw": "回飯店休息一小時"
+  },
+  "name_note": "first-trip.md:60 각 언어 문장에서 따온 이름",
+  "area": "숙소",
+  "tags": [
+   "rest"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 2일차 오후에 넣음(first-trip.md:60)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 쉬는 시간은 방문 횟수와 무관",
+  "facts": [
+   {
+    "text_ko": "점심 뒤 숙소로 돌아가 1시간. 그 쉬는 시간이 저녁 일정을 가능하게 함",
+    "source_page": "content/en/first-trip.md:60",
+    "quote": "That break is what makes the evening possible",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [
+   "/first-trip",
+   "/seoul-areas"
+  ],
+  "unverified": [],
+  "area_display": "숙소",
+  "unverified_display": []
+ },
+ {
+  "id": "slow-last-morning",
+  "name": {
+   "en": "A slow morning, then the airport",
+   "ko": "느긋한 아침, 그리고 공항",
+   "ja": "ゆっくり朝ごはん、そして空港へ",
+   "zh-tw": "慢慢吃早餐,然後去機場"
+  },
+  "area": "숙소 근처",
+  "tags": [
+   "rest"
+  ],
+  "walk": 1,
+  "slot": [
+   "morning"
+  ],
+  "slot_note": "마지막 날 전용",
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "첫 여행 4일차(first-trip.md:76)",
+  "repeat_ok": true,
+  "repeat_ok_basis": "판단: 출국 날 구조는 방문 횟수와 무관",
+  "facts": [
+   {
+    "text_ko": "마지막 날엔 새 지역 계획 없음. 숙소 근처에서 아침, 빠뜨린 것은 편의점에서, 일찍 공항으로. 인천공항엔 출발 3시간 전, 항공사가 되면 서울역에서 먼저 체크인",
+    "source_page": "content/en/first-trip.md:78",
+    "quote": "Do not plan a new area on your last day",
+    "source_url": null
+   },
+   {
+    "text_ko": "서울역 지하 2층 도심공항터미널: 공항철도 직통열차 표가 있으면 체크인·짐 부치기·출국심사(체크인 05:20–19:00). 마감은 1터미널 출발 3시간 전, 2터미널 3시간 20분 전. 일부 항공사만",
+    "source_page": "content/en/seoul-areas.md:42",
+    "quote": "check-in 05:20–19:00",
+    "source_url": "https://www.airport.kr/"
+   },
+   {
+    "text_ko": "공항철도 직통열차: 서울역에서 공항까지 논스톱 약 43분, 13,000원",
+    "source_page": "content/en/seoul-areas.md:40",
+    "quote": "nonstop to the airport in about 43 minutes for ₩13,000",
+    "source_url": null
+   },
+   {
+    "text_ko": "떠나는 아침 편의점: 빠뜨린 것 사기, T-money 잔액 돌려받기",
+    "source_page": "content/en/convenience-store.md:146",
+    "quote": "the morning you fly home, for whatever you forgot and to get your T-money balance back",
+    "source_url": null
+   },
+   {
+    "text_ko": "동전은 떠나기 전에 쓰기(집에서 원화를 바꾸면 손해)",
+    "source_page": "content/en/money.md:65",
+    "quote": "Spend your coins before you fly",
+    "source_url": null
+   }
+  ],
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "마지막 날엔 새 동네를 넣지 않음.",
+  "caution_source": "content/en/first-trip.md:78",
+  "links": [
+   "/departure-day",
+   "/convenience-store",
+   "/money",
+   "/seoul-areas"
+  ],
+  "unverified": [],
+  "area_display": "숙소 근처",
+  "unverified_display": []
+ }
 ]

@@ -1,35 +1,21 @@
-같은 일수 쌍 50개 중 기준 통과 43개
-미달:
-#3 vs #11 (일수 4, 다른 답 2개): 25% 다름 (기준 50%)
-#3 vs #15 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
-#3 vs #20 (일수 4, 다른 답 3개): 42% 다름 (기준 50%)
-#4 vs #5 (일수 4, 다른 답 2개): 33% 다름 (기준 50%)
-#9 vs #18 (일수 4, 다른 답 3개): 44% 다름 (기준 50%)
-#11 vs #15 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
-#15 vs #20 (일수 4, 다른 답 2개): 42% 다름 (기준 50%)
-한 사람의 일정 3개끼리 다른 비율(①-② / ①-③ / ②-③):
-#1: 33% / 67% / 67%
-#2: 83% / 33% / 83%
-#3: 42% / 25% / 42%
-#4: 17% / 67% / 83%
-#5: 17% / 83% / 83%
-#6: 67% / 67% / 67%
-#7: 33% / 42% / 50%
-#8: 25% / 100% / 100%
-#9: 67% / 56% / 67%
-#10: 50% / 50% / 75%
-#11: 42% / 50% / 67%
-#12: 100% / 100% / 100%
-#13: 13% / 63% / 63%
-#14: 50% / 75% / 100%
-#15: 33% / 42% / 42%
-#16: 6% / 19% / 19%
-#17: 50% / 50% / 100%
-#18: 67% / 50% / 67%
-#19: 50% / 67% / 83%
-#20: 44% / 56% / 89%
-재료별 사용 횟수(60개 일정): [["bukchon-hanok-village",40],["myeongdong-duty-free",30],["seongsu-yeonmujang-popups",30],["changdeokgung-secret-garden",30],["hanbok-palace",28],["myeongdong-beauty",27],["gyeongbokgung-morning",26],["jongmyo-shrine",24],["seongsu-olive-young-n",23],["gwangjang-market-food",18],["evening-palace",18],["hongdae-r3-fashion",18],["hangang-ramyeon",18],["korean-bbq-evening",17],["insadong-ikseon-lunch",17],["national-museum-of-korea",17],["euljiro-hipjiro-evening",15],["myeongdong-night-food-stalls",14],["n-seoul-tower-evening",14],["hongdae-kpop-square",11],["dongdaemun-night-fashion",10],["cu-ramyun-library-hongdae",8],["midday-hotel-break",4],["slow-last-morning",4]]
-안 쓰인 재료: kspo-dome-concert
-#1 ① 1:myeongdong-beauty+myeongdong-night-food-stalls | 2:bukchon-hanok-village+gwangjang-market-food+seongsu-olive-young-n | 3:myeongdong-duty-free
-#2 ① 1:insadong-ikseon-lunch+evening-palace | 2:changdeokgung-secret-garden+hanbok-palace+korean-bbq-evening | 3:gyeongbokgung-morning
-#3 ① 1:hongdae-kpop-square+myeongdong-beauty+hongdae-r3-fashion | 2:seongsu-olive-young-n+seongsu-yeonmujang-popups+myeongdong-duty-free+dongdaemun-night-fashion | 3:changdeokgung-secret-garden+insadong-ikseon-lunch+bukchon-hanok-village+evening-palace | 4:gyeongbokgung-morning
+무작위 답 200세트(고정 seed), 재료 25곳
+사람 사이(①끼리): 19900쌍 중 기준 통과 11049 (56%)
+  2: 268/300 (89%)
+  3: 163/253 (64%)
+  4: 402/630 (64%)
+  일수 다름: 9869/17059 (58%)
+  10+: 0/630 (0%)
+  day: 289/325 (89%)
+  7-9: 0/378 (0%)
+  5-6: 58/325 (18%)
+한 사람의 일정 3개끼리 모두 1/3 이상 다름: 89/200 (45%)
+  2: 16/25
+  3: 19/23
+  4: 26/36
+  10+: 0/36
+  day: 19/26
+  7-9: 0/28
+  5-6: 9/26
+요청 일수보다 짧은 ① 일정: 35/200 (재료 부족)
+재료별 사용 횟수: [["hanbok-palace",370],["hangang-ramyeon",357],["seongsu-olive-young-n",341],["seongsu-yeonmujang-popups",341],["jongmyo-shrine",309],["myeongdong-duty-free",305],["bukchon-hanok-village",300],["gwangjang-market-food",295],["national-museum-of-korea",278],["myeongdong-beauty",270],["gyeongbokgung-morning",265],["changdeokgung-secret-garden",247],["evening-palace",225],["insadong-ikseon-lunch",209],["korean-bbq-evening",190],["cu-ramyun-library-hongdae",179],["dongdaemun-night-fashion",176],["myeongdong-night-food-stalls",165],["hongdae-kpop-square",164],["n-seoul-tower-evening",158],["hongdae-r3-fashion",135],["euljiro-hipjiro-evening",134]]
+해석: 재료가 25곳뿐이라 일정이 길수록(5일 이상) 거의 모든 재료를 쓰게 되어 서로 비슷해지고, 중간에 끊긴다. 이 수치는 재료 수의 한계를 재는 용도이고, 재료를 늘린 뒤 다시 잰다.

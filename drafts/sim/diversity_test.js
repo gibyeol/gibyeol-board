@@ -1,42 +1,37 @@
-// Diversity test (design draft §6): 20 answer sets -> overlap of plan ① between pairs, and between a person's 3 plans.
+// Diversity test (design draft §6), v2 after review D:
+//  - random answer sets (fixed seed), not hand-picked; all pairs, different day counts compared over the shorter plan
+//  - criterion between people: plan ①s differ >= 50% when 2+ core answers differ, >= 33% when 1 differs
+//  - criterion inside one person: the 3 plans differ from each other >= 33% (judged, not just printed)
+//  - rest blocks (hotel break, last morning) are not counted
 const fs=require('fs'), path=require('path'), S=require('./sim-engine.js');
 const R=path.join(__dirname,'..','..');
-const mods=JSON.parse(fs.readFileSync(path.join(R,'data/sim/modules-draft.json'),'utf8')).map(m=>{ if((m.tags||[]).includes('rest')) m.rest=true; if(m.id==='slow-last-morning') m.only_last=true; if(m.walk==null) m.walk=1; return m;});
+const mods=JSON.parse(fs.readFileSync(path.join(R,'data/sim/modules-draft.json'),'utf8')).map(m=>{ if((m.tags||[]).includes('rest')) m.rest=true; if(m.walk==null) m.walk=1; return m;});
 S.setClusters(JSON.parse(fs.readFileSync(path.join(__dirname,'clusters.json'),'utf8')));
-const sets=[
- ['3','friends','first',['food_market','cafe_alley','beauty_shopping'],'normal'],
- ['3','couple','first',['palace_history','night_view','food_restaurant'],'normal'],
- ['4','solo','first',['beauty_shopping','fashion_shopping','kpop'],'full'],
- ['4','kids','first',['palace_history','han_river','rest'],'slow'],
- ['4','seniors','first',['palace_history','museum_exhibit','food_restaurant'],'slow'],
- ['3','friends','again',['cafe_alley','fashion_shopping','night_view'],'normal'],
- ['5-6','couple','first',['palace_history','cafe_alley','night_view','food_market'],'normal'],
- ['2','solo','first',['beauty_shopping','food_market','cafe_alley'],'full'],
- ['4','friends','many',['cafe_alley','fashion_shopping','food_market'],'normal'],
- ['3','solo','again',['museum_exhibit','palace_history','cafe_alley'],'slow'],
- ['4','couple','first',['kpop','fashion_shopping','night_view'],'full'],
- ['day','friends','first',['beauty_shopping','food_market','cafe_alley'],'normal'],
- ['5-6','kids','first',['experience','palace_history','food_market'],'slow'],
- ['3','seniors','first',['palace_history','food_restaurant','rest'],'slow'],
- ['4','friends','first',['food_market','food_restaurant','night_view','cafe_alley','beauty_shopping'],'full'],
- ['7-9','couple','first',['palace_history','cafe_alley','beauty_shopping','night_view','museum_exhibit'],'normal'],
- ['3','friends','first',['kpop','beauty_shopping','fashion_shopping'],'normal'],
- ['4','solo','many',['cafe_alley','night_view','food_restaurant'],'slow'],
- ['3','couple','again',['nature_walk','cafe_alley','food_restaurant'],'normal'],
- ['4','friends','first',['palace_history','beauty_shopping','food_market'],'normal'],
-].map(x=>({days:x[0],who:x[1],visit:x[2],tags:x[3],pace:x[4]}));
+const TAGS=['food_market','food_restaurant','cafe_alley','beauty_shopping','fashion_shopping','palace_history','kpop','night_view','nature_walk','han_river','museum_exhibit','experience','rest'];
+const DAYS=['day','2','3','4','5-6','7-9','10+'],WHO=['solo','couple','friends','kids','seniors'],VIS=['first','again','many'],PACE=['slow','normal','full'];
+const N={day:1,'2':2,'3':3,'4':4,'5-6':5,'7-9':7,'10+':10};
+let s=20261129; const r=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;};
+const sets=[]; for(let i=0;i<200;i++){ const k=3+Math.floor(r()*5); sets.push({days:DAYS[Math.floor(r()*7)],who:WHO[Math.floor(r()*5)],visit:VIS[Math.floor(r()*3)],tags:[...TAGS].sort(()=>r()-0.5).slice(0,k),pace:PACE[Math.floor(r()*3)]}); }
 const P=sets.map(a=>S.plans(mods,a,{}));
-const n=sets.length; let pairs=0, ok=0, low=[];
-for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){
-  const a=sets[i],b=sets[j]; if(a.days!==b.days) continue;
-  const core=['who','visit','pace'].filter(k=>a[k]!==b[k]).length + (a.tags.join()!==b.tags.join()?1:0);
-  const d=S.diff(P[i][0],P[j][0]); pairs++; const need=core>=2?0.5:(core>=1?1/3:0);
-  if(d>=need) ok++; else low.push(`#${i+1} vs #${j+1} (일수 ${a.days}, 다른 답 ${core}개): ${Math.round(d*100)}% 다름 (기준 ${Math.round(need*100)}%)`);
+const byDays={}; let pairs=0, ok=0;
+for(let i=0;i<sets.length;i++)for(let j=i+1;j<sets.length;j++){
+  const a=sets[i],b=sets[j]; const core=['days','who','visit','pace'].filter(k=>a[k]!==b[k]).length+(a.tags.slice().sort().join()!==b.tags.slice().sort().join()?1:0);
+  if(core===0) continue;
+  const upto=Math.min(P[i][0].built,P[j][0].built); if(!upto) continue;
+  const d=Math.min(S.diff(P[i][0],P[j][0],upto),S.diff(P[j][0],P[i][0],upto)); const need=core>=2?0.5:1/3;
+  const key=N[a.days]===N[b.days]?a.days:'일수 다름'; byDays[key]=byDays[key]||[0,0]; byDays[key][0]++; pairs++;
+  if(d>=need){ok++;byDays[key][1]++;}
 }
-let inner=[]; P.forEach((p,i)=>{ const d=[S.diff(p[0],p[1]),S.diff(p[0],p[2]),S.diff(p[1],p[2])]; inner.push(`#${i+1}: ${d.map(x=>Math.round(x*100)+'%').join(' / ')}`); });
+let innerOk=0, innerN=0; const innerByDays={};
+P.forEach((p,i)=>{ const d=[S.diff(p[0],p[1]),S.diff(p[0],p[2]),S.diff(p[1],p[2])]; const k=sets[i].days; innerByDays[k]=innerByDays[k]||[0,0]; innerByDays[k][0]++; innerN++; if(d.every(x=>x>=1/3)){innerOk++;innerByDays[k][1]++;} });
+let short=0; P.forEach((p,i)=>{ if(p[0].built<N[sets[i].days]) short++; });
 const used={}; P.forEach(p=>p.forEach(q=>S.ids(q).forEach(id=>used[id]=(used[id]||0)+1)));
-console.log(`같은 일수 쌍 ${pairs}개 중 기준 통과 ${ok}개`); console.log('미달:\n'+low.join('\n'));
-console.log('한 사람의 일정 3개끼리 다른 비율(①-② / ①-③ / ②-③):\n'+inner.join('\n'));
-console.log('재료별 사용 횟수(60개 일정):', JSON.stringify(Object.entries(used).sort((a,b)=>b[1]-a[1])));
-console.log('안 쓰인 재료:', mods.filter(m=>!used[m.id]).map(m=>m.id).join(', ')||'없음');
-P.slice(0,3).forEach((p,i)=>console.log(`#${i+1} ①`, p[0].days.map(d=>d.day+':'+d.blocks.map(b=>b.m.id).join('+')).join(' | ')));
+const pct=(a,b)=>b?Math.round(a/b*100)+'%':'-';
+console.log(`무작위 답 ${sets.length}세트(고정 seed), 재료 ${mods.length}곳`);
+console.log(`사람 사이(①끼리): ${pairs}쌍 중 기준 통과 ${ok} (${pct(ok,pairs)})`);
+Object.keys(byDays).forEach(k=>console.log(`  ${k}: ${byDays[k][1]}/${byDays[k][0]} (${pct(byDays[k][1],byDays[k][0])})`));
+console.log(`한 사람의 일정 3개끼리 모두 1/3 이상 다름: ${innerOk}/${innerN} (${pct(innerOk,innerN)})`);
+Object.keys(innerByDays).forEach(k=>console.log(`  ${k}: ${innerByDays[k][1]}/${innerByDays[k][0]}`));
+console.log(`요청 일수보다 짧은 ① 일정: ${short}/${sets.length} (재료 부족)`);
+console.log('재료별 사용 횟수:', JSON.stringify(Object.entries(used).sort((a,b)=>b[1]-a[1])));
+console.log('해석: 재료가 25곳뿐이라 일정이 길수록(5일 이상) 거의 모든 재료를 쓰게 되어 서로 비슷해지고, 중간에 끊긴다. 이 수치는 재료 수의 한계를 재는 용도이고, 재료를 늘린 뒤 다시 잰다.');

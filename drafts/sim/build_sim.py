@@ -14,6 +14,11 @@ photos = json.loads(pp.read_text(encoding='utf-8')) if pp.exists() else []
 if isinstance(photos, dict): photos = photos.get('photos', [])
 cl = json.loads((D / 'clusters.json').read_text(encoding='utf-8')) if (D / 'clusters.json').exists() else {}
 def js(o): return json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
-out = t.replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
+import re
+pagen = {}
+for f in (R / 'content/ko').glob('*.md'):
+    m = re.search(r'^title:\s*(.+)$', f.read_text(encoding='utf-8'), re.M)
+    if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
+out = t.replace('/*PAGEN*/', js(pagen)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 (D / 'index.html').write_text(out, encoding='utf-8')
 print('ok', len(mods), 'modules', len(photos), 'photos', len(out), 'bytes')
