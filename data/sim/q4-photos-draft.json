@@ -1,0 +1,93 @@
+{
+ "_meta": {
+  "question": "Q4 끌리는 사진을 3~7장 골라 주세요",
+  "status": "draft",
+  "made": "2026-11-28",
+  "note": "사진 파일은 내려받지 않음. image_url은 Commons 표준 축소판 크기 960px(가로 640px은 Wikimedia가 400 오류로 거부: 'Use thumbnail sizes listed on https://w.wiki/GHai'; 500px는 429). 라이선스는 각 파일 설명 페이지 action=raw로 확인."
+ },
+ "photos": [
+  {
+   "tag": "food_market",
+   "file_title": "File:Gwangjang Market, Seoul 02.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gwangjang_Market%2C_Seoul_02.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Gwangjang_Market%2C_Seoul_02.jpg/960px-Gwangjang_Market%2C_Seoul_02.jpg",
+   "author": "Bgag",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit_line": "Photo: Bgag, CC0 1.0, via Wikimedia Commons",
+   "reused_from_photos_json": true,
+   "local_file": "static/photo/market-1.webp",
+   "license_tag_on_file_page": "{{self|cc-zero}}",
+   "note": "광장시장 먹거리 골목. CC0라 표기 의무 없음(표기는 권장). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Bgag, CC0 1.0 (Public Domain Dedication), via Wikimedia Commons\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+  },
+  {
+   "tag": "food_restaurant",
+   "file_title": "File:Korean barbecue-Grill and banchan.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_barbecue-Grill_and_banchan.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Korean_barbecue-Grill_and_banchan.jpg/960px-Korean_barbecue-Grill_and_banchan.jpg",
+   "author": "suksim (Flickr)",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0/",
+   "credit_line": "Photo: suksim (Flickr), CC BY 2.0, via Wikimedia Commons",
+   "reused_from_photos_json": true,
+   "local_file": "static/photo/food-1.webp",
+   "license_tag_on_file_page": "{{cc-by-2.0}}",
+   "note": "한국식 고기구이 상차림(2008, 원 촬영지 Flickr 제목 횡계 한우 = 강원 평창 횡계, 서울 아님). 서울 사진이 필요하면 교체 후보 찾기. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+  },
+  {
+   "tag": "cafe_alley",
+   "file_title": "File:Gyedong-gil street with climbing plants at golden hour in Seoul South Korea.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gyedong-gil_street_with_climbing_plants_at_golden_hour_in_Seoul_South_Korea.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Gyedong-gil_street_with_climbing_plants_at_golden_hour_in_Seoul_South_Korea.jpg/960px-Gyedong-gil_street_with_climbing_plants_at_golden_hour_in_Seoul_South_Korea.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "credit_line": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+   "reused_from_photos_json": false,
+   "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
+   "note": "계동길(북촌) 담쟁이 덮인 건물 외벽과 창문을 연 카페, 해 질 무렵(2024-06-03). Commons 우수사진(featured)·품질사진. 설명상 거리 장면, 사람 언급 없음(화면 미확인). 2026-11-28 action=raw 확인."
+  },
+  {
+   "tag": "beauty_shopping",
+   "file_title": "File:Myeongdong night market seoul 1.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Myeongdong_night_market_seoul_1.jpg/960px-Myeongdong_night_market_seoul_1.jpg",
+   "author": "Sgroey",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "credit_line": "Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons",
+   "reused_from_photos_json": true,
+   "local_file": "static/photo/myeongdong-night-market-2024.webp",
+   "license_tag_on_file_page": "LicenseShortName from Commons API extmetadata, 2026-11-26",
+   "note": "명동 밤거리, 화장품 매장과 노점(2024). BY-SA: 수정본은 같은 라이선스로. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons (modified)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+  },
+  {
+   "tag": "fashion_shopping",
+   "file_title": "File:Street hongdae Seoul.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Street_hongdae_Seoul.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Street_hongdae_Seoul.jpg/960px-Street_hongdae_Seoul.jpg",
+   "author": "U0894629",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "credit_line": "Photo: U0894629, CC BY-SA 4.0, via Wikimedia Commons",
+   "reused_from_photos_json": true,
+   "local_file": "static/photo/hongdae-1.webp",
+   "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
+   "note": "홍대 쇼핑 거리 낮. 설명에 \"people as they walk a busy street\" — 행인 얼굴 크기 화면 확인 필요(photos.json 기록에 얼굴 흐림 없음). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+  },
+  {
+   "tag": "palace_history",
+   "file_title": "File:Gwanghwamun Plaza - Gwanghwamun gate - Gyeongbokgung Palace 2016 - hschrijver.jpg",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gwanghwamun_Plaza_-_Gwanghwamun_gate_-_Gyeongbokgung_Palace_2016_-_hschrijver.jpg",
+   "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Gwanghwamun_Plaza_-_Gwanghwamun_gate_-_Gyeongbokgung_Palace_2016_-_hschrijver.jpg/960px-Gwanghwamun_Plaza_-_Gwanghwamun_gate_-_Gyeongbokgung_Palace_2016_-_hschrijver.jpg",
+   "author": "Hschrijver",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "credit_line": "Photo: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons",
+   "reused_from_photos_json": true,
+   "local_file": "static/photo/palace-1.webp",
+   "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
+   "note": "광화문(경복궁 정문). 대안: static/photo/palace-3.webp(창덕궁 인정전, CC0), static/photo/bukchon-1.webp(북촌 한옥길, CC BY-SA 4.0). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+  }
+ ]
+}
