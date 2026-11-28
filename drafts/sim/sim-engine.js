@@ -50,11 +50,15 @@
     if (a.pace === 'full' && m.walk === 3) s += 0.5;
     if (opt.night && (m.slot || []).indexOf('evening') >= 0) s += 1;
     if (opt.rain && m.indoor === true) s += 2;
+    var mo = month(opt);
+    if ((mo === 12 || mo <= 2) && (m.tags || []).indexOf('han_river') >= 0 && m.indoor !== true && (m.slot || []).indexOf('evening') >= 0) s -= 3; // cold riverside evenings in winter
     return { s: s, why: why };
   }
 
+  function month(opt) { return opt.month || (new Date().getMonth() + 1); }
   function allowed(m, a, opt) {
     if (fitOk(m, a.who) === false) return false;
+    if (m.months && m.months.indexOf(month(opt)) < 0) return false; // e.g. a fountain that does not run in winter
     var must = (opt.must || []).some(function (c) { return c.id === m.id; });
     if (m.requires && !must) return false;                        // e.g. a concert ticket: not asked yet
     if ((opt.avoid || []).some(function (t) { return (m.tags || []).indexOf(t) >= 0; })) return false;
@@ -67,10 +71,10 @@
     var n = DAYS[a.days] || 3, rnd = seeded(JSON.stringify(a) + mode);
     var pool = mods.filter(function (m) { return allowed(m, a, opt); }).map(function (m) {
       var r = score(m, a, opt);
-      return { m: m, s: r.s + rnd() * 0.6, why: r.why };
+      return { m: m, base: r.s, s: r.s + rnd() * 0.6, why: r.why };
     });
     pool.forEach(function (p) { if (used[p.m.id] && !p.m.rest) p.s -= (mode === 'mix' ? 5 : 3) * used[p.m.id]; });
-    var taken = {}, days = [];
+    var taken = {}, days = [], places = {};
     for (var d = 0; d < n; d++) {
       var isLast = n > 1 && d === n - 1, isFirst = n > 1 && d === 0;
       var free = slotsForDay(d, n, a.pace, opt), blocks = [], areas = [];
@@ -93,15 +97,18 @@
       // A -> B -> A in time order means going back across town: refuse it
       var wouldABA = function (m) {
         var c = cluster(m); if (isAny(c)) return false;
-        var seq = blocks.map(function (b) { return [SLOT_ORDER.indexOf(b.slot), cluster(b.m)]; }).concat([[SLOT_ORDER.indexOf(slotFor(m)), c]]);
+        var ar = areas.slice(); if (areas.indexOf(c) < 0) ar.push(c);
+        var key = function (sl, cc) { return SLOT_ORDER.indexOf(sl) + (ar.indexOf(cc) + 1) * 0.01; };
+        var seq = blocks.map(function (b) { return [key(b.slot, cluster(b.m)), cluster(b.m)]; }).concat([[key(slotFor(m), c), c]]);
         seq.sort(function (x, y) { return x[0] - y[0]; });
         var run = []; seq.forEach(function (s) { if (!isAny(s[1]) && run[run.length - 1] !== s[1]) run.push(s[1]); });
         return run.length !== run.filter(function (x, i) { return run.indexOf(x) === i; }).length;
       };
       var restInDay = function () { return blocks.some(function (b) { return b.m.rest; }); };
       var okDay = function (p) {
+        if (p.m.place && (places[p.m.place] || blocks.some(function (b) { return b.m.place === p.m.place; }))) return false;
         if (taken[p.m.id] || dayskip[p.m.id] || p.m.id === LAST_ID || !slotFor(p.m) || !areaOk(p.m) || wouldABA(p.m)) return false;
-        if (p.m.rest && (isFirst || restInDay() || !blocks.some(function (b) { return !b.m.rest; }) || p.s <= 0)) return false; // rest: not on arrival day, once a day, after something
+        if (p.m.rest && (isFirst || restInDay() || n === 1 || !blocks.some(function (b) { return !b.m.rest; }) || p.base <= 0)) return false; // rest: not on arrival day, once a day, after something
         if ((p.m.tags || []).indexOf('palace_history') >= 0 && blocks.filter(function (b) { return (b.m.tags || []).indexOf('palace_history') >= 0; }).length >= 2) return false; // at most 2 palace stops a day
         if (p.m.pair_with && p.m.pair_with.length) { // a short stop needs a partner the same day
           var inDay = blocks.some(function (b) { return p.m.pair_with.indexOf(b.m.id) >= 0; });
@@ -151,7 +158,7 @@
           if (mates.length) {
             var q = mates[0], qs = slotFor(q.m); taken[q.m.id] = 1; free.splice(free.indexOf(qs), 1);
             if (!isAny(cluster(q.m)) && areas.indexOf(cluster(q.m)) < 0) areas.push(cluster(q.m));
-            blocks.push({ m: q.m, why: (hasTag(q) ? q.why : []).concat([{ k: 'pair' }]), slot: qs });
+            blocks.push({ m: q.m, why: (hasTag(q) ? q.why : []).concat([{ k: cluster(q.m) === c ? 'pair' : 'pairnear' }]), slot: qs });
           } else {
             blocks.pop(); free.push(sl); dayskip[pick.m.id] = 1; delete taken[pick.m.id];
             if (!blocks.some(function (b) { return cluster(b.m) === c; })) areas.splice(areas.indexOf(c), 1);
@@ -161,15 +168,10 @@
       // order: by time slot, then keep the same area together
       blocks.forEach(function (b) { b.order = SLOT_ORDER.indexOf(b.slot) + (areas.indexOf(cluster(b.m)) + 1) * 0.01 + (b.m.rest ? 0.5 : 0); });
       blocks.sort(function (x, y) { return x.order - y.order; });
-      for (var bi = 1; bi < blocks.length; bi++) { // inside one time slot, continue in the area we are already in
-        var prevC = cluster(blocks[bi - 1].m);
-        for (var bj = bi + 1; bj < blocks.length && blocks[bj].slot === blocks[bi].slot; bj++) {
-          if (cluster(blocks[bj].m) === prevC && cluster(blocks[bi].m) !== prevC) { var tmp = blocks[bi]; blocks[bi] = blocks[bj]; blocks[bj] = tmp; break; }
-        }
-      }
       // a day that is only a rest block is not a day out
       if (blocks.length && blocks.every(function (b) { return b.m.rest; })) blocks = [];
       if (!blocks.length) break;
+      blocks.forEach(function (b) { if (b.m.place) places[b.m.place] = 1; });
       days.push({ day: d + 1, blocks: blocks });
     }
     return { mode: mode, days: days, asked: n, built: days.length };

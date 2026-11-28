@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nadri 서울 일정 만들기 — 프로토타입</title>
 <style>
-:root{--ink:#1d2433;--sub:#5b6476;--line:#e3e6ee;--bg:#f7f8fb;--acc:#1f6fd1;--acc2:#e8f0fc;--warn:#9a5b00;--warnbg:#fff6e5}
+:root{--ink:#1d2433;--sub:#5b6476;--line:#e3e6ee;--faint:#5f6778;--bg:#f7f8fb;--acc:#1f6fd1;--acc2:#e8f0fc;--warn:#9a5b00;--warnbg:#fff6e5}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
 .wrap{max-width:760px;margin:0 auto;padding:16px}
 .proto{background:var(--warnbg);color:var(--warn);font-size:13px;padding:8px 12px;border-radius:8px;margin-bottom:12px}
@@ -24,7 +24,7 @@ h1{font-size:24px;margin:8px 0 4px}h2{font-size:20px;margin:0 0 6px}.lead{color:
 .ph.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
 .ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .ph .nt{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#eef1f7;font-size:15px;color:var(--sub);padding:8px;text-align:center}
-.ph b{display:block;padding:8px 10px 2px;font-size:15px}.ph .cr{display:block;padding:0 10px 8px;font-size:10px;color:#8a92a3}
+.ph b{display:block;padding:8px 10px 2px;font-size:15px}.ph .cr{display:block;padding:0 10px 8px;font-size:12px;color:var(--faint)}
 .ph .ck{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;display:none;align-items:center;justify-content:center;font-weight:700}
 .ph.on .ck{display:flex}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chip{font-size:13px;background:var(--acc2);color:var(--acc);border-radius:999px;padding:4px 10px;border:0;cursor:pointer}
@@ -43,13 +43,13 @@ details.more summary{font-weight:700;cursor:pointer}
 .blk summary{list-style:none;padding:12px 16px;cursor:pointer}.blk summary::-webkit-details-marker{display:none}
 .blk .when{font-size:12px;color:var(--sub)}.blk .nm{font-size:17px;font-weight:700}.blk .why{font-size:14px;color:var(--acc)}
 .blk .go{font-size:14px;color:var(--sub)}
-.blk .body{padding:0 16px 14px;font-size:14px}.blk ul{margin:6px 0;padding-left:18px}.src{font-size:12px;color:#8a92a3}
+.blk .body{padding:0 16px 14px;font-size:14px}.blk ul{margin:6px 0;padding-left:18px}.src{font-size:12px;color:var(--faint)}.badge{display:inline-block;font-size:12px;background:#fff1d6;color:#7a4a00;border-radius:6px;padding:1px 7px;margin:3px 4px 0 0}.warn{font-size:13px;color:#7a4a00}
 .uv{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 10px;margin:6px 0}
 .links a{display:inline-block;margin:4px 8px 0 0;color:var(--acc)}
 .conn a{display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.conn a:first-child{border-top:0}
 .conn a b{color:var(--acc)}.conn small{display:block;color:var(--sub)}
 .empty{color:var(--sub);font-size:14px}
-footer{font-size:12px;color:#8a92a3;margin:24px 0}
+footer{font-size:13px;color:var(--faint);margin:24px 0}
 </style>
 </head>
 <body>
@@ -74,6 +74,7 @@ var Q = [
  {k:'tags', q:'끌리는 사진을 3~7장 골라 주세요', photo:true},
  {k:'pace', q:'하루에 얼마나 돌아다닐래요?', o:[['slow','느긋하게','하루 2곳'],['normal','보통','하루 3곳'],['full','꽉 채워서','하루 4곳']]}
 ];
+var SRCN = {'english.visitseoul.net':'비짓서울','hangang.seoul.go.kr':'한강공원','www.museum.go.kr':'국립중앙박물관','parks.seoul.go.kr':'서울의 공원','english.visitkorea.or.kr':'한국관광공사','royal.khs.go.kr':'궁능유적본부','www.seoulmetro.co.kr':'서울교통공사','news.seoul.go.kr':'서울시','mediahub.seoul.go.kr':'서울 미디어허브','www.korea.kr':'정책브리핑'};
 var WHO = {solo:'혼자',couple:'연인·부부',friends:'친구',kids:'아이와 가족',seniors:'어르신과 가족'};
 var DAYN = {day:'당일','2':'1박 2일','3':'3일','4':'4일','5-6':'5~6일','7-9':'7~9일','10+':'10일 이상'};
 var VIS = {first:'처음',again:'2~3번째',many:'여러 번'}, PACE = {slow:'느긋하게',normal:'보통',full:'꽉 채워서'};
@@ -152,9 +153,10 @@ function reasonText(why){
   if(w.k==='other') return '고르진 않았지만 다른 종류도 하나 넣어 봤어요';
   if(w.k==='last') return '떠나는 날이라 새 동네는 넣지 않았어요';
   if(w.k==='fill') return '고르신 답과 직접 관련은 없지만 빈 시간을 채웠어요';
-  if(w.k==='pair') return '짧은 곳이라 같은 동네와 묶었어요';
+  if(w.k==='pair') return '같은 동네라 같은 날 묶었어요';
+  if(w.k==='pairnear') return '가까워서 같은 날 묶었어요';
   if(w.k==='must') return '꼭 가겠다고 고르신 곳';
-  if(w.k==='rest') return '느긋한 일정이라 쉬는 시간을 넣었어요';
+  if(w.k==='rest') return S.a.pace==='slow'?'느긋한 일정이라 쉬는 시간을 넣었어요':(S.a.tags.indexOf('rest')>=0?'쉬는 시간 사진을 고르셔서 넣었어요':'쉬는 시간 넣기를 고르셔서 넣었어요');
   return '';
  }).filter(Boolean).slice(0,2).join(' · ');
 }
@@ -191,7 +193,7 @@ function renderResult(app){
  app.appendChild(more);
 
  var ps=NadriSim.plans(MODS,a,S.opt);
- var LAB=[['관심 가득','고른 사진을 가장 많이'],['이동 짧게','하루를 한 동네 근처로'],['하나씩 새롭게','근처의 다른 종류도 하나']];
+ var LAB=[['관심 가득','고른 사진을 가장 많이'],['이동 짧게','하루를 한 동네 근처로'],['새로운 것도','근처의 다른 종류도 하나']];
  var tb=el('div','tabs');
  ps.forEach(function(p,i){ var t=el('button','tab'+(S.plan===i?' on':''),'<b>'+LAB[i][0]+'</b><span>'+LAB[i][1]+'</span>'); t.onclick=function(){S.plan=i;render();}; tb.appendChild(t); });
  app.appendChild(tb);
@@ -208,11 +210,12 @@ function renderResult(app){
   d.blocks.forEach(function(b){
    var m=b.m, det=el('details','blk');
    var go=m.getting_there?{text_ko:m.getting_there}:null;
-   det.appendChild(el('summary',null,'<div class="when">'+esc(SLOTN[Math.floor(b.order)]||'')+' · '+esc(m.area_display||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':(m.rest?'':'<div class="go">🚇 가는 법: 출발 전 확인(아직 확인한 자료 없음)</div>'))));
+   det.appendChild(el('summary',null,'<div class="when">'+esc(SLOTN[Math.floor(b.order)]||'')+' · '+esc(m.area_display||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+((m.badge||m.walk===3)?'<div>'+(m.badge?'<span class="badge">'+esc(m.badge)+'</span>':'')+(m.walk===3?'<span class="badge">많이 걸어요</span>':'')+'</div>':'')+(m.conflict_ko?'<div class="warn">⚠️ '+esc(m.conflict_ko)+'</div>':'')+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':(m.rest?'':'<div class="go">🚇 가는 법: 출발 전 확인(아직 확인한 자료 없음)</div>'))));
    var body=el('div','body'), h='';
    if(m.story_ko) h+='<p>'+esc(m.story_ko)+'</p>';
-   if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){var pg=(String(f.source_page||'').match(/content\/\w+(?:-\w+)?\/([\w-]+)\.md/)||[])[1]; return '<li>'+esc(f.text_ko)+(pg?' <a class="src" target="_blank" href="'+BASE+'/'+pg+'/">근거: '+esc(PAGEN[pg]||pg)+'</a>':'')+'</li>';}).join('')+'</ul>'; }
-   var uv=m.unverified_display||m.unverified||[]; if(uv.length) h+='<div class="uv">출발 전 확인: '+esc(uv.join(', '))+'</div>';
+   if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){var pg=(String(f.source_page||'').match(/content\/\w+(?:-\w+)?\/([\w-]+)\.md/)||[])[1]; var su=f.source_url||'', sh=(su.match(/^https?:\/\/([^\/]+)/)||[])[1]||''; var sl=pg?' <a class="src" target="_blank" href="'+BASE+'/'+pg+'/">근거: '+esc(PAGEN[pg]||pg)+'</a>':(su?' <a class="src" target="_blank" href="'+esc(su)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':''); return '<li>'+esc(f.text_ko)+sl+'</li>';}).join('')+'</ul>'; }
+   var uv=m.unverified_display||m.unverified||[]; if(uv.length) h+='<div class="uv">출발 전에 공식 안내에서 확인하세요: '+esc(uv.join(', '))+'</div>';
+   if(m.map_q) h+='<div class="links"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(m.map_q)+'">네이버 지도에서 \''+esc(m.map_q)+'\' 길 찾기 →</a></div>';
    if(m.caution_ko) h+='<p>⚠️ '+esc(m.caution_ko)+'</p>';
    if((m.links||[]).length) h+='<div class="links">'+m.links.map(function(l){var k=l.replace(/^\//,''); return '<a target="_blank" href="'+BASE+'/'+esc(k)+'/">'+esc(PAGEN[k]||k)+' →</a>';}).join('')+'</div>';
    body.innerHTML=h; det.appendChild(body); box.appendChild(det);
@@ -229,7 +232,7 @@ function renderResult(app){
  cn.querySelectorAll('a').forEach(function(x){x.target='_blank';});
  app.appendChild(cn);
  app.appendChild(el('div','card','<b>이 일정에서 겪은 실수가 있나요?</b><p class="empty">사이트 각 페이지 맨 아래 의견 창에 \'기타\'로 남겨 주시면 모아서 다음 사람의 일정을 고칠 때 써요. (프로토타입에서는 아직 연결 전)</p>'));
- app.appendChild(el('footer',null,'일정의 사실(시간·요금·출구)은 Nadri 가이드 페이지에 이미 확인해 둔 것만 썼고, 줄마다 \'근거\' 링크가 그 페이지예요. 확인 못 한 건 \'출발 전 확인\'으로 표시했어요. 사진 출처는 각 사진 아래에 있어요.'));
+ app.appendChild(el('footer',null,'일정의 사실(시간·요금·출구)은 Nadri 가이드 페이지와 공식 안내(비짓서울·한강공원 등)에서 확인한 것만 썼고, 줄마다 근거 링크가 그 출처예요. 확인하지 못한 것은 "출발 전에 공식 안내에서 확인하세요"로 따로 적었어요. 사진 출처는 각 사진 아래에 있어요.'));
 }
 load(); render();
 window.addEventListener('hashchange',function(){load();render();});

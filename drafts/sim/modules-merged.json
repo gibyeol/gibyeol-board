@@ -44,7 +44,7 @@
   "repeat_ok_basis": "전에 궁을 봤다면 다른 궁은 겉보기 비슷하다고 페이지가 씀(palaces.md:27)",
   "facts": [
    {
-    "text_ko": "9:00에 문을 엶. 9:35 수문군 공개 훈련, 10:00 광화문 앞 수문장 교대식(약 20분, 14:00에 한 번 더), 11:00·13:00에 짧은 의식. 무료, 표 필요 없음",
+    "text_ko": "9:00에 문을 엶. 수문군 공개 훈련(9:35 또는 9:30 — 안내마다 달라요), 10:00 광화문 앞 수문장 교대식(약 20분, 14:00에 한 번 더), 11:00·13:00에 짧은 의식. 무료, 표 필요 없음",
     "source_page": "content/en/palaces.md:10",
     "quote": "the palace opens at 9:00",
     "source_url": "https://mediahub.seoul.go.kr/archives/2017802"
@@ -108,30 +108,6 @@
     "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
     "quote": "Groups of less than ten individuals can participate in the guided tour without reservation.",
     "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 11·12월 9:00–17:00",
-    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
-    "quote": "November & December: 09:00 - 17:00",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 1·2월 9:00–17:00",
-    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
-    "quote": "January & February: 09:00 - 17:00",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 입장 마감은 닫기 1시간 전",
-    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
-    "quote": "*Last entry one hour before closing*",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 휴궁일이 공휴일과 겹치면 열고, 그다음 공휴일 아닌 날에 쉼(2026 기준)",
-    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
-    "quote": "If a public holiday and a closed day overlap, the doors will be opened. As a result, the first non-holiday following the open holiday will be the closed day. (As of 2026)",
-    "checked": "2026-11-29"
    }
   ],
   "story_ko": "흥례문은 보기보다 젊어요. 1914년 조선총독부 청사를 짓느라 헐렸다가 1997~2001년에 다시 지었어요.",
@@ -149,10 +125,13 @@
   ],
   "area_display": "광화문·경복궁",
   "unverified_display": [
-   "2027년 이후 요금(인상 시기 미정) — 궁능유적본부 사이트가 열리지 않아 확인 못 함",
-   "출처끼리 값이 다른 것이 있음(비짓서울 수문장 행사 페이지(2025.9.24 수정)는 수문군 공개 훈련을 9:30·13:30(15분)으로 )"
+   "2027년 이후 요금"
   ],
-  "getting_there": "3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m(거리는 비짓서울 표기, 걷는 시간은 출처에 없음)"
+  "getting_there": "3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m",
+  "conflict_ko": "수문군 공개 훈련 시각은 안내마다 달라요(9:35 / 9:30). 가기 전에 확인하세요.",
+  "badge": "화요일 쉼",
+  "place": "gyeongbokgung",
+  "map_q": "경복궁"
  },
  {
   "id": "changdeokgung-secret-garden",
@@ -269,7 +248,9 @@
    "후원 회차 시간",
    "후원 관람에도 18세 이하·65세 이상 무료가 적용되는지",
    "수요일 무료 시행 여부"
-  ]
+  ],
+  "badge": "월요일 쉼 · 후원 예약 필요",
+  "map_q": "창덕궁 후원"
  },
  {
   "id": "bukchon-hanok-village",
@@ -342,12 +323,6 @@
     "source_url": null
    },
    {
-    "text_ko": "(기존 사실 출처 보강) 관광 가능 10:00~17:00, 17:00~다음 날 10:00에는 제한구역 출입 금지. 연중",
-    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
-    "quote": "10:00 ~ 17:00 (Restricted Hours: 17:00 ~ 10:00 the following day; visitors are prohibited from entering restricted areas during these hours)",
-    "checked": "2026-11-29"
-   },
-   {
     "text_ko": "문이 열려 있어도 집 안을 사진·영상으로 찍지 않기",
     "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
     "quote": "Please do not take photos or film the interiors of houses, even if the doors are open",
@@ -396,7 +371,8 @@
   "unverified_display": [
    "북촌 카페·가게 정보(갤러리·공방·식당이 있다는 일반 설명만)"
   ],
-  "getting_there": "3호선 안국역 3번 출구에서 약 520m(비짓서울 표기 거리)"
+  "getting_there": "3호선 안국역 3번 출구에서 약 520m",
+  "map_q": "북촌 한옥마을"
  },
  {
   "id": "evening-palace",
@@ -470,42 +446,6 @@
     "source_url": null
    },
    {
-    "text_ko": "(기존 사실 출처 보강) 덕수궁 9:00–21:00, 입장 마감 20:00",
-    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
-    "quote": "9:00 - 21:00 (Last entry 20:00)",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 창경궁 9:00–21:00, 입장 마감 20:00",
-    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
-    "quote": "09:00 - 21:00 (Last entry at 20:00)",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 덕수궁 월요일 휴궁",
-    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
-    "quote": "Closed Mondays",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 창경궁 월요일 휴궁",
-    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
-    "quote": "Closed Mondays",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 덕수궁 외국인 성인(19~64세) 1,000원",
-    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
-    "quote": "Foreign Adults (Ages 19-64): KRW 1,000",
-    "checked": "2026-11-29"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 창경궁 외국인 성인(19~64세) 1,000원",
-    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
-    "quote": "Foreign Adults (Ages 19-64): KRW 1,000",
-    "checked": "2026-11-29"
-   },
-   {
     "text_ko": "예상(비짓서울 행사 페이지, 마지막 수정 2019.2.13 — 오래됨): 덕수궁 대한문 앞 수문장 교대식 11:00·14:00·15:30",
     "source_url": "https://english.visitseoul.net/events/Changing-of-the-Royal-Guard-at-Deoksugung-Palace/ENP008609",
     "quote": "11:00, 14:00, 15:30 (three times a day)",
@@ -536,11 +476,13 @@
   ],
   "area_display": "덕수궁(시청역) 또는 창경궁(혜화역)",
   "unverified_display": [
-   "덕수궁 수문장 교대식 시간(2019년 수정 페이지 값만 있음 — '예상')",
-   "수요일 무료 시행 여부(공식 출처 못 찾음)",
-   "계절별 야간 특별관람(공식 출처 못 찾음)"
+   "덕수궁 수문장 교대식 시간",
+   "수요일 무료 시행 여부",
+   "계절별 야간 특별관람"
   ],
-  "getting_there": "덕수궁: 1·2호선 시청역 1번 출구에서 약 70m / 창경궁: 4호선 혜화역 4번 출구에서 약 780m(거리는 비짓서울 표기)"
+  "getting_there": "덕수궁: 1·2호선 시청역 1번 출구에서 약 70m / 창경궁: 4호선 혜화역 4번 출구에서 약 780m",
+  "badge": "월요일 쉼",
+  "map_q": "덕수궁"
  },
  {
   "id": "jongmyo-shrine",
@@ -637,12 +579,6 @@
     "quote": "Korean Guided Tour Times: 9:20 / 10:20 / 11:20 / 12:20 / 13:20 / 14:20 / 15:20 / 16:20 / (March to September) 16:40 *Duration: 1 hour",
     "checked": "2026-11-29",
     "confidence": "예상"
-   },
-   {
-    "text_ko": "(기존 사실 출처 보강) 자유 관람일(토·일·공휴일·매달 마지막 수요일) 11~1월 9:30–17:30, 입장 마감 16:30",
-    "source_url": "https://english.visitseoul.net/attractions/Jongmyo/ENP000507",
-    "quote": "November to January: 09:30-17:30 (Last entry at 16:30)",
-    "checked": "2026-11-29"
    }
   ],
   "story_ko": "조선 왕과 왕비의 신주를 모신 왕실 사당이에요. 약 5년 수리 끝에 2025년 4월 정전을 다시 열고 신주 49위를 돌려 모셨어요.",
@@ -658,9 +594,11 @@
   ],
   "area_display": "종묘",
   "unverified_display": [
-   "해설 관람 시간(비짓서울 값을 '예상'으로 넣음 — 궁능유적본부 royal.khs.go.kr 열리지 않아 대조 못 함)"
+   "해설 관람 시간"
   ],
-  "getting_there": "1·3·5호선 종로3가역 8번 출구에서 약 220m(비짓서울 표기 거리)"
+  "getting_there": "1·3·5호선 종로3가역 8번 출구에서 약 220m",
+  "badge": "화요일 쉼 · 평일은 해설 시간에 입장",
+  "map_q": "종묘"
  },
  {
   "id": "hanbok-palace",
@@ -757,7 +695,9 @@
    "한복 대여 가격 시세",
    "대여점별 위치·영업시간"
   ],
-  "getting_there": "(경복궁 기준) 3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m"
+  "getting_there": "(경복궁 기준) 3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m",
+  "place": "gyeongbokgung",
+  "map_q": "경복궁"
  },
  {
   "id": "national-museum-of-korea",
@@ -877,7 +817,9 @@
   "unverified_display": [
    "특별전 요금(전시마다 다름 — 유료 특별전이 있다는 것만 확인)"
   ],
-  "getting_there": "4호선·경의중앙선 이촌역 2번 출구로 나와 용산가족공원 쪽으로 약 150m 걷기"
+  "getting_there": "4호선·경의중앙선 이촌역 2번 출구로 나와 용산가족공원 쪽으로 약 150m 걷기",
+  "badge": "가끔 월요일 쉼",
+  "map_q": "국립중앙박물관"
  },
  {
   "id": "n-seoul-tower-evening",
@@ -964,9 +906,10 @@
   "getting_there": "올라가는 쉬운 방법: 충무로역 2번 출구 또는 동대입구역 6번 출구에서 01번 남산순환버스",
   "unverified_display": [
    "전망대 요금",
-   "2026년 현재 운영 시간(페이지는 2025년 8월 안내 기준)",
+   "2026년 현재 운영 시간",
    "남산 걸어서 오르는 길"
-  ]
+  ],
+  "map_q": "N서울타워"
  },
  {
   "id": "myeongdong-beauty",
@@ -1080,7 +1023,8 @@
   "getting_there": "을지로입구역(2호선) 5번 출구 또는 명동역(4호선) 8번 출구",
   "unverified_display": [
    "올리브영 센트럴 명동타운 주소"
-  ]
+  ],
+  "map_q": "명동"
  },
  {
   "id": "myeongdong-night-food-stalls",
@@ -1175,7 +1119,8 @@
   "unverified_display": [
    "노점 운영 시간(몇 시부터 서는지)",
    "노점 메뉴·가격"
-  ]
+  ],
+  "map_q": "명동"
  },
  {
   "id": "myeongdong-duty-free",
@@ -1260,7 +1205,8 @@
   "unverified": [],
   "area_display": "명동",
   "getting_there": "롯데면세점 본점: 롯데백화점 9~12층, 을지로입구역(2호선) 7·8번 출구에서 50m, 매일 09:30–20:00",
-  "unverified_display": []
+  "unverified_display": [],
+  "map_q": "롯데면세점 본점"
  },
  {
   "id": "seongsu-olive-young-n",
@@ -1349,7 +1295,8 @@
   "unverified": [],
   "area_display": "성수",
   "getting_there": "성수역(2호선) 4번 출구에서 118m(걸어서 약 1분), 팩토리얼 성수 건물, 연무장7길 13. 2024년 11월 말 개장",
-  "unverified_display": []
+  "unverified_display": [],
+  "map_q": "올리브영 N 성수"
  },
  {
   "id": "seongsu-yeonmujang-popups",
@@ -1455,7 +1402,8 @@
   "unverified_display": [
    "개별 카페 이름·영업시간",
    "지금 진행 중인 팝업"
-  ]
+  ],
+  "map_q": "성수동 연무장길"
  },
  {
   "id": "hongdae-r3-fashion",
@@ -1549,7 +1497,8 @@
   "unverified": [],
   "area_display": "홍대",
   "getting_there": "R3 패션 거리는 홍대입구역(2호선·공항철도·경의중앙선) 9번 출구에서 350m. 공항철도가 서서 공항 가는 날 넣기 쉬움",
-  "unverified_display": []
+  "unverified_display": [],
+  "map_q": "홍대 R3 패션 거리"
  },
  {
   "id": "hongdae-kpop-square",
@@ -1635,7 +1584,8 @@
   "getting_there": "1번 출구 쪽 옛 라인프렌즈 플래그십이 K-Pop Square로 바뀜(매일 11:00–22:00). 카카오프렌즈 플래그십은 8번 출구",
   "unverified_display": [
    "매장 안 상품 구성"
-  ]
+  ],
+  "map_q": "홍대 K-Pop Square"
  },
  {
   "id": "dongdaemun-night-fashion",
@@ -1713,11 +1663,12 @@
    "택스리펀드 가능 매장"
   ],
   "area_display": "동대문",
-  "getting_there": "두타몰: 10:30~자정, 동대문역(1·4호선) 8번 출구에서 207m(비짓서울)",
+  "getting_there": "두타몰: 10:30~자정, 동대문역(1·4호선) 8번 출구에서 207m",
   "unverified_display": [
    "두타몰 외 다른 상가 영업시간",
    "택스리펀드 가능 매장"
-  ]
+  ],
+  "map_q": "두타몰"
  },
  {
   "id": "cu-ramyun-library-hongdae",
@@ -1812,7 +1763,8 @@
    "영업시간",
    "가까운 역·출구",
    "현재 조리비·할인"
-  ]
+  ],
+  "map_q": "CU 홍대상상점"
  },
  {
   "id": "gwangjang-market-food",
@@ -1925,11 +1877,12 @@
   ],
   "area_display": "광장시장(종로5가)",
   "unverified_display": [
-   "메뉴 가격(공식 출처 없음)",
-   "실내/야외 여부(출처에 명시 없음)",
-   "출처끼리 값이 다른 것이 있음(비짓서울은 먹거리 골목이 '연중 영업'이라고 씀)"
+   "메뉴 가격",
+   "실내/야외 여부"
   ],
-  "getting_there": "1호선 종로5가역 8번 출구에서 약 60m(비짓서울 표기 거리)"
+  "getting_there": "1호선 종로5가역 8번 출구에서 약 60m",
+  "conflict_ko": "먹거리 골목은 연중 영업이라고 안내돼 있지만, 가게마다 쉬는 날은 다를 수 있어요.",
+  "map_q": "광장시장"
  },
  {
   "id": "korean-bbq-evening",
@@ -2020,7 +1973,8 @@
   "area_display": "숙소 근처 등",
   "unverified_display": [
    "특정 식당·가격"
-  ]
+  ],
+  "map_q": ""
  },
  {
   "id": "insadong-ikseon-lunch",
@@ -2110,7 +2064,8 @@
    "특정 식당·가격",
    "가까운 역·출구",
    "익선동 골목 정보"
-  ]
+  ],
+  "map_q": "인사동"
  },
  {
   "id": "euljiro-hipjiro-evening",
@@ -2223,7 +2178,8 @@
   "unverified_display": [
    "특정 가게 이름·영업시간(골목 단위만 확인)"
   ],
-  "getting_there": "2·3호선 을지로3가역 3번 출구에서 약 86m(노가리 골목)"
+  "getting_there": "2·3호선 을지로3가역 3번 출구에서 약 86m(노가리 골목)",
+  "map_q": "을지로 노가리골목"
  },
  {
   "id": "hangang-ramyeon",
@@ -2313,12 +2269,14 @@
   ],
   "area_display": "여의도한강공원",
   "unverified_display": [
-   "어느 매장인지(CU 여부·라면 조리기 여부 — CU 매장 검색이 결과를 주지 않음)",
+   "어느 매장인지",
    "영업시간",
-   "공원 안 이동 거리(walk)",
+   "공원 안 이동 거리",
    "겨울 야외 이용"
   ],
-  "getting_there": "5호선 여의나루역 2·3번 출구에서 걸어서 약 1분(공원 중심부로 바로 연결)"
+  "getting_there": "5호선 여의나루역 2·3번 출구에서 걸어서 약 1분(공원 중심부로 바로 연결)",
+  "place": "yeouido-park",
+  "map_q": "여의도한강공원"
  },
  {
   "id": "kspo-dome-concert",
@@ -2423,7 +2381,8 @@
    "공연 일정",
    "티켓 가격",
    "사물함 크기·요금"
-  ]
+  ],
+  "map_q": "KSPO돔"
  },
  {
   "id": "midday-hotel-break",
@@ -2488,6 +2447,7 @@
   "unverified": [],
   "area_display": "숙소",
   "unverified_display": [],
+  "map_q": "",
   "rest": true
  },
  {
@@ -2579,6 +2539,7 @@
   "unverified": [],
   "area_display": "숙소 근처",
   "unverified_display": [],
+  "map_q": "",
   "rest": true,
   "only_last": true
  },
@@ -2695,7 +2656,8 @@
    "n-seoul-tower-evening",
    "namdaemun-market"
   ],
-  "pair_note": "남대문시장과 같은 회현역(공원 4번 출구, 시장 7번 출구). N서울타워는 공원 안 시설(비짓서울)"
+  "pair_note": "남대문시장과 같은 회현역(공원 4번 출구, 시장 7번 출구). N서울타워는 공원 안 시설(비짓서울)",
+  "map_q": "남산공원"
  },
  {
   "id": "namsangol-hanok-village",
@@ -2807,7 +2769,9 @@
   "pair_with": [
    "n-seoul-tower-evening"
   ],
-  "pair_note": "둘 다 충무로역에서 출발(한옥마을 4번 출구, 남산순환버스 01번은 2번 출구 — first-trip.md:62)"
+  "pair_note": "둘 다 충무로역에서 출발(한옥마을 4번 출구, 남산순환버스 01번은 2번 출구 — first-trip.md:62)",
+  "badge": "월요일 쉼",
+  "map_q": "남산골 한옥마을"
  },
  {
   "id": "namdaemun-market",
@@ -2911,13 +2875,15 @@
    "먹거리 골목 위치"
   ],
   "unverified_display": [
-   "토요일 영업시간(공식 안내는 평일만 적음)",
+   "토요일 영업시간",
    "먹거리 골목 위치"
   ],
   "pair_with": [
    "namsan-park-walk"
   ],
-  "pair_note": "같은 회현역(시장 7번 출구, 남산공원 4번 출구)"
+  "pair_note": "같은 회현역(시장 7번 출구, 남산공원 4번 출구)",
+  "badge": "일요일 쉼",
+  "map_q": "남대문시장"
  },
  {
   "id": "seoul-forest-walk",
@@ -3026,7 +2992,8 @@
    "seongsu-yeonmujang-popups",
    "seongsu-olive-young-n"
   ],
-  "pair_note": "비짓서울 초보자 코스 4일차가 성수동 → 서울숲 순서(거리는 확인 안 함)"
+  "pair_note": "비짓서울 초보자 코스 4일차가 성수동 → 서울숲 순서(거리는 확인 안 함)",
+  "map_q": "서울숲"
  },
  {
   "id": "naksan-city-wall-night",
@@ -3139,7 +3106,8 @@
    "dongdaemun-night-fashion",
    "ddp-design-plaza"
   ],
-  "pair_note": "비짓서울 코스가 흥인지문(동대문역 7번 출구)에서 끝남. 동대문 밤 쇼핑(두타몰)은 같은 역 8번 출구"
+  "pair_note": "비짓서울 코스가 흥인지문(동대문역 7번 출구)에서 끝남. 동대문 밤 쇼핑(두타몰)은 같은 역 8번 출구",
+  "map_q": "낙산공원"
  },
  {
   "id": "tongin-market-dosirak",
@@ -3241,13 +3209,14 @@
    "엽전 값"
   ],
   "unverified_display": [
-   "도시락 카페 운영 요일(공식 안내 안에서 서로 다름)",
+   "도시락 카페 운영 요일",
    "엽전 값"
   ],
   "pair_with": [
    "gyeongbokgung-morning"
   ],
-  "pair_note": "서촌은 경복궁 서쪽 동네(비짓서울 서촌 코스). 시장은 경복궁역 2번 출구"
+  "pair_note": "서촌은 경복궁 서쪽 동네(비짓서울 서촌 코스). 시장은 경복궁역 2번 출구",
+  "map_q": "통인시장"
  },
  {
   "id": "national-folk-museum",
@@ -3359,7 +3328,8 @@
   "pair_with": [
    "gyeongbokgung-morning"
   ],
-  "pair_note": "경복궁 경내에 있음(비짓서울)"
+  "pair_note": "경복궁 경내에 있음(비짓서울)",
+  "map_q": "국립민속박물관"
  },
  {
   "id": "cheonggyecheon-walk",
@@ -3465,7 +3435,8 @@
    "gwanghwamun-square-night",
    "ddp-design-plaza"
   ],
-  "pair_note": "청계광장은 광화문광장의 '청계천 연결' 구역과 이어짐, 반대쪽 끝은 DDP(비짓서울)"
+  "pair_note": "청계광장은 광화문광장의 '청계천 연결' 구역과 이어짐, 반대쪽 끝은 DDP(비짓서울)",
+  "map_q": "청계천"
  },
  {
   "id": "gwanghwamun-square-night",
@@ -3565,7 +3536,8 @@
    "cheonggyecheon-walk",
    "gyeongbokgung-morning"
   ],
-  "pair_note": "광장이 광화문(경복궁 정문)에서 청계천까지 이어짐(비짓서울)"
+  "pair_note": "광장이 광화문(경복궁 정문)에서 청계천까지 이어짐(비짓서울)",
+  "map_q": "광화문광장"
  },
  {
   "id": "yeouido-hangang-park",
@@ -3682,7 +3654,9 @@
   "pair_with": [
    "the-hyundai-seoul"
   ],
-  "pair_note": "같은 여의나루역(공원 2·3번 출구, 더현대 서울 1번 출구)"
+  "pair_note": "같은 여의나루역(공원 2·3번 출구, 더현대 서울 1번 출구)",
+  "place": "yeouido-park",
+  "map_q": "여의도한강공원"
  },
  {
   "id": "the-hyundai-seoul",
@@ -3784,7 +3758,8 @@
   "pair_with": [
    "yeouido-hangang-park"
   ],
-  "pair_note": "같은 여의나루역"
+  "pair_note": "같은 여의나루역",
+  "map_q": "더현대 서울"
  },
  {
   "id": "banpo-rainbow-fountain",
@@ -3841,7 +3816,7 @@
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "바람 초속 7m 이상, 가동 시간 중 비 예보, 한강 탁도 15NTU 이상이면 멈춤",
+    "text_ko": "바람 초속 7m 이상, 가동 시간 중 비 예보, 한강 물이 많이 탁하면이면 멈춤",
     "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
     "quote": "풍속 : 7m/s 이상 시",
     "checked": "2026-11-29"
@@ -3883,9 +3858,20 @@
    "2027년 가동 시작일"
   ],
   "unverified_display": [
-   "비짓서울 분수 페이지는 가동 기간을 4~10월로 적어 공식 사이트(3/15~10월)와 다름",
+   "분수 가동 시작 날짜(안내마다 3월 중순·4월로 다름)",
    "2027년 가동 시작일"
-  ]
+  ],
+  "badge": "분수는 4~10월",
+  "months": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "map_q": "반포한강공원"
  },
  {
   "id": "ttukseom-hangang-park",
@@ -3991,9 +3977,11 @@
    "공원 안 편의점 위치"
   ],
   "unverified_display": [
-   "2026~27 눈썰매장 운영 여부·날짜(공식 공지 전)",
+   "2026~27 눈썰매장 운영 여부·날짜",
    "공원 안 편의점 위치"
-  ]
+  ],
+  "badge": "음악분수는 11~3월·월요일 쉼",
+  "map_q": "뚝섬한강공원"
  },
  {
   "id": "mangwon-market",
@@ -4101,7 +4089,8 @@
    "mangridan-gil",
    "mangwon-hangang-park"
   ],
-  "pair_note": "망리단길도 망원역 2번 출구(490m). 한강공원은 시장 근처(비짓서울)"
+  "pair_note": "망리단길도 망원역 2번 출구(490m). 한강공원은 시장 근처(비짓서울)",
+  "map_q": "망원시장"
  },
  {
   "id": "mangridan-gil",
@@ -4193,7 +4182,8 @@
   "pair_with": [
    "mangwon-market"
   ],
-  "pair_note": "같은 망원역 2번 출구"
+  "pair_note": "같은 망원역 2번 출구",
+  "map_q": "망리단길"
  },
  {
   "id": "mangwon-hangang-park",
@@ -4279,7 +4269,7 @@
     "checked": "2026-11-29"
    }
   ],
-  "getting_there": "망원역(6호선) 1번 출구에서 마포09·마포16번 버스(공식 안내). 걸어갈 땐 망원 나들목(한강공원 들어가는 통로)으로",
+  "getting_there": "망원역(6호선) 1번 출구에서 마포09·마포16번 버스. 걸어갈 땐 망원 나들목(한강공원 들어가는 통로)으로",
   "getting_there_source": {
    "url": "https://hangang.seoul.go.kr/www/contents/668.do?mid=471",
    "quote": "1번 출구에서 마포09, 마포16번 버스"
@@ -4304,7 +4294,8 @@
   "pair_with": [
    "mangwon-market"
   ],
-  "pair_note": "시장 음식을 사서 공원에서 먹는 순서를 비짓서울이 권함"
+  "pair_note": "시장 음식을 사서 공원에서 먹는 순서를 비짓서울이 권함",
+  "map_q": "망원한강공원"
  },
  {
   "id": "yeonnam-gyeongui-forest",
@@ -4409,7 +4400,8 @@
   "pair_with": [
    "hongdae-r3-fashion"
   ],
-  "pair_note": "같은 홍대입구역(숲길 3번 출구, R3 패션거리 9번 출구)"
+  "pair_note": "같은 홍대입구역(숲길 3번 출구, R3 패션거리 9번 출구)",
+  "map_q": "연남동 경의선숲길"
  },
  {
   "id": "seoul-sky-observatory",
@@ -4507,7 +4499,8 @@
   "pair_with": [
    "seokchon-lake-walk"
   ],
-  "pair_note": "같은 잠실역 2번 출구(타워 311m, 석촌호수 282m)"
+  "pair_note": "같은 잠실역 2번 출구(타워 311m, 석촌호수 282m)",
+  "map_q": "롯데월드타워 서울스카이"
  },
  {
   "id": "seokchon-lake-walk",
@@ -4610,7 +4603,8 @@
   "pair_with": [
    "seoul-sky-observatory"
   ],
-  "pair_note": "같은 잠실역 2번 출구"
+  "pair_note": "같은 잠실역 2번 출구",
+  "map_q": "석촌호수"
  },
  {
   "id": "starfield-library-coex",
@@ -4707,7 +4701,8 @@
   "pair_with": [
    "bongeunsa-temple"
   ],
-  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서. 도서관은 봉은사역 7번, 봉은사는 1번 출구"
+  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서. 도서관은 봉은사역 7번, 봉은사는 1번 출구",
+  "map_q": "코엑스 별마당 도서관"
  },
  {
   "id": "bongeunsa-temple",
@@ -4812,7 +4807,8 @@
   "pair_with": [
    "starfield-library-coex"
   ],
-  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서"
+  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서",
+  "map_q": "봉은사"
  },
  {
   "id": "garosu-gil",
@@ -4912,9 +4908,10 @@
    "가게 영업시간"
   ],
   "unverified_display": [
-   "신사역 호선(출처에 없음)",
+   "신사역 호선",
    "가게 영업시간"
-  ]
+  ],
+  "map_q": "신사동 가로수길"
  },
  {
   "id": "leeum-museum-of-art",
@@ -4964,31 +4961,31 @@
   "repeat_ok_basis": "근거 없음",
   "facts": [
    {
-    "text_ko": "예약제: 방문 14일 전부터 예약, 한 번에 4명까지. 현장 발권은 남은 표만",
+    "text_ko": "예약제: 방문 14일 전부터 예약, 한 번에 4명까지. 현장 발권은 남은 표만 (2025년 기준 안내)",
     "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
     "quote": "Reservations can be made 14 days before the visit. The maximum number of people per reservation is four.",
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "M1 상설전(한국 고미술)은 늘 무료(예약 필요). 통합권 25,000원",
+    "text_ko": "M1 상설전(한국 고미술)은 늘 무료(예약 필요). 통합권 25,000원 (2025년 기준 안내)",
     "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
     "quote": "Combined Ticket : ₩25,000",
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "화~일 10:00–18:00. 월요일·1월 1일·설·추석 휴관",
+    "text_ko": "화~일 10:00–18:00. 월요일·1월 1일·설·추석 휴관 (2025년 기준 안내)",
     "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
     "quote": "Tue-Sun 10:00 - 18:00",
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "다가가면 저절로 설명하는 디지털 가이드 무료 대여(초등학생 이상, 여권 등 신분증). 한·영·중·일",
+    "text_ko": "다가가면 저절로 설명하는 디지털 가이드 무료 대여(초등학생 이상, 여권 등 신분증). 한·영·중·일 (2025년 기준 안내)",
     "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
     "quote": "The digital guide is available in Korean, English, Chinese, and Japanese.",
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "M2 현대미술관 안에 어린이 교육문화센터, 유모차 대여 있음",
+    "text_ko": "M2 현대미술관 안에 어린이 교육문화센터, 유모차 대여 있음 (2025년 기준 안내)",
     "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
     "quote": "this section includes the Samsung Child Education & Cultural Center which offers cultural education for children",
     "checked": "2026-11-29"
@@ -5013,8 +5010,10 @@
   ],
   "unverified_display": [
    "기획전 요금·일정",
-   "2026년 이후 예약 규칙(페이지는 2025년 기준이라고 적음)"
-  ]
+   "2026년 이후 예약 규칙"
+  ],
+  "badge": "월요일 쉼 · 예약 필요",
+  "map_q": "리움미술관"
  },
  {
   "id": "war-memorial-of-korea",
@@ -5106,7 +5105,9 @@
   ],
   "unverified_display": [
    "전투 체험실 이용 나이·요금"
-  ]
+  ],
+  "badge": "월요일 쉼",
+  "map_q": "전쟁기념관"
  },
  {
   "id": "kpop-hangang-walking-tour",
@@ -5211,7 +5212,7 @@
    "한국어가 모국어인 한국인은 외국어 해설 신청 불가라는 안내가 이 코스에도 해당하는지"
   ],
   "unverified_display": [
-   "예약 마감 시한(페이지에 여러 코스 공통 안내가 함께 있어 이 코스에 맞는 것을 가리지 못함)",
+   "예약 마감 시한",
    "외국어 해설 언어",
    "한국어가 모국어인 한국인은 외국어 해설 신청 불가라는 안내가 이 코스에도 해당하는지"
   ],
@@ -5219,7 +5220,8 @@
    "national-museum-of-korea",
    "yeouido-hangang-park"
   ],
-  "pair_note": "출발이 국립중앙박물관, 끝이 여의도한강공원. 이 페이지가 국립중앙박물관 가는 법(이촌역 2번 출구 5분)도 줌"
+  "pair_note": "출발이 국립중앙박물관, 끝이 여의도한강공원. 이 페이지가 국립중앙박물관 가는 법(이촌역 2번 출구 5분)도 줌",
+  "map_q": ""
  },
  {
   "id": "seoul-botanic-park",
@@ -5318,9 +5320,10 @@
    "짐 보관 가능 여부"
   ],
   "unverified_display": [
-   "공항철도 일반열차가 마곡나루역에 서는지(Nadri 공항 페이지의 주요 정차역 목록엔 없음, 비짓서울은 'Airport Railroad Magongnaru Station'이라고 씀)",
+   "공항철도 일반열차가 마곡나루역에 서는지",
    "짐 보관 가능 여부"
-  ]
+  ],
+  "map_q": "서울식물원"
  },
  {
   "id": "ansan-jarakgil-trail",
@@ -5400,7 +5403,7 @@
     "checked": "2026-11-29"
    }
   ],
-  "getting_there": "무악재역(3호선) 4번 출구에서 633m(안산 대표 주소 기준 — 자락길 들머리는 확인 못 함)",
+  "getting_there": "무악재역(3호선) 4번 출구에서 633m",
   "getting_there_source": {
    "url": "https://english.visitseoul.net/nature/Ansan-Mountain/ENP037364",
    "quote": "Subway Line 3 Muakjae Station Exit 4, 633m"
@@ -5426,7 +5429,8 @@
   "pair_with": [
    "supsok-hanbang-land"
   ],
-  "pair_note": "주소가 같은 봉원사길(안산 75-66, 숲속한방랜드 75-7). 걸어서 몇 분인지는 확인 안 함"
+  "pair_note": "주소가 같은 봉원사길(안산 75-66, 숲속한방랜드 75-7). 걸어서 몇 분인지는 확인 안 함",
+  "map_q": "안산자락길 무장애 숲길"
  },
  {
   "id": "supsok-hanbang-land",
@@ -5483,7 +5487,7 @@
     "checked": "2026-11-29"
    },
    {
-    "text_ko": "식혜·달걀·떡·고구마를 숯가마에 구워 먹을 수 있음",
+    "text_ko": "숯가마에 구운 달걀·떡·고구마와 식혜를 먹을 수 있음",
     "source_url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
     "quote": "Visitors can enjoy traditional snacks like sikhye (sweet rice punch), eggs, roasted rice cakes, and sweet potatoes cooked in the charcoal kiln.",
     "checked": "2026-11-29"
@@ -5501,7 +5505,7 @@
     "checked": "2026-11-29"
    }
   ],
-  "getting_there": "경의중앙선 신촌역 2번 출구에서 2.1km(걸어가기엔 멂 — 버스·택시 경로는 확인 못 함)",
+  "getting_there": "경의중앙선 신촌역 2번 출구에서 2.1km",
   "getting_there_source": {
    "url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
    "quote": "Exit 2 of Shinchon Station on Gyeongui Central Line, 2.1km"
@@ -5520,7 +5524,7 @@
    "휴무일"
   ],
   "unverified_display": [
-   "요금(비짓서울 요금 칸이 비어 있음)",
+   "요금",
    "역에서 가는 버스",
    "휴무일"
   ],
@@ -5528,6 +5532,7 @@
    "ansan-jarakgil-trail"
   ],
   "pair_note": "주소가 같은 봉원사길. 걸어서 몇 분인지는 확인 안 함",
+  "map_q": "숲속한방랜드 숯가마 찜질방",
   "rest": true
  },
  {
@@ -5638,6 +5643,7 @@
    "dongdaemun-night-fashion",
    "cheonggyecheon-walk"
   ],
-  "pair_note": "동대문 밤 쇼핑(두타몰)과 같은 동대문 지역. 청계천 산책로 끝이 DDP(비짓서울)"
+  "pair_note": "동대문 밤 쇼핑(두타몰)과 같은 동대문 지역. 청계천 산책로 끝이 DDP(비짓서울)",
+  "map_q": "동대문디자인플라자"
  }
 ]

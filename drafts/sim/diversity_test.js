@@ -34,4 +34,7 @@ console.log(`한 사람의 일정 3개끼리 모두 1/3 이상 다름: ${innerOk
 Object.keys(innerByDays).forEach(k=>console.log(`  ${k}: ${innerByDays[k][1]}/${innerByDays[k][0]}`));
 console.log(`요청 일수보다 짧은 ① 일정: ${short}/${sets.length} (재료 부족)`);
 console.log('재료별 사용 횟수:', JSON.stringify(Object.entries(used).sort((a,b)=>b[1]-a[1])));
-console.log('해석: 재료가 25곳뿐이라 일정이 길수록(5일 이상) 거의 모든 재료를 쓰게 되어 서로 비슷해지고, 중간에 끊긴다. 이 수치는 재료 수의 한계를 재는 용도이고, 재료를 늘린 뒤 다시 잰다.');
+const weak=Object.keys(byDays).filter(k=>byDays[k][1]/byDays[k][0]<0.7).map(k=>`${k} ${pct(byDays[k][1],byDays[k][0])}`);
+const weakIn=Object.keys(innerByDays).filter(k=>innerByDays[k][1]/innerByDays[k][0]<0.7).map(k=>`${k} ${innerByDays[k][1]}/${innerByDays[k][0]}`);
+const top=Object.entries(used).sort((a,b)=>b[1]-a[1]); 
+console.log(`해석(자동): 재료 ${mods.length}곳. 약한 곳 — 사람 사이: ${weak.join(', ')||'없음'} / 한 사람의 일정 3개끼리: ${weakIn.join(', ')||'없음'}. 가장 많이 쓰인 재료 ${top[0][0]} ${top[0][1]}회, 가장 적게 쓰인 재료 ${top[top.length-1][0]} ${top[top.length-1][1]}회(쏠림). 긴 일정일수록 거의 모든 재료를 쓰게 되어 비슷해진다 — 재료를 더 늘려야 하는 곳.`);
