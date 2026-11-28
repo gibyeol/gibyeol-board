@@ -54,6 +54,7 @@ for f in (R / 'content/ko').glob('*.md'):
     m = re.search(r'^title:\s*(.+)$', f.read_text(encoding='utf-8'), re.M)
     if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
+(D / 'modules-merged.json').write_text(json.dumps(mods, ensure_ascii=False, indent=1), encoding='utf-8')
 (D / 'index.html').write_text(out, encoding='utf-8')
 (PUB / 'index.html').write_text(out, encoding='utf-8')
 print('ok', len(mods), 'modules', len(photos), 'photos', len(out), 'bytes')
