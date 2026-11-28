@@ -5,6 +5,27 @@ R = D.parent.parent
 t = (D / 'template.html').read_text(encoding='utf-8')
 eng = (D / 'sim-engine.js').read_text(encoding='utf-8')
 mods = json.loads((R / 'data/sim/modules-draft.json').read_text(encoding='utf-8'))
+# merge: patch for existing modules (getting there, more facts) and new modules, when they exist
+pf = R / 'data/sim/modules-patch-1.json'
+if pf.exists():
+    patch = json.loads(pf.read_text(encoding='utf-8'))
+    for m in mods:
+        pt = patch.get(m['id'])
+        if not pt: continue
+        if pt.get('getting_there'): m['getting_there'] = pt['getting_there']
+        if pt.get('area_display'): m['area_display'] = pt['area_display']
+        m['facts'] = (m.get('facts') or []) + (pt.get('facts_add') or [])
+        res = set(pt.get('resolved_unverified') or [])
+        if 'still_unverified' in pt: m['unverified_display'] = pt['still_unverified']
+        elif res: m['unverified_display'] = [u for u in (m.get('unverified_display') or []) if u not in res]
+nf = R / 'data/sim/modules-new-1.json'
+if nf.exists():
+    new = json.loads(nf.read_text(encoding='utf-8'))
+    have = {m['id'] for m in mods}
+    for m in new:
+        if m['id'] in have: continue
+        m.setdefault('unverified_display', m.get('unverified') or [])
+        mods.append(m)
 pp = R / 'data/sim/q4-photos-draft.json'
 for m in mods:
     if 'rest' in (m.get('tags') or []): m['rest'] = True
