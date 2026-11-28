@@ -1,21 +1,21 @@
-무작위 답 200세트(고정 seed), 재료 25곳
-사람 사이(①끼리): 19900쌍 중 기준 통과 11049 (56%)
-  2: 268/300 (89%)
-  3: 163/253 (64%)
-  4: 402/630 (64%)
-  일수 다름: 9869/17059 (58%)
-  10+: 0/630 (0%)
-  day: 289/325 (89%)
-  7-9: 0/378 (0%)
-  5-6: 58/325 (18%)
-한 사람의 일정 3개끼리 모두 1/3 이상 다름: 89/200 (45%)
-  2: 16/25
-  3: 19/23
-  4: 26/36
-  10+: 0/36
-  day: 19/26
-  7-9: 0/28
-  5-6: 9/26
-요청 일수보다 짧은 ① 일정: 35/200 (재료 부족)
-재료별 사용 횟수: [["hanbok-palace",370],["hangang-ramyeon",357],["seongsu-olive-young-n",341],["seongsu-yeonmujang-popups",341],["jongmyo-shrine",309],["myeongdong-duty-free",305],["bukchon-hanok-village",300],["gwangjang-market-food",295],["national-museum-of-korea",278],["myeongdong-beauty",270],["gyeongbokgung-morning",265],["changdeokgung-secret-garden",247],["evening-palace",225],["insadong-ikseon-lunch",209],["korean-bbq-evening",190],["cu-ramyun-library-hongdae",179],["dongdaemun-night-fashion",176],["myeongdong-night-food-stalls",165],["hongdae-kpop-square",164],["n-seoul-tower-evening",158],["hongdae-r3-fashion",135],["euljiro-hipjiro-evening",134]]
+무작위 답 200세트(고정 seed), 재료 54곳
+사람 사이(①끼리): 19900쌍 중 기준 통과 16476 (83%)
+  2: 284/300 (95%)
+  3: 228/253 (90%)
+  4: 578/630 (92%)
+  일수 다름: 14435/17059 (85%)
+  10+: 127/630 (20%)
+  day: 297/325 (91%)
+  7-9: 253/378 (67%)
+  5-6: 274/325 (84%)
+한 사람의 일정 3개끼리 모두 1/3 이상 다름: 134/200 (67%)
+  2: 15/25
+  3: 20/23
+  4: 32/36
+  10+: 6/36
+  day: 24/26
+  7-9: 19/28
+  5-6: 18/26
+요청 일수보다 짧은 ① 일정: 0/200 (재료 부족)
+재료별 사용 횟수: [["hanbok-palace",272],["seongsu-yeonmujang-popups",235],["seongsu-olive-young-n",229],["national-museum-of-korea",202],["gyeongbokgung-morning",195],["changdeokgung-secret-garden",192],["korean-bbq-evening",178],["jongmyo-shrine",177],["bukchon-hanok-village",159],["myeongdong-duty-free",156],["ttukseom-hangang-park",155],["gwangjang-market-food",151],["myeongdong-beauty",138],["garosu-gil",133],["namsan-park-walk",132],["bongeunsa-temple",128],["starfield-library-coex",128],["ddp-design-plaza",128],["cheonggyecheon-walk",128],["kpop-hangang-walking-tour",116],["hangang-ramyeon",115],["evening-palace",114],["n-seoul-tower-evening",110],["cu-ramyun-library-hongdae",109],["hongdae-r3-fashion",106],["yeouido-hangang-park",104],["dongdaemun-night-fashion",102],["gwanghwamun-square-night",101],["the-hyundai-seoul",101],["banpo-rainbow-fountain",100],["war-memorial-of-korea",93],["ansan-jarakgil-trail",92],["namdaemun-market",92],["tongin-market-dosirak",92],["seoul-botanic-park",90],["leeum-museum-of-art",90],["namsangol-hanok-village",86],["mangwon-market",85],["hongdae-kpop-square",85],["insadong-ikseon-lunch",84],["seoul-sky-observatory",83],["seokchon-lake-walk",83],["mangwon-hangang-park",74],["euljiro-hipjiro-evening",69],["yeonnam-gyeongui-forest",65],["myeongdong-night-food-stalls",63],["mangridan-gil",41],["seoul-forest-walk",36],["naksan-city-wall-night",31],["national-folk-museum",15]]
 해석: 재료가 25곳뿐이라 일정이 길수록(5일 이상) 거의 모든 재료를 쓰게 되어 서로 비슷해지고, 중간에 끊긴다. 이 수치는 재료 수의 한계를 재는 용도이고, 재료를 늘린 뒤 다시 잰다.

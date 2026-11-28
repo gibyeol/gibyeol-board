@@ -6,7 +6,7 @@
 const fs=require('fs'), path=require('path'), S=require('./sim-engine.js');
 const R=path.join(__dirname,'..','..');
 const mods=JSON.parse(fs.readFileSync(path.join(__dirname,'modules-merged.json'),'utf8')).map(m=>{ if((m.tags||[]).includes('rest')) m.rest=true; if(m.walk==null) m.walk=1; return m;});
-S.setClusters(JSON.parse(fs.readFileSync(path.join(__dirname,'clusters.json'),'utf8')));
+S.setClusters(JSON.parse(fs.readFileSync(path.join(__dirname,'clusters-merged.json'),'utf8')));
 const TAGS=['food_market','food_restaurant','cafe_alley','beauty_shopping','fashion_shopping','palace_history','kpop','night_view','nature_walk','han_river','museum_exhibit','experience','rest'];
 const DAYS=['day','2','3','4','5-6','7-9','10+'],WHO=['solo','couple','friends','kids','seniors'],VIS=['first','again','many'],PACE=['slow','normal','full'];
 const N={day:1,'2':2,'3':3,'4':4,'5-6':5,'7-9':7,'10+':10};

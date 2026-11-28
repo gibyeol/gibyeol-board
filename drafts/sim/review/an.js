@@ -1,7 +1,7 @@
 const fs=require('fs'),path=require('path');const R='/home/user/gibyeol-board';
 const S=require(R+'/drafts/sim/sim-engine.js');
 const mods=JSON.parse(fs.readFileSync(R+'/drafts/sim/modules-merged.json','utf8')).map(m=>{ if((m.tags||[]).includes('rest')) m.rest=true; if(m.id==='slow-last-morning') m.only_last=true; if(m.walk==null) m.walk=1; return m;});
-const CL=JSON.parse(fs.readFileSync(R+'/drafts/sim/clusters.json','utf8'));S.setClusters(CL);
+const CL=JSON.parse(fs.readFileSync(R+'/drafts/sim/clusters-merged.json','utf8'));S.setClusters(CL);
 const TAGS=['food_market','food_restaurant','cafe_alley','beauty_shopping','fashion_shopping','palace_history','kpop','night_view','nature_walk','han_river','museum_exhibit','performance','experience','rest'];
 const DAYS=['day','2','3','4','5-6','7-9','10+'],WHO=['solo','couple','friends','kids','seniors'],VIS=['first','again','many'],PACE=['slow','normal','full'];
 function rnd(seed){let s=seed;return ()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;}}

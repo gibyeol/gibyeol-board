@@ -2581,5 +2581,3063 @@
   "unverified_display": [],
   "rest": true,
   "only_last": true
+ },
+ {
+  "id": "namsan-park-walk",
+  "name": {
+   "en": "A walk in Namsan Park",
+   "ko": "남산공원 산책",
+   "ja": "南山公園さんぽ",
+   "zh-tw": "南山公園散步"
+  },
+  "area": "남산(중구)",
+  "area_display": "남산공원",
+  "cluster": "namsan",
+  "tags": [
+   "nature_walk"
+  ],
+  "walk": 3,
+  "walk_note": "판단: 산에 있는 공원이라 3. 오르막 정도는 출처에서 확인 못 함",
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "서울에서 가장 큰 시민공원. 장충·예장·회현·한남 네 구역으로 나뉨",
+    "source_url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+    "quote": "It is the largest civic park in Seoul. The park is divided into four main districts: Jangchung, Yejang, Hoehyeon, and Hannam.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "공원 입장은 무료",
+    "source_url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+    "quote": "There is no admission fee for Namsan Park.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "공원 안에 남산서울타워 전망대·케이블카·안중근의사기념관·봉화산 어린이 숲 체험장이 있음",
+    "source_url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+    "quote": "Namsan Park has the Namsan Seoul Tower Observatory, Cable Car, Ahn Junggeun Memorial Museum, and Bonghwasan Children's Forest Experience Ground.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "케이블카 10:00–23:00, 왕복 성인 15,000원·어린이 11,500원",
+    "source_url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+    "quote": "Cable Car Round Trip: Adults 15,000 won",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "안중근의사기념관: 11~2월 10:00–17:00, 3~10월 10:00–18:00",
+    "source_url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+    "quote": "November - February 10:00 - 17:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "남산 같은 서울 시 공원 안은 실외 흡연 금지, 과태료 최대 ₩100,000",
+    "source_url": null,
+    "source_page": "content/en/everyday.md:94",
+    "quote": "in city parks such as Namsan and Yeouido",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "회현역(4호선) 4번 출구에서 932m, 또는 명동역(4호선) 3번 출구에서 846m (공원 대표 주소 기준)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/NamsanPark/ENP003631",
+   "quote": "Subway Line 4 Hoehyeon Station Exit 4, 932m"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "공원 안은 담배 금지(과태료 최대 ₩100,000).",
+  "caution_source": "content/en/everyday.md:94",
+  "links": [
+   "/everyday",
+   "/first-trip"
+  ],
+  "unverified": [
+   "어느 입구에서 어떤 길로 걷는지(산책 코스)",
+   "걸리는 시간",
+   "길의 경사·계단"
+  ],
+  "unverified_display": [
+   "어느 입구에서 어떤 길로 걷는지(산책 코스)",
+   "걸리는 시간",
+   "길의 경사·계단"
+  ],
+  "pair_with": [
+   "n-seoul-tower-evening",
+   "namdaemun-market"
+  ],
+  "pair_note": "남대문시장과 같은 회현역(공원 4번 출구, 시장 7번 출구). N서울타워는 공원 안 시설(비짓서울)"
+ },
+ {
+  "id": "namsangol-hanok-village",
+  "name": {
+   "en": "Namsangol Hanok Village",
+   "ko": "남산골 한옥마을",
+   "ja": "南山コル韓屋村",
+   "zh-tw": "南山谷韓屋村"
+  },
+  "area": "필동(중구)",
+  "area_display": "남산골 한옥마을",
+  "cluster": "namsan",
+  "tags": [
+   "experience",
+   "palace_history"
+  ],
+  "tag_note": "experience는 한옥 안을 둘러보는 것, palace_history는 조선 시대 집이라는 근거(비짓서울). 궁궐과 같은 종류인지는 원두 확인 필요",
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "조선 시대 한옥 5채를 서울 곳곳에서 옮겨 와 남산 북쪽 기슭에 모은 곳",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "a collection of five hanok (traditional Korean houses) from the Joseon Dynasty",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여는 시간: 4~10월 09:00–21:00, 11~3월 09:00–20:00",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "Winter season (November to March) 09:00 - 20:00 KST",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "월요일 휴무",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "Closed Mondays",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "입장 무료",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "Fee Free admission",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "외국어 해설 가능(문의 02-2133-6269)",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "Foreign language interpretation available (for commentary inquiries, call 02-2133-6269)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "유모차 대여 있음",
+    "source_url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+    "quote": "Baby Carriage Rentals Yes",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "충무로역(3·4호선) 4번 출구에서 307m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+   "quote": "Subway Lines 3/4 Chungmuro Station Exit 4, 307m"
+  },
+  "story_ko": "서울 여기저기에 있던 조선 시대 한옥 다섯 채를 남산 북쪽 기슭으로 옮겨 왔어요. 순종의 왕비 윤씨 친정집 등 중인부터 양반까지 사는 사람이 달랐던 집들이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+   "quote": "recovered from different parts of the city and relocated to the northern foot of Namsan Mountain"
+  },
+  "caution_ko": "월요일 휴무.",
+  "caution_source": "https://english.visitseoul.net/attractions/Namsangol-Hanok-Village/ENP000276",
+  "links": [],
+  "unverified": [
+   "둘러보는 데 걸리는 시간",
+   "한옥 안 체험 프로그램 종류·요금"
+  ],
+  "unverified_display": [
+   "둘러보는 데 걸리는 시간",
+   "한옥 안 체험 프로그램 종류·요금"
+  ],
+  "pair_with": [
+   "n-seoul-tower-evening"
+  ],
+  "pair_note": "둘 다 충무로역에서 출발(한옥마을 4번 출구, 남산순환버스 01번은 2번 출구 — first-trip.md:62)"
+ },
+ {
+  "id": "namdaemun-market",
+  "name": {
+   "en": "Namdaemun Market",
+   "ko": "남대문시장",
+   "ja": "南大門市場",
+   "zh-tw": "南大門市場"
+  },
+  "area": "남대문(중구)",
+  "area_display": "남대문시장",
+  "cluster": "myeongdong",
+  "tags": [
+   "food_market"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "가게 1만 개가 넘는 한국에서 가장 큰 전통시장",
+    "source_url": "https://english.visitseoul.net/shopping/Namdaemun-Market/ENP000085",
+    "quote": "Namdaemun Market is the largest traditional market in Korea with over 10,000 stores",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "평일 00:00–23:00, 가게마다 다름",
+    "source_url": "https://english.visitseoul.net/shopping/Namdaemun-Market/ENP000085",
+    "quote": "Namdaemun Market is open from 00:00 to 23:00 on weekdays, and opening hours may vary per stall.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "일요일 휴무(운영 요일 월~토)",
+    "source_url": "https://english.visitseoul.net/shopping/Namdaemun-Market/ENP000085",
+    "quote": "Holidays sunday Days of Operation Mon–Sat",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장 먹거리·노점은 현금. 작은 노점은 외국 카드가 안 될 수 있음",
+    "source_url": null,
+    "source_page": "content/en/money.md:13",
+    "quote": "Some small stalls cannot take foreign cards",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "붐비는 시장은 소매치기 주의",
+    "source_url": null,
+    "source_page": "content/en/everyday.md:66",
+    "quote": "**Pickpockets** in crowded markets and tourist areas.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "회현역(4호선) 7번 출구에서 17m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/shopping/Namdaemun-Market/ENP000085",
+   "quote": "Subway Line 4, Hoehyeon Station, Exit 7, 17m"
+  },
+  "story_ko": "조선 태종 때 나라가 남대문 둘레에 가게를 지어 상인에게 빌려준 것이 시작이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/shopping/Namdaemun-Market/ENP000085",
+   "quote": "Namdaemun Market first started under the reign of King Taejong"
+  },
+  "caution_ko": "일요일 휴무. 노점용 현금(₩10,000권) 조금. 붐빌 때 소매치기 주의.",
+  "caution_source": "english.visitseoul.net Namdaemun Market, content/en/money.md:13, content/en/everyday.md:66",
+  "links": [
+   "/money",
+   "/food",
+   "/everyday"
+  ],
+  "unverified": [
+   "토요일 영업시간(공식 안내는 평일만 적음)",
+   "먹거리 골목 위치"
+  ],
+  "unverified_display": [
+   "토요일 영업시간(공식 안내는 평일만 적음)",
+   "먹거리 골목 위치"
+  ],
+  "pair_with": [
+   "namsan-park-walk"
+  ],
+  "pair_note": "같은 회현역(시장 7번 출구, 남산공원 4번 출구)"
+ },
+ {
+  "id": "seoul-forest-walk",
+  "name": {
+   "en": "Seoul Forest",
+   "ko": "서울숲 산책",
+   "ja": "ソウルの森さんぽ",
+   "zh-tw": "首爾林散步"
+  },
+  "area": "성수동(성동구)",
+  "area_display": "서울숲",
+  "cluster": "seoul-forest",
+  "tags": [
+   "nature_walk"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": true,
+    "reason": "숲 놀이터·가족마당, 유모차 무료 대여(비짓서울)"
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 4일차에 Seoul Forest",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "2005년에 문을 연 약 49만㎡ 도시공원",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "Opened in 2005, Seoul Forest is a vast urban park spanning approximately 495,868.5 square meters.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "공원은 24시간, 연중 무휴, 입장 무료",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "Seoul Forest is open 24 hours a day.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "곤충식물원: 월요일 휴무, 11~2월 10:00–16:00(입장 15:30까지)",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "Shortened hours during winter (November–February): 10:00 AM–4:00 PM (Last admission at 3:30 PM; closed Mondays)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "나비정원은 5~10월만, 월요일 휴무",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "Butterfly Garden: 10:00 AM–5:00 PM (Open May–October; closed every Monday)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "휠체어·유모차 2시간 무료 대여(신분증 필요). 방문자센터 연중 09:00–18:00",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "Wheelchair and Stroller Rental: Free rental for up to 2 hours (※ ID required)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "숲 놀이터·넓은 잔디 가족마당이 있는 문화예술공원 등 테마공원 5곳",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+    "quote": "It includes a gateball court, a forest playground, a family yard with a large lawn",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "수인분당선 서울숲역 3·4번 출구에서 242m, 또는 2호선 뚝섬역 8번 출구에서 537m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+   "quote": "Subway Suin-Bundang Line Seoul Forest Station Exits 3/4, 242 m"
+  },
+  "story_ko": "2005년에 문을 연 약 49만㎡ 도시 숲이에요. 봄엔 벚꽃·튤립, 가을엔 음악 축제로 붐비는 곳이라고 비짓서울이 소개해요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+   "quote": "Opened in 2005, Seoul Forest is a vast urban park"
+  },
+  "caution_ko": "곤충식물원은 월요일 휴무, 겨울엔 16시까지. 나비정원은 5~10월만.",
+  "caution_source": "https://english.visitseoul.net/nature/Seoul-Forest/ENP001838",
+  "links": [],
+  "unverified": [
+   "성수동 연무장길까지 걸리는 시간"
+  ],
+  "unverified_display": [
+   "성수동 연무장길까지 걸리는 시간"
+  ],
+  "pair_with": [
+   "seongsu-yeonmujang-popups",
+   "seongsu-olive-young-n"
+  ],
+  "pair_note": "비짓서울 초보자 코스 4일차가 성수동 → 서울숲 순서(거리는 확인 안 함)"
+ },
+ {
+  "id": "naksan-city-wall-night",
+  "name": {
+   "en": "Naksan Park city wall at night",
+   "ko": "낙산공원 성곽길 밤 산책",
+   "ja": "駱山公園の城郭の道・夜さんぽ",
+   "zh-tw": "駱山公園城郭步道夜遊"
+  },
+  "area": "혜화·낙산(종로)",
+  "area_display": "낙산공원",
+  "cluster": "naksan",
+  "tags": [
+   "night_view",
+   "nature_walk"
+  ],
+  "walk": 3,
+  "slot": [
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 3일차에 Naksan Park City Wall Trail",
+  "facts": [
+   {
+    "text_ko": "비짓서울이 꼽는 서울의 대표 산책길. 오르는 길은 혜화문·동대문·대학로 세 갈래",
+    "source_url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+    "quote": "There are three ways to get to the top: Hyehwamun Gate, Dongdaemun Gate, and Daehangno Street.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "낙산공원은 매일 24시간 열림",
+    "source_url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+    "quote": "Naksan Park Address 41, Naksan-gil, Jongno-gu, Seoul Hours Daily 00:00 - 24:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "해가 지면 성곽길에 조명이 켜짐",
+    "source_url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+    "quote": "subtle lights illuminate the fortress trail surrounding Naksan Park",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "코스: 낙산공원 성곽길 → 야경 → 혜화문 → 흥인지문. 흥인지문은 동대문역(1·4호선) 7번 출구에서 1분",
+    "source_url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+    "quote": "Subway Lines 1 & 4, Dongdaemun Station, Exit 7 (1 min on foot)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한양도성은 1396년에 쌓았고 길이 18.6km",
+    "source_url": "https://english.visitseoul.net/attractions/Seoul-City-Wall/ENP000090",
+    "quote": "The Seoul City Wall was originally built in 1396",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "흥인지문공원 안 한양도성박물관: 화~일 09:00–18:00(입장 17:30까지), 월요일·1월 1일 휴관, 무료",
+    "source_url": "https://english.visitseoul.net/attractions/museumseoul/ENPmvjbam",
+    "quote": "Tuesday~Sunday 09:00~18:00 (Last Admission: 17:30)",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "혜화역(4호선) 2번 출구에서 걸어서 약 9분",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+   "quote": "Subway Line 4, Hyehwa Station, Exit 2 (9 mins on foot)"
+  },
+  "story_ko": "성곽을 따라 걷다 보면 길 건너 혜화문이 보여요. 동대문과 북대문 사이 작은 문이라 '동소문'이라고도 불렸어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/editorspicks/Seoul-City-Walking-Tour-Walking-around-Naksan-Park/ENN031917",
+   "quote": "It is also called “Dongsomun Gate” because it was originally located between the East (Dong) Gate and the North (Buk) Gate"
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "길의 경사·계단(어르신·유모차)",
+   "조명이 켜지는 시간",
+   "걷는 데 걸리는 시간"
+  ],
+  "unverified_display": [
+   "길의 경사·계단(어르신·유모차)",
+   "조명이 켜지는 시간",
+   "걷는 데 걸리는 시간"
+  ],
+  "pair_with": [
+   "dongdaemun-night-fashion",
+   "ddp-design-plaza"
+  ],
+  "pair_note": "비짓서울 코스가 흥인지문(동대문역 7번 출구)에서 끝남. 동대문 밤 쇼핑(두타몰)은 같은 역 8번 출구"
+ },
+ {
+  "id": "tongin-market-dosirak",
+  "name": {
+   "en": "Tongin Market lunchbox",
+   "ko": "통인시장 엽전 도시락",
+   "ja": "通仁市場のお弁当",
+   "zh-tw": "通仁市場便當"
+  },
+  "area": "서촌(종로)",
+  "area_display": "통인시장",
+  "cluster": "seochon",
+  "tags": [
+   "food_market"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "slot_note": "도시락 카페가 11시~15시(주말 16시)라 점심 시간대",
+  "indoor": null,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "가게 70곳 넘는 시장. 도시락 카페에서 엽전을 사서 참여 가게 반찬을 도시락에 담음",
+    "source_url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+    "quote": "Customers can purchase items for their lunchbox around the market with tokens from the cafe.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장은 매일 07:00–21:00(가게마다 다름)",
+    "source_url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+    "quote": "Daily 07:00 - 21:00 KST (Hours vary by store)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "도시락 카페 휴무: 매주 월요일, 매달 셋째 일요일",
+    "source_url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+    "quote": "Lunchbox Cafe Closing Days: Every Monday, the third Sunday of every month",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "도시락 카페 시간: 11:00–15:00, 주말 11:00–16:00 (공식 안내에 요일이 '수~월'로 적혀 있어 휴무일과 맞지 않음)",
+    "source_url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+    "quote": "Dosirak Café Hours : Wednesday - Monday 11:00 AM - 3:00 PM, Saturday and Sunday 11:00 AM - 4:00 PM",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장 먹거리·노점은 현금 위주",
+    "source_url": null,
+    "source_page": "content/en/money.md:31",
+    "quote": "Cash really only goes on market food, stalls and topping up a transport card.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "경복궁역(3호선) 2번 출구에서 515m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+   "quote": "Subway Line 3 Gyeongbokgung Station Exit 2, 515m"
+  },
+  "story_ko": "1941년 일제강점기에 일본인 주민을 위해 생긴 시장이 6·25 뒤 한국 노점상 시장으로 바뀌었어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+   "quote": "Originally established for Japanese residents in June 1941, during the Japanese occupation."
+  },
+  "caution_ko": "도시락 카페는 월요일·매달 셋째 일요일 휴무. 공식 안내 안에서 운영 요일 표기가 서로 맞지 않으니 출발 전 확인.",
+  "caution_source": "https://english.visitseoul.net/restaurants/Tongin-Market/ENP000281",
+  "links": [
+   "/money",
+   "/food"
+  ],
+  "unverified": [
+   "도시락 카페 운영 요일(공식 안내 안에서 서로 다름)",
+   "엽전 값"
+  ],
+  "unverified_display": [
+   "도시락 카페 운영 요일(공식 안내 안에서 서로 다름)",
+   "엽전 값"
+  ],
+  "pair_with": [
+   "gyeongbokgung-morning"
+  ],
+  "pair_note": "서촌은 경복궁 서쪽 동네(비짓서울 서촌 코스). 시장은 경복궁역 2번 출구"
+ },
+ {
+  "id": "national-folk-museum",
+  "name": {
+   "en": "National Folk Museum of Korea",
+   "ko": "국립민속박물관",
+   "ja": "国立民俗博物館",
+   "zh-tw": "國立民俗博物館"
+  },
+  "area": "경복궁 안(종로)",
+  "area_display": "국립민속박물관",
+  "cluster": "jongno",
+  "tags": [
+   "museum_exhibit"
+  ],
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": true,
+    "reason": "어린이박물관(무료, 한국 전통문화 손으로 해 보기)과 유모차 대여(비짓서울)"
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "경복궁 경내에 있는 박물관. 선사 시대부터 조선 말까지 한국인의 생활 문화를 보여 줌",
+    "source_url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+    "quote": "Located on the grounds of Gyeongbokgung Palace",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "입장 무료. 매일 엶",
+    "source_url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+    "quote": "Days of Operation Every day",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여는 시간: 3~10월 09:00–18:00(3~10월 수요일은 20:00까지), 11~2월 09:00–17:00",
+    "source_url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+    "quote": "09:00 - 17:00 from November to February",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "어린이박물관(무료)은 제2전시관 옆. 한 번에 50명, 30분씩 들어감. 온라인 예매 가능",
+    "source_url": "https://english.visitseoul.net/attractions/Childrens-Folk-Museum/ENP005130",
+    "quote": "50 people are admitted at a time, for thirty minutes sessions.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "어린이박물관 09:30–16:50, 월요일·1월 1일·설·추석 휴관",
+    "source_url": "https://english.visitseoul.net/attractions/Childrens-Folk-Museum/ENP005130",
+    "quote": "Closed Mondays, January 1st, Lunar New Year & Chuseok",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "유모차 대여 있음",
+    "source_url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+    "quote": "Baby Carriage Rentals Yes",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "안국역(3호선) 2번 출구에서 780m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+   "quote": "Subway Line 3 Anguk Station Exit 2, 780m"
+  },
+  "story_ko": "박물관 건물은 여러 층의 전통 양식 위에 탑을 얹은 모양이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/National-Folk-Museum-of-Korea/ENP001644",
+   "quote": "constructed in the traditional Korean style comprising several stories with a pagoda on top"
+  },
+  "caution_ko": "어린이박물관은 월요일 휴관(본관은 매일 엶). 어린이박물관은 회차 정원이 있어 예매 권장.",
+  "caution_source": "https://english.visitseoul.net/attractions/Childrens-Folk-Museum/ENP005130",
+  "links": [
+   "/palaces"
+  ],
+  "unverified": [
+   "경복궁 휴궁일(화요일)에 박물관만 들어갈 수 있는지",
+   "박물관 입구 위치(경복궁 어느 문 쪽인지)"
+  ],
+  "unverified_display": [
+   "경복궁 휴궁일(화요일)에 박물관만 들어갈 수 있는지",
+   "박물관 입구 위치(경복궁 어느 문 쪽인지)"
+  ],
+  "pair_with": [
+   "gyeongbokgung-morning"
+  ],
+  "pair_note": "경복궁 경내에 있음(비짓서울)"
+ },
+ {
+  "id": "cheonggyecheon-walk",
+  "name": {
+   "en": "Cheonggyecheon Stream walk",
+   "ko": "청계천 산책",
+   "ja": "清渓川さんぽ",
+   "zh-tw": "清溪川散步"
+  },
+  "area": "청계광장~동대문(종로·중구)",
+  "area_display": "청계천",
+  "cluster": "jongno",
+  "tags": [
+   "nature_walk",
+   "night_view"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 3일차에 Cheonggyecheon Stream",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "도심을 흐르는 11km 하천. 청계광장에서 시작해 다리 22개 아래를 지남",
+    "source_url": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+    "quote": "The stream starts from Cheonggye Plaza, a popular cultural arts venue, and passes under a total of 22 bridges",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "연중 무휴, 무료",
+    "source_url": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+    "quote": "Holidays Open year-round",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "동대문 근처 오간수교 아래 미디어파사드가 매일 저녁 켜짐(계절마다 새 작품)",
+    "source_url": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+    "quote": "a media facade under Ogansugyo Bridge lights up every evening",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "12월~2월 초 서울 크리스마스 축제 때 청계천에 장식 조명(해마다)",
+    "source_url": "https://english.visitseoul.net/mvp/3nights4dayscourseforthosewhohavevisitedSeoulalready/ENN034899",
+    "quote": "Decorative lights along Cheonggyecheon Stream and an outdoor skating rink in front of City Hall during the Christmas season.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "세종문화회관 근처 청계광장에서 DDP까지 이어지는 산책로",
+    "source_url": "https://english.visitseoul.net/mvp/4nights5dayscoursefornovices/ENN034896",
+    "quote": "There is a stream and a promenade along the Cheonggye Plaza near Sejong Center for the Performing Arts to Dongdaemun Design Plaza",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "시청역(1·2호선) 4번 출구에서 384m(청계천 대표 주소 기준)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+   "quote": "Subway Line 1/2 City Hall Station Exit 4, 384m"
+  },
+  "story_ko": "전쟁 뒤 고가도로로 덮였던 하천을 2003년 고가도로를 걷어 내고 되살렸어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/nature/CheonggyecheonStream/ENP000034",
+   "quote": "Then in 2003, the elevated highway was removed to restore the stream to its present form today."
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "2026~27 서울 크리스마스 축제 날짜",
+   "청계천으로 내려가는 계단·엘리베이터 위치"
+  ],
+  "unverified_display": [
+   "2026~27 서울 크리스마스 축제 날짜",
+   "청계천으로 내려가는 계단·엘리베이터 위치"
+  ],
+  "pair_with": [
+   "gwanghwamun-square-night",
+   "ddp-design-plaza"
+  ],
+  "pair_note": "청계광장은 광화문광장의 '청계천 연결' 구역과 이어짐, 반대쪽 끝은 DDP(비짓서울)"
+ },
+ {
+  "id": "gwanghwamun-square-night",
+  "name": {
+   "en": "Gwanghwamun Square at night",
+   "ko": "밤의 광화문광장",
+   "ja": "夜の光化門広場",
+   "zh-tw": "夜晚的光化門廣場"
+  },
+  "area": "광화문(종로)",
+  "area_display": "광화문광장",
+  "cluster": "jongno",
+  "tags": [
+   "night_view",
+   "museum_exhibit"
+  ],
+  "tag_note": "museum_exhibit는 광장 지하 세종이야기 전시관 근거. 전시관 시간은 확인 못 함",
+  "walk": 1,
+  "slot": [
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "도시 광장이라 1년 내내 24시간 열림, 무료",
+    "source_url": "https://english.visitseoul.net/attractions/Gwanghwamun-Square/ENP001899",
+    "quote": "Open 24 hours a day, throughout the year, as a city square",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "낮엔 늘 붐비지만 밤엔 조용하고 아름다운 곳",
+    "source_url": "https://english.visitseoul.net/attractions/GwanghwamunSquareatNight/ENP016319",
+    "quote": "During the day, the square is always busy with people but at night it is a tranquil and beautiful tourist attraction.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "광장 지하 '세종이야기' 전시관: 세종문화회관 옆, KT 건물, 세종대왕 동상 뒤 입구로 들어감",
+    "source_url": "https://english.visitseoul.net/attractions/Gwanghwamun-Square/ENP001899",
+    "quote": "The Story of King Sejong Exhibition Hall can be accessed through the entrance on the side of the Sejong Center for the Performing Arts, KT Hall, and behind the statue of King Sejong the Great.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "광장 중심은 세종대왕 동상. 뒤로 인왕산이 보임",
+    "source_url": "https://english.visitseoul.net/attractions/GwanghwamunSquareatNight/ENP016319",
+    "quote": "Gwanghwamun Square, with Inwangsan Mountain just behind it",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "광화문역(5호선) 2번 출구에서 235m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Gwanghwamun-Square/ENP001899",
+   "quote": "Subway Line 5 Gwanghwamun Station Exit 2, 235m"
+  },
+  "story_ko": "광화문 앞 길 양쪽은 조선 시대 의정부 등 여섯 관청이 있던 '육조거리'였어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/Gwanghwamun-Square/ENP001899",
+   "quote": "the Street of Six Ministries, including Uijeongbu (State Council), was built"
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "세종이야기 전시관 여는 시간·휴관일",
+   "겨울 빛 축제 열리는지·날짜"
+  ],
+  "unverified_display": [
+   "세종이야기 전시관 여는 시간·휴관일",
+   "겨울 빛 축제 열리는지·날짜"
+  ],
+  "pair_with": [
+   "cheonggyecheon-walk",
+   "gyeongbokgung-morning"
+  ],
+  "pair_note": "광장이 광화문(경복궁 정문)에서 청계천까지 이어짐(비짓서울)"
+ },
+ {
+  "id": "yeouido-hangang-park",
+  "name": {
+   "en": "Yeouido Hangang Park",
+   "ko": "여의도한강공원",
+   "ja": "汝矣島漢江公園",
+   "zh-tw": "汝矣島漢江公園"
+  },
+  "area": "여의도(영등포구)",
+  "area_display": "여의도한강공원",
+  "cluster": "yeouido",
+  "tags": [
+   "han_river"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 2일차에 Hangang Parks(공원 이름은 정하지 않음)",
+  "facts": [
+   {
+    "text_ko": "길이 8.4km, 넓이 1,487,374㎡",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/669.do?mid=473",
+    "quote": "8.4km / 1,487,374㎡",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "봄꽃축제·세계불꽃축제·공연·마라톤 등 행사가 많은 공원",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/669.do?mid=473",
+    "quote": "봄꽃축제, 세계불꽃축제, 각종 공연 및 마라톤행사",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "서울세계불꽃축제: 해마다 9월 말~10월, 63빌딩 앞",
+    "source_url": "https://english.visitseoul.net/mvp/3nights4dayscourseforthosewhohavevisitedSeoulalready/ENN034899",
+    "quote": "Late September to October each year / in front of the 63 Building at Yeouido Hangang River Park.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "자전거 대여소: 마포점·원효대교점·여의나루점",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/669.do?mid=473",
+    "quote": "마포점, 원효대교점, 여의나루점 자전거 대여점",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한강버스 여의도 선착장에서 내리면 공원과 바로 이어짐",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/671.do?mid=476",
+    "quote": "여의도 선착장 하차시 바로 연결",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "토·일·공휴일엔 큰 행사로 사람이 많이 몰림",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/671.do?mid=476",
+    "quote": "토, 일, 공휴일은 한강공원 내 대형 행사 등으로 인해 많은 인파가 몰려",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여의도 같은 서울 시 공원 안은 실외 흡연 금지",
+    "source_url": null,
+    "source_page": "content/en/everyday.md:94",
+    "quote": "in city parks such as Namsan and Yeouido",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "여의나루역(5호선) 2·3번 출구에서 걸어서 1분(공원 중심부). 엘리베이터는 2번 출구 근처",
+  "getting_there_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/671.do?mid=476",
+   "quote": "2, 3번출구 (도보 1분 - 공원 중심부 연결)"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "공원 안 담배 금지. 주말·공휴일엔 행사로 붐빔.",
+  "caution_source": "https://hangang.seoul.go.kr/www/contents/671.do?mid=476, content/en/everyday.md:94",
+  "links": [
+   "/convenience-store",
+   "/everyday"
+  ],
+  "unverified": [
+   "공원 안 편의점 위치",
+   "2026~27 겨울 눈썰매장 운영 여부(지난 시즌은 여의도에도 있었음)"
+  ],
+  "unverified_display": [
+   "공원 안 편의점 위치",
+   "2026~27 겨울 눈썰매장 운영 여부(지난 시즌은 여의도에도 있었음)"
+  ],
+  "pair_with": [
+   "the-hyundai-seoul"
+  ],
+  "pair_note": "같은 여의나루역(공원 2·3번 출구, 더현대 서울 1번 출구)"
+ },
+ {
+  "id": "the-hyundai-seoul",
+  "name": {
+   "en": "The Hyundai Seoul",
+   "ko": "더현대 서울",
+   "ja": "ザ・現代ソウル",
+   "zh-tw": "The Hyundai Seoul"
+  },
+  "area": "여의도(영등포구)",
+  "area_display": "더현대 서울",
+  "cluster": "yeouido",
+  "tags": [
+   "fashion_shopping",
+   "food_restaurant"
+  ],
+  "tag_note": "fashion_shopping은 백화점이라는 판단, food_restaurant는 지하 1층 디저트 매장 기사 근거. 매장 구성은 확인 못 함",
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "지하 1층 '테이스티 서울'에 서울 맛집·디저트 가게가 모여 있음",
+    "source_url": "https://english.visitseoul.net/editorspicks/All-the-Desserts-You-Can-Imagine-The-Hyundai-Seoul-Food-Tour/ENN037990",
+    "quote": "Tasty Seoul, located on the lower ground floor of The Hyundai Seoul",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "주소: 영등포구 여의대로 108",
+    "source_url": "https://english.visitseoul.net/restaurants/Cafe-Layered-The-Hyundai-Seoul/ENP038027",
+    "quote": "108, Yeoui-daero, Yeongdeungpo-gu, Seoul",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "지하 1층 카페 레이어드(스콘): 평일 10:30–20:00, 주말 10:30–20:30, 휴무는 백화점과 같음",
+    "source_url": "https://english.visitseoul.net/restaurants/Cafe-Layered-The-Hyundai-Seoul/ENP038027",
+    "quote": "Same as the department store's closing days",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "2026년 설에는 현대백화점 등 대부분 백화점 지점이 설 전날·설날 이틀 쉼",
+    "source_url": null,
+    "source_page": "content/en/winter.md:77",
+    "quote": "most branches of Lotte, Shinsegae and Hyundai department stores closed for two days",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "여의나루역(5호선) 1번 출구에서 312m(지하 1층 카페 레이어드 기준)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/restaurants/Cafe-Layered-The-Hyundai-Seoul/ENP038027",
+   "quote": "Subways Line 5 Yeouinaru Station Exit 1 , 312m"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "설 연휴엔 백화점이 이틀 쉼(2026년 기준).",
+  "caution_source": "content/en/winter.md:77",
+  "links": [
+   "/tax-refund",
+   "/winter"
+  ],
+  "unverified": [
+   "백화점 전체 영업시간(카페 1곳 시간만 확인)",
+   "백화점 정기 휴점일",
+   "층별 매장 구성"
+  ],
+  "unverified_display": [
+   "백화점 전체 영업시간(카페 1곳 시간만 확인)",
+   "백화점 정기 휴점일",
+   "층별 매장 구성"
+  ],
+  "pair_with": [
+   "yeouido-hangang-park"
+  ],
+  "pair_note": "같은 여의나루역"
+ },
+ {
+  "id": "banpo-rainbow-fountain",
+  "name": {
+   "en": "Moonlight Rainbow Fountain, Banpo Bridge",
+   "ko": "반포대교 달빛무지개분수",
+   "ja": "盤浦大橋 月光レインボー噴水",
+   "zh-tw": "盤浦大橋月光彩虹噴泉"
+  },
+  "area": "반포한강공원(서초구)",
+  "area_display": "반포한강공원",
+  "cluster": "banpo",
+  "tags": [
+   "han_river",
+   "night_view"
+  ],
+  "walk": 2,
+  "slot": [
+   "evening"
+  ],
+  "slot_note": "분수는 3월 15일~10월만(공식 표). 11월~3월 14일엔 넣지 않음",
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "가동: 비수기(3월 15일~5월, 10월) 12:00·19:30·20:00·20:30·21:00, 성수기(6~9월)는 21:30 추가. 한 번에 20분",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+    "quote": "비수기(3월 15일~5월, 10월) (매회 20분) 12:00, 19:30, 20:00, 20:30, 21:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "바람 초속 7m 이상, 가동 시간 중 비 예보, 한강 탁도 15NTU 이상이면 멈춤",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+    "quote": "풍속 : 7m/s 이상 시",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "행사·시험 가동 때 시간이 바뀔 수 있음. 문의 02-3780-0578~9",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+    "quote": "무지개분수 가동 문의 : ☎ 02-3780-0578~9",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "2008년 11월 7일 기네스에 '세계에서 가장 긴 교량분수'로 등록",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+    "quote": "2008년 11월 7일 기네스협회에 『 세계에서 가장 긴 교량분수 』로 등록",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "위치: 반포한강공원 반포대교(잠수교)",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+    "quote": "위치 : 반포한강공원 반포대교(잠수교)",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "고속터미널역(3·7·9호선) 8-1·8-2번 출구(또는 고투몰 G1 출구)에서 반포대교 쪽으로 걸어서 약 15분",
+  "getting_there_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/665.do?mid=466",
+   "quote": "8-1, 8-2번 출구(또는 고투몰 G1출구) 에서 도보 약 15분(반포대교 방향)"
+  },
+  "story_ko": "다리 상·하류 1,140m에서 음악에 맞춰 물을 쏘고, 밤엔 조명을 켜요. 2008년 기네스에 세계에서 가장 긴 교량분수로 올랐어요.",
+  "story_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+   "quote": "반포대교 구간의 상·하류측 1,140m 구간에 낙하용 수중펌프를 이용하고 음악에 맞추어 물을 분사하여 연출합니다."
+  },
+  "caution_ko": "11월~3월 중순은 가동 기간이 아님. 비 예보·강풍이면 멈춤.",
+  "caution_source": "https://hangang.seoul.go.kr/www/contents/856.do?mid=849",
+  "links": [],
+  "unverified": [
+   "비짓서울 분수 페이지는 가동 기간을 4~10월로 적어 공식 사이트(3/15~10월)와 다름",
+   "2027년 가동 시작일"
+  ],
+  "unverified_display": [
+   "비짓서울 분수 페이지는 가동 기간을 4~10월로 적어 공식 사이트(3/15~10월)와 다름",
+   "2027년 가동 시작일"
+  ]
+ },
+ {
+  "id": "ttukseom-hangang-park",
+  "name": {
+   "en": "Ttukseom Hangang Park",
+   "ko": "뚝섬한강공원",
+   "ja": "トゥクソム漢江公園",
+   "zh-tw": "纛島漢江公園"
+  },
+  "area": "자양동(광진구)",
+  "area_display": "뚝섬한강공원",
+  "cluster": "ttukseom",
+  "tags": [
+   "han_river"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 2일차에 Hangang Parks(공원 이름은 정하지 않음)",
+  "facts": [
+   {
+    "text_ko": "길이 11.5km, 넓이 825,000㎡. 한강공원이 생기기 전부터 강변유원지로 유명했던 곳",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
+    "quote": "한강공원이 조성되기 이전부터 강변유원지로 유명했던 곳입니다.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "물 위에선 윈드서핑·수상스키·모터보트 같은 수상 스포츠",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
+    "quote": "윈드 서핑, 수상스키, 모터보트 등 수상스포츠가 활발하게 이루어지고 있습니다.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "뚝섬 음악분수: 4~6월·9~10월 12:00·17:00·18:00·19:00·20:00, 7~8월은 12:00~21:00 매시 정각, 한 번에 20분",
+    "source_url": "https://english.visitseoul.net/entertainment/TtukseomMusicFountain/ENP9vyr4k",
+    "quote": "April - June, September - October: 12:00, 17:00, 18:00, 19:00, 20:00 / July - August: every hour on the hour 12:00~21:00 (20 minutes per show)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "음악분수 쉬는 때: 월요일, 11~3월. 비 오거나 바람 초속 5m 이상이면 멈춤",
+    "source_url": "https://english.visitseoul.net/entertainment/TtukseomMusicFountain/ENP9vyr4k",
+    "quote": "Holidays Mondays, November - March",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "지난 겨울 눈썰매장(뚝섬·잠원·여의도): 2025.12.31~2026.2.18, 10:00–17:00, 모든 나이 6,000원",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/757.do?mid=506",
+    "quote": "운영기간: 2025년 12월 31일(수) ~ 2026년 2월 18일(수)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한강버스 뚝섬 선착장에서 내리면 바로 연결",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/656.do?mid=452",
+    "quote": "뚝섬 선착장 하차 시 바로 연결",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "자양역(7호선) 2·3번 출구로 나오면 공원과 바로 연결(걸어서 1분)",
+  "getting_there_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/656.do?mid=452",
+   "quote": "2, 3번 출구이용시 공원과 바로 연결 (도보 1분)"
+  },
+  "story_ko": "한강공원이 만들어지기 전부터 강변 유원지로 이름난 곳이에요.",
+  "story_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/654.do?mid=449",
+   "quote": "한강공원이 조성되기 이전부터 강변유원지로 유명했던 곳입니다."
+  },
+  "caution_ko": "음악분수는 월요일과 11~3월에 쉼. 공식 사이트 소개 글엔 옛 역 이름 '뚝섬유원지역'이 남아 있고, 오시는 길 안내는 '자양역'.",
+  "caution_source": "https://english.visitseoul.net/entertainment/TtukseomMusicFountain/ENP9vyr4k, https://hangang.seoul.go.kr/www/contents/654.do?mid=449, https://hangang.seoul.go.kr/www/contents/656.do?mid=452",
+  "links": [
+   "/convenience-store"
+  ],
+  "unverified": [
+   "2026~27 눈썰매장 운영 여부·날짜(공식 공지 전)",
+   "공원 안 편의점 위치"
+  ],
+  "unverified_display": [
+   "2026~27 눈썰매장 운영 여부·날짜(공식 공지 전)",
+   "공원 안 편의점 위치"
+  ]
+ },
+ {
+  "id": "mangwon-market",
+  "name": {
+   "en": "Mangwon Market",
+   "ko": "망원시장",
+   "ja": "望遠市場",
+   "zh-tw": "望遠市場"
+  },
+  "area": "망원동(마포구)",
+  "area_display": "망원시장",
+  "cluster": "mapo-mangwon",
+  "tags": [
+   "food_market"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": null,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 2일차에 Mangwon Market",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "40년 넘은 전통시장. 싼 값에 배를 채우는 곳",
+    "source_url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+    "quote": "Mangwon Market, which has been around for over 40 years",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "매일 10:00–21:00(가게마다 다름)",
+    "source_url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+    "quote": "Daily 10:00-21:00 (varies by store)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "이름난 가게: 큐닭강정, 황인호 크로켓. 떡갈비·전통주도 있음",
+    "source_url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+    "quote": "Q's Dakgangjeong",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장 음식을 사서 근처 망원한강공원에서 소풍하기를 권함",
+    "source_url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+    "quote": "it's recommended to pack delicious food from the market and then enjoy a picnic in the park",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장 먹거리·노점은 현금 위주",
+    "source_url": null,
+    "source_page": "content/en/money.md:31",
+    "quote": "Cash really only goes on market food, stalls and topping up a transport card.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "망원역(6호선) 2번 출구에서 351m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+   "quote": "Subway Line 6, Mangwon Station, Exit 2, 351m"
+  },
+  "story_ko": "40년 넘게 동네 사람들이 장을 보던 시장인데, 요즘은 20·30대가 많이 찾는 망원동 명소가 됐어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+   "quote": "it has become known as a hot spot in Mangwon-dong, which is commonly visited by many people in their 20s and 30s"
+  },
+  "caution_ko": "작은 가게는 현금 조금 준비.",
+  "caution_source": "content/en/money.md:31",
+  "links": [
+   "/money",
+   "/food"
+  ],
+  "unverified": [
+   "시장 휴무일",
+   "가게별 결제 수단"
+  ],
+  "unverified_display": [
+   "시장 휴무일",
+   "가게별 결제 수단"
+  ],
+  "pair_with": [
+   "mangridan-gil",
+   "mangwon-hangang-park"
+  ],
+  "pair_note": "망리단길도 망원역 2번 출구(490m). 한강공원은 시장 근처(비짓서울)"
+ },
+ {
+  "id": "mangridan-gil",
+  "name": {
+   "en": "Mangridan-gil",
+   "ko": "망리단길",
+   "ja": "望理団通り",
+   "zh-tw": "望理團路"
+  },
+  "area": "망원동(마포구)",
+  "area_display": "망리단길",
+  "cluster": "mapo-mangwon",
+  "tags": [
+   "cafe_alley"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 2일차에 Mangwon-dong",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음(비짓서울은 '홍대와 다른 분위기'라고만 씀)",
+  "facts": [
+   {
+    "text_ko": "귀여운 소품 가게부터 식당·카페까지 모인 거리",
+    "source_url": "https://english.visitseoul.net/shopping/Mangridangil/ENP041785",
+    "quote": "From cute prop shops to restaurants and cafes where you can eat a variety of food!",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "홍대와 다른 분위기를 원하면 가 볼 곳",
+    "source_url": "https://english.visitseoul.net/shopping/Mangridangil/ENP041785",
+    "quote": "If you want to feel a vibe different from Hongdae, go to Mangridan-gil!",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "위치: 마포구 포은로 일대(망원동 403-7)",
+    "source_url": "https://english.visitseoul.net/shopping/Mangridangil/ENP041785",
+    "quote": "Around Poeun-ro, Mapo-gu, Seoul (403-7, Mangwon-dong)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "망원동은 망원역(6호선)과 한강공원 옆, 최근 여행자가 많이 찾는 작은 가게 동네",
+    "source_url": "https://english.visitseoul.net/mvp/4nights5dayscoursefornovices/ENN034896",
+    "quote": "it is an area with small shops visited by multiple tourists in recent years",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "망원역(6호선) 2번 출구에서 490m(포은로 일대)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/shopping/Mangridangil/ENP041785",
+   "quote": "Subway Line 6, Mangwon Station, Exit 2, 490m"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "가게 영업시간·휴무(가게마다 다름)"
+  ],
+  "unverified_display": [
+   "가게 영업시간·휴무(가게마다 다름)"
+  ],
+  "pair_with": [
+   "mangwon-market"
+  ],
+  "pair_note": "같은 망원역 2번 출구"
+ },
+ {
+  "id": "mangwon-hangang-park",
+  "name": {
+   "en": "Mangwon Hangang Park picnic",
+   "ko": "망원한강공원 소풍",
+   "ja": "望遠漢江公園でピクニック",
+   "zh-tw": "望遠漢江公園野餐"
+  },
+  "area": "망원동(마포구)",
+  "area_display": "망원한강공원",
+  "cluster": "mapo-mangwon",
+  "tags": [
+   "han_river"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 2일차에 Hangang Parks(공원 이름은 정하지 않음)",
+  "facts": [
+   {
+    "text_ko": "망원시장 바로 근처. 시장 음식을 사 와서 소풍하기 좋음",
+    "source_url": "https://english.visitseoul.net/shopping/Mangwon-Market/ENP037950",
+    "quote": "Mangwon Hangang Park is also nearby",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "망원역(6호선) 1번 출구, 또는 합정역(2·6호선) 1번 출구에서 마포09·마포16번 버스",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/668.do?mid=471",
+    "quote": "1번 출구에서 마포09, 마포16번 버스",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "걸어서 갈 땐 망원역 쪽에서 망원 나들목·성산 나들목·합정 나들목 또는 망원 초록길(자전거길)로 들어감",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/668.do?mid=471",
+    "quote": "망원역 방향에서 오실 때 : 망원 나들목, 성산 나들목, 합정나들목, 망원 초록길(자전거도로) 이용",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한강버스 노선: 마곡–망원–여의도–압구정–옥수–뚝섬–잠실(비짓서울 2026년 3월 글 기준)",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "Magok — Mangwon — Yeouido — Apgujeong — Oksu — Ttukseom — Jamsil",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한강버스 요금 성인 3,000원. 현금 안 받음(교통카드 또는 선착장 발권기)",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "Adults: 3,000 KRW",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한강버스는 현금을 받지 않음",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "※ Cash is not accepted.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "망원역(6호선) 1번 출구에서 마포09·마포16번 버스(공식 안내). 걸어갈 땐 망원 나들목(한강공원 들어가는 통로)으로",
+  "getting_there_source": {
+   "url": "https://hangang.seoul.go.kr/www/contents/668.do?mid=471",
+   "quote": "1번 출구에서 마포09, 마포16번 버스"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "한강버스는 현금을 받지 않음.",
+  "caution_source": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+  "links": [
+   "/convenience-store"
+  ],
+  "unverified": [
+   "망원역에서 걸어서 걸리는 시간",
+   "공원 안 편의점 위치",
+   "한강버스 겨울 운항 시간"
+  ],
+  "unverified_display": [
+   "망원역에서 걸어서 걸리는 시간",
+   "공원 안 편의점 위치",
+   "한강버스 겨울 운항 시간"
+  ],
+  "pair_with": [
+   "mangwon-market"
+  ],
+  "pair_note": "시장 음식을 사서 공원에서 먹는 순서를 비짓서울이 권함"
+ },
+ {
+  "id": "yeonnam-gyeongui-forest",
+  "name": {
+   "en": "Gyeongui Line Forest Park (\"Yeontral Park\")",
+   "ko": "연남동 경의선숲길(연트럴파크)",
+   "ja": "延南洞 京義線の森の道(ヨントラルパーク)",
+   "zh-tw": "延南洞京義線林道(延特勒公園)"
+  },
+  "area": "연남동(마포구)",
+  "area_display": "연남동 경의선숲길",
+  "cluster": "hongdae",
+  "tags": [
+   "nature_walk",
+   "cafe_alley"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 2일차에 Yeonnam-dong, Gyeongui Line Book Street",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 1일차에 Gyeongui Line Forest Park",
+  "facts": [
+   {
+    "text_ko": "가좌역 쪽 연남동에서 효창공원역을 지나 원효로까지 이어지는 6.3km 공원",
+    "source_url": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160",
+    "quote": "The Gyeongui Line Forest Park is a 6.3 km long park",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "가장 긴 연남동 구간이 '연트럴파크'. 젊은 사람들이 돗자리 깔고 맥주를 마시는 곳",
+    "source_url": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160",
+    "quote": "The longest section, Yeontral Park in Yeonnam-dong, is a popular gathering spot where young people lay out mats and enjoy beer.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "해가 지면 공원에 앉아 맥주와 버스킹을 즐김",
+    "source_url": "https://english.visitseoul.net/editorspicks/Yeontral-Park-A-New-Hot-Spot/ENN032114",
+    "quote": "people sit around the Gyeongui Line Forest Park to enjoy beer and busking performances",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "경의선 책거리: 홍대입구역 6번 출구에서 걸어서 2분. 11:00–20:00(12:30–13:30 쉬는 시간), 월요일 휴무",
+    "source_url": "https://english.visitseoul.net/editorspicks/Yeontral-Park-A-New-Hot-Spot/ENN032114",
+    "quote": "11:00 - 20:00 KST (Break Time 12:30 - 13:30 KST) * Closed Mondays",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "공원 주변엔 큰 체인보다 작은 카페·가게가 많음",
+    "source_url": "https://english.visitseoul.net/editorspicks/Yeontral-Park-A-New-Hot-Spot/ENN032114",
+    "quote": "There are more small cafes and trendy shops in Yeonnam-dong than large franchises",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "홍대입구역(2호선·경의중앙선·공항철도) 3번 출구에서 447m(공원 대표 주소 기준). 책거리는 6번 출구에서 2분",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/Gyeongui-Line-Forest-Park/ENP037160",
+   "quote": "Subway Line 2 / Gyeongui Central Line/ Airport Railroad Hongik University Station Exit 3, 447m"
+  },
+  "story_ko": "버려진 철길이라 골칫거리였던 곳을 숲길로 바꿨더니, 뉴욕 센트럴파크에 빗대 '연트럴파크'로 불리게 됐어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/editorspicks/Yeontral-Park-A-New-Hot-Spot/ENN032114",
+   "quote": "Although it was once an abandoned railroad track and considered a nuisance, it is now a new hot spot"
+  },
+  "caution_ko": "책거리는 월요일 휴무.",
+  "caution_source": "https://english.visitseoul.net/editorspicks/Yeontral-Park-A-New-Hot-Spot/ENN032114",
+  "links": [
+   "/seoul-areas"
+  ],
+  "unverified": [
+   "소개 기사 속 카페 지금 영업 여부(동남방앗간은 폐업 표시)"
+  ],
+  "unverified_display": [
+   "소개 기사 속 카페 지금 영업 여부(동남방앗간은 폐업 표시)"
+  ],
+  "pair_with": [
+   "hongdae-r3-fashion"
+  ],
+  "pair_note": "같은 홍대입구역(숲길 3번 출구, R3 패션거리 9번 출구)"
+ },
+ {
+  "id": "seoul-sky-observatory",
+  "name": {
+   "en": "Seoul Sky (Lotte World Tower)",
+   "ko": "롯데월드타워 서울스카이",
+   "ja": "ロッテワールドタワー ソウルスカイ",
+   "zh-tw": "樂天世界塔 Seoul Sky"
+  },
+  "area": "잠실(송파구)",
+  "area_display": "서울스카이",
+  "cluster": "songpa",
+  "tags": [
+   "night_view"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 4일차에 Seoul Sky",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "롯데월드타워 꼭대기(117~123층), 500m 높이 전망대",
+    "source_url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+    "quote": "300, Olympic-ro, Songpa-gu, Seoul (117-123F)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "일~목 10:30–22:00, 금·토 10:30–23:00. 365일 엶",
+    "source_url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+    "quote": "Sun-Thu: 10:30-22:00, Fri-Sat: 10:30-23:00 KST",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "요금: 13세 이상 33,000원, 3~12세 29,000원, 패스트패스 62,000원",
+    "source_url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+    "quote": "Adults (13+): 33,000 KRW",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "낮부터 밤까지 바뀌는 서울을 360도로 봄",
+    "source_url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+    "quote": "offers a 360-degree view of Seoul",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "잠실역(2·8호선) 2번 출구에서 311m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+   "quote": "Subway Line 2/8 Jamsil Station Exit 2, 311m"
+  },
+  "story_ko": "세계에서 다섯 번째로 높은 500m 전망대로, 한국에서 가장 높은 곳이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/SeoulSky/ENPowtoyc",
+   "quote": "Seoul Sky (5th highest in the world, 500 M) is the highest point in South Korea"
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "마지막 입장 시간",
+   "날씨가 흐릴 때 환불·교환"
+  ],
+  "unverified_display": [
+   "마지막 입장 시간",
+   "날씨가 흐릴 때 환불·교환"
+  ],
+  "pair_with": [
+   "seokchon-lake-walk"
+  ],
+  "pair_note": "같은 잠실역 2번 출구(타워 311m, 석촌호수 282m)"
+ },
+ {
+  "id": "seokchon-lake-walk",
+  "name": {
+   "en": "A walk around Seokchon Lake",
+   "ko": "석촌호수 산책",
+   "ja": "石村湖さんぽ",
+   "zh-tw": "石村湖散步"
+  },
+  "area": "잠실(송파구)",
+  "area_display": "석촌호수",
+  "cluster": "songpa",
+  "tags": [
+   "nature_walk",
+   "night_view"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 4일차에 Seokchon Lake",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "송파대로를 사이에 두고 서호·동호로 나뉜 호수공원, 둘레 2.5km. 산책·달리기 길이 잘 정비됨",
+    "source_url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+    "quote": "has a 2.5 km perimeter",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "24시간, 연중 무휴, 무료",
+    "source_url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+    "quote": "Hours of Operation 24 hours Holidays Open year round",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "호수 둘레에 롯데월드 어드벤처, 호수가 보이는 카페 거리, 방이동 먹자골목",
+    "source_url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+    "quote": "a cafe street with views of the lake, and the Bangi-dong food alley",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "서호와 동호를 잇는 잠실호수교 아래 지하보도에 33m×4m 미디어아트 화면(날씨·사람 움직임에 반응)",
+    "source_url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+    "quote": "Its large media facade, 33 meters long and 4 meters high",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "야경 보기·산책하기 좋은 곳, 봄 벚꽃으로 유명",
+    "source_url": "https://english.visitseoul.net/mvp/4nights5dayscoursefornovices/ENN034896",
+    "quote": "Enjoy the night view or take a walk at Seokchon Lake, famous for cultural events and cherry blossoms in spring.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "잠실역(2·8호선) 2번 출구에서 282m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+   "quote": "Subway Lines 2/8 Jamsil Station Exit 2, 282m"
+  },
+  "story_ko": "서울시가 고른 '서울 사진 명소 50곳' 중 하나인 '포토 아일랜드'가 서호에 있어요. 송파대로에서 롯데월드 쪽을 보면 고층 빌딩과 호수가 한 장에 담겨요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/nature/Seokchon-Lake-Park/ENP001136",
+   "quote": "Seokchon Lake's Photo Island is one of them."
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "벚꽃축제 날짜(해마다 다름)"
+  ],
+  "unverified_display": [
+   "벚꽃축제 날짜(해마다 다름)"
+  ],
+  "pair_with": [
+   "seoul-sky-observatory"
+  ],
+  "pair_note": "같은 잠실역 2번 출구"
+ },
+ {
+  "id": "starfield-library-coex",
+  "name": {
+   "en": "Starfield Library at COEX",
+   "ko": "코엑스 별마당 도서관",
+   "ja": "COEX ピョルマダン図書館",
+   "zh-tw": "COEX 星空圖書館"
+  },
+  "area": "삼성동(강남구)",
+  "area_display": "별마당 도서관",
+  "cluster": "gangnam",
+  "tags": [
+   "experience"
+  ],
+  "tag_note": "무료로 앉아 쉬는 실내 도서관 — 맞는 관심 태그가 없어 experience로 둠. 원두 확인 필요",
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 4일차에 Coex Mall(초대형 도서관 포함)",
+  "facts": [
+   {
+    "text_ko": "코엑스몰 한가운데 있는 열린 도서관. 누구나 앉아서 쉬며 책을 읽을 수 있음",
+    "source_url": "https://english.visitseoul.net/attractions/Starfield-Library/ENP026558",
+    "quote": "Located in the center of COEX Mall, Starfield Library is an open public space where anyone can freely come to sit down",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "매일 10:30–22:00, 연중 무휴, 무료",
+    "source_url": "https://english.visitseoul.net/attractions/Starfield-Library/ENP026558",
+    "quote": "Daily 10:30 - 22:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "외국 책 코너가 따로 있고, 국내외 잡지 약 600종. 아이패드로 전자책",
+    "source_url": "https://english.visitseoul.net/attractions/Starfield-Library/ENP026558",
+    "quote": "Close to 600 magazines, domestic and foreign, are available for browsing.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "코엑스몰: 가게 260곳 넘는 큰 지하 쇼핑몰, 도서관·아쿠아리움·백화점·영화관",
+    "source_url": "https://english.visitseoul.net/mvp/3nights4dayscourseforthosewhohavevisitedSeoulalready/ENN034899",
+    "quote": "COEX Mall is a super-large underground shopping mall with over 260 shopping stores",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "삼성역(2호선) 5번 출구에서 353m, 또는 봉은사역(9호선) 7번 출구에서 328m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Starfield-Library/ENP026558",
+   "quote": "Subway Line 2, Samseong Station, Exit 5, 353m"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [
+   "/seoul-areas"
+  ],
+  "unverified": [
+   "붐비는 시간대"
+  ],
+  "unverified_display": [
+   "붐비는 시간대"
+  ],
+  "pair_with": [
+   "bongeunsa-temple"
+  ],
+  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서. 도서관은 봉은사역 7번, 봉은사는 1번 출구"
+ },
+ {
+  "id": "bongeunsa-temple",
+  "name": {
+   "en": "Bongeunsa Temple",
+   "ko": "봉은사",
+   "ja": "奉恩寺",
+   "zh-tw": "奉恩寺"
+  },
+  "area": "삼성동(강남구)",
+  "area_display": "봉은사",
+  "cluster": "gangnam",
+  "tags": [
+   "experience"
+  ],
+  "tag_note": "experience는 템플스테이·불교 문화 프로그램 근거. 둘러보기만 할 때는 맞는 태그 없음",
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": true,
+  "repeat_ok_basis": "비짓서울 재방문자 3박4일 코스 4일차에 Bongeunsa Temple",
+  "facts": [
+   {
+    "text_ko": "신라 때인 794년에 세운 절",
+    "source_url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+    "quote": "Bongeunsa is a Buddhist temple founded in 794 during the Silla",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여러 언어로 불교 문화 프로그램을 운영",
+    "source_url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+    "quote": "offering various programs relating to traditional Korean Buddhist culture, in a variety of languages",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "템플스테이: 새벽 예불, 참선, 다도, 발우공양 체험",
+    "source_url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+    "quote": "Visitors can experience some simple Buddhist practices such as the daily dawn service, Korean Zen meditation, Dado (a tea drinking ceremony), and Balwoogongyang",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "이용 시간은 예불·법회 등 절 일정에 따라 다름",
+    "source_url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+    "quote": "Usage times may vary depending on temple schedules such as Buddhist services, prayer services, etc.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "해마다 5월 부처님오신날에 근처 삼성동에서 연등 축제",
+    "source_url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+    "quote": "Every May on Buddha's birthday, Bongeunsa holds the Lotus Lantern Festival",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "봉은사역(9호선) 1번 출구에서 135m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+   "quote": "Subway Line 9 Bongeunsa Station Exit 1, 135m"
+  },
+  "story_ko": "천 년 넘은 절이 삼성동 도심 한가운데 있어요. 화엄경 목판 같은 문화재가 남아 있어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+   "quote": "The temple has more than 1,000 years of history and has many interesting historic and cultural features, including woodblock carvings of the Avatamsaka Sutra"
+  },
+  "caution_ko": "예불·법회 일정에 따라 둘러볼 수 있는 시간이 바뀜.",
+  "caution_source": "https://english.visitseoul.net/attractions/Bongeunsa/ENP000411",
+  "links": [],
+  "unverified": [
+   "템플스테이 요금·예약 방법·외국어 회차",
+   "관람 시간"
+  ],
+  "unverified_display": [
+   "템플스테이 요금·예약 방법·외국어 회차",
+   "관람 시간"
+  ],
+  "pair_with": [
+   "starfield-library-coex"
+  ],
+  "pair_note": "비짓서울 재방문자 코스 4일차가 코엑스몰 → 봉은사 순서"
+ },
+ {
+  "id": "garosu-gil",
+  "name": {
+   "en": "Garosu-gil, Sinsa-dong",
+   "ko": "신사동 가로수길",
+   "ja": "新沙洞カロスキル",
+   "zh-tw": "新沙洞林蔭道"
+  },
+  "area": "신사동(강남구)",
+  "area_display": "가로수길",
+  "cluster": "gangnam-sinsa",
+  "tags": [
+   "fashion_shopping",
+   "cafe_alley"
+  ],
+  "walk": 2,
+  "slot": [
+   "afternoon"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "신사역 8번 출구 IBK기업은행 신사동지점에서 현대고등학교까지 약 650m",
+    "source_url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+    "quote": "Garosu-gil is about a 650-meter section from Industrial Bank of Korea (IBK) Sinsa-dong Branch at Exit 8 of Sinsa Station to Hyundai High School.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "2차선 길에 은행나무 160그루 넘게 줄지어 있음",
+    "source_url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+    "quote": "On Garosu-gil, there are more than 160 ginkgo trees lined up down the two-lane street.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "큰길 뒤 골목(세로수길)에 카페·식당·옷가게가 이어짐",
+    "source_url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+    "quote": "Garosu-gil and Serosu-gil together are completing the sophisticated atmosphere of streets with cafes, restaurants, and boutiques.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "별명이던 '가로수길'이 2020년 6월 정식 주소 이름이 됨",
+    "source_url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+    "quote": "the address was designated as “Garosu-gil” in June 2020",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "국내 젊은이뿐 아니라 외국 여행자도 많이 찾는 패션·문화 거리",
+    "source_url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+    "quote": "which is frequented not only by Korean youths but international tourists as well",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "신사역 8번 출구(IBK기업은행 신사동지점)에서 시작",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+   "quote": "Exit 8 of Sinsa Station"
+  },
+  "story_ko": "1980년대 화랑들이 인사동에서 강남으로 옮겨 오고, 임대료가 싼 가로수길에 작가들이 작업실을 열면서 '예술의 거리'가 됐어요. '가로수'는 길가 나무라는 뜻이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+   "quote": "elite galleries that collected and enjoyed artworks relocated from Insa-dong to Gangnam"
+  },
+  "caution_ko": "소개 기사 속 가게 일부(가로골목·Lilt)는 폐업 표시.",
+  "caution_source": "https://english.visitseoul.net/editorspicks/A-Tour-of-Seoul’s-Streetside-Architecture-6-Garosu-gil/ENN039374",
+  "links": [
+   "/tax-refund"
+  ],
+  "unverified": [
+   "신사역 호선(출처에 없음)",
+   "가게 영업시간"
+  ],
+  "unverified_display": [
+   "신사역 호선(출처에 없음)",
+   "가게 영업시간"
+  ]
+ },
+ {
+  "id": "leeum-museum-of-art",
+  "name": {
+   "en": "Leeum Museum of Art",
+   "ko": "리움미술관",
+   "ja": "リウム美術館",
+   "zh-tw": "Leeum 三星美術館"
+  },
+  "area": "한남동(용산구)",
+  "area_display": "리움미술관",
+  "cluster": "itaewon-hannam",
+  "tags": [
+   "museum_exhibit"
+  ],
+  "walk": 1,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": "한 예약에 4명까지라 5명 이상이면 나눠 예약(비짓서울)"
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "예약제: 방문 14일 전부터 예약, 한 번에 4명까지. 현장 발권은 남은 표만",
+    "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+    "quote": "Reservations can be made 14 days before the visit. The maximum number of people per reservation is four.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "M1 상설전(한국 고미술)은 늘 무료(예약 필요). 통합권 25,000원",
+    "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+    "quote": "Combined Ticket : ₩25,000",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "화~일 10:00–18:00. 월요일·1월 1일·설·추석 휴관",
+    "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+    "quote": "Tue-Sun 10:00 - 18:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "다가가면 저절로 설명하는 디지털 가이드 무료 대여(초등학생 이상, 여권 등 신분증). 한·영·중·일",
+    "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+    "quote": "The digital guide is available in Korean, English, Chinese, and Japanese.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "M2 현대미술관 안에 어린이 교육문화센터, 유모차 대여 있음",
+    "source_url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+    "quote": "this section includes the Samsung Child Education & Cultural Center which offers cultural education for children",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "한강진역(6호선) 1번 출구에서 399m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+   "quote": "Subway Line 6 Hangangjin Station Exit 1, 399m"
+  },
+  "story_ko": "'리움'은 설립자 성 'Lee'와 미술관(museum)의 'um'을 합친 이름이에요. 마리오 보타·장 누벨·렘 콜하스 세 건축가가 건물을 나눠 지었어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+   "quote": "The name Leeum is the acronym of the family name of its founder, “Lee” and an abbreviated word for museum, “um”."
+  },
+  "caution_ko": "예약제(14일 전부터, 한 예약 4명까지). 월요일 휴관.",
+  "caution_source": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+  "links": [],
+  "unverified": [
+   "기획전 요금·일정",
+   "2026년 이후 예약 규칙(페이지는 2025년 기준이라고 적음)"
+  ],
+  "unverified_display": [
+   "기획전 요금·일정",
+   "2026년 이후 예약 규칙(페이지는 2025년 기준이라고 적음)"
+  ]
+ },
+ {
+  "id": "war-memorial-of-korea",
+  "name": {
+   "en": "The War Memorial of Korea",
+   "ko": "전쟁기념관",
+   "ja": "戦争記念館",
+   "zh-tw": "戰爭紀念館"
+  },
+  "area": "용산(용산구)",
+  "area_display": "전쟁기념관",
+  "cluster": "yongsan",
+  "tags": [
+   "museum_exhibit"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 5일차에 The War Memorial of Korea",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "6·25 전쟁을 기억하고 평화 통일을 바라는 뜻으로 세운 곳. 전시관 6개, 전투 체험실, 야외 전시장",
+    "source_url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+    "quote": "The museum consists of 6 individual exhibition halls and a combat experience room, a screening room and an outdoor exhibition area",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "실내외에 유물 1만 점 넘음. 다 보려면 약 3시간",
+    "source_url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+    "quote": "It takes visitors about three hours to complete the tour.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "화~일 09:30–17:40. 월요일과 공휴일 다음 날 휴관",
+    "source_url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+    "quote": "Closed Mondays & the day following national holidays",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "입장 무료, 유모차 대여 있음",
+    "source_url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+    "quote": "Baby Carriage Rentals Yes",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "삼각지역(4호선) 11번 출구에서 227m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+   "quote": "Subway Line 4 Samgakji Station Exits 11, 227m"
+  },
+  "story_ko": "야외 '형제의 상'은 전쟁터에서 마주친 국군 형과 북한군 동생이 껴안는 모습이에요. 화해와 용서를 뜻해요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+   "quote": "The statue depicts a scene where a family’s oldest son, a South Korean soldier and his younger brother, a North Korean soldier meet on a battlefield."
+  },
+  "caution_ko": "월요일과 공휴일 다음 날 휴관. 다 보려면 3시간쯤.",
+  "caution_source": "https://english.visitseoul.net/attractions/WarMemorialofKorea/ENP000859",
+  "links": [],
+  "unverified": [
+   "전투 체험실 이용 나이·요금"
+  ],
+  "unverified_display": [
+   "전투 체험실 이용 나이·요금"
+  ]
+ },
+ {
+  "id": "kpop-hangang-walking-tour",
+  "name": {
+   "en": "K-POP Hangang walking tour (Visit Seoul)",
+   "ko": "K-POP 한강 도보 해설 코스",
+   "ja": "K-POP 漢江ウォーキングツアー",
+   "zh-tw": "K-POP 漢江徒步導覽"
+  },
+  "area": "이촌·용산~여의도",
+  "area_display": "K-POP 한강 코스",
+  "cluster": "yongsan",
+  "tags": [
+   "kpop",
+   "han_river"
+  ],
+  "walk": 3,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "코스: 국립중앙박물관 → 하이브 사옥 → 노들섬 → (버스) → 여의도한강공원. 버스 포함 약 3시간",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "Approx. 3 hours (including bus travel time)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "매일 10:00·14:00 출발, 최대 10명, 무료(예약)",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "Daily departures 10:00/14:00 Group Size Maximum of 10 participants | Free of charge",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "하이브 사옥은 겉만 봄. 건물 안은 직원만 들어감",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "※ Access to the building interior is restricted to employees only.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "하이브는 2021년 3월 용산트레이드센터로 옮김. 주변에 팬들이 여는 생일 카페·굿즈 가게",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "The company relocated to the Yongsan Trade Center in March 2021.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "버스 요금은 각자 냄. 박물관 입장은 코스에 없음",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "Please note that this course does not include entry into the National Museum of Korea.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "노들섬은 2028년까지 단계별 공사 중, 위쪽 광장과 문화시설은 운영",
+    "source_url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+    "quote": "During this period, the upper plaza and existing cultural facilities remain operational.",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "이촌역(4호선) 2번 출구에서 걸어서 5분, 국립중앙박물관 거울못 식당 앞 집합",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+   "quote": "In front of the Geoul Pond Restaurant, National Museum of Korea | 5-minute walk from Exit 2, Ichon Station, Subway Line 4"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "예약해야 하고 회차당 10명까지. 하이브 건물 안은 못 들어감. 버스비는 각자.",
+  "caution_source": "https://english.visitseoul.net/walking-tour/K-POP-HANGANG/ENN5h154u",
+  "links": [
+   "/concert-trip"
+  ],
+  "unverified": [
+   "예약 마감 시한(페이지에 여러 코스 공통 안내가 함께 있어 이 코스에 맞는 것을 가리지 못함)",
+   "외국어 해설 언어",
+   "한국어가 모국어인 한국인은 외국어 해설 신청 불가라는 안내가 이 코스에도 해당하는지"
+  ],
+  "unverified_display": [
+   "예약 마감 시한(페이지에 여러 코스 공통 안내가 함께 있어 이 코스에 맞는 것을 가리지 못함)",
+   "외국어 해설 언어",
+   "한국어가 모국어인 한국인은 외국어 해설 신청 불가라는 안내가 이 코스에도 해당하는지"
+  ],
+  "pair_with": [
+   "national-museum-of-korea",
+   "yeouido-hangang-park"
+  ],
+  "pair_note": "출발이 국립중앙박물관, 끝이 여의도한강공원. 이 페이지가 국립중앙박물관 가는 법(이촌역 2번 출구 5분)도 줌"
+ },
+ {
+  "id": "seoul-botanic-park",
+  "name": {
+   "en": "Seoul Botanic Park",
+   "ko": "서울식물원",
+   "ja": "ソウル植物園",
+   "zh-tw": "首爾植物園"
+  },
+  "area": "마곡(강서구)",
+  "area_display": "서울식물원",
+  "cluster": "gangseo-magok",
+  "tags": [
+   "nature_walk"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "slot_note": "공항에서 가까워 도착일 오후·출국일 오전에 넣기 쉬움(공항 거리는 비짓서울, 넣는 판단은 Claude)",
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "숲·정원·호수·습지가 함께 있는 서울 첫 '식물원+공원'. 세계 12개 도시의 식물, 약 4,600종",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+    "quote": "The Seoul Botanic Park has about 4,600 species of plants.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "김포공항에서 10분, 인천공항에서 40분 거리이고 지하철역과 바로 이어짐",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+    "quote": "Within close distance from Gimpo Airport (10 minute) and Incheon Airport (40 minute)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여는 시간: 11~2월 09:30–17:00(입장 16:00까지), 3~10월 09:30–18:00(입장 17:00까지)",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+    "quote": "November - February, Daily 09:30 - 17:00 (Last entry at 16:00) (KST)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "주제원·온실은 월요일 휴관. 열린숲·호수원·습지원은 연중 엶",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+    "quote": "the Theme gardens and greenhouse are closed every Monday",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "요금: 19세 이상 5,000원, 13~18세 3,000원, 6~12세 2,000원. 6세 미만·65세 이상 무료",
+    "source_url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+    "quote": "Free for those under 6 and over 65",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "마곡나루역(9호선·공항철도) 3번 출구에서 524m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+   "quote": "Subway Line 9 / Airport Railroad Magongnaru Station Exit 3, 524m"
+  },
+  "story_ko": null,
+  "story_source": null,
+  "caution_ko": "온실·주제원은 월요일 휴관(야외 공원은 엶). 겨울엔 16시까지 입장.",
+  "caution_source": "https://english.visitseoul.net/nature/Seoul-Botanic-Park/ENP027397",
+  "links": [
+   "/airport-to-seoul",
+   "/departure-day"
+  ],
+  "unverified": [
+   "공항철도 일반열차가 마곡나루역에 서는지(Nadri 공항 페이지의 주요 정차역 목록엔 없음, 비짓서울은 'Airport Railroad Magongnaru Station'이라고 씀)",
+   "짐 보관 가능 여부"
+  ],
+  "unverified_display": [
+   "공항철도 일반열차가 마곡나루역에 서는지(Nadri 공항 페이지의 주요 정차역 목록엔 없음, 비짓서울은 'Airport Railroad Magongnaru Station'이라고 씀)",
+   "짐 보관 가능 여부"
+  ]
+ },
+ {
+  "id": "ansan-jarakgil-trail",
+  "name": {
+   "en": "Ansan Jarakgil barrier-free forest trail",
+   "ko": "안산자락길 무장애 숲길",
+   "ja": "鞍山チャラッキル(バリアフリーの森の道)",
+   "zh-tw": "鞍山山腳步道(無障礙林道)"
+  },
+  "area": "봉원동(서대문구)",
+  "area_display": "안산자락길",
+  "cluster": "seodaemun",
+  "tags": [
+   "nature_walk"
+  ],
+  "walk": 2,
+  "slot": [
+   "morning",
+   "afternoon"
+  ],
+  "indoor": false,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": true,
+    "reason": "나무 데크 길이라 유모차·아이도 걸을 수 있다고 비짓서울이 씀"
+   },
+   "seniors": {
+    "value": true,
+    "reason": "경사가 완만한 무장애 길, 어르신도 걸을 수 있다고 비짓서울이 씀"
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "한 바퀴 7km 순환 무장애 길. 한국 첫 무장애 산책로",
+    "source_url": "https://english.visitseoul.net/accessible-seoul/AnsanCourse/ENNjlyd7c",
+    "quote": "Ansan Jarakgil Trail is a promenade that boasts a 7kilometer circular barrierfree route. Being the first accessible promenade in Korea",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "길 대부분이 나무 데크라 휠체어·유모차, 어르신, 아이도 숲길을 걸을 수 있음",
+    "source_url": "https://english.visitseoul.net/accessible-seoul/AnsanCourse/ENNjlyd7c",
+    "quote": "allowing wheelchair and stroller users, as well as persons with disabilities, the elderly, and children, to all partake in forest therapy",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "길 중간에 '숲속 도서관'이 있음",
+    "source_url": "https://english.visitseoul.net/accessible-seoul/AnsanCourse/ENNjlyd7c",
+    "quote": "there is a walking library available for leisurely reading in the outdoors",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "안산은 높이 295.5m. 꼭대기 전망대에서 서울 시내가 보임",
+    "source_url": "https://english.visitseoul.net/nature/Ansan-Mountain/ENP037364",
+    "quote": "Ansan Mountain is 295.5 meters high",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "동쪽 길은 서대문형무소가 있는 독립공원 옆을 지남",
+    "source_url": "https://english.visitseoul.net/nature/Ansan-Mountain/ENP037364",
+    "quote": "the trail on the eastern side of the mountain is the most well-known as it passes by Independence Park, the location of the historic Seodaemun Prison",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "무악재역(3호선) 4번 출구에서 633m(안산 대표 주소 기준 — 자락길 들머리는 확인 못 함)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/nature/Ansan-Mountain/ENP037364",
+   "quote": "Subway Line 3 Muakjae Station Exit 4, 633m"
+  },
+  "story_ko": "꼭대기 봉수대는 조선 시대 북서쪽 지방의 봉화 신호를 받아 남산 봉수대로 넘기던 곳이에요. 지금 것은 1994년 서울 정도 600년을 맞아 다시 쌓았어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/nature/Ansan-Mountain/ENP037364",
+   "quote": "relayed beacon signals from the northwestern provinces to the beacon on Namsan Mountain during the Joseon Dynasty"
+  },
+  "caution_ko": null,
+  "caution_source": null,
+  "links": [],
+  "unverified": [
+   "자락길 들머리 위치와 가까운 역 출구",
+   "한 바퀴 걸리는 시간",
+   "화장실 위치"
+  ],
+  "unverified_display": [
+   "자락길 들머리 위치와 가까운 역 출구",
+   "한 바퀴 걸리는 시간",
+   "화장실 위치"
+  ],
+  "pair_with": [
+   "supsok-hanbang-land"
+  ],
+  "pair_note": "주소가 같은 봉원사길(안산 75-66, 숲속한방랜드 75-7). 걸어서 몇 분인지는 확인 안 함"
+ },
+ {
+  "id": "supsok-hanbang-land",
+  "name": {
+   "en": "Supsok Hanbang Land (charcoal-kiln jjimjilbang)",
+   "ko": "숲속한방랜드 숯가마 찜질방",
+   "ja": "森の中韓方ランド(炭窯チムジルバン)",
+   "zh-tw": "林中韓方樂園(炭窯汗蒸幕)"
+  },
+  "area": "봉원동(서대문구)",
+  "area_display": "숲속한방랜드",
+  "cluster": "seodaemun",
+  "tags": [
+   "experience",
+   "rest"
+  ],
+  "walk": 1,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": true,
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": true,
+    "reason": "어린이 놀이방 있음(비짓서울)"
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": null,
+  "first_timer_basis": "근거 없음",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "숯가마 찜질방. 드라마·방송에 여러 번 나와 찜질방 문화를 체험하려는 외국인이 많이 찾음",
+    "source_url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+    "quote": "it attracts foreigners eager to experience jjimjilbang culture",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "식혜·달걀·떡·고구마를 숯가마에 구워 먹을 수 있음",
+    "source_url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+    "quote": "Visitors can enjoy traditional snacks like sikhye (sweet rice punch), eggs, roasted rice cakes, and sweet potatoes cooked in the charcoal kiln.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "06:30–22:00 매일(숯가마는 08:00–21:00)",
+    "source_url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+    "quote": "06:30 to 22:00 (* Charcoal kiln hours: 08:00 to 21:00)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "어린이 놀이방, 게임기, 네일, 하늘정원. 삼겹살 구이·한식당도 있음",
+    "source_url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+    "quote": "it boasts a playroom for children, gaming consoles, a nail art station, and a sky garden",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "경의중앙선 신촌역 2번 출구에서 2.1km(걸어가기엔 멂 — 버스·택시 경로는 확인 못 함)",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+   "quote": "Exit 2 of Shinchon Station on Gyeongui Central Line, 2.1km"
+  },
+  "story_ko": "화로에 달군 숯을 담아 바로 몸을 데우는 '화롯방'이 이곳만의 특징이에요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+   "quote": "A unique aspect of this jjimjilbang is the hearth room, where heated charcoal is placed in a brazier, providing direct warmth to guests."
+  },
+  "caution_ko": "역에서 2.1km라 걸어가기 어려움.",
+  "caution_source": "https://english.visitseoul.net/entertainment/2024-sshbl/ENPnnbbgy",
+  "links": [],
+  "unverified": [
+   "요금(비짓서울 요금 칸이 비어 있음)",
+   "역에서 가는 버스",
+   "휴무일"
+  ],
+  "unverified_display": [
+   "요금(비짓서울 요금 칸이 비어 있음)",
+   "역에서 가는 버스",
+   "휴무일"
+  ],
+  "pair_with": [
+   "ansan-jarakgil-trail"
+  ],
+  "pair_note": "주소가 같은 봉원사길. 걸어서 몇 분인지는 확인 안 함",
+  "rest": true
+ },
+ {
+  "id": "ddp-design-plaza",
+  "name": {
+   "en": "Dongdaemun Design Plaza (DDP)",
+   "ko": "동대문디자인플라자(DDP)",
+   "ja": "東大門デザインプラザ(DDP)",
+   "zh-tw": "東大門設計廣場(DDP)"
+  },
+  "area": "동대문(중구)",
+  "area_display": "DDP",
+  "cluster": "dongdaemun",
+  "tags": [
+   "museum_exhibit",
+   "night_view"
+  ],
+  "tag_note": "museum_exhibit는 디자인 전시, night_view는 계절 행사 서울라이트 근거. 서울라이트 기간이 아니면 night_view 약함",
+  "walk": 1,
+  "slot": [
+   "afternoon",
+   "evening"
+  ],
+  "indoor": "mixed",
+  "fit": {
+   "solo": {
+    "value": null,
+    "reason": null
+   },
+   "couple": {
+    "value": null,
+    "reason": null
+   },
+   "friends": {
+    "value": null,
+    "reason": null
+   },
+   "kids": {
+    "value": null,
+    "reason": null
+   },
+   "seniors": {
+    "value": null,
+    "reason": null
+   }
+  },
+  "first_timer": true,
+  "first_timer_basis": "비짓서울 초보자 4박5일 코스 1일차에 Dongdaemun Design Plaza (DDP)",
+  "repeat_ok": null,
+  "repeat_ok_basis": "근거 없음",
+  "facts": [
+   {
+    "text_ko": "전시·패션쇼·신제품 발표·포럼이 열리는 복합 문화공간. 2014년 3월 21일 개관",
+    "source_url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+    "quote": "opened its doors on March 21, 2014",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "10:00–20:00(공간마다 다름). 1월 1일·설·추석 휴관",
+    "source_url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+    "quote": "Holidays January 1 / Lunar New Year's Day, Chuseok",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "6개월~36개월 미만 아이 유모차 무료 대여 10:00–17:30(신분증, 18:00까지 반납)",
+    "source_url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+    "quote": "For children aged 6 months to under 36 months, free rental is available from 10:00 to 17:30 with an identification",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "유료 사물함: 지하철 1번 출구 근처, 디자인랩 1층, 아트홀 안",
+    "source_url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+    "quote": "you can use the paid lockers near Subway Exit 1, on the first floor of the Design Lab, and inside the Art Hall",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "계절 행사 '서울라이트' 때 DDP 바깥 벽이 영상 화면이 됨",
+    "source_url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+    "quote": "the seasonal Seoul Light event transforms DDP's exterior walls into a curved silver canvas",
+    "checked": "2026-11-29"
+   }
+  ],
+  "getting_there": "동대문역사문화공원역(2·4·5호선) 1번 출구에서 37m",
+  "getting_there_source": {
+   "url": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+   "quote": "Subway Lines 2/4/5, Dongdaemun History & Culture Park Station Exit 1, 37m"
+  },
+  "story_ko": "비짓서울은 DDP를 '우주선을 닮은 건축물'이라고 소개해요. 2014년 3월 21일 문을 열었어요.",
+  "story_source": {
+   "url": "https://english.visitseoul.net/mvp/4nights5dayscoursefornovices/ENN034896",
+   "quote": "It is an architectural landmark resembling a spaceship."
+  },
+  "caution_ko": "1월 1일·설·추석 휴관. 공간마다 여는 시간이 다름.",
+  "caution_source": "https://english.visitseoul.net/attractions/Dongdaemun-Design-Plaza-en/ENP024679",
+  "links": [
+   "/seoul-areas",
+   "/shopping-streets"
+  ],
+  "unverified": [
+   "2026~27 겨울 서울라이트 DDP 날짜",
+   "지금 열리는 전시와 요금"
+  ],
+  "unverified_display": [
+   "2026~27 겨울 서울라이트 DDP 날짜",
+   "지금 열리는 전시와 요금"
+  ],
+  "pair_with": [
+   "dongdaemun-night-fashion",
+   "cheonggyecheon-walk"
+  ],
+  "pair_note": "동대문 밤 쇼핑(두타몰)과 같은 동대문 지역. 청계천 산책로 끝이 DDP(비짓서울)"
  }
 ]

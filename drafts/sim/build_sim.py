@@ -55,6 +55,8 @@ for f in (R / 'content/ko').glob('*.md'):
     m = re.search(r'^title:\s*(.+)$', f.read_text(encoding='utf-8'), re.M)
     if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
+cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
+(D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
 (D / 'modules-merged.json').write_text(json.dumps(mods, ensure_ascii=False, indent=1), encoding='utf-8')
 (D / 'index.html').write_text(out, encoding='utf-8')
 (PUB / 'index.html').write_text(out, encoding='utf-8')

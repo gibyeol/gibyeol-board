@@ -46,7 +46,7 @@
     if (a.visit !== 'first' && m.repeat_ok) { s += 2; why.push({ k: 'repeat' }); }
     if (a.visit === 'many' && m.first_timer && !m.repeat_ok) s -= 4;
     if (fitOk(m, a.who) === true) { s += 1.5; why.push({ k: 'who' }); }
-    if ((a.who === 'kids' || a.who === 'seniors' || opt.lessWalk) && m.walk === 3) s -= 4;
+    if (a.who === 'kids' && m.walk === 3) s -= 8;
     if (a.pace === 'full' && m.walk === 3) s += 0.5;
     if (opt.night && (m.slot || []).indexOf('evening') >= 0) s += 1;
     if (opt.rain && m.indoor === true) s += 2;
@@ -59,7 +59,7 @@
     if (m.requires && !must) return false;                        // e.g. a concert ticket: not asked yet
     if ((opt.avoid || []).some(function (t) { return (m.tags || []).indexOf(t) >= 0; })) return false;
     if ((opt.skip || []).indexOf(m.id) >= 0) return false;
-    if (opt.lessWalk && m.walk === 3 && !must) return false;
+    if ((opt.lessWalk || a.who === 'seniors') && m.walk === 3 && !must) return false; // long walks: not for seniors / '많이 걷는 곳 빼기'
     return true;
   }
 
@@ -150,6 +150,7 @@
           var mates = pool.filter(function (q) { return pick.m.pair_with.indexOf(q.m.id) >= 0 && okDay(q); }).sort(function (x, y) { return y.s - x.s; });
           if (mates.length) {
             var q = mates[0], qs = slotFor(q.m); taken[q.m.id] = 1; free.splice(free.indexOf(qs), 1);
+            if (!isAny(cluster(q.m)) && areas.indexOf(cluster(q.m)) < 0) areas.push(cluster(q.m));
             blocks.push({ m: q.m, why: (hasTag(q) ? q.why : []).concat([{ k: 'pair' }]), slot: qs });
           } else {
             blocks.pop(); free.push(sl); dayskip[pick.m.id] = 1; delete taken[pick.m.id];
