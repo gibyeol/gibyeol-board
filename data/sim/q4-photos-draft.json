@@ -3,7 +3,14 @@
   "question": "Q4 끌리는 사진을 3~7장 골라 주세요",
   "status": "draft",
   "made": "2026-11-28",
-  "note": "사진 파일은 내려받지 않음. image_url은 Commons 표준 축소판 크기 960px(가로 640px은 Wikimedia가 400 오류로 거부: 'Use thumbnail sizes listed on https://w.wiki/GHai'; 500px는 429). 라이선스는 각 파일 설명 페이지 action=raw로 확인."
+  "note": "사진 파일은 내려받지 않음. image_url은 Commons 표준 축소판 크기 960px(가로 640px은 Wikimedia가 400 오류로 거부: 'Use thumbnail sizes listed on https://w.wiki/GHai'; 500px는 429). 라이선스는 각 파일 설명 페이지 action=raw로 확인.",
+  "summary": {
+   "found": 14,
+   "missing": 0,
+   "reused_from_photos_json": 5,
+   "thumb_200": 10,
+   "thumb_unverified": 4
+  }
  },
  "photos": [
   {
@@ -18,7 +25,8 @@
    "reused_from_photos_json": true,
    "local_file": "static/photo/market-1.webp",
    "license_tag_on_file_page": "{{self|cc-zero}}",
-   "note": "광장시장 먹거리 골목. CC0라 표기 의무 없음(표기는 권장). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Bgag, CC0 1.0 (Public Domain Dedication), via Wikimedia Commons\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+   "note": "광장시장 먹거리 골목. CC0라 표기 의무 없음(표기는 권장). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Bgag, CC0 1.0 (Public Domain Dedication), via Wikimedia Commons\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "food_restaurant",
@@ -32,7 +40,8 @@
    "reused_from_photos_json": true,
    "local_file": "static/photo/food-1.webp",
    "license_tag_on_file_page": "{{cc-by-2.0}}",
-   "note": "한국식 고기구이 상차림(2008, 원 촬영지 Flickr 제목 횡계 한우 = 강원 평창 횡계, 서울 아님). 서울 사진이 필요하면 교체 후보 찾기. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+   "note": "한국식 고기구이 상차림(2008, 원 촬영지 Flickr 제목 횡계 한우 = 강원 평창 횡계, 서울 아님). 서울 사진이 필요하면 교체 후보 찾기. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "cafe_alley",
@@ -45,7 +54,8 @@
    "credit_line": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "계동길(북촌) 담쟁이 덮인 건물 외벽과 창문을 연 카페, 해 질 무렵(2024-06-03). Commons 우수사진(featured)·품질사진. 설명상 거리 장면, 사람 언급 없음(화면 미확인). 2026-11-28 action=raw 확인."
+   "note": "계동길(북촌) 담쟁이 덮인 건물 외벽과 창문을 연 카페, 해 질 무렵(2024-06-03). Commons 우수사진(featured)·품질사진. 설명상 거리 장면, 사람 언급 없음(화면 미확인). 2026-11-28 action=raw 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "beauty_shopping",
@@ -59,7 +69,8 @@
    "reused_from_photos_json": true,
    "local_file": "static/photo/myeongdong-night-market-2024.webp",
    "license_tag_on_file_page": "LicenseShortName from Commons API extmetadata, 2026-11-26",
-   "note": "명동 밤거리, 화장품 매장과 노점(2024). BY-SA: 수정본은 같은 라이선스로. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons (modified)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+   "note": "명동 밤거리, 화장품 매장과 노점(2024). BY-SA: 수정본은 같은 라이선스로. | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons (modified)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "fashion_shopping",
@@ -73,7 +84,8 @@
    "reused_from_photos_json": true,
    "local_file": "static/photo/hongdae-1.webp",
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "홍대 쇼핑 거리 낮. 설명에 \"people as they walk a busy street\" — 행인 얼굴 크기 화면 확인 필요(photos.json 기록에 얼굴 흐림 없음). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+   "note": "홍대 쇼핑 거리 낮. 설명에 \"people as they walk a busy street\" — 행인 얼굴 크기 화면 확인 필요(photos.json 기록에 얼굴 흐림 없음). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "palace_history",
@@ -87,7 +99,8 @@
    "reused_from_photos_json": true,
    "local_file": "static/photo/palace-1.webp",
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "광화문(경복궁 정문). 대안: static/photo/palace-3.webp(창덕궁 인정전, CC0), static/photo/bukchon-1.webp(북촌 한옥길, CC BY-SA 4.0). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인."
+   "note": "광화문(경복궁 정문). 대안: static/photo/palace-3.webp(창덕궁 인정전, CC0), static/photo/bukchon-1.webp(북촌 한옥길, CC BY-SA 4.0). | photos.json 기록 그대로 재사용(표기 문구 원본: \"Photo: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)\" — 로컬 파일은 수정본이므로 로컬 파일을 쓰면 이 문구 사용). 2026-11-28 action=raw로 라이선스 태그 다시 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "kpop",
@@ -100,7 +113,8 @@
    "credit_line": "Photo: Matt Kieffer (Flickr), CC BY-SA 2.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{cc-by-sa-2.0}} + {{FlickreviewR|status=passed}} (Flickr 원본 라이선스 검토 통과 2025-10-26)",
-   "note": "강남 압구정 K-Star Road(K팝 거리, 2019-04-13). 파일에 분류·상세 설명이 없어 무엇이 찍혔는지 화면 확인 필요(강남돌 조형물이 주제면 한국 파노라마의 자유가 비상업 한정이라 조형물 저작권 주의 — 파일 페이지에 NoFoP 표시는 없음). 약한 후보. 대안: File:Seoul World Cup Stadium after K-pop Super Live - 2023-08-11 WSJ 2023.jpg (Wvdp, CC0, 세계잼버리 K팝 공연 직후 서울월드컵경기장 밤, 계단 내려오는 참가자 — 얼굴 크기 확인 필요). 제외: 아이돌 개인 사진(SMTOWN Artium·KSPO돔 검색 결과는 거의 특정 아이돌 얼굴), 앨범 표지. 2026-11-28 action=raw 확인."
+   "note": "강남 압구정 K-Star Road(K팝 거리, 2019-04-13). 파일에 분류·상세 설명이 없어 무엇이 찍혔는지 화면 확인 필요(강남돌 조형물이 주제면 한국 파노라마의 자유가 비상업 한정이라 조형물 저작권 주의 — 파일 페이지에 NoFoP 표시는 없음). 약한 후보. 대안: File:Seoul World Cup Stadium after K-pop Super Live - 2023-08-11 WSJ 2023.jpg (Wvdp, CC0, 세계잼버리 K팝 공연 직후 서울월드컵경기장 밤, 계단 내려오는 참가자 — 얼굴 크기 확인 필요). 제외: 아이돌 개인 사진(SMTOWN Artium·KSPO돔 검색 결과는 거의 특정 아이돌 얼굴), 앨범 표지. 2026-11-28 action=raw 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "night_view",
@@ -113,7 +127,8 @@
    "credit_line": "Photo: Takipoint123, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "N서울타워(남산)에서 찍은 서울 야경(2022-08-18). 화면 미확인(구도·화질은 열어 봐야 앎). 대안: File:Seoul city skyline at night from Namsan Mountain (49174548523).jpg (Matt Kieffer, CC BY-SA 2.0, Flickr 검토 통과), File:Seoul Skyline Night 2018.jpg (mauveine.kim, CC0, NoFoP 표시), File:Seoul-night-pano-cropped.jpg (KLuwak, CC BY-SA 3.0/GFDL, N서울타워 보이는 파노라마, 2009). 2026-11-28 action=raw 확인."
+   "note": "N서울타워(남산)에서 찍은 서울 야경(2022-08-18). 화면 미확인(구도·화질은 열어 봐야 앎). 대안: File:Seoul city skyline at night from Namsan Mountain (49174548523).jpg (Matt Kieffer, CC BY-SA 2.0, Flickr 검토 통과), File:Seoul Skyline Night 2018.jpg (mauveine.kim, CC0, NoFoP 표시), File:Seoul-night-pano-cropped.jpg (KLuwak, CC BY-SA 3.0/GFDL, N서울타워 보이는 파노라마, 2009). 2026-11-28 action=raw 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "nature_walk",
@@ -126,7 +141,8 @@
    "credit_line": "Photo: Enigma7seven, CC BY-SA 3.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-3.0,2.5,2.0,1.0|GFDL}}",
-   "note": "서울숲 산책길(2009-11-26, 늦가을). 저작자가 CC BY-SA 3.0/2.5/2.0/1.0·GFDL 중 선택 허락 → CC BY-SA 3.0으로 기록. 오래된 사진이라 화질 확인 필요(화면 미확인). 대안: File:Seoul Forest in May 2022 (1).jpg (CHO woohyuck, CC BY-SA 4.0), File:Gyeonguiseon Forest Trail Park and Ttaeng-ttaeng Street in Seoul (near Hongdae, 1).jpg (Christian Bolz, CC BY-SA 4.0, 경의선숲길). 제외: Korea.net 북한산 사진(설명에 \"보도용·수정 금지·상업 이용 금지\" 문구가 CC 표시와 충돌 → 쓰지 않음). 2026-11-28 action=raw 확인."
+   "note": "서울숲 산책길(2009-11-26, 늦가을). 저작자가 CC BY-SA 3.0/2.5/2.0/1.0·GFDL 중 선택 허락 → CC BY-SA 3.0으로 기록. 오래된 사진이라 화질 확인 필요(화면 미확인). 대안: File:Seoul Forest in May 2022 (1).jpg (CHO woohyuck, CC BY-SA 4.0), File:Gyeonguiseon Forest Trail Park and Ttaeng-ttaeng Street in Seoul (near Hongdae, 1).jpg (Christian Bolz, CC BY-SA 4.0, 경의선숲길). 제외: Korea.net 북한산 사진(설명에 \"보도용·수정 금지·상업 이용 금지\" 문구가 CC 표시와 충돌 → 쓰지 않음). 2026-11-28 action=raw 확인.",
+   "thumb_check": "미확인: HEAD 요청이 429(요청 너무 많음)로 두 번 거절됨 — 주소 형식은 같은 규칙으로 계산, 나중에 다시 확인 필요"
   },
   {
    "tag": "han_river",
@@ -139,7 +155,8 @@
    "credit_line": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "마포대교에서 본 여의도 한강공원(2022-12-01 오전, 겨울). Commons 품질사진(Quality images of Seoul). 파일 페이지에 {{NoFoP-South Korea}} 표시: 한국은 건축물 파노라마의 자유가 비상업 한정이라 화면에 저작물 건물이 주제로 크게 나오면 상업 이용 주의(이 사진 주제는 공원·강). 대안: File:Ttukseom Hangang Park 20260416 1.jpg (Motoko C. K., CC BY 4.0, 2026-04 봄, 화면 미확인), File:Sunset - Han river.jpg (Nidhi Chakma, CC BY-SA 3.0). 2026-11-28 action=raw 확인."
+   "note": "마포대교에서 본 여의도 한강공원(2022-12-01 오전, 겨울). Commons 품질사진(Quality images of Seoul). 파일 페이지에 {{NoFoP-South Korea}} 표시: 한국은 건축물 파노라마의 자유가 비상업 한정이라 화면에 저작물 건물이 주제로 크게 나오면 상업 이용 주의(이 사진 주제는 공원·강). 대안: File:Ttukseom Hangang Park 20260416 1.jpg (Motoko C. K., CC BY 4.0, 2026-04 봄, 화면 미확인), File:Sunset - Han river.jpg (Nidhi Chakma, CC BY-SA 3.0). 2026-11-28 action=raw 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   },
   {
    "tag": "museum_exhibit",
@@ -152,7 +169,8 @@
    "credit_line": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "국립중앙박물관 내부(2018-10-05). 화면 미확인(관람객 얼굴 크기 확인 필요). 건물 내부라 한국 파노라마의 자유(비상업 한정) 주의 대상일 수 있음 — 파일 페이지에 NoFoP 표시는 없음. 대안: File:Interior View of the National Museum of Korea.jpg (Ethan Doyle White, CC BY-SA 4.0, 2019), File:Korea - Seoul - National Museum - Incense Burner 0252-06a.jpg (Steve46814, CC BY-SA 3.0, Commons 품질사진, 국보 청자 향로 — 12세기 유물이라 건물·현대미술 저작권 문제 없음). 2026-11-28 action=raw 확인."
+   "note": "국립중앙박물관 내부(2018-10-05). 화면 미확인(관람객 얼굴 크기 확인 필요). 건물 내부라 한국 파노라마의 자유(비상업 한정) 주의 대상일 수 있음 — 파일 페이지에 NoFoP 표시는 없음. 대안: File:Interior View of the National Museum of Korea.jpg (Ethan Doyle White, CC BY-SA 4.0, 2019), File:Korea - Seoul - National Museum - Incense Burner 0252-06a.jpg (Steve46814, CC BY-SA 3.0, Commons 품질사진, 국보 청자 향로 — 12세기 유물이라 건물·현대미술 저작권 문제 없음). 2026-11-28 action=raw 확인.",
+   "thumb_check": "미확인: HEAD 요청이 429(요청 너무 많음)로 두 번 거절됨 — 주소 형식은 같은 규칙으로 계산, 나중에 다시 확인 필요"
   },
   {
    "tag": "performance",
@@ -165,7 +183,8 @@
    "credit_line": "Photo: Brian Negin (bdnegin, Flickr), CC BY-SA 3.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{cc-by-sa-3.0}} + {{PermissionTicket|id=2008092910004321}} (위키미디어 VRT 허락 접수)",
-   "note": "국립무용단 창작 궁중무용 \"여명의 빛\", 세종문화회관 무대(2006-08-22). 무대 위 단체 무용이라 얼굴이 크게 나올 가능성은 낮다고 추정(화면 미확인). 오래된 사진(2006). 대안: File:Korean theater-Changgeuk-Leaving Ship-01.jpg (같은 저작자·라이선스, 국립창극단). 제외: 판소리 사진(명창 한 사람이 주인공이라 얼굴이 크게 나올 가능성). 2026-11-28 action=raw 확인."
+   "note": "국립무용단 창작 궁중무용 \"여명의 빛\", 세종문화회관 무대(2006-08-22). 무대 위 단체 무용이라 얼굴이 크게 나올 가능성은 낮다고 추정(화면 미확인). 오래된 사진(2006). 대안: File:Korean theater-Changgeuk-Leaving Ship-01.jpg (같은 저작자·라이선스, 국립창극단). 제외: 판소리 사진(명창 한 사람이 주인공이라 얼굴이 크게 나올 가능성). 2026-11-28 action=raw 확인.",
+   "thumb_check": "미확인: HEAD 요청이 429(요청 너무 많음)로 두 번 거절됨 — 주소 형식은 같은 규칙으로 계산, 나중에 다시 확인 필요"
   },
   {
    "tag": "experience",
@@ -178,7 +197,8 @@
    "credit_line": "Photo: Epicgenius, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}}",
-   "note": "경복궁 근정전 앞, 분류 \"People wearing hanbok in Gyeongbokgung\"(2025-03-13). 건물이 주제인 사진이라 한복 입은 사람이 작게 나올 가능성이 큼(추정, 화면 미확인) — 한복 체험이 잘 보이는지, 얼굴이 크게 나오는지 화면 확인 필요. 같은 분류 대안: Gyeongbokgung Mar 2025 118·119·136·138·67·80 (같은 저작자·라이선스). 찜질방 대안: File:2020-03-11 22.18.09 찜질방 전경.jpg (Choikwangmo9, CC0, 강원 원주, 서울 아님). 제외: Korea.net \"Gyeongbokgung Hanbok\" 연작(설명에 보도용·수정 금지·상업 금지 문구가 CC 표시와 충돌), File:Tourists at Gyeongbokgung IMG 2072.jpg(셀카 찍는 관광객 → 얼굴 크게 나올 가능성). 2026-11-28 action=raw 확인."
+   "note": "경복궁 근정전 앞, 분류 \"People wearing hanbok in Gyeongbokgung\"(2025-03-13). 건물이 주제인 사진이라 한복 입은 사람이 작게 나올 가능성이 큼(추정, 화면 미확인) — 한복 체험이 잘 보이는지, 얼굴이 크게 나오는지 화면 확인 필요. 같은 분류 대안: Gyeongbokgung Mar 2025 118·119·136·138·67·80 (같은 저작자·라이선스). 찜질방 대안: File:2020-03-11 22.18.09 찜질방 전경.jpg (Choikwangmo9, CC0, 강원 원주, 서울 아님). 제외: Korea.net \"Gyeongbokgung Hanbok\" 연작(설명에 보도용·수정 금지·상업 금지 문구가 CC 표시와 충돌), File:Tourists at Gyeongbokgung IMG 2072.jpg(셀카 찍는 관광객 → 얼굴 크게 나올 가능성). 2026-11-28 action=raw 확인.",
+   "thumb_check": "미확인: HEAD 요청이 429(요청 너무 많음)로 두 번 거절됨 — 주소 형식은 같은 규칙으로 계산, 나중에 다시 확인 필요"
   },
   {
    "tag": "rest",
@@ -191,7 +211,8 @@
    "credit_line": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
    "reused_from_photos_json": false,
    "license_tag_on_file_page": "{{self|cc-by-sa-4.0}} + {{NoFoP-South Korea}}",
-   "note": "도심 속 청계천 물가 산책로와 나무, 해 뜰 무렵(2024-06-07 05:28). Commons 품질사진. 쉬는 시간(조용한 물가) 분위기로 고름 — 벤치·카페처럼 \"앉아 쉬는\" 장면은 아님(판단 필요). 파일에 NoFoP-South Korea 표시(주변 건물·구조물 주의). 대안: File:Seoul Forest boardwalk with tables.jpg (CartoonChess, CC BY-SA 4.0, 서울숲 탁자 놓인 데크 2020, 화면 미확인), File:Bench (벤치) - panoramio.jpg (골뱅이, CC BY-SA 3.0, 하늘공원 밤 벤치·초롱 2010). 2026-11-28 action=raw 확인."
+   "note": "도심 속 청계천 물가 산책로와 나무, 해 뜰 무렵(2024-06-07 05:28). Commons 품질사진. 쉬는 시간(조용한 물가) 분위기로 고름 — 벤치·카페처럼 \"앉아 쉬는\" 장면은 아님(판단 필요). 파일에 NoFoP-South Korea 표시(주변 건물·구조물 주의). 대안: File:Seoul Forest boardwalk with tables.jpg (CartoonChess, CC BY-SA 4.0, 서울숲 탁자 놓인 데크 2020, 화면 미확인), File:Bench (벤치) - panoramio.jpg (골뱅이, CC BY-SA 3.0, 하늘공원 밤 벤치·초롱 2010). 2026-11-28 action=raw 확인.",
+   "thumb_check": "200 (HEAD, 2026-11-28)"
   }
  ]
 }
