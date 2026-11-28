@@ -100,7 +100,7 @@ var NODATA = ['crowdAvoid']; // options with no data behind them yet: shown, but
 var PAGEN = /*PAGEN*/;
 var S = {editing:false, step:-1, a:{days:null,who:null,visit:null,tags:[],pace:null}, opt:{avoid:[],skip:[],must:[]}, plan:0, all:false};
 function load(){ try{ var h=decodeURIComponent(location.hash.slice(1)); if(h){ var o=JSON.parse(h); if(o.a){S.a=o.a;S.opt=o.opt||S.opt;S.step=9;} } }catch(e){} }
-function save(){ history.replaceState(null,'','#'+encodeURIComponent(JSON.stringify({a:S.a,opt:S.opt}))); }
+function save(){ try{ history.replaceState(null,'','#'+encodeURIComponent(JSON.stringify({a:S.a,opt:S.opt}))); }catch(e){} }
 function el(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function photoFor(tag){ return (PHOTOS||[]).find(function(p){return p.tag===tag && !p.missing;}); }

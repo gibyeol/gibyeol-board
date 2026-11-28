@@ -13,6 +13,19 @@ for m in mods:
 photos = json.loads(pp.read_text(encoding='utf-8')) if pp.exists() else []
 if isinstance(photos, dict): photos = photos.get('photos', [])
 cl = json.loads((D / 'clusters.json').read_text(encoding='utf-8')) if (D / 'clusters.json').exists() else {}
+# photos for the preview: our own files (static/photo) or the downloaded Commons thumbnails, resized to webp in drafts/sim/pub/photos
+import shutil
+from PIL import Image
+PUB = D / 'pub'; (PUB / 'photos').mkdir(parents=True, exist_ok=True)
+DL = pathlib.Path('/tmp/claude-0/-home-user/7eb4ec94-764c-5989-af23-6a2e9e40b53c/scratchpad/sim/photos')
+WEAK = {'kpop', 'han_river'}  # looked at 2026-11-29: faded floor sign / bare winter ground -> text card instead (ops/improvements.md)
+for ph in photos:
+    src = R / ph['local_file'] if ph.get('local_file') else DL / (ph['tag'] + '.jpg')
+    if ph['tag'] in WEAK or not src.exists():
+        ph['missing'] = True; continue
+    im = Image.open(src).convert('RGB'); im.thumbnail((640, 640))
+    im.save(PUB / 'photos' / (ph['tag'] + '.webp'), 'WEBP', quality=78)
+    ph['image_url'] = 'photos/' + ph['tag'] + '.webp'
 def js(o): return json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
 import re
 pagen = {}
@@ -21,4 +34,5 @@ for f in (R / 'content/ko').glob('*.md'):
     if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 (D / 'index.html').write_text(out, encoding='utf-8')
+(PUB / 'index.html').write_text(out, encoding='utf-8')
 print('ok', len(mods), 'modules', len(photos), 'photos', len(out), 'bytes')

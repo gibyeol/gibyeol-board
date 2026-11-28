@@ -78,7 +78,7 @@
       // last day without "출발이 늦어요": a slow morning near where you sleep, then the airport (first-trip.md:78)
       if (isLast && !opt.leaveLate) {
         var lm = mods.find(function (m) { return m.id === LAST_ID; });
-        if (lm) blocks.push({ m: lm, why: [{ k: 'last' }], slot: 'morning' });
+        if (lm) blocks.push({ m: lm, why: [{ k: 'last' }], slot: 'morning', order: 0 });
         days.push({ day: d + 1, blocks: blocks, last: true });
         continue;
       }
