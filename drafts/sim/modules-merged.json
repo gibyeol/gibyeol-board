@@ -96,6 +96,42 @@
     "source_page": "content/en/palaces.md:58",
     "quote": "Yonhap reported the timing as \"undecided\"",
     "source_url": null
+   },
+   {
+    "text_ko": "영어 해설 관람: 매일 11:00·13:30·15:30(화요일 제외, 2026 기준)",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "English tours are available daily at 11:00, 13:30, and 15:30 (except on Tuesdays.)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "정기 해설은 예약 없이 참여(10명 이상 단체만 예약)",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "Groups of less than ten individuals can participate in the guided tour without reservation.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 11·12월 9:00–17:00",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "November & December: 09:00 - 17:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 1·2월 9:00–17:00",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "January & February: 09:00 - 17:00",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 입장 마감은 닫기 1시간 전",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "*Last entry one hour before closing*",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 휴궁일이 공휴일과 겹치면 열고, 그다음 공휴일 아닌 날에 쉼(2026 기준)",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "If a public holiday and a closed day overlap, the doors will be opened. As a result, the first non-holiday following the open holiday will be the closed day. (As of 2026)",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": "흥례문은 보기보다 젊어요. 1914년 조선총독부 청사를 짓느라 헐렸다가 1997~2001년에 다시 지었어요.",
@@ -113,9 +149,10 @@
   ],
   "area_display": "광화문·경복궁",
   "unverified_display": [
-   "가까운 역·출구",
-   "2027년 이후 요금"
-  ]
+   "2027년 이후 요금(인상 시기 미정) — 궁능유적본부 사이트가 열리지 않아 확인 못 함",
+   "출처끼리 값이 다른 것이 있음(비짓서울 수문장 행사 페이지(2025.9.24 수정)는 수문군 공개 훈련을 9:30·13:30(15분)으로 )"
+  ],
+  "getting_there": "3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m(거리는 비짓서울 표기, 걷는 시간은 출처에 없음)"
  },
  {
   "id": "changdeokgung-secret-garden",
@@ -303,6 +340,43 @@
     "source_page": "content/en/first-trip.md:58",
     "quote": "Keep your voice down and don't step into doorways",
     "source_url": null
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 관광 가능 10:00~17:00, 17:00~다음 날 10:00에는 제한구역 출입 금지. 연중",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "10:00 ~ 17:00 (Restricted Hours: 17:00 ~ 10:00 the following day; visitors are prohibited from entering restricted areas during these hours)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "문이 열려 있어도 집 안을 사진·영상으로 찍지 않기",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "Please do not take photos or film the interiors of houses, even if the doors are open",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "단체는 10명 이하",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "Please keep group visits small, with a maximum of 10 visitors",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "마이크·확성기 쓰지 않기",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "Please do not use microphones, megaphones, or loudspeakers",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "옛 한옥 분위기를 느끼기 좋은 곳은 가회동",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "The best place within Bukchon to experience the old hanok atmosphere may be Gaehoe-dong.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한옥을 고친 갤러리·전통 공방·식당이 있음(카페 언급은 없음)",
+    "source_url": "https://english.visitseoul.net/attractions/Bukchon-Hanok-Village/ENP000261",
+    "quote": "There are also art galleries, traditional workshops, and restaurants that have been built out from from hanok",
+    "checked": "2026-11-29",
+    "quote_note": "'from from'은 원문 그대로"
    }
   ],
   "story_ko": null,
@@ -320,9 +394,9 @@
   ],
   "area_display": "북촌",
   "unverified_display": [
-   "가까운 역·출구",
-   "북촌 카페·가게 정보"
-  ]
+   "북촌 카페·가게 정보(갤러리·공방·식당이 있다는 일반 설명만)"
+  ],
+  "getting_there": "3호선 안국역 3번 출구에서 약 520m(비짓서울 표기 거리)"
  },
  {
   "id": "evening-palace",
@@ -394,6 +468,56 @@
     "source_page": "content/en/palaces.md:49",
     "quote": "Changgyeonggung, Deoksugung, Jongmyo | 1,000 won each",
     "source_url": null
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 덕수궁 9:00–21:00, 입장 마감 20:00",
+    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
+    "quote": "9:00 - 21:00 (Last entry 20:00)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 창경궁 9:00–21:00, 입장 마감 20:00",
+    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
+    "quote": "09:00 - 21:00 (Last entry at 20:00)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 덕수궁 월요일 휴궁",
+    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
+    "quote": "Closed Mondays",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 창경궁 월요일 휴궁",
+    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
+    "quote": "Closed Mondays",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 덕수궁 외국인 성인(19~64세) 1,000원",
+    "source_url": "https://english.visitseoul.net/attractions/Deoksugung-Palace/ENP002046",
+    "quote": "Foreign Adults (Ages 19-64): KRW 1,000",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 창경궁 외국인 성인(19~64세) 1,000원",
+    "source_url": "https://english.visitseoul.net/attractions/Changgyeonggung-Palace/ENP000297",
+    "quote": "Foreign Adults (Ages 19-64): KRW 1,000",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "예상(비짓서울 행사 페이지, 마지막 수정 2019.2.13 — 오래됨): 덕수궁 대한문 앞 수문장 교대식 11:00·14:00·15:30",
+    "source_url": "https://english.visitseoul.net/events/Changing-of-the-Royal-Guard-at-Deoksugung-Palace/ENP008609",
+    "quote": "11:00, 14:00, 15:30 (three times a day)",
+    "checked": "2026-11-29",
+    "confidence": "예상"
+   },
+   {
+    "text_ko": "예상(같은 출처): 월요일·비 오는 날·아주 덥거나 추운 날은 없음",
+    "source_url": "https://english.visitseoul.net/events/Changing-of-the-Royal-Guard-at-Deoksugung-Palace/ENP008609",
+    "quote": "The ceremony takes place everyday except on Mondays, rainy days, and in extremely hot or cold weather.",
+    "checked": "2026-11-29",
+    "confidence": "예상"
    }
   ],
   "story_ko": null,
@@ -410,13 +534,13 @@
    "수요일 무료 시행 여부(palaces.md:60, '예상'으로만 씀)",
    "계절별 야간 특별관람(palaces.md:106)"
   ],
-  "area_display": "덕수궁 또는 창경궁",
+  "area_display": "덕수궁(시청역) 또는 창경궁(혜화역)",
   "unverified_display": [
-   "덕수궁·창경궁 가까운 역·출구",
-   "덕수궁 수문장 교대식 시간",
-   "수요일 무료 시행 여부",
-   "계절별 야간 특별관람"
-  ]
+   "덕수궁 수문장 교대식 시간(2019년 수정 페이지 값만 있음 — '예상')",
+   "수요일 무료 시행 여부(공식 출처 못 찾음)",
+   "계절별 야간 특별관람(공식 출처 못 찾음)"
+  ],
+  "getting_there": "덕수궁: 1·2호선 시청역 1번 출구에서 약 70m / 창경궁: 4호선 혜화역 4번 출구에서 약 780m(거리는 비짓서울 표기)"
  },
  {
   "id": "jongmyo-shrine",
@@ -492,6 +616,33 @@
     "source_page": "content/en/palaces.md:60",
     "quote": "Jongmyo is also free on the last Wednesday of each month",
     "source_url": null
+   },
+   {
+    "text_ko": "예상(비짓서울 2026.9 수정 페이지, 궁능유적본부 사이트와 대조 못 함): 월·수·목·금 해설 관람 — 영어 10:00·12:00·14:00·16:00",
+    "source_url": "https://english.visitseoul.net/attractions/Jongmyo/ENP000507",
+    "quote": "English Guided Tour Times: 10:00 / 12:00 / 14:00 / 16:00",
+    "checked": "2026-11-29",
+    "confidence": "예상"
+   },
+   {
+    "text_ko": "예상(같은 출처): 일본어 09:40·11:40·13:40·15:40, 중국어 11:00·15:00",
+    "source_url": "https://english.visitseoul.net/attractions/Jongmyo/ENP000507",
+    "quote": "Japanese Guided Tour Times: 09:40 / 11:40 / 13:40 / 15:40",
+    "checked": "2026-11-29",
+    "confidence": "예상"
+   },
+   {
+    "text_ko": "예상(같은 출처): 한국어 9:20부터 매시 20분(16:20까지, 3~9월은 16:40 추가), 약 1시간",
+    "source_url": "https://english.visitseoul.net/attractions/Jongmyo/ENP000507",
+    "quote": "Korean Guided Tour Times: 9:20 / 10:20 / 11:20 / 12:20 / 13:20 / 14:20 / 15:20 / 16:20 / (March to September) 16:40 *Duration: 1 hour",
+    "checked": "2026-11-29",
+    "confidence": "예상"
+   },
+   {
+    "text_ko": "(기존 사실 출처 보강) 자유 관람일(토·일·공휴일·매달 마지막 수요일) 11~1월 9:30–17:30, 입장 마감 16:30",
+    "source_url": "https://english.visitseoul.net/attractions/Jongmyo/ENP000507",
+    "quote": "November to January: 09:30-17:30 (Last entry at 16:30)",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": "조선 왕과 왕비의 신주를 모신 왕실 사당이에요. 약 5년 수리 끝에 2025년 4월 정전을 다시 열고 신주 49위를 돌려 모셨어요.",
@@ -507,9 +658,9 @@
   ],
   "area_display": "종묘",
   "unverified_display": [
-   "해설 관람 시간",
-   "가까운 역·출구"
-  ]
+   "해설 관람 시간(비짓서울 값을 '예상'으로 넣음 — 궁능유적본부 royal.khs.go.kr 열리지 않아 대조 못 함)"
+  ],
+  "getting_there": "1·3·5호선 종로3가역 8번 출구에서 약 220m(비짓서울 표기 거리)"
  },
  {
   "id": "hanbok-palace",
@@ -575,6 +726,18 @@
     "source_page": "content/en/palaces.md:100",
     "quote": "plan warm layers underneath",
     "source_url": null
+   },
+   {
+    "text_ko": "비짓서울 경복궁 안내(2026 기준): 한복을 제대로 갖춰 입으면 경복궁 무료 입장 — 세부 규정은 공식 지침 참고",
+    "source_url": "https://english.visitseoul.net/attractions/Gyeongbokgung/ENP000072",
+    "quote": "Yes, you can. You can enter Gyeongbokgung Palace for free if you wear a complete hanbok.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "한복 대여점은 인사동·북촌·삼청동에 많음(비짓서울 기사, 2026.6.23 정보 기준)",
+    "source_url": "https://english.visitseoul.net/editorspicks/hanboken/ENN024951",
+    "quote": "Many hanbok rental shops can be found throughout the traditional districts of Insadong, Bukchon, and Samcheong-dong.",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": null,
@@ -591,9 +754,10 @@
   ],
   "area_display": "경복궁 등 궁궐 주변",
   "unverified_display": [
-   "한복 대여 가격",
-   "대여점 위치·영업시간"
-  ]
+   "한복 대여 가격 시세",
+   "대여점별 위치·영업시간"
+  ],
+  "getting_there": "(경복궁 기준) 3호선 경복궁역 5번 출구에서 약 490m, 또는 5호선 광화문역 2번 출구에서 약 470m"
  },
  {
   "id": "national-museum-of-korea",
@@ -658,6 +822,43 @@
     "source_page": "content/en/winter.md:73",
     "quote": "closed on **Sunday 7 February**",
     "source_url": "https://www.museum.go.kr/ENG/contents/E0101010000.do"
+   },
+   {
+    "text_ko": "이촌역 엘리베이터는 1·2번 출구 쪽에 있음",
+    "source_url": "https://www.museum.go.kr/ENG/contents/E0105010000.do",
+    "quote": "An elevator is located in the direction of Exit 1 and Exit 2 of Ichon Station.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "이촌역과 박물관을 잇는 지하 통로 '박물관 나들길' 7:00~23:00",
+    "source_url": "https://www.museum.go.kr/ENG/contents/E0105010000.do",
+    "quote": "Museum Nadeulgil (An underground path linking Ichon Station) 7:00 am ~ 11:00 pm",
+    "checked": "2026-11-29",
+    "quote_note": "페이지에서 이어진 세 줄을 한 줄로 이음"
+   },
+   {
+    "text_ko": "입장 마감은 닫기 30분 전",
+    "source_url": "https://www.museum.go.kr/ENG/contents/E0101010000.do",
+    "quote": "Admission closes 30 minutes before closing time.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "상설전시·어린이박물관·무료 특별전은 무료, 유료 특별전만 요금",
+    "source_url": "https://www.museum.go.kr/ENG/contents/E0101010000.do",
+    "quote": "Charged: Charged Special exhibitions",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "외국어 해설(영어·중국어·일본어): 월~금 10:30·13:00(요일별 언어 표기 없음), 토·일 영어·일본어 10:30·13:00, 중국어 13:00",
+    "source_url": "https://english.visitseoul.net/attractions/NationalMuseumofKorea/ENP000433",
+    "quote": "Guided Tour Times: Mon–Fri at 10:30 AM and 1:00 PM Sat/Sun (English/Japanese) at 10:30 AM and 1:00 PM; (Chinese) at 1:00 PM",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "해설 모이는 곳: 상설전시관 1층 대한제국실 앞",
+    "source_url": "https://english.visitseoul.net/attractions/NationalMuseumofKorea/ENP000433",
+    "quote": "Meeting Location: In front of the Korean Empire on the first floor of the Permanent Exhibition Hall",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": null,
@@ -672,11 +873,11 @@
    "위치·가까운 역·출구(페이지에 없음)",
    "특별전 요금"
   ],
-  "area_display": "국립중앙박물관",
+  "area_display": "국립중앙박물관(용산 이촌)",
   "unverified_display": [
-   "위치·가까운 역·출구",
-   "특별전 요금"
-  ]
+   "특별전 요금(전시마다 다름 — 유료 특별전이 있다는 것만 확인)"
+  ],
+  "getting_there": "4호선·경의중앙선 이촌역 2번 출구로 나와 용산가족공원 쪽으로 약 150m 걷기"
  },
  {
   "id": "n-seoul-tower-evening",
@@ -1682,6 +1883,30 @@
     "source_page": "content/en/winter.md:79",
     "quote": "Markets and small family-run restaurants set their own days",
     "source_url": null
+   },
+   {
+    "text_ko": "먹거리 골목은 매일 9:00–23:00, 연중 영업",
+    "source_url": "https://english.visitseoul.net/shopping/Gwangjang-Market/ENP000286",
+    "quote": "Food Alley, Daily 09:00 - 23:00 KST",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "시장 전체(옷 가게 등)는 9:00–18:00, 일요일 휴무",
+    "source_url": "https://english.visitseoul.net/shopping/Gwangjang-Market/ENP000286",
+    "quote": "Daily 09:00 - 18:00 KST *Closed Sundays*",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "인기 음식: 빈대떡, 모둠전, 마약김밥, 순대·머리고기, 육회, 고기완자",
+    "source_url": "https://english.visitseoul.net/shopping/Gwangjang-Market/ENP000286",
+    "quote": "Favorite foods at Gwangjang Market include Bindae-tteok (Mung Bean Pancake,) Modum-jeon (Assorted Savory Pancakes,) Mayak Gimbab, Sundae (Korean Sausage) and Head Meat, Yukhoe (Beef Tartare ), and Korean style meatballs.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "2층에 한복·빈티지 옷 가게",
+    "source_url": "https://english.visitseoul.net/shopping/Gwangjang-Market/ENP000286",
+    "quote": "we recommend that you visit the hanbok stores and vintage clothing shops on the 2nd floor.",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": null,
@@ -1698,13 +1923,13 @@
    "대표 메뉴·가격",
    "실내/야외 여부"
   ],
-  "area_display": "광장시장",
+  "area_display": "광장시장(종로5가)",
   "unverified_display": [
-   "위치·가까운 역·출구",
-   "영업시간·휴무일",
-   "대표 메뉴·가격",
-   "실내/야외 여부"
-  ]
+   "메뉴 가격(공식 출처 없음)",
+   "실내/야외 여부(출처에 명시 없음)",
+   "출처끼리 값이 다른 것이 있음(비짓서울은 먹거리 골목이 '연중 영업'이라고 씀)"
+  ],
+  "getting_there": "1호선 종로5가역 8번 출구에서 약 60m(비짓서울 표기 거리)"
  },
  {
   "id": "korean-bbq-evening",
@@ -1949,6 +2174,36 @@
     "source_page": "content/en/everyday.md:90",
     "quote": "you count as an adult from 1 January of the year you turn 19",
     "source_url": null
+   },
+   {
+    "text_ko": "골목 위치: 노가리 골목 — 서울 중구 충무로9길 12 일대",
+    "source_url": "https://english.visitseoul.net/restaurants/Euljiro-Nogari-Alley/ENPf8bj59",
+    "quote": "04543 12 Chungmuro 9-gil, Jung-gu, Seoul",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "노가리(말린 명태)와 맥주를 중심으로 한 술 문화",
+    "source_url": "https://english.visitseoul.net/restaurants/Euljiro-Nogari-Alley/ENPf8bj59",
+    "quote": "a unique Korean drinking culture centered on nogari (dried pollack) and beer",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "저녁이면 바깥 테이블까지 자리가 없을 만큼 붐빔",
+    "source_url": "https://english.visitseoul.net/restaurants/Euljiro-Nogari-Alley/ENPf8bj59",
+    "quote": "In the evenings, the alley is crowded to the extent that even outdoor tables have no vacancies",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "노천 호프는 1980년대부터, 근처 인쇄소 노동자에게 싼 안주를 팔던 곳",
+    "source_url": "https://english.visitseoul.net/editorspicks/An-A-to-Z-of-Euljiro-Days-that-Build-Nights-that-Spill/ENN0zl5gc",
+    "quote": "These open-air beer “hofs” date back to the 1980s, serving affordable anju (drinking snacks) to workers from the nearby printing shops.",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "네온 골목: 을지로3가역 11번 출구에서 약 158m",
+    "source_url": "https://english.visitseoul.net/editorspicks/An-A-to-Z-of-Euljiro-Days-that-Build-Nights-that-Spill/ENN0zl5gc",
+    "quote": "Line 2/3, Euljiro3ga Station, exit 11 (approx. 158 m on foot)",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": null,
@@ -1964,12 +2219,11 @@
    "특정 가게 이름·영업시간",
    "골목 위치"
   ],
-  "area_display": "을지로",
+  "area_display": "을지로(을지로3가 노가리 골목)",
   "unverified_display": [
-   "가까운 역·출구",
-   "특정 가게 이름·영업시간",
-   "골목 위치"
-  ]
+   "특정 가게 이름·영업시간(골목 단위만 확인)"
+  ],
+  "getting_there": "2·3호선 을지로3가역 3번 출구에서 약 86m(노가리 골목)"
  },
  {
   "id": "hangang-ramyeon",
@@ -2029,6 +2283,18 @@
     "source_page": "content/en/convenience-store.md:111",
     "quote": "buy the **disposable cooking bowl** at the till",
     "source_url": null
+   },
+   {
+    "text_ko": "엘리베이터는 여의나루역 2번 출구 근처",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/671.do?mid=476",
+    "quote": "♿ 엘리베이터: 2번 출구 인근 위치 (교통약자 권장)",
+    "checked": "2026-11-29"
+   },
+   {
+    "text_ko": "여의도한강공원 안 매점(편의점) 4곳 — 브랜드와 라면 조리기 여부는 공식 페이지에 없음",
+    "source_url": "https://hangang.seoul.go.kr/www/contents/669.do?mid=473",
+    "quote": "매점(편의점)4, 주차장5, 어린이놀이터1, 화장실24, 음수대, 그늘막, 의자 등 여의도한강공원 시설 알아보기",
+    "checked": "2026-11-29"
    }
   ],
   "story_ko": null,
@@ -2045,14 +2311,14 @@
    "공원 안 이동 거리(walk)",
    "겨울 야외 이용"
   ],
-  "area_display": "한강공원",
+  "area_display": "여의도한강공원",
   "unverified_display": [
-   "어느 한강공원·매장인지",
-   "가는 역·출구",
+   "어느 매장인지(CU 여부·라면 조리기 여부 — CU 매장 검색이 결과를 주지 않음)",
    "영업시간",
    "공원 안 이동 거리(walk)",
    "겨울 야외 이용"
-  ]
+  ],
+  "getting_there": "5호선 여의나루역 2·3번 출구에서 걸어서 약 1분(공원 중심부로 바로 연결)"
  },
  {
   "id": "kspo-dome-concert",

@@ -18,6 +18,7 @@ if pf.exists():
         res = set(pt.get('resolved_unverified') or [])
         if 'still_unverified' in pt: m['unverified_display'] = pt['still_unverified']
         elif res: m['unverified_display'] = [u for u in (m.get('unverified_display') or []) if u not in res]
+        if pt.get('conflicts'): m['unverified_display'] = (m.get('unverified_display') or []) + ['출처끼리 값이 다른 것이 있음(%s)' % c['text_ko'].split(' — ')[0][:60] for c in pt['conflicts']]
 nf = R / 'data/sim/modules-new-1.json'
 if nf.exists():
     new = json.loads(nf.read_text(encoding='utf-8'))
