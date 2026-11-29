@@ -1,0 +1,1132 @@
+{
+ "naksan": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "이화 오하나",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Ihwa Ohana",
+   "kind": "식당",
+   "slot": "저녁",
+   "what_ko": "이화동 골목의 일본 음식점. 골목에 내놓은 바깥 테이블에서 따뜻한 골목 풍경을 보며 먹을 수 있어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(일식)",
+   "area_ko": "종로구 이화동(낙산 성곽길 아래 골목)",
+   "near_ids": [
+    "naksan-city-wall-night"
+   ],
+   "getting_there_ko": "주소 종로구 낙산성곽서1길 13-1. 비짓서울 교통 안내는 1·4호선 동대문역 1번 출구에서 828m. 비짓서울 주변 정보 기준 이화벽화마을에서 80m, 카페 개뿔에서 60m.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/IhwaOhana/ENPxq64tq",
+     "quote": "Located in an alley in Ihwa-dong, Ihwa Ohana is a Japanese restaurant",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IhwaOhana/ENPxq64tq",
+     "quote": "tables are placed outside in the alley to create an outdoor street atmosphere",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IhwaOhana/ENPxq64tq",
+     "quote": "13-1 Naksanseonggwakseo 1-gil, Jongno-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IhwaOhana/ENPxq64tq",
+     "quote": "Subway Lines 1/4, Dongdaemun Station, Exit 1, 828m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IhwaOhana/ENPxq64tq",
+     "quote": "# Naksan City Wall Trail",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/nature/IhwaMuralVillage/ENPz90c1l",
+     "quote": "Ihwa Ohana",
+     "checked": "2026-11-30",
+     "note": "이화벽화마을 페이지 주변 정보(Nearby)에 80m로 표시. 비짓서울이 계산한 거리이며 다른 페이지에서 주소와 맞지 않는 사례(Ooh Breado)가 있어 참고용."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "카페 개뿔",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Cafe Gaeppul",
+   "kind": "카페",
+   "slot": "저녁",
+   "what_ko": "낙산 성곽길 옆 전망 카페. 서울 도심이 한눈에 보이고, 해 질 녘 노을에서 야경까지, 멀리 남산과 남산서울타워가 보여요.",
+   "list_ko": "비짓서울 공식 관광 안내 카페 소개",
+   "area_ko": "종로구 이화동 낙산 성곽길",
+   "near_ids": [
+    "naksan-city-wall-night"
+   ],
+   "getting_there_ko": "주소 종로구 낙산성곽서1길 26. 비짓서울 교통 안내는 1·4호선 동대문역 1번 출구에서 903m. 비짓서울 주변 정보 기준 이화벽화마을에서 80m.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/CafeGaeppul/ENPg5kk8b",
+     "quote": "Located near the Naksan Fortress Wall Trail, this scenic cafe offers a sweeping panoramic view of downtown Seoul, allowing you to enjoy the beautiful sunset and the breathtaking nightscape that follows.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-16."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/CafeGaeppul/ENPg5kk8b",
+     "quote": "a distant view of Namsan Mountain and Namsan Seoul Tower",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-16."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/CafeGaeppul/ENPg5kk8b",
+     "quote": "26, Naksanseonggwakseo 1-gil, Jongno-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-16."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/CafeGaeppul/ENPg5kk8b",
+     "quote": "Subway Line 1/4 Dongdaemun Station Exit 1, 903m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-16."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "뎁짜이",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Dep Trai",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "하노이식 쌀국수(퍼)와 반미, 덮밥 같은 베트남 음식. 혜화역 2번 출구에서 낙산으로 올라가기 전에 들르기 좋은 위치예요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(아시아 음식)",
+   "area_ko": "종로구 대학로(혜화역)",
+   "near_ids": [
+    "naksan-city-wall-night"
+   ],
+   "getting_there_ko": "4호선 혜화역 2번 출구에서 266m(비짓서울). 주소 종로구 대학로11길 41-4. 낙산공원 일정도 같은 혜화역 2번 출구에서 출발해요.",
+   "price_ko": "비짓서울 가격대 표기: 10,000원",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Dep-Trai-EN/ENP023442",
+     "quote": "Have delicious, authentic Hanoi-style pho and Vietnamese food at Dep Trai",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2017-11-02, 수정 2026-06-30."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Dep-Trai-EN/ENP023442",
+     "quote": "Dep Trai offers a range of delicious Vietnamese food such as banh mi, pho, rice bowls, and more.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2017-11-02, 수정 2026-06-30."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Dep-Trai-EN/ENP023442",
+     "quote": "Subway Line 4 Hyehwa Station Exit 2, 266m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2017-11-02, 수정 2026-06-30."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Dep-Trai-EN/ENP023442",
+     "quote": "41-4, Daehak-ro 11-gil, Jongno-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2017-11-02, 수정 2026-06-30."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Dep-Trai-EN/ENP023442",
+     "quote": "10,000 Won",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2017-11-02, 수정 2026-06-30."
+    }
+   ]
+  }
+ ],
+ "seochon": [
+  {
+   "name_ko": "안덕",
+   "name_en": "Andeok",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "소고기 냉국수와 만둣국이 인기. 메밀이 많이 들어가 쫄깃하면서도 부드러운 면에 슴슴하고 깔끔한 국물, 고기·야채 소가 꽉 찬 바삭한 고추튀김도 인기 메뉴예요. 점심엔 줄이 길어 문 여는 시간에 가는 걸 미쉐린이 권해요.",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
+   "area_ko": "서촌 골목(미쉐린 소개문)",
+   "near_ids": [
+    "tongin-market-dosirak"
+   ],
+   "getting_there_ko": "주소 종로구 자하문로17길 18(미쉐린). 역·출구·거리는 출처에 없음. 미쉐린 소개문 기준 통인시장과 같은 서촌.",
+   "price_ko": "미쉐린 가격 표시 ₩",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
+     "quote": "서촌의 골목 깊숙이 위치한 안덕은 소고기 냉국수와 만둣국이 인기 메뉴다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
+     "quote": "고추튀김도 인기 메뉴다. 얇고 바삭한 튀김옷 안에 고기와 야채 소가 꽉 차 있어 맛이 정말 풍부하다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
+     "quote": "점심에는 대기 줄이 꽤 긴 편이니 문을 여는 시간에 가는 것을 추천한다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
+     "quote": "종로구 자하문로 17길 18",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
+     "quote": "빕 구르망",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    }
+   ]
+  },
+  {
+   "name_ko": "호라파",
+   "name_en": "HORAPA",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "‘타이 바질’이라는 뜻의 서촌 태국 식당. 숯불에 구운 버섯과 향신채, 볶은 쌀가루로 만든 매콤한 샐러드 남똑헷, 계피 향과 구운 채소의 단맛이 나는 커리 깽 마싸만. 1인 테이블이 있어요(예약 필수라고 미쉐린이 안내).",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
+   "area_ko": "서촌(미쉐린 소개문)",
+   "near_ids": [
+    "tongin-market-dosirak"
+   ],
+   "getting_there_ko": "주소 종로구 자하문로 37-1, 2층(미쉐린). 역·출구·거리는 출처에 없음. 미쉐린 소개문 기준 통인시장과 같은 서촌.",
+   "price_ko": "미쉐린 가격 표시 ₩",
+   "solo_ok": true,
+   "sources": [
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/horapa",
+     "quote": "‘타이 바질’을 뜻하는 ‘호라파’를 상호로 내건 서촌의 태국 식당이다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/horapa",
+     "quote": "남똑헷은 숯불에 구운 여러 종류의 버섯과 향신채, 토스트한 쌀가루를 넣어 매콤하게 만든 샐러드",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/horapa",
+     "quote": "1인 테이블이 준비되어 있어 싱글 다이닝도 가능하다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/horapa",
+     "quote": "좌석이 많지 않아 항상 붐비는 곳이므로 예약은 필수다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "스쿠퍼 젤라또 경복궁점",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Scooper Gelato Gyeongbokgung branch",
+   "kind": "디저트",
+   "slot": null,
+   "what_ko": "매일 맛이 바뀌는 젤라토 가게. 기본 한 컵에 세 가지 맛을 고르고, 진한 에스프레소를 부은 아포가토가 가장 사랑받는 메뉴예요.",
+   "list_ko": "비짓서울 공식 관광 안내 카페·디저트 소개",
+   "area_ko": "서촌(경복궁 서쪽, 자하문로7길)",
+   "near_ids": [
+    "tongin-market-dosirak"
+   ],
+   "getting_there_ko": "3호선 경복궁역 2번 출구에서 263m(비짓서울). 통인시장 일정도 같은 2번 출구로 나와요.",
+   "price_ko": "아포가토 6,500원(비짓서울 표기, 2026-09-11 게시)",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "gelateria located on the first floor in the alley of Jahamun-ro 7-gil in Seochon, west of Gyeongbokgung Palace",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "freshly made gelato that changes its lineup daily",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "the basic option includes three different flavors",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "Affogato, which features a rich espresso poured over the gelato, has elegant plating and is the most loved menu item here.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "Subway Line 3 Gyeongbokgung Station Exit 2, 263m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ScooperGelato/ENPf7xg5g",
+     "quote": "Affogato KRW 6,500",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    }
+   ]
+  }
+ ],
+ "banpo": [
+  {
+   "name_ko": "윤 해운대 갈비",
+   "name_en": "Yoon Haeundae Galbi",
+   "kind": "식당",
+   "slot": "저녁",
+   "what_ko": "부산 해운대 암소갈비집에서 시작한 갈비집. 숙련된 직원의 굽는 솜씨로 한우를 맛보고, 특수 불판이라 고기를 다 먹은 뒤 감자 사리까지 즐겨요. 생갈비는 한정 수량이라 미리 주문이 필요할 수 있어요.",
+   "list_ko": "미쉐린 가이드 2026 수록 식당(별·빕 구르망 없음)",
+   "area_ko": "서초구 반포동 고속터미널(하우스오브 신세계)",
+   "near_ids": [
+    "banpo-rainbow-fountain"
+   ],
+   "getting_there_ko": "주소 서초구 신반포로 176, 하우스오브 신세계(미쉐린). 미쉐린엔 역 안내가 없고, 비짓서울은 같은 주소(신반포로 176, 신세계 강남점)를 고속터미널역 8번 출구에서 42m로 안내. 분수까지는 8-1번 출구에서 걸어서 약 15분(일정 안내).",
+   "price_ko": "미쉐린 가격 표시 ₩₩",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yoon-haeundae-galbi",
+     "quote": "부산 해운대 암소갈비집의 글로벌 브랜드로 시작된 윤 해운대 갈비는",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yoon-haeundae-galbi",
+     "quote": "특수 제작 불판을 사용하고 있어 바비큐 식사를 마친 뒤 감자 사리 요리도 즐길 수 있다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yoon-haeundae-galbi",
+     "quote": "생갈비는 한정 수량으로 판매되기에 필요하다면 미리 주문을 해야 한다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yoon-haeundae-galbi",
+     "quote": "서초구 신반포로 176, 하우스오브 신세계",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-Banpo-Branch/ENP030002",
+     "quote": "B1, 176 Sinbanpo-ro, Seocho-gu, Seoul (Shinsegae Gangnam)",
+     "checked": "2026-11-30",
+     "note": "같은 주소(신반포로 176)의 역 거리 근거로만 씀."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-Banpo-Branch/ENP030002",
+     "quote": "Subway line 3 / 7 / 9 Express Bus Terminal Station Exit 8, 42m",
+     "checked": "2026-11-30",
+     "note": "같은 주소(신반포로 176)의 역 거리 근거로만 씀."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "케르반 반포점",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Kervan Banpo Branch",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "신세계백화점 안의 할랄 식당. 터키 셰프가 만드는 터키 음식(케밥 등)을 터키풍 장식 속에서 먹어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(할랄)",
+   "area_ko": "서초구 반포동 고속터미널(신세계 강남점 지하 1층)",
+   "near_ids": [
+    "banpo-rainbow-fountain"
+   ],
+   "getting_there_ko": "3·7·9호선 고속터미널역 8번 출구에서 42m, 신세계 강남점 지하 1층(비짓서울). 분수 가는 길은 8-1번 출구(일정 안내).",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-Banpo-Branch/ENP030002",
+     "quote": "Kervan Banpo Branch is a Halal restaurant located inside Shinsegae Department Store.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-04, 수정 2026-08-07."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-Banpo-Branch/ENP030002",
+     "quote": "A restaurant to enjoy Turkish food made by a Turkish chef",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-04, 수정 2026-08-07."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-Banpo-Branch/ENP030002",
+     "quote": "Subway line 3 / 7 / 9 Express Bus Terminal Station Exit 8, 42m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-04, 수정 2026-08-07."
+    }
+   ]
+  }
+ ],
+ "ttukseom": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "민정식당",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "[Baeknyeon-gage] Minjeong Siktang",
+   "kind": "식당",
+   "slot": "저녁",
+   "what_ko": "자양동에서 5대째 살아온 토박이 가족이 1995년에 연 식당. 소뼈 국물(Ox Bone Soup), 모둠 수육, 직접 만든 돈가스가 대표 메뉴이고, 재료는 매일 사서 그날 손질해요. 비짓서울 제목에 ‘백년가게’ 표기가 붙어 있어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개([백년가게])",
+   "area_ko": "광진구 자양동(비짓서울 주소 표기)",
+   "near_ids": [
+    "ttukseom-hangang-park"
+   ],
+   "getting_there_ko": "2호선 구의역 4번 출구에서 680m(비짓서울). 뚝섬한강공원이 있는 7호선 자양역과는 다른 역이에요. 공원과 같은 자양동(한강공원 사이트의 뚝섬안내센터 주소)이지만 공원에서의 거리는 출처에 없어 확인 못 함.",
+   "price_ko": "비짓서울 가격대 표기: 10,000원",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "Minjeong Siktang, famous for its various foods made by native people living in Jayang-dong for five generations, was founded in 1995",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "Ox Bone Soup, Boiled Pork Slices, and Pork Cutlets are the main menu items",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "The ingredients are purchased daily and prepared on the same day to maintain freshness.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "41-4 Achasan-ro 42-gil, Gwangjin-gu, Seoul (Jayang-dong)",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "Subway Line 2 Guui Station Exit 4, 680m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Baeknyeon-gage-Minjeong-Siktang/ENP042257",
+     "quote": "10,000 Won",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2022-12-13, 수정 2026-09-28. \"[Baeknyeon-gage]\"는 페이지 제목 그대로(백년가게 제도 설명은 출처에 없음)."
+    },
+    {
+     "url": "https://hangang.seoul.go.kr/www/contents/656.do?mid=519",
+     "quote": "뚝섬안내센터 광진구 강변북로 139 (자양동 704-1)",
+     "checked": "2026-11-30",
+     "note": "서울시 한강공원 사이트 뚝섬한강공원 오시는 길. 공원이 자양동임을 보이는 근거."
+    }
+   ]
+  }
+ ],
+ "mapo-mangwon": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "발리 인 망원",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Bali in Mangwon",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "망원시장 근처 인도네시아 식당. 신선한 재료로 발리 맛을 살린 발리식 국수 요리 박소 사피와 미고렝을, 발리 같은 이국적인 인테리어에서 먹어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개",
+   "area_ko": "마포구 망원동(비짓서울 주소 표기)",
+   "near_ids": [
+    "mangridan-gil",
+    "mangwon-market",
+    "mangwon-hangang-park"
+   ],
+   "getting_there_ko": "6호선 망원역 2번 출구에서 519m, 주소 마포구 포은로 67 1층(비짓서울). 망리단길·망원시장 일정과 같은 망원역 2번 출구.",
+   "price_ko": "미고렝 12,000원(비짓서울 표기, 2026-11-09 게시)",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/BaliinMangwon/ENP7ejzo2",
+     "quote": "Bali in Mangwon is an Indonesian restaurant that recreates authentic Balinese flavors using fresh ingredients",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/BaliinMangwon/ENP7ejzo2",
+     "quote": "Guests can enjoy local favorites such as Bakso Sapi, a traditional Balinese-style noodle soup, and Mie Goreng.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/BaliinMangwon/ENP7ejzo2",
+     "quote": "Subway Line 6 Mangwon Station Exit 2, 519m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/BaliinMangwon/ENP7ejzo2",
+     "quote": "67 Poeun-ro, Mapo-gu, Seoul, Republic of Korea (망원동) 1F",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/BaliinMangwon/ENP7ejzo2",
+     "quote": "Mie Goreng ₩12,000",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "일등식당",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Il Deung Restaurant",
+   "kind": "식당",
+   "slot": "저녁",
+   "what_ko": "1986년부터 뼈해장국(감자탕) 한 가지만 끓여 온 집. 된장 없이 대파와 표고버섯으로 낸 감칠맛 진한 국물에 푹 익힌 채소. 망원동 주민이 자주 찾는 곳이래요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(오래가게 태그)",
+   "area_ko": "마포구 망원동(비짓서울 태그)",
+   "near_ids": [
+    "mangwon-market"
+   ],
+   "getting_there_ko": "6호선 마포구청역 5번 출구에서 314m, 주소 마포구 방울내로 82(비짓서울). 망원시장 일정의 망원역이 아니라 한 정거장 옆 마포구청역 기준이에요. 망원시장에서의 거리는 출처에 없음.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "Il Deung Restaurant, opened in 1986, has devoted itself to perfecting a single dish, pork backbone soup",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "The broth, made without soybean paste but with green onions and shiitake mushrooms, has a rich umami taste complemented by well-boiled greens.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "frequented by Mangwon-dong residents",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "Subway Line 6, Mapo-gu Office Station, Exit 5, 314m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "82 Bangullae-ro, Mapo-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/IlDeungSikdang/ENPooociy",
+     "quote": "Mangwon-dong",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-30, 수정 2026-07-22."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "카페 공명 망원 북베이커리",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Cafe Gongmyung Mangwon Book Bakery",
+   "kind": "카페",
+   "slot": null,
+   "what_ko": "망원동에서 가장 큰 북카페. 매일 아침 굽는 빵과 커피, 옥상과 테라스에서 계절마다 달라지는 망원동 풍경을 즐겨요.",
+   "list_ko": "비짓서울 공식 관광 안내 카페 소개",
+   "area_ko": "마포구 망원동",
+   "near_ids": [
+    "mangwon-market",
+    "mangridan-gil"
+   ],
+   "getting_there_ko": "6호선 망원역 2번 출구에서 152m, 주소 마포구 월드컵로13길 22-3(비짓서울). 망원시장 일정과 같은 망원역 2번 출구.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/GongMyoung/ENPbg0u5h",
+     "quote": "Cafe Gongmyung Mangwon Book Bakery is the largest book cafe in Mangwon-dong",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-04."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/GongMyoung/ENPbg0u5h",
+     "quote": "bakery goods made fresh every morning",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-04."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/GongMyoung/ENPbg0u5h",
+     "quote": "Equipped with a rooftop and terrace, you can fully enjoy the emotional scenery of Mangwon-dong according to the seasons.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-04."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/GongMyoung/ENPbg0u5h",
+     "quote": "Subway Line 6, Mangwon Station, Exit 2, 152m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-04."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/GongMyoung/ENPbg0u5h",
+     "quote": "22-3 World Cup-ro 13-gil, Mapo-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-08-04."
+    }
+   ]
+  }
+ ],
+ "gangnam": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "케르반 코엑스점",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Kervan COEX Branch",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "삼성동 코엑스의 할랄 인증 터키 식당. 한국에서 찾기 어려운 터키 음식을 터키 램프와 타일로 꾸민 공간에서 먹어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(할랄)",
+   "area_ko": "강남구 삼성동 코엑스",
+   "near_ids": [
+    "starfield-library-coex",
+    "bongeunsa-temple"
+   ],
+   "getting_there_ko": "2호선 삼성역 5번 출구에서 319m, 주소 강남구 봉은사로 524(H105)(비짓서울). 별마당 도서관도 같은 삼성역 5번 출구 기준 353m(비짓서울).",
+   "price_ko": "비짓서울 가격대 표기: 10,000원",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-COEX-Branch/ENP029977",
+     "quote": "A popular restaurant in Samseong-dong COEX, Kervan is a Halal-certified Turkish restaurant.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-02, 수정 2026-11-19."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-COEX-Branch/ENP029977",
+     "quote": "Turkish lamps and tiles",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-02, 수정 2026-11-19."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-COEX-Branch/ENP029977",
+     "quote": "Subway Line 2 Samseong Station Exits 5, 319m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-02, 수정 2026-11-19."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-COEX-Branch/ENP029977",
+     "quote": "524, Bongeunsa-ro, Gangnam-gu, Seoul (H105)",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-02, 수정 2026-11-19."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Kervan-COEX-Branch/ENP029977",
+     "quote": "10,000 Won",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2019-07-02, 수정 2026-11-19."
+    },
+    {
+     "url": "https://english.visitseoul.net/attractions/Starfield-Library/ENP026558",
+     "quote": "Subway Line 2, Samseong Station, Exit 5, 353m",
+     "checked": "2026-11-30",
+     "note": "별마당 도서관 비짓서울 교통 안내."
+    }
+   ]
+  },
+  {
+   "name_ko": "곰바위",
+   "name_en": "Gom Ba Wie",
+   "kind": "식당",
+   "slot": "저녁",
+   "what_ko": "1983년 봉은사 근처에서 시작한 한우 양·대창구이 전문점. 손질한 양과 대창을 참숯에 구워 고소하고 쫄깃하고, 꽃등심·갈비·차돌박이도 있어요.",
+   "list_ko": "미쉐린 가이드 2026 수록 식당(별·빕 구르망 없음)",
+   "area_ko": "강남구 삼성동 봉은사 근처(미쉐린 소개문)",
+   "near_ids": [
+    "bongeunsa-temple",
+    "starfield-library-coex"
+   ],
+   "getting_there_ko": "주소 강남구 영동대로115길 10(미쉐린). 역·출구·거리는 출처에 없음. 미쉐린 소개문 기준 \"삼성동 봉은사 인근\".",
+   "price_ko": "미쉐린 가격 표시 ₩₩",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "quote": "1983년, 삼성동 봉은사 인근에 소규모로 시작한 곰바위는 질 좋은 한우의 양과 대창구이를 전문으로 하는 곳이다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "quote": "수작업으로 정성스레 손질한 양과 대창은 참숯에 구워 깊은 풍미를 지니고 있다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "quote": "꽃등심, 갈비, 차돌박이 등 다양한 부위의 한우를 함께 맛볼 수 있다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "quote": "강남구 영동대로 115길 10",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 별·빕 구르망 표기 없음, 페이지 설명문 \"a restaurant from the 2026 MICHELIN Guide 한국\"."
+    }
+   ]
+  }
+ ],
+ "gangnam-sinsa": [
+  {
+   "name_ko": "꿉당",
+   "name_en": "Ggupdang",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "15일 숙성한 돼지 목살 전문점. 직접 만든 알루미늄 불판과 비장탄에서 빠르게 구워 육즙이 풍부하고, 고추냉이를 곁들인 쌀밥에 올려 스시처럼 먹는 걸 미쉐린이 권해요.",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
+   "area_ko": "신사역 바로 앞(미쉐린 소개문)",
+   "near_ids": [
+    "garosu-gil"
+   ],
+   "getting_there_ko": "미쉐린 소개문 기준 \"신사역 바로 앞\", 주소 서초구 강남대로 615. 몇 번 출구인지·가로수길까지 거리는 출처에 없음(가로수길 일정은 신사역 8번 출구).",
+   "price_ko": "미쉐린 가격 표시 ₩₩",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ggupdang",
+     "quote": "신사역 바로 앞에 위치한 꿉당은 15일간 숙성한 목살이 주 메뉴다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ggupdang",
+     "quote": "직접 제작한 알루미늄 불판과 비장탄 위에서 빠르게 구워 낸 고기는 풍부한 육즙과 부드러운 지방이 일품이다.",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ggupdang",
+     "quote": "쌀밥에 고추냉이를 곁들여 스시처럼 만들어 먹으면",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ggupdang",
+     "quote": "서초구 강남대로 615",
+     "checked": "2026-11-30",
+     "note": "미쉐린 가이드 한국어 상세 페이지. 등급 표기(JSON-LD awardFor)·dateAwarded 2026."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "블그레",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Blgre",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "옛 문헌의 레시피를 현대적으로 풀어낸 한식 타파스. 파주 콩으로 담근 간장·된장과 김치로 맛을 내고, 전통주·와인을 곁들여요. 영어 메뉴와 영어 응대가 된다고 안내돼 있어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개",
+   "area_ko": "가로수길(비짓서울 태그 Garosu-gil restaurant)",
+   "near_ids": [
+    "garosu-gil"
+   ],
+   "getting_there_ko": "3호선·신분당선 신사역 8번 출구에서 792m, 주소 강남구 논현로175길 101-4 4층(비짓서울). 가로수길 일정과 같은 신사역 8번 출구.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Blgre/ENPw1qcyf",
+     "quote": "The dishes served in tapas style are based on recipes from ancient literature but reinterpreted with a modern touch.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2023-05-24, 수정 2026-06-24."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Blgre/ENPw1qcyf",
+     "quote": "fermented ingredients such as ganjang (Soy Sauce) and doenjang (Soybean Paste ) made from Paju soybeans and kimchi",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2023-05-24, 수정 2026-06-24."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Blgre/ENPw1qcyf",
+     "quote": "English communication available / English menu available",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2023-05-24, 수정 2026-06-24."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Blgre/ENPw1qcyf",
+     "quote": "Subway Line 3/5 /Sinbundang Line Sinsa Station Exit 8, 792m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2023-05-24, 수정 2026-06-24."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Blgre/ENPw1qcyf",
+     "quote": "Garosu-gil restaurant",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2023-05-24, 수정 2026-06-24."
+    }
+   ]
+  }
+ ],
+ "itaewon-hannam": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "파크 한남 본점",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Parc Hannam Main Branch",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "인공 조미료 없이 ‘엄마 레시피’로, 한국 가정에서 쓰는 재료 그대로 만든 집밥 같은 한식.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개",
+   "area_ko": "용산구 한남동(비짓서울 태그)",
+   "near_ids": [
+    "leeum-museum-of-art"
+   ],
+   "getting_there_ko": "6호선 한강진역 1번 출구에서 406m, 주소 용산구 이태원로55가길 26-5 2층(나무 계단 위)(비짓서울). 리움미술관도 한강진역 1번 출구 399m(비짓서울).",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/ParcSeoul/ENP16sl14",
+     "quote": "Using no artificial seasonings, Parc follows “mom’s recipes,” cooking with the same ingredients found in everyday Korean homes.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-08-21, 수정 2026-09-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ParcSeoul/ENP16sl14",
+     "quote": "Subway Line 6, Hangangjin Station Exit 1, 406m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-08-21, 수정 2026-09-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ParcSeoul/ENP16sl14",
+     "quote": "2F (above the wooden staircase), 26-5 Itaewon-ro 55ga-gil, Yongsan-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-08-21, 수정 2026-09-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/ParcSeoul/ENP16sl14",
+     "quote": "Hannam-dong restaurant",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-08-21, 수정 2026-09-03."
+    },
+    {
+     "url": "https://english.visitseoul.net/attractions/Leeum-Samsung-Museum-of-Art/ENP001232",
+     "quote": "Subway Line 6 Hangangjin Station Exit 1, 399m",
+     "checked": "2026-11-30",
+     "note": "리움미술관 비짓서울 교통 안내."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "뉴오더클럽 한남",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "NEW ORDER CLUB HANNAM",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "72시간 저온 숙성한 반죽으로 겉은 바삭, 속은 쫄깃한 뉴욕식 피자. 한 판에 두 가지 맛을 고르는 하프앤하프가 대표 메뉴예요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개",
+   "area_ko": "용산구 한남동(한강진역과 이태원 사이)",
+   "near_ids": [
+    "leeum-museum-of-art"
+   ],
+   "getting_there_ko": "6호선 한강진역 3번 출구에서 564m, 주소 용산구 이태원로54길 58-14 1층(비짓서울). 비짓서울 소개문에 리움미술관과 가깝다고 적혀 있어요.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/NEWORDERCLUB-HANNAM/ENP3u33j2",
+     "quote": "Using dough cold-fermented for 72 hours, it serves pizza with a crispy crust on the outside and a chewy texture on the inside.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-11, 수정 2026-10-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/NEWORDERCLUB-HANNAM/ENP3u33j2",
+     "quote": "The signature menu is the Half-and-Half Pizza, allowing you to enjoy two flavors in one pie",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-11, 수정 2026-10-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/NEWORDERCLUB-HANNAM/ENP3u33j2",
+     "quote": "also close to Leeum Museum of Art",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-11, 수정 2026-10-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/NEWORDERCLUB-HANNAM/ENP3u33j2",
+     "quote": "Subway Line 6 Hangangjin Station Exit 3, 564m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-11, 수정 2026-10-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/NEWORDERCLUB-HANNAM/ENP3u33j2",
+     "quote": "1F, 58-14, Itaewon-ro 54-gil, Yongsan-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2026-09-11, 수정 2026-10-22."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "미나앤폴",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "MINA & PAUL",
+   "kind": "카페",
+   "slot": null,
+   "what_ko": "대사관로 골목 FEZH 건물 광장 계단 아래 카페. 커피·디저트·토스트를 들고 광장 야외석에 앉아 한남동의 느긋한 오후를 보내요. 반려견도 환영.",
+   "list_ko": "비짓서울 공식 관광 안내 카페 소개",
+   "area_ko": "용산구 한남동(대사관로)",
+   "near_ids": [
+    "leeum-museum-of-art"
+   ],
+   "getting_there_ko": "6호선 한강진역 3번 출구에서 615m, 주소 용산구 대사관로11길 41 FEZH 지하 2층(거리에서 정면의 광장 계단 아래)(비짓서울). 리움은 1번 출구 쪽이라 출구가 달라요.",
+   "price_ko": "아메리카노 5,000원 / 라테 5,500원(비짓서울 표기, 2026-11-13 게시)",
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/MINA-PAUL/ENPp59fn6",
+     "quote": "Mina & Paul sits at the foot of the plaza’s stairs.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/MINA-PAUL/ENPp59fn6",
+     "quote": "Take your coffee, dessert, or toast to an outdoor seat overlooking the plaza, and Hannam-dong’s slow afternoon begins.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/MINA-PAUL/ENPp59fn6",
+     "quote": "Dogs are welcome",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/MINA-PAUL/ENPp59fn6",
+     "quote": "Subway Line 6 Hangangjin Station Exit 3, 615m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/MINA-PAUL/ENPp59fn6",
+     "quote": "Americano KRW 5,000 / Latte KRW 5,500",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함."
+    }
+   ]
+  }
+ ],
+ "gangseo-magok": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "플라워즈 인 커피",
+   "name_ko_note": "공식 영어 표기만 확인, 한글 표기 확인 못 함.",
+   "name_en": "Flowers in Coffee",
+   "kind": "카페",
+   "slot": null,
+   "what_ko": "식물원 열린숲 방문자센터 1층 카페. 꽃차, 커피, 음료, 핫도그(콘도그)를 팔아요. 메뉴 맛 소개는 출처에 없어요.",
+   "list_ko": "서울식물원 공식 편의시설 안내(추천 목록 아님)",
+   "area_ko": "서울식물원 열린숲 방문자센터(마곡나루역·LG아트센터 쪽 입구)",
+   "near_ids": [
+    "seoul-botanic-park"
+   ],
+   "getting_there_ko": "서울식물원 안 열린숲 1층 방문자센터. 공식 안내상 방문자센터는 마곡나루역과 LG아트센터 쪽 열린숲 입구에 있어요. 역 출구에서의 거리는 출처에 없음.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "Flowers in Coffee",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    },
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "- Location: Forest Field - 1F, Visitor Center - Main menu: Flower tea, coffee, beverages, corn dog, etc.",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    },
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "- Location: Forest Field Entrance near Magongnaru Station and LG Art Center",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "정온",
+   "name_ko_note": "공식 영어 표기만 확인, 한글 표기 확인 못 함.",
+   "name_en": "Jeongon",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "식물원 식물문화센터 4층의 한식당(같은 층에 푸드코트 ‘Table Botanic’도 있어요). 메뉴·맛 소개는 출처에 없어요.",
+   "list_ko": "서울식물원 공식 편의시설 안내(추천 목록 아님)",
+   "area_ko": "서울식물원 주제원 식물문화센터 4층",
+   "near_ids": [
+    "seoul-botanic-park"
+   ],
+   "getting_there_ko": "서울식물원 주제원(Botanic Garden) 식물문화센터 4층. 역 출구에서의 거리는 출처에 없음.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "Jeongon",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    },
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "- Location: Botanic Garden - 4F, Botanic Center - Korean Restaurant",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    },
+    {
+     "url": "https://botanicpark.seoul.go.kr/eng/use/facilities.do",
+     "quote": "- Location: Botanic Garden - 4F, Botanic Center - Food Court",
+     "checked": "2026-11-30",
+     "note": "서울식물원 공식 누리집(영어) 편의시설 안내. 추천 목록이 아니라 식물원 안 시설 안내 — 비짓서울·미쉐린에서 식물원·마곡나루역 근처 식당을 찾지 못해 대신 씀(원두 확인 필요). 이름↔설명 대응은 HTML의 point 번호로 확인."
+    }
+   ]
+  }
+ ],
+ "seodaemun": [
+  {
+   "name_ko": null,
+   "name_ko_guess": "석교식당",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Seokgyo Restaurant",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "1986년부터 2대째 순댓국 한 가지에 집중하는 영천시장 노포. 매일 손질한 재료를 4시간 끓인 맑고 진한 국물, 충남 서산에서 도정한 쌀밥. 주말엔 안산·인왕산 등산객이 막걸리를 곁들여요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개(오래가게 태그)",
+   "area_ko": "서대문구 영천시장(독립문역)",
+   "near_ids": [
+    "ansan-jarakgil-trail"
+   ],
+   "getting_there_ko": "3호선 독립문역 4번 출구에서 515m, 주소 서대문구 통일로 185(비짓서울). 안산자락길 일정은 독립문역 5번 출구라 출구가 달라요.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "Opened in 1986, Seokgyo Restaurant has been a family business for two generations, specializing in Sundae soup.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "simmered for four hours to create a clear yet rich broth",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "The rice, made from grains milled in Seosan, Chungnam, is also notable for its quality.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "on weekends, hikers from nearby Ansan and Inwangsan enjoy Sundae soup with Makgeolli",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "Subway Line 3, Dongnimmun Station, Exit 4, 515m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "185 Tongil-ro, Seodaemun-gu, Seoul",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/SeokgyoRestaurant/ENPv5rscz",
+     "quote": "Yeongcheon Market",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2025-10-29, 수정 2026-07-22."
+    }
+   ]
+  },
+  {
+   "name_ko": null,
+   "name_ko_guess": "능라밥상",
+   "name_ko_note": "한글 이름은 비짓서울 한국어판을 열지 못해 영어 표기를 소리 나는 대로 옮긴 것(확인 못 함, 간판 표기와 다를 수 있음).",
+   "name_en": "Neungra Bapsang",
+   "kind": "식당",
+   "slot": null,
+   "what_ko": "북한 출신 주인이 북한 음식을 알리려고 연 식당. 평양온반과 개성무찜 같은 북한 요리를 맛볼 수 있어요.",
+   "list_ko": "비짓서울 공식 관광 안내 식당 소개",
+   "area_ko": "종로구 행촌동(비짓서울 주소 표기, 독립문역)",
+   "near_ids": [
+    "ansan-jarakgil-trail"
+   ],
+   "getting_there_ko": "3호선 독립문역 3번 출구에서 533m, 주소 종로구 사직로2길 14(행촌동, 권율장군집터)(비짓서울). 안산자락길 일정은 독립문역 5번 출구라 출구가 달라요.",
+   "price_ko": null,
+   "solo_ok": null,
+   "sources": [
+    {
+     "url": "https://english.visitseoul.net/restaurants/Neungra-Bapsang/ENP027206",
+     "quote": "Neungra Bapsang is a North Korean restaurant run by a North Korean owner.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2018-10-26, 수정 2026-06-05."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Neungra-Bapsang/ENP027206",
+     "quote": "He opened his restaurant in hopes of letting people know more about North Korean food and dishes like Pyongyang Onban and Gaeseong Mujjim.",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2018-10-26, 수정 2026-06-05."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Neungra-Bapsang/ENP027206",
+     "quote": "Subway Lines 3 Dongnimmun Station Exit 3, 533m",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2018-10-26, 수정 2026-06-05."
+    },
+    {
+     "url": "https://english.visitseoul.net/restaurants/Neungra-Bapsang/ENP027206",
+     "quote": "14, Sajik-ro 2-gil, Jongno-gu, Seoul, Korea (행촌동, 권율장군집터)",
+     "checked": "2026-11-30",
+     "note": "비짓서울(서울 공식 관광 안내) 영어판 식당 소개. 한국어판(korean.visitseoul.net)은 프록시가 막아(403) 열지 못함. 게시 2018-10-26, 수정 2026-06-05."
+    }
+   ]
+  }
+ ]
+}
