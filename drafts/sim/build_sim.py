@@ -95,7 +95,7 @@ for rf in sorted(R.glob('data/sim/route-*-2026-11-29.json')):
     for m in mods:
         r = rt.get(m['id'])
         if r and any('seoultower.co.kr' in (x.get('url') or '') for x in r.get('sources') or []): r = None  # 'AI 데이터 활용 금지' 표시 사이트 — 원두 결정 전 보류
-        if r and (r.get('steps_ko') or r.get('arrive_ko')): m['route'] = {k: r.get(k) for k in ('exit', 'steps_ko', 'landmark_ko', 'arrive_ko', 'sources', 'unverified_ko')}
+        if r and (r.get('steps_ko') or r.get('arrive_ko')): m['route'] = {k: r.get(k) for k in ('exit', 'steps_ko', 'landmark_ko', 'arrive_ko', 'sources', 'unverified_ko', 'no_direction', 'warn_ko')}
         if m.get('route'):  # 2021년 이전 기사에서 온 안내는 연도 표시 (원두 "1 가" [7eb4ec94#6365])
             yrs = sorted({int(y) for x in (m['route'].get('sources') or []) for y in re.findall(r'(20[01]\d|2020)[.\-년]', x.get('note') or '') if int(y) < 2021})
             if yrs: m['route']['old_years'] = yrs
