@@ -95,6 +95,9 @@ for rf in sorted(R.glob('data/sim/route-*-2026-11-29.json')):
     for m in mods:
         r = rt.get(m['id'])
         if r and (r.get('steps_ko') or r.get('arrive_ko')): m['route'] = {k: r.get(k) for k in ('exit', 'steps_ko', 'landmark_ko', 'arrive_ko', 'sources', 'unverified_ko')}
+        if m.get('route'):  # 2021년 이전 기사에서 온 안내는 연도 표시 (원두 "1 가" [7eb4ec94#6365])
+            yrs = sorted({int(y) for x in (m['route'].get('sources') or []) for y in re.findall(r'(20[01]\d|2020)[.\-년]', x.get('note') or '') if int(y) < 2021})
+            if yrs: m['route']['old_years'] = yrs
 MAPQ = {'gyeongbokgung-morning': '경복궁', 'myeongdong-beauty': '명동', 'myeongdong-night-food-stalls': '명동', 'seongsu-yeonmujang-popups': '성수동 연무장길',
         'dongdaemun-night-fashion': '두타몰', 'evening-palace': '덕수궁', 'hanbok-palace': '경복궁', 'insadong-ikseon-lunch': '인사동', 'euljiro-hipjiro-evening': '을지로 노가리골목',
         'hangang-ramyeon': '여의도한강공원', 'namsan-park-walk': '남산공원', 'seoul-forest-walk': '서울숲', 'naksan-city-wall-night': '낙산공원', 'tongin-market-dosirak': '통인시장',
