@@ -165,11 +165,19 @@ if fpj.exists():
     fp = json.loads(fpj.read_text(encoding='utf-8'))
     (PUB / 'photos' / 'food').mkdir(parents=True, exist_ok=True)
     done = {}
+    used = set()
+    for c in food:
+        for f in food[c]:
+            d = (fp.get('by_item') or {}).get(f.get('name_en'))
+            if d: used.add(d)
+    for old in (PUB / 'photos' / 'food').glob('*.webp'):
+        if old.stem not in used: old.unlink()
     for dish, info in (fp.get('by_dish') or {}).items():
+        if dish not in used: continue
         src = R / info['file'] if not str(info['file']).startswith('/') else pathlib.Path(info['file'])
         if not src.exists(): continue
-        im = Image.open(src).convert('RGB'); im.thumbnail((480, 480)); im.save(PUB / 'photos' / 'food' / (dish + '.webp'), 'WEBP', quality=78)
-        done[dish] = {'url': 'photos/food/' + dish + '.webp', 'credit': info.get('credit_line'), 'dish_ko': info.get('dish_ko')}
+        im = Image.open(src).convert('RGB'); im.thumbnail((960, 960)); im.save(PUB / 'photos' / 'food' / (dish + '.webp'), 'WEBP', quality=78)
+        done[dish] = {'url': 'photos/food/' + dish + '.webp', 'credit': info.get('credit_line'), 'dish_ko': info.get('dish_ko'), 'page': info.get('commons_page_url') or info.get('source_url')}
     for c in food:
         for f in food[c]:
             d = (fp.get('by_item') or {}).get(f.get('name_en'))
@@ -185,7 +193,7 @@ if ppj.exists():
         src = R / info['file']
         if not src.exists(): continue
         im = Image.open(src).convert('RGB'); im.thumbnail((720, 720)); im.save(PUB / 'photos' / 'place' / (m['id'] + '.webp'), 'WEBP', quality=78)
-        m['photo'] = {'url': 'photos/place/' + m['id'] + '.webp', 'credit': info.get('credit_line'), 'example': bool(info.get('example')), 'caption': info.get('caption_ko')}
+        m['photo'] = {'url': 'photos/place/' + m['id'] + '.webp', 'credit': info.get('credit_line'), 'example': bool(info.get('example')), 'caption': info.get('caption_ko'), 'page': info.get('commons_page_url') or info.get('source_url')}
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')

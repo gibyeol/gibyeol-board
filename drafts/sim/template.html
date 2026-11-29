@@ -135,6 +135,7 @@ function el(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=nu
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function photoFor(tag){ return (PHOTOS||[]).find(function(p){return p.tag===tag && !p.missing;}); }
 
+function cred(p){ var t=esc(p.credit||''); return p.page?'<a href="'+esc(p.page)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+t+'</a>':t; }
 function render(){
  var app=document.getElementById('app'); app.innerHTML='';
  app.appendChild(el('div','proto','프로토타입이에요. 사이트에는 아직 없고, 일정 재료는 '+MODS.length+'곳으로 시험 중이에요.'));
@@ -204,7 +205,7 @@ function reasonText(why){
 function cl(m){ return m.cluster||CLUSTERS[m.id]||CLUSTERS[m.area]||m.area; }
 function foodHTML(items,title){ if(!items||!items.length) return ''; var K={'식당':'🍚','카페':'☕','디저트':'🍰','야식':'🌙'};
  return '<div class="food"><b>'+esc(title)+'</b>'+items.map(function(f){ var u=(f.sources&&f.sources[0]&&f.sources[0].url)||''; var sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'';
-  return '<div class="fi">'+(f.photo?'<figure class="fp"><img src="'+esc(f.photo.url)+'" alt="'+esc(f.photo.dish_ko||'')+'" loading="lazy"><figcaption>음식 예시 사진'+(f.photo.dish_ko?'('+esc(f.photo.dish_ko)+')':'')+' · 이 가게 사진은 아니에요 · '+esc(f.photo.credit||'')+'</figcaption></figure>':'')+'<div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_show||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
+  return '<div class="fi">'+(f.photo?'<figure class="fp"><img src="'+esc(f.photo.url)+'" alt="'+esc(f.photo.dish_ko||'')+'" loading="lazy"><figcaption>음식 예시 사진'+(f.photo.dish_ko?'('+esc(f.photo.dish_ko)+')':'')+' · 이 가게 사진은 아니에요 · '+cred(f.photo)+'</figcaption></figure>':'')+'<div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_show||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
    +'<div class="fm">'+[f.area_ko,f.getting_there_ko,f.price_ko,f.solo_ok?'혼밥 가능':''].filter(Boolean).map(esc).join(' · ')+'</div>'
    +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무·가격은 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
 function nm(m){ return (m.name&&(m.name.ko||m.name.en))||m.id; }
@@ -259,7 +260,7 @@ function renderResult(app){
   d.blocks.forEach(function(b){
    var m=b.m, det=el('details','blk');
    var go=m.getting_there?{text_ko:m.getting_there}:null;
-   det.appendChild(el('summary',null,(m.photo?'<figure class="pp"><img src="'+esc(m.photo.url)+'" alt="'+esc(m.photo.caption||nm(m))+'" loading="lazy"><figcaption>'+(m.photo.example?'예시 사진 · ':'')+esc(m.photo.credit||'')+'</figcaption></figure>':'')+'<div class="when">'+esc(SLOTN[Math.floor(b.order)]||'')+' · '+esc(m.area_display||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+(m.walk===3?'<div class="walk">🚶 많이 걸어요'+(m.walk_note?' — '+esc(m.walk_note):'')+'</div>':'')+(m.badge?'<div><span class="badge">'+esc(m.badge)+'</span></div>':'')+(m.conflict_ko?'<div class="warn">⚠️ '+esc(m.conflict_ko)+'</div>':'')+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':(m.rest?'':'<div class="go">🚇 가는 법: 출발 전 확인(아직 확인한 자료 없음)</div>'))));
+   det.appendChild(el('summary',null,(m.photo?'<figure class="pp"><img src="'+esc(m.photo.url)+'" alt="'+esc(m.photo.caption||nm(m))+'" loading="lazy"><figcaption>'+(m.photo.caption?esc(m.photo.caption)+' · ':'')+(m.photo.example?'예시 사진 · ':'')+cred(m.photo)+'</figcaption></figure>':'')+'<div class="when">'+esc(SLOTN[Math.floor(b.order)]||'')+' · '+esc(m.area_display||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+(m.walk===3?'<div class="walk">🚶 많이 걸어요'+(m.walk_note?' — '+esc(m.walk_note):'')+'</div>':'')+(m.badge?'<div><span class="badge">'+esc(m.badge)+'</span></div>':'')+(m.conflict_ko?'<div class="warn">⚠️ '+esc(m.conflict_ko)+'</div>':'')+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':(m.rest?'':'<div class="go">🚇 가는 법: 출발 전 확인(아직 확인한 자료 없음)</div>'))));
    var body=el('div','body'), h='';
    if(m.story_ko) h+='<p>'+esc(m.story_ko)+'</p>';
    if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){var pg=(String(f.source_page||'').match(/content\/\w+(?:-\w+)?\/([\w-]+)\.md/)||[])[1]; var su=f.source_url||'', sh=(su.match(/^https?:\/\/([^\/]+)/)||[])[1]||''; var sl=pg?' <a class="src" target="_blank" href="'+BASE+'/'+pg+'/">근거: '+esc(PAGEN[pg]||pg)+'</a>':(su?' <a class="src" target="_blank" href="'+esc(su)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':''); return '<li>'+esc(f.text_ko)+sl+'</li>';}).join('')+'</ul>'; }
