@@ -89,6 +89,12 @@ for m in mods:
             f['value'] = None; f['reason'] = '오래 걷는 곳: 빼지 않고 표시만 [7eb4ec94#6197] (이전 이유: ' + f['reason'] + ')'
     if m.get('walk_note'): m['walk_basis'] = m.pop('walk_note')   # 수집 때 판단 메모: 화면에 쓰지 않음
     if m['id'] in WALK_NOTE: m['walk_note'] = WALK_NOTE[m['id']]
+# ---- 가는 법 단계 (원두 "그다음 가는법 채우기 하자" [7eb4ec94#6261]): data/sim/route-*-2026-11-29.json ----
+for rf in sorted(R.glob('data/sim/route-*-2026-11-29.json')):
+    rt = json.loads(rf.read_text(encoding='utf-8'))
+    for m in mods:
+        r = rt.get(m['id'])
+        if r and (r.get('steps_ko') or r.get('arrive_ko')): m['route'] = {k: r.get(k) for k in ('exit', 'steps_ko', 'landmark_ko', 'arrive_ko', 'sources', 'unverified_ko')}
 MAPQ = {'gyeongbokgung-morning': '경복궁', 'myeongdong-beauty': '명동', 'myeongdong-night-food-stalls': '명동', 'seongsu-yeonmujang-popups': '성수동 연무장길',
         'dongdaemun-night-fashion': '두타몰', 'evening-palace': '덕수궁', 'hanbok-palace': '경복궁', 'insadong-ikseon-lunch': '인사동', 'euljiro-hipjiro-evening': '을지로 노가리골목',
         'hangang-ramyeon': '여의도한강공원', 'namsan-park-walk': '남산공원', 'seoul-forest-walk': '서울숲', 'naksan-city-wall-night': '낙산공원', 'tongin-market-dosirak': '통인시장',
