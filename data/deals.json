@@ -188,70 +188,6 @@
    ]
   },
   {
-   "id": "dept-winter-2026",
-   "start": "2026-11-12",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "dept",
-   "source": {
-    "url": "https://zdnet.co.kr/view?no=20261110090057",
-    "date": "2026-11-10"
-   },
-   "text": {
-    "en": {
-     "title": "Department store winter sales",
-     "note": "Shinsegae (about 370 brands), Lotte (about 400) and Hyundai (about 200) all run their winter sales until Nov 29, up to 50–60% off. Tax refund rules still apply."
-    },
-    "ja": {
-     "title": "百貨店の冬の定期セール",
-     "note": "新世界(約370ブランド)、ロッテ(約400)、現代(約200)が11/29まで冬の定期セール、最大50〜60%。免税・還付のルールもそのまま。"
-    },
-    "zh-tw": {
-     "title": "百貨公司冬季特賣",
-     "note": "新世界(約 370 個品牌)、樂天(約 400 個)、現代(約 200 個)冬季特賣到 11/29,新世界、樂天最低 5 折,現代(以首賣價計)最低 4 折。退稅規則照常適用。"
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 60
-   },
-   "go": [
-    {
-     "url": "https://www.shinsegae.com/",
-     "kind": "site",
-     "checked": "2026-11-28",
-     "name": {
-      "ko": "신세계",
-      "en": "Shinsegae",
-      "ja": "新世界",
-      "zh-tw": "新世界"
-     }
-    },
-    {
-     "url": "https://www.lotteshopping.com/main",
-     "kind": "site",
-     "checked": "2026-11-28",
-     "name": {
-      "ko": "롯데",
-      "en": "Lotte",
-      "ja": "ロッテ",
-      "zh-tw": "樂天"
-     }
-    },
-    {
-     "url": "https://www.ehyundai.com/",
-     "kind": "site",
-     "checked": "2026-11-28",
-     "name": {
-      "ko": "현대",
-      "en": "Hyundai",
-      "ja": "現代",
-      "zh-tw": "現代"
-     }
-    }
-   ]
-  },
-  {
    "id": "korea-grand-sale-2027",
    "start": "2026-12-23",
    "end": "2027-02-13",
@@ -406,90 +342,6 @@
    "start_note": "시작일 출처 없음: 출처 기사(2026-11-15) 날짜를 넣음, 화면은 open_start로 끝나는 날만"
   },
   {
-   "id": "dept-shinsegae",
-   "start": "2026-11-12",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "dept",
-   "source": {
-    "url": "https://zdnet.co.kr/view?no=20261110090057",
-    "date": "2026-11-10"
-   },
-   "text": {
-    "ko": {
-     "title": "신세계백화점 겨울 정기세일",
-     "note": "370여 브랜드 최대 50%. 신세계 앱에서 제휴카드로 패션 30만 원 이상 당일 구매 시 1.5만 원 쿠폰."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 50
-   },
-   "go": [
-    {
-     "url": "https://www.shinsegae.com/",
-     "kind": "site",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "dept-lotte",
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "dept",
-   "source": {
-    "url": "https://zdnet.co.kr/view?no=20261110090057",
-    "date": "2026-11-10"
-   },
-   "text": {
-    "ko": {
-     "title": "롯데백화점 겨울 정기세일",
-     "note": "400여 브랜드 최대 50%."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 50
-   },
-   "go": [
-    {
-     "url": "https://www.lotteshopping.com/main",
-     "kind": "site",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "dept-hyundai",
-   "start": "2026-11-13",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "dept",
-   "source": {
-    "url": "https://zdnet.co.kr/view?no=20261110090057",
-    "date": "2026-11-10"
-   },
-   "text": {
-    "ko": {
-     "title": "현대백화점 더 세일",
-     "note": "200여 브랜드, 첫 판매가 대비 최대 60%."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 60
-   },
-   "go": [
-    {
-     "url": "https://www.ehyundai.com/",
-     "kind": "site",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": "samsung-week",
    "start": "2026-11-01",
    "end": "2026-11-30",
@@ -510,29 +362,6 @@
      "url": "https://www.samsung.com/sec/event/samsung-week/",
      "kind": "event",
      "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "coupang-digital-bf",
-   "start": "2026-11-16",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "mall",
-   "source": {
-    "url": "https://zdnet.co.kr/view?no=20261115110246",
-    "date": "2026-11-15"
-   },
-   "text": {
-    "ko": {
-     "title": "쿠팡 가전·디지털 블랙프라이데이",
-     "note": "삼성·LG·HP 등. 갤럭시 탭 S12는 카드 할인 + 최대 5만 원 쿠팡캐시 적립처럼 적립형 혜택도 있어서 실결제가로 비교 필요."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.coupang.com/",
-     "kind": "site"
     }
    ]
   },
@@ -693,29 +522,6 @@
    ]
   },
   {
-   "id": "spao-bf",
-   "start": "2026-11-23",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.esquirekorea.co.kr/article/1913174",
-    "date": "2026-11-18"
-   },
-   "text": {
-    "ko": {
-     "title": "스파오 블랙프라이데이",
-     "note": "할인율 미공개."
-    }
-   },
-   "go": [
-    {
-     "url": "https://spao.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "coupang-direct-bf",
    "start": "2026-11-23",
    "end": "2026-12-01",
@@ -758,31 +564,6 @@
     {
      "url": "https://www.zara.com/kr/ko/",
      "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "hm-bf",
-   "start": "2026-11-27",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.esquirekorea.co.kr/article/1913174",
-    "date": "2026-11-18"
-   },
-   "text": {
-    "ko": {
-     "title": "H&M 블랙프라이데이",
-     "note": "온라인 전 품목 25%, 11/29(일) 23:59까지. 온라인 단독이고, 세일·스페셜 컬렉션 상품은 빠지며 다른 혜택과 함께 쓸 수 없어요. 온라인과 매장 혜택은 다를 수 있어요."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www2.hm.com/ko_kr/",
-     "kind": "site",
-     "checked": "2026-11-28",
-     "note": "원두 화면 2026-11-28: 첫 화면 띠 \"BLACK FRIDAY 온라인 전품목 25% OFF 진행 중\", 이용 약관 \"11.27(금) - 11.29(일) 23:59까지 | 온라인 단독 | 세일 및 스페셜 컬렉션 상품 제외 | 타 혜택과 중복 적용 불가 | 온라인과 매장 혜택이 상이할 수 있음\""
     }
    ]
   },
@@ -1003,91 +784,6 @@
    "go": [
     {
      "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
-     "kind": "event",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "11st-xmas-2026",
-   "start": "2026-11-25",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "xmas",
-   "source": {
-    "url": "https://www.viva100.com/article/20261125500124",
-    "date": "2026-11-25"
-   },
-   "text": {
-    "ko": {
-     "title": "11번가 '미리 만나는 크리스마스' 기획전",
-     "note": "트리·인테리어 소품·파티용품·만들기 키트 최대 20%. 11번가(온라인)에서 11/29(일)까지."
-    },
-    "en": {
-     "title": "11st \"Christmas, a little early\" sale",
-     "note": "Up to 20% off trees, home decor, party supplies and craft kits on 11st (online), until Sun Nov 29."
-    },
-    "ja": {
-     "title": "11番街「ひと足早いクリスマス」企画展",
-     "note": "ツリー・インテリア小物・パーティー用品・手作りキットが最大20%オフ。11番街(オンライン)で11/29(日)まで。"
-    },
-    "zh-tw": {
-     "title": "11街「提早過聖誕」特賣",
-     "note": "聖誕樹、居家小物、派對用品、手作材料包最低 8 折(最多 20% off)。11街(線上)到 11/29(日)。"
-    }
-   },
-   "open_start": true,
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw"
-   ],
-   "board_hide_why": "11번가 온라인 기획전: 외국 방문객의 가입·결제·국내 배송 가능 여부 출처로 확인 못 함.",
-   "go": [
-    {
-     "url": "https://www.11st.co.kr/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "traders-xmas-2026",
-   "start": "2026-11-26",
-   "end": "2026-11-29",
-   "status": "confirmed",
-   "category": "xmas",
-   "source": {
-    "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
-    "date": "2026-11-26"
-   },
-   "text": {
-    "ko": {
-     "title": "트레이더스 크리스마스 장식용품 할인",
-     "note": "삼성카드로 결제할 때만 할인, 11/29(일)까지. LED 와이어전구(1000구) 세트 5만5,800원 → 4만9,800원, LED 크리스마스 리스 3만5,800원 → 3만800원."
-    },
-    "en": {
-     "title": "Traders: Christmas decorations",
-     "note": "Discounts only when you pay with a Samsung Card, until Sun Nov 29. LED wire lights set (1,000 bulbs) ₩55,800 → ₩49,800, LED Christmas wreath ₩35,800 → ₩30,800."
-    },
-    "ja": {
-     "title": "トレーダーズ クリスマス飾り割引",
-     "note": "サムスンカードで支払う場合のみ割引、11/29(日)まで。LEDワイヤー電球(1000球)セット5万5,800ウォン→4万9,800ウォン、LEDクリスマスリース3万5,800ウォン→3万800ウォン。"
-    },
-    "zh-tw": {
-     "title": "Traders 聖誕裝飾特價",
-     "note": "限用三星卡付款才有折扣,到 11/29(日)。LED 銅線燈(1000 顆)組 55,800 韓元→49,800 韓元,LED 聖誕花圈 35,800 韓元→30,800 韓元。"
-    }
-   },
-   "open_start": true,
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw"
-   ],
-   "board_hide_why": "삼성카드(한국 카드사) 결제 고객만 할인(신세계그룹 뉴스룸 원문) → 방문객은 사실상 못 씀.",
-   "go": [
-    {
-     "url": "https://eapp.emart.com/tradersclub/flyerImgView.do",
      "kind": "event",
      "checked": "2026-11-28"
     }
