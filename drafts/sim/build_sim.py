@@ -148,6 +148,16 @@ food = {}
 for ff in sorted(R.glob('data/sim/food-*-2026-11-30.json')):
     for c, items in json.loads(ff.read_text(encoding='utf-8')).items():
         if isinstance(items, list): food.setdefault(c, []).extend(items)
+# 이름: 미쉐린 한국어 페이지로 확인한 한글 이름만 한글로, 나머지는 공식 영문 이름(소리 옮김은 불확실 [7eb4ec94#2954])
+# 서울식물원 안 시설(정한 출처 목록 밖)은 원두 결정 전 보류
+for c in list(food):
+    keep = []
+    for f in food[c]:
+        urls = [x.get('url') or '' for x in f.get('sources') or []]
+        if 'botanicpark.seoul.go.kr' in ' '.join(urls) and not any('michelin' in u or 'visitseoul' in u for u in urls): continue
+        f['name_show'] = f['name_ko'] if f.get('name_ko') and any('michelin.com/kr/ko' in u for u in urls) else (f.get('name_en') or f.get('name_ko'))
+        keep.append(f)
+    food[c] = keep
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
