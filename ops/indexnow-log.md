@@ -95,6 +95,19 @@
 - https://nadri-guide.pages.dev/ja/disclosure/
 - https://nadri-guide.pages.dev/zh-tw/privacy/
 - https://nadri-guide.pages.dev/zh-tw/disclosure/
+</details>
+
+| 2026-11-30 08:52 KST | https://www.bing.com/indexnow | 8 | HTTP 200 OK, URL submitted | /ko/winter-light-puffer/ /winter-light-puffer/ /ja/winter-light-puffer/ /zh-tw/winter-light-puffer/ /ko/deals/ /deals/ /ja/deals/ /zh-tw/deals/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri-guide.pages.dev/ko/winter-light-puffer/
+- https://nadri-guide.pages.dev/winter-light-puffer/
+- https://nadri-guide.pages.dev/ja/winter-light-puffer/
+- https://nadri-guide.pages.dev/zh-tw/winter-light-puffer/
+- https://nadri-guide.pages.dev/ko/deals/
+- https://nadri-guide.pages.dev/deals/
+- https://nadri-guide.pages.dev/ja/deals/
+- https://nadri-guide.pages.dev/zh-tw/deals/
 
 </details>
 
