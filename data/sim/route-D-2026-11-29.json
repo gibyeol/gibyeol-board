@@ -295,7 +295,7 @@
    "정면의 종묘 돌담",
    "서순라길 입구"
   ],
-  "arrive_ko": "종묘 출입구 외대문(外大門). 앞에는 종묘광장공원이 있어요.",
+  "arrive_ko": "종묘 출입구 외대문(外大門). 가까이에 종묘광장공원이 있어요.",
   "sources": [
    {
     "url": "https://mediahub.seoul.go.kr/archives/2016225",
@@ -328,7 +328,7 @@
   "unverified_ko": [
    "서순라길 입구에서 외대문까지 왼쪽·오른쪽 어느 쪽으로 가는지는 아직 확인하지 못했어요."
   ],
-  "no_direction": true,
+  "no_direction": false,
   "warn_ko": null
  },
  "national-museum-of-korea": {
@@ -641,6 +641,12 @@
     "url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx",
     "quote": "The first floor, N. Playground, is designed like a plaza that flows naturally into the streets of Seongsu.",
     "checked": "2026-11-29"
+   },
+   {
+    "url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx",
+    "quote": "It's a pop-up store",
+    "checked": "2026-11-29",
+    "note": "비짓서울 원문 다음 문장(독립 재검토 확인)"
    }
   ],
   "unverified_ko": [
@@ -685,6 +691,12 @@
     "url": "https://english.visitseoul.net/shopping/MUSINSA-MEGA-STORE-SEONGSU/ENPxwxy2m",
     "quote": "Subway Line 2, Seongsu Station, Exit 3, 475m",
     "checked": "2026-11-29"
+   },
+   {
+    "url": "https://english.visitseoul.net/editorspicks/2025SeoulTrendReportSeongsu-dong/ENNvepwqx",
+    "quote": "It's a pop-up store",
+    "checked": "2026-11-29",
+    "note": "비짓서울 원문 다음 문장(독립 재검토 확인)"
    }
   ],
   "unverified_ko": [
@@ -1379,7 +1391,7 @@
    "언더스탠드에비뉴(횡단보도 맞은편)",
    "경마상(말 조각상)"
   ],
-  "arrive_ko": "횡단보도를 건너 경마상을 지나면 서울숲 안이에요. 첫 구역인 문화예술공원에 가족마당 잔디밭과 숲 놀이터가 있어요.",
+  "arrive_ko": "횡단보도를 건너 경마상을 지나면 서울숲 안이에요. 문화예술공원에 가족마당 잔디밭과 숲 놀이터가 있어요.",
   "sources": [
    {
     "url": "https://seoulforest.or.kr/info/map/",
@@ -1471,11 +1483,11 @@
    {
     "url": "https://mediahub.seoul.go.kr/archives/184061",
     "quote": "혜화역 2번 출구 마로니에 공원, 기업은행 방향",
-    "note": "서울시 미디어허브 2013년(월·일 확인 못 함). 원래 이 장소 unverified_ko에 적혀 있던 인용을 sources로 옮김(route-D 작업에서는 원문을 다시 열지 않음)"
+    "note": "서울시 미디어허브 2013.09.17 (독립 재검토가 원문 날짜·문장 확인)"
    }
   ],
   "unverified_ko": [],
-  "no_direction": true,
+  "no_direction": false,
   "warn_ko": null
  },
  "tongin-market-dosirak": {
@@ -1515,7 +1527,7 @@
    {
     "url": "https://mediahub.seoul.go.kr/archives/182481",
     "quote": "2번 출구 앞에 있는 금천교 시장이 제일 먼저 눈에 보인다",
-    "note": "서울시 미디어허브 2013년(월·일 확인 못 함). 원래 이 장소 unverified_ko에 적혀 있던 인용을 sources로 옮김(route-D 작업에서는 원문을 다시 열지 않음)"
+    "note": "서울시 미디어허브 2013.02.28 (독립 재검토가 원문 날짜·문장 확인)"
    }
   ],
   "unverified_ko": [
@@ -2274,7 +2286,7 @@
     "url": "https://mediahub.seoul.go.kr/archives/1194858",
     "quote": "지하철 9호선 봉은사역 1번 출구에 내리면 맞은편에는 코엑스가 보이고, 주변엔 고개를 치켜들어야 그 높이를 가늠할 수 있을 빌딩이 자리하고 있다. 그 고층 빌딩숲을 지나면 사찰이 하나 나온다.",
     "checked": "2026-11-29",
-    "note": "서울시 미디어허브 날짜 확인 못 함(검토 때 원문 접속 실패. 이전 B 파일 unverified에는 2018이라 적혀 있었음)"
+    "note": "서울시 미디어허브 2018.11.22 (독립 재검토가 원문 날짜 확인)"
    },
    {
     "url": "https://mediahub.seoul.go.kr/archives/2015919",
@@ -2297,9 +2309,7 @@
     "checked": "2026-11-29"
    }
   ],
-  "unverified_ko": [
-   "1번 출구 앞 모습(코엑스·높은 빌딩)은 몇 년 기사인지 아직 확인하지 못했어요. 지금과 다를 수 있어요."
-  ],
+  "unverified_ko": [],
   "no_direction": true,
   "warn_ko": null
  },
@@ -2392,6 +2402,12 @@
     "url": "https://mediahub.seoul.go.kr/archives/2008373",
     "quote": "아니쉬 카푸어의 '큰 나무와 눈'이란 거대한 작품 … '큰 나무와 눈' 옆으로 … 알렉산더 칼더의 '거대한 주름'이 있다.",
     "checked": "2026-11-29"
+   },
+   {
+    "url": "https://mediahub.seoul.go.kr/archives/2008373",
+    "quote": "수십 개의 스테인리스 스틸 공들",
+    "checked": "2026-11-29",
+    "note": "독립 재검토가 원문에서 확인한 문장"
    }
   ],
   "unverified_ko": [
@@ -2403,7 +2419,7 @@
  "war-memorial-of-korea": {
   "exit": "4·6호선 삼각지역 11번 또는 12번 출구 (두 출구 모두 전쟁기념관 쪽으로 나가요. 12번 출구에서 걸어서 약 3분)",
   "steps_ko": [
-   "4·6호선 삼각지역에서 11번이나 12번 출구 쪽 통로로 가요. 이 통로는 '삼각지파출소·전쟁기념관' 쪽으로 나가는 길이고, 벽에 식물 화분과 거울(스테인리스)이 붙어 있어요.",
+   "4·6호선 삼각지역에서 11번이나 12번 출구 쪽 통로로 가요. 이 통로는 '삼각지파출소·전쟁기념관' 쪽으로 나가는 길이고, 벽이 식물과 거울(스테인리스)로 꾸며져 있어요.",
    "출구로 나와 기념관 입구까지 가요. 12번 출구 기준 걸어서 약 3분이고, 길이 단순하고 평탄해 유아차·휠체어도 다니기 편해요.",
    "정문에 들어서면 큰 조형물들이 보여요."
   ],
@@ -2538,7 +2554,7 @@
    "주제정원 입구(마곡나루역 방면) — 방문자안내·매표소·화장실",
    "온실입구 — 방문자안내·매표소·화장실·물품보관소·유모차·휠체어 대여"
   ],
-  "arrive_ko": "공원(열린숲·호수원·습지원)은 연중무휴 무료. 유료 구역인 주제원(온실·주제정원)은 겨울(11~2월) 09:30~17:00(16:00 입장 마감), 월요일 휴관, 어른 5,000원.",
+  "arrive_ko": "공원(열린숲·호수원·습지원)은 연중무휴 무료. 유료 구역인 주제원(온실·주제정원)은 3~10월 09:30~18:00(17:00 입장 마감), 11~2월 09:30~17:00(16:00 입장 마감), 월요일 휴관, 어른 5,000원.",
   "sources": [
    {
     "url": "https://botanicpark.seoul.go.kr/front/introduce/location02.do",

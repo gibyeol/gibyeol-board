@@ -259,10 +259,10 @@ function renderResult(app){
    if(m.route){ var r=m.route;
     var li=function(arr){return '<ol>'+arr.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>';};
     var st=r.steps_ko||[], plain=st.filter(function(x){return typeof x==='string';}), groups=st.filter(function(x){return x&&typeof x==='object';});
-    var srcs=[], seen={}; (r.sources||[]).forEach(function(x){ var u=String(x.url||''), sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'', pg=(u.match(/content\/ko\/([\w-]+)\.md/)||[])[1], nmx=pg?('Nadri '+(PAGEN[pg]||pg)):(SRCN[sh]||sh), href=pg?(BASE+'/'+pg+'/'):u; if(!nmx||seen[nmx]) return; seen[nmx]=1; srcs.push('<a target="_blank" href="'+esc(href)+'">'+esc(nmx)+'</a>'); });
+    var srcs=[], seen={}; (r.sources||[]).forEach(function(x){ var u=String(x.url||''), sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'', pg=(u.match(/content\/ko\/([\w-]+)\.md/)||[])[1], nmx=pg?('Nadri '+(PAGEN[pg]||pg)):(SRCN[sh]||sh), href=pg?(BASE+'/'+pg+'/'):u; if(!nmx) return; var key=href.split('#')[0]; if(seen[key]) return; seen[key]=1; var cnt=srcs.filter(function(x){return x.n===nmx;}).length; srcs.push({n:nmx,h:'<a target="_blank" href="'+esc(href)+'">'+esc(nmx)+(cnt?' '+'①②③④⑤⑥⑦⑧⑨'[cnt]:'')+'</a>'}); }); srcs=srcs.map(function(x){return x.h;});
     h+='<div class="route"><b>🚇 찾아가기</b>'+(r.warn_ko?'<div class="warn">⚠️ '+esc(r.warn_ko)+'</div>':'')+(r.exit?'<div class="rx">'+esc(r.exit)+'</div>':'')
-     +(plain.length?li(plain):'')+groups.map(function(g){return '<div class="rg"><b>'+esc(g.title||'')+'</b>'+li(g.steps||[])+'</div>';}).join('')
-     +(r.no_direction?'<div class="nd">출구에서 어느 쪽으로 가는지는 아직 확인하지 못했어요. 아래 \'네이버 지도에서 길 찾기\'로 방향을 확인하세요.</div>':'')
+     +(plain.length?li(plain):'')+(r.no_direction?'<div class="nd">출구에서 어느 쪽으로 가는지는 아직 확인하지 못했어요. 아래 \'네이버 지도에서 길 찾기\'로 방향을 확인하세요.</div>':'')
+     +groups.map(function(g){return '<div class="rg"><b>'+esc(g.title||'')+'</b>'+li(g.steps||[])+'</div>';}).join('')
      +((r.landmark_ko||[]).length?'<div>👀 가는 길에 보이는 것: '+esc(r.landmark_ko.join(' · '))+'</div>':'')+(r.arrive_ko?'<div>📍 도착하면: '+esc(r.arrive_ko)+'</div>':'')
      +((r.old_years||[]).length?'<div class="uv">🕰 일부 안내는 '+esc(r.old_years.join('·'))+'년 기사 기준이에요. 지금과 다를 수 있어요.</div>':'')
      +((r.unverified_ko||[]).length?'<div class="uv"><b>아직 확인하지 못한 것</b><ul>'+r.unverified_ko.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>':'')
