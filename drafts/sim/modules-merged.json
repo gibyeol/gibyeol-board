@@ -2584,7 +2584,6 @@
    "o_nature"
   ],
   "walk": 3,
-  "walk_note": "판단: 산에 있는 공원이라 3. 오르막 정도는 출처에서 확인 못 함",
   "slot": [
    "morning",
    "afternoon"
@@ -2683,6 +2682,7 @@
    "namdaemun-market"
   ],
   "pair_note": "남대문시장과 같은 회현역(공원 4번 출구, 시장 7번 출구). N서울타워는 공원 안 시설(비짓서울)",
+  "walk_basis": "판단: 산에 있는 공원이라 3. 오르막 정도는 출처에서 확인 못 함",
   "map_q": "남산공원"
  },
  {
@@ -4656,9 +4656,7 @@
   "area": "삼성동(강남구)",
   "area_display": "별마당 도서관",
   "cluster": "gangnam",
-  "tags": [
-   "o_shop"
-  ],
+  "tags": [],
   "tag_note": "무료로 앉아 쉬는 실내 도서관 — 맞는 관심 태그가 없어 experience로 둠. 원두 확인 필요",
   "walk": 1,
   "slot": [

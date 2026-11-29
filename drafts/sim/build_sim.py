@@ -71,7 +71,7 @@ OFFICIAL_OF = {'food_market': 'o_food', 'food_restaurant': 'o_food', 'beauty_sho
 OFFICIAL_SET = {'hanbok-palace': ['o_tradition'], 'namsangol-hanok-village': ['o_tradition'],
                 'bongeunsa-temple': ['o_heritage'],          # 천 년 넘은 절·문화재 → ⑤ 역사 유적지
                 'cu-ramyun-library-hongdae': ['o_food'],     # 편의점 라면 먹기 → ① 식도락
-                'starfield-library-coex': ['o_shop'],        # 스타필드 코엑스몰 안 → ② 쇼핑(추론)
+                'starfield-library-coex': [],                # 무료 도서관: 맞는 공식 항목 없음(독립 검토 — 쇼핑은 근거 약함)
                 'supsok-hanbang-land': []}                   # 찜질방 → ④ 휴양/휴식(rest 태그로 이미 들어감)
 for m in mods:
     tags = list(m.get('tags') or [])
@@ -87,6 +87,7 @@ for m in mods:
         f = (m.get('fit') or {}).get(w)
         if f and f.get('value') is False and '걷기' in (f.get('reason') or ''):
             f['value'] = None; f['reason'] = '오래 걷는 곳: 빼지 않고 표시만 [7eb4ec94#6197] (이전 이유: ' + f['reason'] + ')'
+    if m.get('walk_note'): m['walk_basis'] = m.pop('walk_note')   # 수집 때 판단 메모: 화면에 쓰지 않음
     if m['id'] in WALK_NOTE: m['walk_note'] = WALK_NOTE[m['id']]
 MAPQ = {'gyeongbokgung-morning': '경복궁', 'myeongdong-beauty': '명동', 'myeongdong-night-food-stalls': '명동', 'seongsu-yeonmujang-popups': '성수동 연무장길',
         'dongdaemun-night-fashion': '두타몰', 'evening-palace': '덕수궁', 'hanbok-palace': '경복궁', 'insadong-ikseon-lunch': '인사동', 'euljiro-hipjiro-evening': '을지로 노가리골목',

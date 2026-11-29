@@ -81,7 +81,9 @@ var OFFICIAL = [
 var NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯';
 // 공식 분류에 없는 우리 보기 3개는 '더 맞추기'로 [7eb4ec94#6197]
 var EXTRA = {x_cafe:['cafe_alley','카페·골목'], x_night:['night_view','야경'], x_river:['han_river','한강']};
-var SHORT = {o_food:'식도락',o_shop:'쇼핑',o_nature:'자연경관',o_rest:'휴양/휴식',o_heritage:'고궁/역사 유적지',o_tradition:'전통문화체험',o_museum:'박물관·전시관',o_kpop:'K-POP/한류',o_performance:'공연'};
+// 칩·이유 문구용 이름: 원문 표 이름 그대로, ⑧만 너무 길어 'K-POP/한류'로 줄임(Nadri가 줄임)
+var SHORT = {o_food:'식도락(음식/미식) 관광',o_shop:'쇼핑',o_nature:'자연경관 감상',o_rest:'휴양/휴식',o_heritage:'고궁/역사 유적지 방문',o_tradition:'전통문화체험',o_museum:'박물관, 전시관 관람',o_kpop:'K-POP/한류',o_performance:'연극, 뮤지컬, 발레 등 공연 관람'};
+function josa(w){ var c=String(w).charCodeAt(String(w).length-1); if(c>=0xAC00&&c<=0xD7A3) return (c-0xAC00)%28?'을':'를'; return '을(를)'; }
 var TAGS = [];
 OFFICIAL.forEach(function(o){ TAGS.push([o[0], SHORT[o[0]]||o[1]]); (o[4]||[]).forEach(function(x){TAGS.push(x);}); });
 Object.keys(EXTRA).forEach(function(k){ TAGS.push(EXTRA[k]); });
@@ -122,7 +124,11 @@ var NODATA = ['crowdAvoid']; // options with no data behind them yet: shown, but
 
 var PAGEN = /*PAGEN*/;
 var S = {editing:false, step:-1, a:{days:null,who:null,visit:null,tags:[],pace:null}, opt:{avoid:[],skip:[],must:[]}, plan:0, all:false};
-function load(){ try{ var h=decodeURIComponent(location.hash.slice(1)); if(h){ var o=JSON.parse(h); if(o.a){S.a=o.a;S.opt=o.opt||S.opt;S.step=9;} } }catch(e){} }
+// v2 저장 링크(옛 사진 태그)를 v3 공식 분류로 옮김 — 독립 검토 D
+var OLD = {palace_history:['o_heritage'],experience:['o_tradition'],museum_exhibit:['o_museum'],kpop:['o_kpop'],nature_walk:['o_nature'],rest:['o_rest'],performance:['o_performance'],food_market:['o_food','food_market'],food_restaurant:['o_food','food_restaurant'],beauty_shopping:['o_shop','beauty_shopping'],fashion_shopping:['o_shop','fashion_shopping']};
+var OLDX = {cafe_alley:'x_cafe',night_view:'x_night',han_river:'x_river'};
+function migrate(a,opt){ if(!a||!a.tags||a.tags.some(function(t){return t.indexOf('o_')===0;})) return; var nt=[]; a.tags.forEach(function(t){ (OLD[t]||[]).forEach(function(x){ if(nt.indexOf(x)<0) nt.push(x); }); if(OLDX[t]) opt[OLDX[t]]=true; }); var big=nt.filter(function(t){return t.indexOf('o_')===0;}); if(big.length>5){ var drop=big.slice(5); nt=nt.filter(function(t){return drop.indexOf(t)<0 && drop.indexOf(TAGPARENT[t])<0;}); } a.tags=nt; }
+function load(){ try{ var h=decodeURIComponent(location.hash.slice(1)); if(h){ var o=JSON.parse(h); if(o.a){S.a=o.a;S.opt=o.opt||S.opt;S.opt.avoid=S.opt.avoid||[];S.opt.skip=S.opt.skip||[];S.opt.must=S.opt.must||[];migrate(S.a,S.opt);S.step=9;} } }catch(e){} }
 function save(){ try{ history.replaceState(null,'','#'+encodeURIComponent(JSON.stringify({a:S.a,opt:S.opt}))); }catch(e){} }
 function el(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;}
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -146,11 +152,11 @@ function renderQ(app){
  app.appendChild(top); app.appendChild(el('h2',null,q.q));
  if(q.photo){
   var big=S.a.tags.filter(function(t){return t.indexOf('o_')===0;});
-  app.appendChild(el('p','lead','보기는 2025 외래관광객조사(문화체육관광부·한국관광공사)의 \'방한 중 참여 활동\' 분류예요. 고른 것: '+big.length+'개 (2~5개)'+(big.length>=5?' — 5개까지예요. 바꾸려면 하나를 먼저 빼 주세요.':'')));
+  app.appendChild(el('p','lead','보기는 <a href="https://know.tour.go.kr/stat/fReportsOfForeignerDis19Re.do" target="_blank">2025 외래관광객조사</a>(문화체육관광부·한국관광공사) 【문 8】 참여 활동의 관광 활동 분류예요. 고른 것: '+big.length+'개 (2~5개)'+(big.length>=5?' — 5개까지예요. 바꾸려면 하나를 먼저 빼 주세요.':'')));
   var g=el('div','grid'), later=[];
   OFFICIAL.forEach(function(o,i){
    var usable=MODS.some(function(m){return !m.requires && (m.tags||[]).indexOf(o[0])>=0;});
-   if(!usable){ later.push(NUM[i]+' '+o[1]); return; }
+   if(!usable){ if(o[0]!=='o_performance') later.push(NUM[i]+' '+o[1]); return; }
    var on=S.a.tags.indexOf(o[0])>=0, p=o[3]&&photoFor(o[3]);
    var c=el('button','ph'+(on?' on':''));
    c.innerHTML=(p?'<img src="'+esc(p.image_url)+'" alt="'+esc(o[1])+'" loading="lazy">':'<span class="nt">'+esc(SHORT[o[0]]||o[1])+'</span>')+'<span class="ck">✓</span><b>'+NUM[i]+' '+esc(o[1])+(o[2]?'<small class="ex">'+esc(o[2])+'</small>':'')+'</b>'+(p?'<span class="cr">'+esc(p.credit_line||'')+'</span>':'');
@@ -161,12 +167,12 @@ function renderQ(app){
   // 식도락·쇼핑을 고른 사람에게만 세부 한 번 더 (안 고르면 둘 다)
   OFFICIAL.forEach(function(o,i){
    if(!o[4] || S.a.tags.indexOf(o[0])<0) return;
-   app.appendChild(el('div','optl',esc(NUM[i]+' '+SHORT[o[0]])+'에서 더 끌리는 쪽 <small>(안 고르면 둘 다 넣어요)</small>'));
+   app.appendChild(el('div','optl',esc(NUM[i]+' '+SHORT[o[0]])+'에서 더 끌리는 쪽 <small>(Nadri가 나눈 세부 · 안 고르면 둘 다 넣어요)</small>'));
    var sb=el('div','opt');
    o[4].forEach(function(x){ var b=el('button',S.a.tags.indexOf(x[0])>=0?'on':'',esc(x[1])); b.onclick=function(){var j=S.a.tags.indexOf(x[0]); if(j>=0)S.a.tags.splice(j,1); else S.a.tags.push(x[0]); render();}; sb.appendChild(b); });
    app.appendChild(sb);
   });
-  if(later.length) app.appendChild(el('p','empty','같은 분류의 나머지 '+later.length+'개('+esc(later.join(', '))+')는 일정 재료를 모으는 중이에요. 카페·골목, 야경, 한강은 결과 화면의 \'더 맞추기\'에 있어요.'));
+  app.appendChild(el('p','empty','⑨ 공연 관람은 지금 재료가 표를 미리 사야 하는 곳뿐이라 아직 고를 수 없어요. 나머지 '+later.length+'개('+esc(later.join(', '))+')는 일정 재료를 모으는 중이에요. 카페·골목, 야경, 한강은 공식 분류에 없어서 결과 화면의 \'더 맞추기\'에 있어요.'));
   var nx=el('button','btn main','다음'); nx.disabled=big.length<2; nx.onclick=function(){ if(S.editing){S.step=9;S.editing=false;save();} else S.step++; render();}; app.appendChild(nx); return;
  }
  q.o.forEach(function(o){
@@ -177,7 +183,7 @@ function renderQ(app){
 }
 function reasonText(why){
  return why.map(function(w){
-  if(w.k==='tag'){ var ex=w.v.every(function(t){return Object.keys(EXTRA).some(function(k){return EXTRA[k][0]===t;});}); var nmz=w.v.filter(function(t){return !(t.indexOf('o_')===0 && w.v.some(function(u){return u.indexOf('o_')!==0 && TAGPARENT[u]===t;}));}).map(function(t){return TAGNAME[t];}); return '\''+nmz.join('·')+'\''+(ex?'을 더 맞추기에서 고르셔서':'을 고르셔서'); }
+  if(w.k==='tag'){ var ex=w.v.every(function(t){return Object.keys(EXTRA).some(function(k){return EXTRA[k][0]===t;});}); var nmz=w.v.filter(function(t){return !(t.indexOf('o_')===0 && w.v.some(function(u){return u.indexOf('o_')!==0 && TAGPARENT[u]===t;}));}).map(function(t){return TAGNAME[t];}); var jn=nmz.join('·'); return '\''+jn+'\''+josa(jn)+(ex?' 더 맞추기에서 고르셔서':' 고르셔서'); }
   if(w.k==='first') return '서울이 처음이라 대표적인 곳';
   if(w.k==='repeat') return '다시 오신 분께도 새로운 곳';
   if(w.k==='who') return WHO[S.a.who]+'에게 맞는 곳';

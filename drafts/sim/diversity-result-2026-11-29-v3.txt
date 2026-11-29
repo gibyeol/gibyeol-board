@@ -1,21 +1,21 @@
 무작위 답 200세트(고정 seed), 재료 54곳
-사람 사이(①끼리): 19900쌍 중 기준 통과 15599 (78%)
+사람 사이(①끼리): 19900쌍 중 기준 통과 15530 (78%)
   2: 335/378 (89%)
-  3: 442/496 (89%)
-  4: 559/630 (89%)
-  일수 다름: 13414/17041 (79%)
-  10+: 32/253 (13%)
+  3: 434/496 (88%)
+  4: 550/630 (87%)
+  일수 다름: 13367/17041 (78%)
+  10+: 35/253 (14%)
   day: 172/190 (91%)
-  5-6: 446/561 (80%)
+  5-6: 438/561 (78%)
   7-9: 199/351 (57%)
-한 사람의 일정 3개끼리 모두 1/3 이상 다름: 141/200 (71%)
+한 사람의 일정 3개끼리 모두 1/3 이상 다름: 143/200 (72%)
   2: 19/28
   3: 27/32
-  4: 28/36
+  4: 29/36
   10+: 5/23
   day: 18/20
   5-6: 25/34
-  7-9: 19/27
+  7-9: 20/27
 요청 일수보다 짧은 ① 일정: 0/200 (재료 부족)
-재료별 사용 횟수: [["changdeokgung-secret-garden",293],["hanbok-palace",219],["korean-bbq-evening",207],["seongsu-yeonmujang-popups",199],["seongsu-olive-young-n",195],["namsan-park-walk",181],["myeongdong-duty-free",180],["national-museum-of-korea",174],["myeongdong-beauty",154],["yeouido-hangang-park",153],["jongmyo-shrine",150],["starfield-library-coex",149],["bongeunsa-temple",149],["the-hyundai-seoul",149],["gwangjang-market-food",131],["namdaemun-market",129],["war-memorial-of-korea",123],["dongdaemun-night-fashion",120],["cu-ramyun-library-hongdae",119],["gyeongbokgung-morning",118],["hongdae-r3-fashion",115],["euljiro-hipjiro-evening",112],["cheonggyecheon-walk",106],["n-seoul-tower-evening",105],["leeum-museum-of-art",105],["seoul-botanic-park",104],["ddp-design-plaza",100],["hongdae-kpop-square",98],["evening-palace",98],["insadong-ikseon-lunch",98],["namsangol-hanok-village",94],["bukchon-hanok-village",93],["kpop-hangang-walking-tour",90],["myeongdong-night-food-stalls",87],["garosu-gil",80],["gwanghwamun-square-night",80],["mangwon-market",73],["tongin-market-dosirak",68],["ansan-jarakgil-trail",63],["mangwon-hangang-park",61],["ttukseom-hangang-park",58],["yeonnam-gyeongui-forest",50],["seokchon-lake-walk",47],["seoul-sky-observatory",47],["seoul-forest-walk",44],["naksan-city-wall-night",33],["mangridan-gil",26],["hangang-ramyeon",25],["national-folk-museum",10]]
-해석(자동): 재료 54곳. 약한 곳 — 사람 사이: 10+ 13%, 7-9 57% / 한 사람의 일정 3개끼리: 2 19/28, 10+ 5/23. 가장 많이 쓰인 재료 changdeokgung-secret-garden 293회, 가장 적게 쓰인 재료 national-folk-museum 10회(쏠림). 긴 일정일수록 거의 모든 재료를 쓰게 되어 비슷해진다 — 재료를 더 늘려야 하는 곳.
+재료별 사용 횟수: [["changdeokgung-secret-garden",293],["hanbok-palace",222],["korean-bbq-evening",207],["seongsu-yeonmujang-popups",200],["seongsu-olive-young-n",196],["namsan-park-walk",188],["myeongdong-duty-free",183],["national-museum-of-korea",179],["myeongdong-beauty",160],["yeouido-hangang-park",154],["jongmyo-shrine",152],["the-hyundai-seoul",150],["namdaemun-market",135],["gwangjang-market-food",133],["war-memorial-of-korea",125],["gyeongbokgung-morning",122],["dongdaemun-night-fashion",121],["cu-ramyun-library-hongdae",119],["hongdae-r3-fashion",116],["euljiro-hipjiro-evening",113],["leeum-museum-of-art",109],["n-seoul-tower-evening",106],["cheonggyecheon-walk",106],["seoul-botanic-park",106],["bongeunsa-temple",105],["starfield-library-coex",105],["ddp-design-plaza",101],["hongdae-kpop-square",96],["insadong-ikseon-lunch",96],["namsangol-hanok-village",95],["evening-palace",94],["bukchon-hanok-village",93],["kpop-hangang-walking-tour",92],["myeongdong-night-food-stalls",85],["garosu-gil",82],["gwanghwamun-square-night",80],["mangwon-market",74],["tongin-market-dosirak",70],["ansan-jarakgil-trail",65],["mangwon-hangang-park",61],["ttukseom-hangang-park",58],["yeonnam-gyeongui-forest",51],["seokchon-lake-walk",47],["seoul-sky-observatory",47],["seoul-forest-walk",44],["naksan-city-wall-night",33],["mangridan-gil",27],["hangang-ramyeon",25],["national-folk-museum",11]]
+해석(자동): 재료 54곳. 약한 곳 — 사람 사이: 10+ 14%, 7-9 57% / 한 사람의 일정 3개끼리: 2 19/28, 10+ 5/23. 가장 많이 쓰인 재료 changdeokgung-secret-garden 293회, 가장 적게 쓰인 재료 national-folk-museum 11회(쏠림). 긴 일정일수록 거의 모든 재료를 쓰게 되어 비슷해진다 — 재료를 더 늘려야 하는 곳.
