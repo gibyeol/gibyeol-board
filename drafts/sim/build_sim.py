@@ -174,6 +174,18 @@ if fpj.exists():
         for f in food[c]:
             d = (fp.get('by_item') or {}).get(f.get('name_en'))
             if d in done: f['photo'] = done[d]
+# 장소 카드 사진 (원두 "장소 카드에도 필요해." [7eb4ec94#6454]): data/sim/place-photos-2026-11-30.json
+ppj = R / 'data/sim/place-photos-2026-11-30.json'
+if ppj.exists():
+    (PUB / 'photos' / 'place').mkdir(parents=True, exist_ok=True)
+    pp3 = json.loads(ppj.read_text(encoding='utf-8'))
+    for m in mods:
+        info = pp3.get(m['id'])
+        if not info or not info.get('file'): continue
+        src = R / info['file']
+        if not src.exists(): continue
+        im = Image.open(src).convert('RGB'); im.thumbnail((720, 720)); im.save(PUB / 'photos' / 'place' / (m['id'] + '.webp'), 'WEBP', quality=78)
+        m['photo'] = {'url': 'photos/place/' + m['id'] + '.webp', 'credit': info.get('credit_line'), 'example': bool(info.get('example')), 'caption': info.get('caption_ko')}
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
