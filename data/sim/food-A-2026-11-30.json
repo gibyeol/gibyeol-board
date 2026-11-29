@@ -5,7 +5,7 @@
    "name_en": "Gaeseong Mandu Koong",
    "kind": "식당",
    "what_ko": "할머니 손맛을 이은 개성만두. 세 시간 발효한 반죽이라 만두피가 쫀득하고, 소고기와 채소 열 가지를 여덟 시간 우린 맑은 국물에 담겨 나와요. 한옥을 고친 집이에요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "인사동",
    "address_ko": "종로구 인사동10길 11-3",
    "near_ids": [
@@ -13,7 +13,7 @@
    ],
    "near_basis_ko": "같은 동네(주소가 인사동길). 역·출구·거리는 출처에 없음",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -33,6 +33,12 @@
      "quote": "Bib Gourmand: good quality, good value cooking",
      "checked": "2026-11-30",
      "note": "미쉐린 영문 상세 페이지 구조화 데이터: dateAwarded \"2026\". 가격 표기 ₩ (On a budget)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gaeseong-mandu-koong",
+     "quote": "개성만두 궁 – 빕 구르망; 합리적 가격에 훌륭한 음식 미쉐린 가이드 한국 2026",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -41,16 +47,13 @@
    "name_en": "Halmaejip",
    "kind": "식당",
    "what_ko": "콩나물과 부추만 넣어 시원하고 알싸한 감자탕, 오래 삶아 껍질이 쫀득한 족발. 양이 넉넉해 여럿이 나눠 먹기 좋아요. 신발을 벗고 들어가는 작은 집이고, 골목 끝이라 찾기 쉽지 않다고 미쉐린이 적었어요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "종로구 사직로",
    "address_ko": "종로구 사직로12길 1-5",
-   "near_ids": [
-    "gyeongbokgung-morning",
-    "hanbok-palace"
-   ],
-   "near_basis_ko": "예상: 미쉐린 페이지의 지도 좌표로 재면 경복궁역에서 직선 약 0.2km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음",
+   "near_ids": [],
+   "near_basis_ko": "예상: 미쉐린 페이지의 지도 좌표로 재면 경복궁역에서 직선 약 0.2km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음 → 2026-11-29 near_ids에서 뺌: 같은 동네라는 출처 문장이 없고 직선거리는 우리 계산이라(독립 검토 3절) — 뺀 id: gyeongbokgung-morning, hanbok-palace",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -70,6 +73,12 @@
      "quote": "Bib Gourmand: good quality, good value cooking",
      "checked": "2026-11-30",
      "note": "미쉐린 영문 상세 페이지 구조화 데이터: dateAwarded \"2026\". 가격 표기 ₩ (On a budget)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/halmaejip",
+     "quote": "할매집 – 빕 구르망; 합리적 가격에 훌륭한 음식 미쉐린 가이드 한국 2026",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -78,7 +87,7 @@
    "name_en": "Mijin",
    "kind": "식당",
    "what_ko": "1952년부터 광화문 일대를 지킨 냉메밀국수집. 주전자 가득 담긴 차가운 육수에 고명을 입맛대로 더해 먹어요. 메밀전병은 반 줄씩도 팔아요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "광화문·종로 (르메이에르 종로타운)",
    "address_ko": "종로구 종로 19, 르메이에르 종로타운 116-2호",
    "near_ids": [
@@ -87,7 +96,7 @@
    ],
    "near_basis_ko": "출처 문장 \"광화문 일대\". 역·출구·거리는 출처에 없음",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -115,15 +124,15 @@
    "name_en": "Woo Lae Oak",
    "kind": "식당",
    "what_ko": "1946년부터 이어 온 평양냉면집. 한우 아롱사태를 푹 끓여 소금과 간장으로만 간한 맑은 육수가 이 집의 맛이고, 불고기를 곁들이기 좋아요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망 · 비짓서울 소개",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망 · 서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "을지로4가",
    "address_ko": "중구 창경궁로 62-29",
    "near_ids": [
     "gwangjang-market-food"
    ],
    "near_basis_ko": "같은 역·같은 출구: 비짓서울 \"을지로4가역 4번 출구 99m\", 광장시장 일정도 을지로4가역 4번 출구",
-   "getting_there_ko": "2·5호선 을지로4가역 4번 출구에서 99m (비짓서울)",
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "getting_there_ko": "2·5호선 을지로4가역 4번 출구에서 99m",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -157,7 +166,7 @@
    "name_en": "Cafe Layered Anguk Branch",
    "kind": "카페",
    "what_ko": "살짝 구운 스콘으로 유명한 카페. 바삭한 반죽 속에 크림치즈를 채운 크랜베리 크림치즈 스콘, 흑임자와 앙버터를 합친 흑임자 앙버터 스콘이 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "안국·북촌 입구",
    "address_ko": "종로구 북촌로2길 2-3",
    "near_ids": [
@@ -165,8 +174,8 @@
     "changdeokgung-secret-garden"
    ],
    "near_basis_ko": "같은 역: 안국역(카페는 2번 출구, 일정은 3번 출구)",
-   "getting_there_ko": "3호선 안국역 2번 출구에서 64m (비짓서울)",
-   "price_ko": "플레인 홈메이드 스콘 4,800원 (비짓서울 표기, 가기 전 확인)",
+   "getting_there_ko": "3호선 안국역 2번 출구에서 64m",
+   "price_ko": "플레인 홈메이드 스콘 4,800원",
    "solo_ok": null,
    "sources": [
     {
@@ -202,15 +211,13 @@
    "name_en": "Oilje",
    "kind": "식당",
    "what_ko": "들깨 미역국 한 그릇으로 단골을 붙잡는 집. 맑지만 깊은 육수에 들깨가 고소하게 어우러지고, 가마솥에 끓인 국과 그날 도정한 밥, 낙지젓·갓김치가 함께 나와요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "용산 삼각지 일대 (한강대로62다길)",
    "address_ko": "용산구 한강대로62다길 29",
-   "near_ids": [
-    "war-memorial-of-korea"
-   ],
-   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 전쟁기념관에서 직선 약 0.3km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음",
+   "near_ids": [],
+   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 전쟁기념관에서 직선 약 0.3km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음 → 2026-11-29 near_ids에서 뺌: 같은 동네라는 출처 문장이 없고 직선거리는 우리 계산이라(독립 검토 3절) — 뺀 id: war-memorial-of-korea",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -244,14 +251,14 @@
    "name_en": "Samgakjeong",
    "kind": "식당",
    "what_ko": "삼겹살로 이름난 편안한 동네 고깃집. 볼살인 모소리살과 바삭하게 구운 돼지껍데기를 먹으러 오는 사람도 많아요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "삼각지역 앞",
    "address_ko": "용산구 한강대로 151",
    "near_ids": [
     "war-memorial-of-korea"
    ],
    "near_basis_ko": "같은 역: 삼각지역(식당은 4번 출구, 일정은 11·12번 출구)",
-   "getting_there_ko": "4·6호선 삼각지역 4번 출구에서 104m (비짓서울)",
+   "getting_there_ko": "4·6호선 삼각지역 4번 출구에서 104m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -274,14 +281,14 @@
    "name_en": "Kim Yong-an Patisserie",
    "kind": "디저트",
    "what_ko": "1967년부터 아버지에서 아들로 이어 온 과자점. 달걀 향이 나는 고소하고 바삭한 과자를 지금도 만들어요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "삼각지역 앞",
    "address_ko": "용산구 한강대로 155-1",
    "near_ids": [
     "war-memorial-of-korea"
    ],
    "near_basis_ko": "같은 역: 삼각지역(가게는 4번 출구, 일정은 11·12번 출구)",
-   "getting_there_ko": "4·6호선 삼각지역 4번 출구에서 70m (비짓서울)",
+   "getting_there_ko": "4·6호선 삼각지역 4번 출구에서 70m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -312,7 +319,7 @@
    "name_en": "Myeongdong Kyoja",
    "kind": "식당",
    "what_ko": "1966년부터 이어 온 칼국수·만두집. 메뉴는 네 가지뿐이고, 마늘을 듬뿍 넣은 김치까지 직접 만들어요. 생면은 부드럽고 쫄깃하고, 닭 육수가 진해요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음) · 비짓서울 소개",
+   "list_ko": "미쉐린 가이드 2026 선정 · 서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "명동",
    "address_ko": "중구 명동10길 29",
    "near_ids": [
@@ -320,8 +327,8 @@
     "myeongdong-night-food-stalls"
    ],
    "near_basis_ko": "같은 역·같은 출구: 비짓서울 \"명동역 8번 출구 183m\", 명동 일정도 명동역 8번 출구",
-   "getting_there_ko": "4호선 명동역 8번 출구에서 183m (비짓서울)",
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "getting_there_ko": "4호선 명동역 8번 출구에서 183m",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -353,6 +360,12 @@
      "quote": "Subway Line 4 Myeongdong Station Exit 8, 183m",
      "checked": "2026-11-30",
      "note": "같은 페이지 Transportation 칸(공백만 정리)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja",
+     "quote": "명동 교자 – a restaurant from the 2026 MICHELIN Guide 한국",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -361,7 +374,7 @@
    "name_en": "Seoryung",
    "kind": "식당",
    "what_ko": "면을 100% 순메밀로 뽑는 메밀국수집. 서령 순면·비빔 순면·들기름 순면 중에 고르고, 만두와 항정 제육이 곁들여 나와요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "남대문 (소월로)",
    "address_ko": "중구 소월로 10",
    "near_ids": [
@@ -369,7 +382,7 @@
    ],
    "near_basis_ko": "출처 문장 \"서울 남대문의 서령\". 역·출구·거리는 출처에 없음",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -397,14 +410,14 @@
    "name_en": "Joseonok",
    "kind": "식당",
    "what_ko": "묵은 간장·참기름·마늘·설탕 양념에 하루 동안 재운 소갈비를 숯불에 굽는 집. 양념이 세지 않아 고기 맛이 살아 있어요. 한국전쟁 전에 문을 열었어요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "을지로3가",
    "address_ko": "중구 을지로15길 6-5",
    "near_ids": [
     "euljiro-hipjiro-evening"
    ],
    "near_basis_ko": "같은 역: 을지로3가역(식당은 6번 출구, 일정은 3번 출구)",
-   "getting_there_ko": "2·3호선 을지로3가역 6번 출구에서 67m (비짓서울)",
+   "getting_there_ko": "2·3호선 을지로3가역 6번 출구에서 67m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -427,14 +440,14 @@
    "name_en": "Eulji Dabang",
    "kind": "카페",
    "what_ko": "1985년에 문을 연 옛날 다방. 달걀노른자를 보름달처럼 띄운 쌍화차를 주인이 만드는 법까지 친절하게 설명해 줘요. 높은 빌딩 사이에 옛 찻집 모습 그대로예요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "을지로3가",
    "address_ko": "중구 을지로 124-1, 2층",
    "near_ids": [
     "euljiro-hipjiro-evening"
    ],
    "near_basis_ko": "같은 역: 을지로3가역(다방은 10번 출구, 일정은 3번 출구)",
-   "getting_there_ko": "2·3호선 을지로3가역 10번 출구에서 44m (비짓서울)",
+   "getting_there_ko": "2·3호선 을지로3가역 10번 출구에서 44m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -462,10 +475,10 @@
  "seongsu": [
   {
    "name_ko": "어니언 성수",
-   "name_en": "Cafe Onion (Seongsu)",
+   "name_en": "Onion",
    "kind": "카페",
    "what_ko": "1970년대 공장 건물을 고친 카페. 빵이 20가지가 넘고, 대표 메뉴는 팡도르와 앙버터예요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "성수역 앞",
    "address_ko": "성동구 아차산로9길 8",
    "near_ids": [
@@ -473,7 +486,7 @@
     "seongsu-yeonmujang-popups"
    ],
    "near_basis_ko": "같은 역: 성수역(카페는 2번 출구, 일정은 3·4번 출구)",
-   "getting_there_ko": "2호선 성수역 2번 출구에서 132m (비짓서울)",
+   "getting_there_ko": "2호선 성수역 2번 출구에서 132m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -508,7 +521,7 @@
    "name_en": "Somunnan Seongsu Gamjatang",
    "kind": "식당",
    "what_ko": "성수에서 줄 서서 먹는 감자탕집. 혼자 오면 줄 서지 않고 바로 카운터 혼밥석에 앉을 수 있어요. 번호표 없이 대기석에 앉은 순서대로 안내해요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "성수역 앞",
    "address_ko": "성동구 연무장길 45",
    "near_ids": [
@@ -516,7 +529,7 @@
     "seongsu-yeonmujang-popups"
    ],
    "near_basis_ko": "같은 역·같은 출구: 비짓서울 \"성수역 4번 출구 229m\", 일정도 성수역 4번 출구",
-   "getting_there_ko": "2호선 성수역 4번 출구에서 229m (비짓서울)",
+   "getting_there_ko": "2호선 성수역 4번 출구에서 229m",
    "price_ko": null,
    "solo_ok": true,
    "sources": [
@@ -545,7 +558,7 @@
    "name_en": "Dwaeji Gomtang HAU Seongsu Main Branch",
    "kind": "식당",
    "what_ko": "돼지 육수를 낮은 온도·높은 압력으로 천천히 끓인 맑은 돼지곰탕집. 평양식 물냉면과 돼지 볼살 미역국도 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "성수역 근처",
    "address_ko": "성동구 아차산로7길 36, 1층 2호",
    "near_ids": [
@@ -553,7 +566,7 @@
     "seongsu-yeonmujang-popups"
    ],
    "near_basis_ko": "같은 역: 성수역(식당은 1번 출구, 일정은 3·4번 출구)",
-   "getting_there_ko": "2호선 성수역 1번 출구에서 404m (비짓서울)",
+   "getting_there_ko": "2호선 성수역 1번 출구에서 404m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -578,15 +591,13 @@
    "name_en": "Nishimuramen",
    "kind": "식당",
    "what_ko": "후쿠오카에서 프렌치 레스토랑을 하는 니시무라 타카히토 셰프가 서울에 연 라멘집. 김 오일·청양고추·백김치풍 쯔께모노로 한국식으로 풀었고, 갓 지은 솥밥에 치즈와 라멘 국물을 함께 먹는 밥 요리도 있어요. 혼자 가기 편한 곳이에요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "홍대·연남 (동교로)",
    "address_ko": "마포구 동교로 265, 4층",
-   "near_ids": [
-    "yeonnam-gyeongui-forest"
-   ],
-   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 연남동 경의선숲길 입구 쪽에서 직선 약 0.2km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음",
+   "near_ids": [],
+   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 연남동 경의선숲길 입구 쪽에서 직선 약 0.2km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음 → 2026-11-29 near_ids에서 뺌: 같은 동네라는 출처 문장이 없고 직선거리는 우리 계산이라(독립 검토 3절) — 뺀 id: yeonnam-gyeongui-forest",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": true,
    "sources": [
     {
@@ -620,15 +631,13 @@
    "name_en": "Yakitori Mook",
    "kind": "식당",
    "what_ko": "매일 손질한 토종닭을 화로에 굽는 꼬치집. 수란을 곁들인 츠쿠네와 네기마가 인기예요. 오마카세 값은 시간대마다 다르고 술을 꼭 시켜야 해요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음)",
+   "list_ko": "미쉐린 가이드 2026 선정",
    "area_ko": "연남동 쪽 (성미산로)",
    "address_ko": "마포구 성미산로 165-1",
-   "near_ids": [
-    "yeonnam-gyeongui-forest"
-   ],
-   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 연남동 경의선숲길에서 직선 약 0.3km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음",
+   "near_ids": [],
+   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 연남동 경의선숲길에서 직선 약 0.3km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음 → 2026-11-29 near_ids에서 뺌: 같은 동네라는 출처 문장이 없고 직선거리는 우리 계산이라(독립 검토 3절) — 뺀 id: yeonnam-gyeongui-forest",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계). 오마카세 값은 시간대별로 다름(출처)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩). 오마카세 값은 시간대마다 달라요",
    "solo_ok": true,
    "sources": [
     {
@@ -654,23 +663,28 @@
      "quote": "Yakitori Mook – Seoul - a MICHELIN Guide Restaurant",
      "checked": "2026-11-30",
      "note": "페이지 제목. 별·빕 구르망 표시 없음(목록 카드 배지 없음, 페이지 data-dtm-distinction=\"plate\"). 가격 표기 ₩ (On a budget)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yakitori-mook",
+     "quote": "야키토리 묵 – a restaurant from the 2026 MICHELIN Guide 한국",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
   {
    "name_ko": "설빙 홍대",
-   "name_en": "Sulbing (Hongdae)",
+   "name_en": "Sulbing",
    "kind": "디저트",
    "what_ko": "우유 얼음을 곱게 간 빙수 카페. 고소한 콩가루와 쫄깃한 떡을 올린 인절미설빙이 가장 많이 팔리고, 치즈 가래떡·꿀호떡·떡볶이도 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "홍대입구역 앞",
    "address_ko": "마포구 홍익로6길 15 삼주빌딩 2층",
    "near_ids": [
-    "hongdae-r3-fashion",
-    "cu-ramyun-library-hongdae"
+    "hongdae-r3-fashion"
    ],
-   "near_basis_ko": "같은 역·같은 출구: 비짓서울 \"홍대입구역 9번 출구 126m\", R3 패션 거리 일정도 9번 출구",
-   "getting_there_ko": "2호선·공항철도·경의중앙선 홍대입구역 9번 출구에서 126m (비짓서울)",
+   "near_basis_ko": "같은 역·같은 출구: 비짓서울 \"홍대입구역 9번 출구 126m\", R3 패션 거리 일정도 9번 출구 → 2026-11-29 cu-ramyun-library-hongdae 뺌: CU와의 관계 근거 없음(독립 검토 3절)",
+   "getting_there_ko": "2호선·공항철도·경의중앙선 홍대입구역 9번 출구에서 126m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -695,15 +709,13 @@
    "name_en": "Pyeongyang Myeonok",
    "kind": "식당",
    "what_ko": "장충동에서 3대째 이어 온 평양냉면 노포. 유난히 맑은 육수에 은은한 고기 향, 메밀 향 가득한 면. 김치 없이 속을 꽉 채운 손만두와 얇게 썬 따뜻한 제육도 인기예요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음)",
+   "list_ko": "미쉐린 가이드 2026 선정",
    "area_ko": "장충동 (장충단로)",
    "address_ko": "중구 장충단로 207",
-   "near_ids": [
-    "ddp-design-plaza"
-   ],
-   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 DDP에서 직선 약 0.4km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음",
+   "near_ids": [],
+   "near_basis_ko": "예상: 미쉐린 페이지 지도 좌표로 재면 DDP에서 직선 약 0.4km(우리 계산, 걷는 거리 아님). 역·출구는 출처에 없음 → 2026-11-29 near_ids에서 뺌: 같은 동네라는 출처 문장이 없고 직선거리는 우리 계산이라(독립 검토 3절) — 뺀 id: ddp-design-plaza",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -717,6 +729,12 @@
      "quote": "Pyeongyang Myeonok – Seoul - a MICHELIN Guide Restaurant",
      "checked": "2026-11-30",
      "note": "페이지 제목. 별·빕 구르망 표시 없음(목록 카드 배지 없음, 페이지 data-dtm-distinction=\"plate\"). 가격 표기 ₩ (On a budget)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pyeongyang-myeonok",
+     "quote": "평양면옥 – a restaurant from the 2026 MICHELIN Guide 한국",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -725,14 +743,14 @@
    "name_en": "Jingogae Dongdaemun",
    "kind": "식당",
    "what_ko": "1974년 전국요리경연대회 대상을 받은 한식당. 약재를 넣고 오래 끓인 갈비찜이 부드럽고 맛이 깊어 모든 나이에 사랑받는 메뉴예요. 불고기·전골·게장도 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "동대문역 앞",
    "address_ko": "종로구 종로 301-1",
    "near_ids": [
     "dongdaemun-night-fashion"
    ],
    "near_basis_ko": "같은 역: 동대문역(식당은 2번 출구, 일정은 8번 출구)",
-   "getting_there_ko": "1·4호선 동대문역 2번 출구에서 35m (비짓서울)",
+   "getting_there_ko": "1·4호선 동대문역 2번 출구에서 35m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -758,17 +776,17 @@
   },
   {
    "name_ko": "카페&펍 연무장 던던 동대문점",
-   "name_en": "Cafe & Pub Yeonmujang Dundun Dongdaemun Branch",
+   "name_en": "Cafe & Pub Yeonmujang",
    "kind": "카페",
    "what_ko": "동대문 던던 쇼핑몰 7층. 낮에는 커피와 디저트, 저녁에는 맥주와 하이볼을 파는 펍이에요. 햄버거·피자·파스타·바비큐 플래터도 있고 큰 화면으로 야구·축구를 같이 봐요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "동대문역사문화공원역 앞 (던던 7층)",
    "address_ko": "중구 을지로 264, 7층",
    "near_ids": [
     "ddp-design-plaza"
    ],
    "near_basis_ko": "같은 역: 동대문역사문화공원역(가게는 11번 출구, DDP 일정은 1번 출구)",
-   "getting_there_ko": "2·4·5호선 동대문역사문화공원역 11번 출구에서 12m (비짓서울)",
+   "getting_there_ko": "2·4·5호선 동대문역사문화공원역 11번 출구에서 12m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -793,7 +811,7 @@
    "name_en": "Geumdwaeji Sikdang",
    "kind": "식당",
    "what_ko": "흰 타일에 금색 간판, 식사 시간이 아니어도 줄이 긴 돼지고기 구이집. 뼈 붙은 본삼겹과 등목살 같은 특수 부위를 연탄불에 달군 주물 판에 구워요. 예약은 받지 않아요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망 (요리 분류: 바비큐)",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "신당동",
    "address_ko": "중구 다산로 149",
    "near_ids": [
@@ -801,7 +819,7 @@
    ],
    "near_basis_ko": "\"고깃집의 저녁\"(지역 무관) 후보. 출처 문장 \"신당동 길가\"",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -829,15 +847,15 @@
    "name_en": "Ggupdang",
    "kind": "식당",
    "what_ko": "15일 숙성한 돼지 목살을 비장탄 위에서 빠르게 구워 육즙이 풍부한 집. 고기를 고추냉이 올린 밥과 스시처럼 먹으면 육즙이 밥에 배요. 밥은 꼭 같이 시키라고 미쉐린이 적었어요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망 (요리 분류: 바비큐)",
-   "area_ko": "신사역 앞",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
+   "area_ko": "서초구 강남대로",
    "address_ko": "서초구 강남대로 615",
    "near_ids": [
     "korean-bbq-evening"
    ],
    "near_basis_ko": "\"고깃집의 저녁\"(지역 무관) 후보",
-   "getting_there_ko": "신사역 바로 앞 (미쉐린. 출구 번호는 출처에 없음)",
-   "price_ko": "미쉐린 가격 표기 ₩₩ (₩~₩₩₩₩ 중 두 번째)",
+   "getting_there_ko": "신사역 바로 앞이에요. 가까운 출구는 아래 지도에서 확인하세요.",
+   "price_ko": "가격대: 4단계 중 2단계(미쉐린 ₩₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -859,7 +877,7 @@
    "name_en": "Budnamujip",
    "kind": "식당",
    "what_ko": "1977년부터 이어 온 한우 구이집. 간장 없이 천일염으로만 간한 암소 갈비가 부드럽고 고소해요. 한 집안 3대가 단골인 경우도 많은 동네 터줏대감이에요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음, 요리 분류: 바비큐)",
+   "list_ko": "미쉐린 가이드 2026 선정",
    "area_ko": "서초 (효령로)",
    "address_ko": "서초구 효령로 434",
    "near_ids": [
@@ -867,7 +885,7 @@
    ],
    "near_basis_ko": "\"고깃집의 저녁\"(지역 무관) 후보",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩₩ (₩~₩₩₩₩ 중 두 번째)",
+   "price_ko": "가격대: 4단계 중 2단계(미쉐린 ₩₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -887,6 +905,12 @@
      "quote": "Budnamujip – Seoul - a MICHELIN Guide Restaurant",
      "checked": "2026-11-30",
      "note": "페이지 제목. 별·빕 구르망 표시 없음(목록 카드 배지 없음, 페이지 data-dtm-distinction=\"plate\"). 가격 표기 ₩₩ (A moderate spend)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/budnamujip",
+     "quote": "버드나무집 – a restaurant from the 2026 MICHELIN Guide 한국",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -895,7 +919,7 @@
    "name_en": "Gom Ba Wie",
    "kind": "식당",
    "what_ko": "1983년 삼성동 봉은사 근처에서 시작한 한우 특양·대창구이집. 손질한 양과 대창을 참숯에 구워 고소하고 쫄깃해요. 꽃등심·갈비·차돌박이도 있어요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음, 요리 분류: 바비큐)",
+   "list_ko": "미쉐린 가이드 2026 선정",
    "area_ko": "삼성동 (봉은사 근처)",
    "address_ko": "강남구 영동대로115길 10",
    "near_ids": [
@@ -903,7 +927,7 @@
    ],
    "near_basis_ko": "\"고깃집의 저녁\"(지역 무관) 후보. 출처 문장 \"삼성동 봉은사 인근\"",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩₩ (₩~₩₩₩₩ 중 두 번째)",
+   "price_ko": "가격대: 4단계 중 2단계(미쉐린 ₩₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -923,6 +947,12 @@
      "quote": "Gom Ba Wie – Seoul - a MICHELIN Guide Restaurant",
      "checked": "2026-11-30",
      "note": "페이지 제목. 별·빕 구르망 표시 없음(목록 카드 배지 없음, 페이지 data-dtm-distinction=\"plate\"). 가격 표기 ₩₩ (A moderate spend)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "quote": "곰바위 – a restaurant from the 2026 MICHELIN Guide 한국",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -931,7 +961,7 @@
    "name_en": "Samwon Garden",
    "kind": "식당",
    "what_ko": "최상급 한우를 숙련된 직원이 구워 주는 전통 있는 한국식 바비큐 식당. 정원과 높은 천장·통유리 공간에, 크기별 개별 룸이 있어 여럿이 모이기 좋아요.",
-   "list_ko": "미쉐린 가이드 서울 수록(별·빕 구르망 표시 없음, 요리 분류: 바비큐)",
+   "list_ko": "미쉐린 가이드 선정",
    "area_ko": "강남 (언주로)",
    "address_ko": "강남구 언주로 835",
    "near_ids": [
@@ -939,7 +969,7 @@
    ],
    "near_basis_ko": "\"고깃집의 저녁\"(지역 무관) 후보",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩₩ (₩~₩₩₩₩ 중 두 번째)",
+   "price_ko": "가격대: 4단계 중 2단계(미쉐린 ₩₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -959,6 +989,12 @@
      "quote": "Samwon Garden – Seoul - a MICHELIN Guide Restaurant",
      "checked": "2026-11-30",
      "note": "페이지 제목. 별·빕 구르망 표시 없음(목록 카드 배지 없음, 페이지 data-dtm-distinction=\"plate\"). 가격 표기 ₩₩ (A moderate spend)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/samwon-garden",
+     "quote": "삼원가든 – Seoul - 의 미쉐린 가이드 레스토랑",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 제목. 2026-11-29 추가: 한글 이름 근거(연도 표기 없음: 설명문은 \"a MICHELIN restaurant\")"
     }
    ]
   }
@@ -969,16 +1005,15 @@
    "name_en": "Jungin Myeonok",
    "kind": "식당",
    "what_ko": "세대를 이어 맛을 지켜 온 평양냉면집. 3년 넘은 천일염과 국내산 소고기로 낸 육수, 메밀만 넣어 직접 뽑은 면. 한우 아롱사태 수육과 만두를 곁들이기 좋아요. 점심엔 줄을 설 각오를 하라고 미쉐린이 적었어요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "여의도 (국회대로76길)",
    "address_ko": "영등포구 국회대로76길 10",
    "near_ids": [
-    "the-hyundai-seoul",
     "yeouido-hangang-park"
    ],
-   "near_basis_ko": "같은 동네(여의도. 출처 문장 \"여의도에 위치한\"). 역·출구·거리는 출처에 없음",
+   "near_basis_ko": "같은 동네(여의도. 출처 문장 \"여의도에 위치한\"). 역·출구·거리는 출처에 없음 → 2026-11-29 the-hyundai-seoul 뺌: 거리 근거 없음(독립 검토 3절)",
    "getting_there_ko": null,
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -999,15 +1034,15 @@
    "name_ko": "진주집",
    "name_en": "Jinjujip",
    "kind": "식당",
-   "what_ko": "진한 콩국수로 이름난 집, 근처 직장인 단골집이에요. 비빔국수와 닭칼국수도 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "what_ko": "진한 콩국수로 이름난 집, 근처 직장인 단골집이에요. 매콤한 국수와 닭칼국수도 있어요.",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "여의도역 근처",
    "address_ko": "영등포구 국제금융로6길 33",
    "near_ids": [
     "the-hyundai-seoul"
    ],
    "near_basis_ko": "같은 역: 여의도역(식당은 5번 출구, 더현대 서울 일정은 3번 출구)",
-   "getting_there_ko": "5·9호선 여의도역 5번 출구에서 302m (비짓서울)",
+   "getting_there_ko": "5·9호선 여의도역 5번 출구에서 302m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -1030,15 +1065,15 @@
    "name_en": "Richemont Bakery The Hyundai Seoul Branch",
    "kind": "디저트",
    "what_ko": "1979년 마포에서 시작한 제과점. 달콤하고 고소한 밤 파이가 사랑받고, 밤이 든 빵과 크림을 두툼하게 채운 슈도 권해요. 더현대 서울 지하 1층 식품관에 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "더현대 서울 지하 1층",
    "address_ko": "영등포구 여의대로 108 (더현대 서울 B1)",
    "near_ids": [
     "the-hyundai-seoul"
    ],
    "near_basis_ko": "같은 건물(더현대 서울 지하 1층)",
-   "getting_there_ko": "5호선 여의나루역 1번 출구에서 312m, 더현대 서울 지하 1층 (비짓서울)",
-   "price_ko": "밤 파이 3,500원 (비짓서울 표기, 가기 전 확인)",
+   "getting_there_ko": "5호선 여의나루역 1번 출구에서 312m, 더현대 서울 지하 1층",
+   "price_ko": "밤 파이 3,500원",
    "solo_ok": null,
    "sources": [
     {
@@ -1068,15 +1103,15 @@
    "name_en": "Bicena",
    "kind": "식당",
    "what_ko": "롯데월드타워 81층의 한식 다이닝. 경상도 출신 셰프가 고향 식재료로 차린 계절 메뉴, 특히 돼지 삼겹살과 한 달 숙성한 한우 등심 같은 고기 요리가 장기예요. 창가 자리와 개별 룸에서 서울 전경이 보여요.",
-   "list_ko": "미쉐린 가이드 서울 2026 1스타 · 비짓서울 소개",
+   "list_ko": "미쉐린 가이드 2026 1스타 · 서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "롯데월드타워 81층",
    "address_ko": "송파구 올림픽로 300, 롯데월드타워 81층",
    "near_ids": [
     "seoul-sky-observatory"
    ],
    "near_basis_ko": "같은 건물(롯데월드타워). 비짓서울 \"잠실역 2번 출구 29m\", 서울스카이 일정도 잠실역 2번 출구",
-   "getting_there_ko": "2·8호선 잠실역 2번 출구에서 29m, 롯데월드타워 81층 (비짓서울)",
-   "price_ko": "미쉐린 가격 표기 ₩₩₩ (₩~₩₩₩₩ 중 세 번째, \"Special occasion\")",
+   "getting_there_ko": "2·8호선 잠실역 2번 출구에서 29m, 롯데월드타워 81층",
+   "price_ko": "가격대: 4단계 중 3단계, 특별한 날 가는 값(미쉐린 ₩₩₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -1096,6 +1131,12 @@
      "quote": "Subway Lines 2 / 8 Jamsil Station Exit 2, 29m",
      "checked": "2026-11-30",
      "note": "비짓서울 영문 상세 Transportation 칸(공백만 정리). Edited Date : Jun 24, 2026"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bicena",
+     "quote": "비채나 – 한 개의 별: 고품질 요리 미쉐린 가이드 한국 2026",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
@@ -1104,7 +1145,7 @@
    "name_en": "Hanguk Jip Lotte World Mall",
    "kind": "식당",
    "what_ko": "전주의 이름난 비빔밥집 서울 지점. 미리 비벼 나오는 전주식 비빔밥, 고소하고 부드러운 한우 육회를 올린 육회비빔밥이 있어요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "롯데월드몰 5층",
    "address_ko": "송파구 올림픽로 300, 롯데월드몰 5층",
    "near_ids": [
@@ -1112,8 +1153,8 @@
     "seokchon-lake-walk"
    ],
    "near_basis_ko": "같은 역: 잠실역(식당은 10번 출구, 일정은 2번 출구). 출처가 롯데월드타워를 \"가까운 명소(nearby)\"로 적음",
-   "getting_there_ko": "2·8호선 잠실역 10번 출구에서 330m, 롯데월드몰 5층 (비짓서울)",
-   "price_ko": "육회비빔밥 17,000원 (비짓서울 표기, 가기 전 확인)",
+   "getting_there_ko": "2·8호선 잠실역 10번 출구에서 330m, 롯데월드몰 5층",
+   "price_ko": "육회비빔밥 17,000원",
    "solo_ok": null,
    "sources": [
     {
@@ -1146,8 +1187,8 @@
    "name_ko": "아쿠아가든 카페",
    "name_en": "Aqua Garden Cafe",
    "kind": "카페",
-   "what_ko": "수족관 속 카페. 유목과 수초로 꾸민 큰 수조가 둘러싸고 있어 어느 자리에서든 물속 풍경을 보며 커피를 마셔요. 음료값에 입장료가 들어 있어 다른 카페보다 비싼 편이에요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "what_ko": "수족관 속 카페. 유목과 수초로 꾸민 큰 수조가 둘러싸고 있어 어느 자리에서든 물속 풍경을 보며 커피를 마셔요.",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "롯데월드몰 지하 1층",
    "address_ko": "송파구 올림픽로 300, 롯데월드몰 지하 1층",
    "near_ids": [
@@ -1155,8 +1196,8 @@
     "seokchon-lake-walk"
    ],
    "near_basis_ko": "같은 역: 잠실역(카페는 11번 출구, 일정은 2번 출구)",
-   "getting_there_ko": "2·8호선 잠실역 11번 출구에서 307m, 롯데월드몰 지하 1층 (비짓서울)",
-   "price_ko": "음료값에 입장료 포함, 다른 카페보다 비싼 편 (비짓서울. 금액은 출처에 없음)",
+   "getting_there_ko": "2·8호선 잠실역 11번 출구에서 307m, 롯데월드몰 지하 1층",
+   "price_ko": "음료값에 입장료가 들어 있어 다른 카페보다 비싼 편이에요",
    "solo_ok": null,
    "sources": [
     {
@@ -1186,15 +1227,15 @@
    "name_en": "Pildong Myeonok",
    "kind": "식당",
    "what_ko": "남산골 한옥마을 근처, 수십 년 된 평양냉면집. 섬세한 고기 향과 은은한 감칠맛의 맑은 육수에 단골이 많고, 두툼하고 촉촉한 돼지 수육이 또 하나의 명물이에요.",
-   "list_ko": "미쉐린 가이드 서울 2026 빕 구르망",
+   "list_ko": "미쉐린 가이드 2026 빕 구르망",
    "area_ko": "필동 (충무로역 근처)",
    "address_ko": "중구 서애로 26",
    "near_ids": [
     "namsangol-hanok-village"
    ],
    "near_basis_ko": "출처 문장 \"남산골 한옥마을 인근\", 영문 \"by Chungmuro subway station\". 출구·거리는 출처에 없음",
-   "getting_there_ko": "충무로역 근처 (미쉐린. 출구 번호는 출처에 없음)",
-   "price_ko": "미쉐린 가격 표기 ₩ (₩~₩₩₩₩ 중 첫 단계)",
+   "getting_there_ko": "충무로역 근처예요. 가까운 출구는 아래 지도에서 확인하세요.",
+   "price_ko": "가격대: 4단계 중 가장 낮은 단계(미쉐린 ₩)",
    "solo_ok": null,
    "sources": [
     {
@@ -1220,22 +1261,28 @@
      "quote": "Bib Gourmand: good quality, good value cooking",
      "checked": "2026-11-30",
      "note": "미쉐린 영문 상세 페이지 구조화 데이터: dateAwarded \"2026\". 가격 표기 ₩ (On a budget)"
+    },
+    {
+     "url": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pildong-myeonok",
+     "quote": "필동면옥 – 빕 구르망; 합리적 가격에 훌륭한 음식 미쉐린 가이드 한국 2026",
+     "checked": "2026-11-29",
+     "note": "미쉐린 한국어 상세 페이지 설명문(meta description). 2026-11-29 추가: 한글 이름·등급·연도 근거"
     }
    ]
   },
   {
-   "name_ko": "한국의집 고호재",
-   "name_en": "KOREA HOUSE Kohojae",
+   "name_ko": "고호재",
+   "name_en": "Kohojae",
    "kind": "디저트",
    "what_ko": "한국의집 안에서 전통 가옥 분위기로 즐기는 궁중 디저트. 봄·여름·가을·겨울 재료로 만든 계절 디저트 세트를 예약제로 내요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "충무로역 앞 (한국의집)",
    "address_ko": "중구 퇴계로36길 10",
    "near_ids": [
     "namsangol-hanok-village"
    ],
    "near_basis_ko": "같은 역: 충무로역(고호재는 3번 출구, 남산골 한옥마을 일정은 4번 출구)",
-   "getting_there_ko": "3·4호선 충무로역 3번 출구에서 54m (비짓서울)",
+   "getting_there_ko": "3·4호선 충무로역 3번 출구에서 54m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -1266,14 +1313,14 @@
    "name_en": "Mokro Garden",
    "kind": "카페",
    "what_ko": "꽃과 식물로 가득한 가드닝 카페. 차와 커피, 비건·글루텐프리 디저트를 식물에 둘러싸여 느긋하게 즐겨요.",
-   "list_ko": "비짓서울(서울관광재단) 카페·디저트 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개 · 카페·디저트",
    "area_ko": "서울숲역 근처",
    "address_ko": "성동구 서울숲2길 47, 3~4층",
    "near_ids": [
     "seoul-forest-walk"
    ],
    "near_basis_ko": "같은 역: 서울숲역(카페는 5번 출구, 일정은 3·4번 출구)",
-   "getting_there_ko": "수인분당선 서울숲역 5번 출구에서 263m (비짓서울)",
+   "getting_there_ko": "수인분당선 서울숲역 5번 출구에서 263m",
    "price_ko": null,
    "solo_ok": null,
    "sources": [
@@ -1296,15 +1343,15 @@
    "name_en": "Seongsu-dong Galbi Alley",
    "kind": "식당",
    "what_ko": "양 많고 값싼 돼지갈비 골목. 1970년대 경마장이 생기며 갈빗집이 모였고, 집집마다 양념과 굽는 법이 달라 맛이 조금씩 달라요.",
-   "list_ko": "비짓서울(서울관광재단) 식당 소개",
+   "list_ko": "서울관광재단 ‘비짓서울’ 소개",
    "area_ko": "뚝섬역·서울숲역 사이",
    "address_ko": "성동구 서울숲4길 27",
    "near_ids": [
     "seoul-forest-walk"
    ],
    "near_basis_ko": "같은 역: 서울숲역 4번 출구 406m·뚝섬역 8번 출구 290m(비짓서울). 서울숲 일정도 서울숲역 3·4번, 뚝섬역 8번 출구",
-   "getting_there_ko": "2호선 뚝섬역 8번 출구에서 290m 또는 수인분당선 서울숲역 4번 출구에서 406m (비짓서울)",
-   "price_ko": "\"large servings and low cost\" (비짓서울. 금액은 출처에 없음)",
+   "getting_there_ko": "2호선 뚝섬역 8번 출구에서 290m 또는 수인분당선 서울숲역 4번 출구에서 406m",
+   "price_ko": "양이 많고 값이 싼 편이에요",
    "solo_ok": null,
    "sources": [
     {

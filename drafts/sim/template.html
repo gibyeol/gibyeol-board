@@ -206,7 +206,7 @@ function foodHTML(items,title){ if(!items||!items.length) return ''; var K={'식
  return '<div class="food"><b>'+esc(title)+'</b>'+items.map(function(f){ var u=(f.sources&&f.sources[0]&&f.sources[0].url)||''; var sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'';
   return '<div class="fi"><div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_show||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
    +'<div class="fm">'+[f.area_ko,f.getting_there_ko,f.price_ko,f.solo_ok?'혼밥 가능':''].filter(Boolean).map(esc).join(' · ')+'</div>'
-   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무는 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
+   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무·가격은 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
 function nm(m){ return (m.name&&(m.name.ko||m.name.en))||m.id; }
 function renderResult(app){
  var a=S.a;
