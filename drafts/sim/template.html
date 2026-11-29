@@ -206,7 +206,7 @@ function foodHTML(items,title){ if(!items||!items.length) return ''; var K={'식
  return '<div class="food"><b>'+esc(title)+'</b>'+items.map(function(f){ var u=(f.sources&&f.sources[0]&&f.sources[0].url)||''; var sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'';
   return '<div class="fi"><div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_show||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
    +'<div class="fm">'+[f.area_ko,f.getting_there_ko,f.price_ko,f.solo_ok?'혼밥 가능':''].filter(Boolean).map(esc).join(' · ')+'</div>'
-   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무는 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
+   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무는 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
 function nm(m){ return (m.name&&(m.name.ko||m.name.en))||m.id; }
 function renderResult(app){
  var a=S.a;
@@ -278,7 +278,9 @@ function renderResult(app){
    if(m.map_q) h+='<div class="links"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(m.map_q)+'">네이버 지도에서 \''+esc(m.map_q)+'\' 길 찾기 →</a></div>';
    if(m.caution_ko) h+='<p>⚠️ '+esc(m.caution_ko)+'</p>';
    if((m.links||[]).length) h+='<div class="links">'+m.links.map(function(l){var k=l.replace(/^\//,''); return '<a target="_blank" href="'+BASE+'/'+esc(k)+'/">'+esc(PAGEN[k]||k)+' →</a>';}).join('')+'</div>';
-   var fc=cl(m); if(m.id==='korean-bbq-evening') h+=foodHTML(FOOD['any'],'🥩 고깃집 후보'); else if(!m.rest&&FOOD[fc]){ var near=FOOD[fc].filter(function(f){return (f.near_ids||[]).indexOf(m.id)>=0 && !shownFood[f.name_en];}); if(!near.length) near=FOOD[fc].filter(function(f){return !shownFood[f.name_en];}).slice(0,2); near=near.slice(0,3); near.forEach(function(f){shownFood[f.name_en]=1;}); h+=foodHTML(near,'🍽 이 근처에서 먹기'); }
+   var fc=cl(m), pick=function(list,n){ var r=(list||[]).filter(function(f){return !shownFood[f.name_en];}).slice(0,n); r.forEach(function(f){shownFood[f.name_en]=1;}); return r; };
+   if(m.id==='korean-bbq-evening') h+=foodHTML(pick(FOOD['any'],3),'🥩 고깃집 후보');
+   else if(!m.rest&&FOOD[fc]) h+=foodHTML(pick(FOOD[fc].filter(function(f){return (f.near_ids||[]).indexOf(m.id)>=0;}),3),'🍽 이 근처에서 먹기');
    body.innerHTML=h; det.appendChild(body); box.appendChild(det);
   });
   app.appendChild(box);

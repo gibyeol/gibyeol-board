@@ -155,7 +155,8 @@ for c in list(food):
     for f in food[c]:
         urls = [x.get('url') or '' for x in f.get('sources') or []]
         if 'botanicpark.seoul.go.kr' in ' '.join(urls) and not any('michelin' in u or 'visitseoul' in u for u in urls): continue
-        f['name_show'] = f['name_ko'] if f.get('name_ko') and any('michelin.com/kr/ko' in u for u in urls) else (f.get('name_en') or f.get('name_ko'))
+        quotes = ' '.join(x.get('quote') or '' for x in f.get('sources') or [])
+        f['name_show'] = f['name_ko'] if f.get('name_ko') and f['name_ko'].split(' ')[0] in quotes else (f.get('name_en') or f.get('name_ko'))  # 인용에 한글 이름이 있을 때만 한글 (독립 검토 4)
         keep.append(f)
     food[c] = keep
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
