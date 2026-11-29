@@ -84,3 +84,17 @@
 
 </details>
 
+| 2026-11-29 23:29 KST | https://www.bing.com/indexnow | 8 | HTTP 200 OK, URL submitted | /privacy/ /disclosure/ /ko/privacy/ /ko/disclosure/ /ja/privacy/ /ja/disclosure/ /zh-tw/privacy/ /zh-tw/disclosure/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri-guide.pages.dev/privacy/
+- https://nadri-guide.pages.dev/disclosure/
+- https://nadri-guide.pages.dev/ko/privacy/
+- https://nadri-guide.pages.dev/ko/disclosure/
+- https://nadri-guide.pages.dev/ja/privacy/
+- https://nadri-guide.pages.dev/ja/disclosure/
+- https://nadri-guide.pages.dev/zh-tw/privacy/
+- https://nadri-guide.pages.dev/zh-tw/disclosure/
+
+</details>
+
