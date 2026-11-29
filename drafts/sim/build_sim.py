@@ -103,7 +103,7 @@ MAPQ = {'gyeongbokgung-morning': '경복궁', 'myeongdong-beauty': '명동', 'my
         'dongdaemun-night-fashion': '두타몰', 'evening-palace': '덕수궁', 'hanbok-palace': '경복궁', 'insadong-ikseon-lunch': '인사동', 'euljiro-hipjiro-evening': '을지로 노가리골목',
         'hangang-ramyeon': '여의도한강공원', 'namsan-park-walk': '남산공원', 'seoul-forest-walk': '서울숲', 'naksan-city-wall-night': '낙산공원', 'tongin-market-dosirak': '통인시장',
         'cheonggyecheon-walk': '청계천', 'gwanghwamun-square-night': '광화문광장', 'banpo-rainbow-fountain': '반포한강공원', 'mangwon-hangang-park': '망원한강공원',
-        'seokchon-lake-walk': '석촌호수', 'cu-ramyun-library-hongdae': 'CU 홍대상상점', 'gwangjang-market-food': '광장시장', 'korean-bbq-evening': '', 'kpop-hangang-walking-tour': '',
+        'seokchon-lake-walk': '석촌호수', 'cu-ramyun-library-hongdae': 'CU 홍대상상점', 'gwangjang-market-food': '광장시장', 'korean-bbq-evening': '', 'kpop-hangang-walking-tour': '국립중앙박물관 거울못',
         'midday-hotel-break': '', 'slow-last-morning': ''}
 for m in mods:
     m['map_q'] = MAPQ.get(m['id'], re.split(r'[:(]', m['name'].get('ko') or '')[0].strip())
