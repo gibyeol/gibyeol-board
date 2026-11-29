@@ -143,7 +143,12 @@ pagen = {}
 for f in (R / 'content/ko').glob('*.md'):
     m = re.search(r'^title:\s*(.+)$', f.read_text(encoding='utf-8'), re.M)
     if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
-out = t.replace('/*PAGEN*/', js(pagen)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
+# 근처에서 먹기 (원두 "그렇게 진행해" [7eb4ec94#6410]): data/sim/food-*-2026-11-30.json {cluster: [항목]}
+food = {}
+for ff in sorted(R.glob('data/sim/food-*-2026-11-30.json')):
+    for c, items in json.loads(ff.read_text(encoding='utf-8')).items():
+        if isinstance(items, list): food.setdefault(c, []).extend(items)
+out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
 (D / 'modules-merged.json').write_text(json.dumps(mods, ensure_ascii=False, indent=1), encoding='utf-8')

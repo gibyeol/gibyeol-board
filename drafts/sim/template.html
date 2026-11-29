@@ -43,7 +43,7 @@ details.more summary{font-weight:700;cursor:pointer}
 .blk summary{list-style:none;padding:12px 16px;cursor:pointer}.blk summary::-webkit-details-marker{display:none}
 .blk .when{font-size:12px;color:var(--sub)}.blk .nm{font-size:17px;font-weight:700}.blk .why{font-size:14px;color:var(--acc)}
 .blk .go{font-size:14px;color:var(--sub)}
-.blk .body{padding:0 16px 14px;font-size:14px}.blk ul{margin:6px 0;padding-left:18px}.src{font-size:12px;color:var(--faint)}.badge{display:inline-block;font-size:12px;background:#fff1d6;color:#7a4a00;border-radius:6px;padding:1px 7px;margin:3px 4px 0 0}.warn{font-size:13px;color:#7a4a00}.route{background:#eef5ff;border-radius:8px;padding:8px 10px;margin:8px 0}.route ol{margin:4px 0 4px 18px;padding:0}.route .rx{font-weight:600}.route .rg{margin-top:6px}.route .nd{color:#7a4a00;margin:4px 0}.route ul{margin:4px 0 0 18px;padding:0}.walk{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#7a2e00;background:#ffe3c7;border:1.5px solid #e8893a;border-radius:8px;padding:3px 10px}.ph b small.ex{display:block;font-weight:400;font-size:11px;opacity:.85}
+.blk .body{padding:0 16px 14px;font-size:14px}.blk ul{margin:6px 0;padding-left:18px}.src{font-size:12px;color:var(--faint)}.badge{display:inline-block;font-size:12px;background:#fff1d6;color:#7a4a00;border-radius:6px;padding:1px 7px;margin:3px 4px 0 0}.warn{font-size:13px;color:#7a4a00}.food{background:#fff7ec;border-radius:8px;padding:8px 10px;margin:8px 0}.food .fi{border-top:1px solid #f1dfc6;padding:6px 0}.food .fl{font-size:11px;background:#ffe7c2;border-radius:5px;padding:0 5px}.food .fm{font-size:12px;color:#6b5a45}.route{background:#eef5ff;border-radius:8px;padding:8px 10px;margin:8px 0}.route ol{margin:4px 0 4px 18px;padding:0}.route .rx{font-weight:600}.route .rg{margin-top:6px}.route .nd{color:#7a4a00;margin:4px 0}.route ul{margin:4px 0 0 18px;padding:0}.walk{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#7a2e00;background:#ffe3c7;border:1.5px solid #e8893a;border-radius:8px;padding:3px 10px}.ph b small.ex{display:block;font-weight:400;font-size:11px;opacity:.85}
 .uv{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 10px;margin:6px 0}
 .links a{display:inline-block;margin:4px 8px 0 0;color:var(--acc)}
 .conn a{display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.conn a:first-child{border-top:0}
@@ -59,6 +59,7 @@ footer{font-size:13px;color:var(--faint);margin:24px 0}
 var MODS = /*MODULES*/;
 var PHOTOS = /*PHOTOS*/;
 var CLUSTERS = /*CLUSTERS*/;
+var FOOD = /*FOOD*/;
 var BASE = 'https://nadri-guide.pages.dev/ko';
 NadriSim.setClusters(CLUSTERS);
 
@@ -200,6 +201,12 @@ function reasonText(why){
   return '';
  }).filter(Boolean).slice(0,2).join(' · ');
 }
+function cl(m){ return m.cluster||CLUSTERS[m.id]||CLUSTERS[m.area]||m.area; }
+function foodHTML(items,title){ if(!items||!items.length) return ''; var K={'식당':'🍚','카페':'☕','디저트':'🍰','야식':'🌙'};
+ return '<div class="food"><b>'+esc(title)+'</b>'+items.map(function(f){ var u=(f.sources&&f.sources[0]&&f.sources[0].url)||''; var sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'';
+  return '<div class="fi"><div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_ko||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
+   +'<div class="fm">'+[f.area_ko,f.getting_there_ko,f.price_ko,f.solo_ok?'혼밥 가능':''].filter(Boolean).map(esc).join(' · ')+'</div>'
+   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.name_ko||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무는 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
 function nm(m){ return (m.name&&(m.name.ko||m.name.en))||m.id; }
 function renderResult(app){
  var a=S.a;
@@ -248,6 +255,7 @@ function renderResult(app){
   box.appendChild(el('div','dayh','<b>'+d.day+'일차</b><span class="when">'+(di===0&&p.days.length>1&&!S.opt.arriveEarly?'도착하는 날':(last&&!S.opt.leaveLate?'떠나는 날 — 오후엔 공항으로':''))+'</span>'));
   var L=LESSONS[di%LESSONS.length]; box.appendChild(el('p','lesson','🧭 오늘의 서울 사용법 — '+esc(L[0])+' <a href="'+BASE+'/'+L[1]+'/" target="_blank">'+esc(L[2])+' →</a>'));
   if(!d.blocks.length) box.appendChild(el('p','empty',' 　이 날은 비워 뒀어요(재료 부족).'));
+  var shownFood={};
   d.blocks.forEach(function(b){
    var m=b.m, det=el('details','blk');
    var go=m.getting_there?{text_ko:m.getting_there}:null;
@@ -270,6 +278,7 @@ function renderResult(app){
    if(m.map_q) h+='<div class="links"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(m.map_q)+'">네이버 지도에서 \''+esc(m.map_q)+'\' 길 찾기 →</a></div>';
    if(m.caution_ko) h+='<p>⚠️ '+esc(m.caution_ko)+'</p>';
    if((m.links||[]).length) h+='<div class="links">'+m.links.map(function(l){var k=l.replace(/^\//,''); return '<a target="_blank" href="'+BASE+'/'+esc(k)+'/">'+esc(PAGEN[k]||k)+' →</a>';}).join('')+'</div>';
+   var fc=cl(m); if(m.id==='korean-bbq-evening') h+=foodHTML(FOOD['any'],'🥩 고깃집 후보'); else if(FOOD[fc]&&!shownFood[fc]){ shownFood[fc]=1; h+=foodHTML(FOOD[fc],'🍽 이 근처에서 먹기'); }
    body.innerHTML=h; det.appendChild(body); box.appendChild(det);
   });
   app.appendChild(box);
