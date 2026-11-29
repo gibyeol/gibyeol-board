@@ -159,6 +159,21 @@ for c in list(food):
         f['name_show'] = f['name_ko'] if f.get('name_ko') and f['name_ko'].split(' ')[0] in quotes else (f.get('name_en') or f.get('name_ko'))  # 인용에 한글 이름이 있을 때만 한글 (독립 검토 4)
         keep.append(f)
     food[c] = keep
+# 음식 예시 사진 (원두 [7eb4ec94#6448], 원칙 '예시' 사진 [7eb4ec94#1771]): data/sim/food-photos-2026-11-30.json
+fpj = R / 'data/sim/food-photos-2026-11-30.json'
+if fpj.exists():
+    fp = json.loads(fpj.read_text(encoding='utf-8'))
+    (PUB / 'photos' / 'food').mkdir(parents=True, exist_ok=True)
+    done = {}
+    for dish, info in (fp.get('by_dish') or {}).items():
+        src = R / info['file'] if not str(info['file']).startswith('/') else pathlib.Path(info['file'])
+        if not src.exists(): continue
+        im = Image.open(src).convert('RGB'); im.thumbnail((480, 480)); im.save(PUB / 'photos' / 'food' / (dish + '.webp'), 'WEBP', quality=78)
+        done[dish] = {'url': 'photos/food/' + dish + '.webp', 'credit': info.get('credit_line'), 'dish_ko': info.get('dish_ko')}
+    for c in food:
+        for f in food[c]:
+            d = (fp.get('by_item') or {}).get(f.get('name_en'))
+            if d in done: f['photo'] = done[d]
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
