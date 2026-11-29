@@ -9,7 +9,8 @@
   },
   "area": "광화문·경복궁(종로)",
   "tags": [
-   "palace_history"
+   "palace_history",
+   "o_heritage"
   ],
   "walk": 2,
   "slot": [
@@ -144,7 +145,9 @@
   "area": "안국·창덕궁(종로)",
   "tags": [
    "palace_history",
-   "nature_walk"
+   "nature_walk",
+   "o_heritage",
+   "o_nature"
   ],
   "tag_note": "nature_walk는 페이지의 '조용하고 푸른 곳'(palaces.md:24)과 연못 정원 해설 산책(palaces.md:72)을 근거로 한 판단. 산·공원 산책과 같은 종류인지는 원두 확인 필요",
   "walk": 3,
@@ -167,12 +170,12 @@
     "reason": null
    },
    "kids": {
-    "value": false,
-    "reason": "해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6"
+    "value": null,
+    "reason": "오래 걷는 곳: 빼지 않고 표시만 [7eb4ec94#6197] (이전 이유: 해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6)"
    },
    "seniors": {
-    "value": false,
-    "reason": "해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6"
+    "value": null,
+    "reason": "오래 걷는 곳: 빼지 않고 표시만 [7eb4ec94#6197] (이전 이유: 해설사와 70~90분 걷기, 예약 필요(palaces.md) — 검토 A6)"
    }
   },
   "first_timer": true,
@@ -250,6 +253,7 @@
    "수요일 무료 시행 여부"
   ],
   "badge": "월요일 쉼 · 후원 예약 필요",
+  "walk_note": "해설사와 70~90분 걸어요",
   "map_q": "창덕궁 후원"
  },
  {
@@ -263,7 +267,8 @@
   "area": "북촌(종로, 경복궁과 창덕궁 사이)",
   "tags": [
    "palace_history",
-   "cafe_alley"
+   "cafe_alley",
+   "o_heritage"
   ],
   "tag_note": "cafe_alley는 '한옥 골목'(first-trip.md:58) 근거. 북촌의 카페 정보는 페이지에 없음",
   "walk": 2,
@@ -386,7 +391,8 @@
   "area": "덕수궁 또는 창경궁(위치는 페이지에 없음)",
   "tags": [
    "palace_history",
-   "night_view"
+   "night_view",
+   "o_heritage"
   ],
   "tag_note": "night_view는 '해 진 뒤 궁을 걷는다'(palaces.md:16) 근거. 전망대식 야경과는 다름",
   "walk": 2,
@@ -494,7 +500,8 @@
   },
   "area": "종묘(종로, 위치 세부는 페이지에 없음)",
   "tags": [
-   "palace_history"
+   "palace_history",
+   "o_heritage"
   ],
   "walk": 2,
   "slot": [
@@ -611,8 +618,9 @@
   "name_note": "페이지 소제목 'Hanbok: is renting worth it?'(palaces.md:62)을 바탕으로 만든 모듈 이름",
   "area": "궁궐 한 곳 주변(경복궁 등)",
   "tags": [
-   "experience",
-   "palace_history"
+   "palace_history",
+   "o_heritage",
+   "o_tradition"
   ],
   "walk": 2,
   "slot": [
@@ -709,7 +717,8 @@
   },
   "area": null,
   "tags": [
-   "museum_exhibit"
+   "museum_exhibit",
+   "o_museum"
   ],
   "walk": 2,
   "slot": [
@@ -921,7 +930,8 @@
   },
   "area": "명동",
   "tags": [
-   "beauty_shopping"
+   "beauty_shopping",
+   "o_shop"
   ],
   "walk": 2,
   "slot": [
@@ -1036,7 +1046,8 @@
   },
   "area": "명동",
   "tags": [
-   "food_market"
+   "food_market",
+   "o_food"
   ],
   "walk": 2,
   "slot": [
@@ -1132,7 +1143,8 @@
   },
   "area": "명동(을지로입구)",
   "tags": [
-   "beauty_shopping"
+   "beauty_shopping",
+   "o_shop"
   ],
   "tag_note": "면세점 페이지가 향수·수입 화장품을 대표 품목으로 듦(duty-free.md:19). 명품·주류 등 다른 품목도 있음",
   "walk": 1,
@@ -1218,7 +1230,8 @@
   },
   "area": "성수",
   "tags": [
-   "beauty_shopping"
+   "beauty_shopping",
+   "o_shop"
   ],
   "walk": 1,
   "slot": [
@@ -1309,7 +1322,8 @@
   "area": "성수(연무장길)",
   "tags": [
    "fashion_shopping",
-   "cafe_alley"
+   "cafe_alley",
+   "o_shop"
   ],
   "tag_note": "cafe_alley는 '팝업스토어와 카페가 가득'(seoul-areas.md:69) 근거. 개별 카페 정보는 페이지에 없음",
   "walk": 2,
@@ -1415,7 +1429,8 @@
   },
   "area": "홍대",
   "tags": [
-   "fashion_shopping"
+   "fashion_shopping",
+   "o_shop"
   ],
   "walk": 2,
   "slot": [
@@ -1511,7 +1526,8 @@
   "name_note": "매장 이름은 4개 언어 페이지 모두 'K-Pop Square'로 씀(shopping-streets.md:77)",
   "area": "홍대",
   "tags": [
-   "kpop"
+   "kpop",
+   "o_kpop"
   ],
   "walk": 1,
   "slot": [
@@ -1597,7 +1613,8 @@
   },
   "area": "동대문",
   "tags": [
-   "fashion_shopping"
+   "fashion_shopping",
+   "o_shop"
   ],
   "walk": 2,
   "slot": [
@@ -1680,7 +1697,7 @@
   },
   "area": "홍대(마포구 서교동)",
   "tags": [
-   "experience"
+   "o_food"
   ],
   "tag_note": "짧은 체험이라 반나절을 혼자 채우지 못함 — 홍대 모듈과 묶어 쓰기(pair_with)",
   "walk": 1,
@@ -1777,7 +1794,8 @@
   "name_note": "장소 표기는 money.md:13 각 언어(ko '광장시장·남대문 먹거리', ja '広蔵市場・南大門の食べ歩き', zh-tw '廣藏市場、南大門小吃')",
   "area": "광장시장(위치 세부는 페이지에 없음)",
   "tags": [
-   "food_market"
+   "food_market",
+   "o_food"
   ],
   "walk": 2,
   "slot": [
@@ -1894,7 +1912,8 @@
   },
   "area": "어디든(숙소 근처 등) — 특정 식당 없음",
   "tags": [
-   "food_restaurant"
+   "food_restaurant",
+   "o_food"
   ],
   "walk": 1,
   "slot": [
@@ -1986,7 +2005,8 @@
   },
   "area": "인사동·익선동(종로)",
   "tags": [
-   "food_restaurant"
+   "food_restaurant",
+   "o_food"
   ],
   "walk": 1,
   "slot": [
@@ -2077,7 +2097,8 @@
   },
   "area": "을지로",
   "tags": [
-   "food_restaurant"
+   "food_restaurant",
+   "o_food"
   ],
   "tag_note": "술집 골목(seoul-areas.md:57) — 카페 태그 뺌(검토 A5)",
   "walk": 2,
@@ -2289,7 +2310,9 @@
   "area": "송파(올림픽공원)",
   "tags": [
    "kpop",
-   "performance"
+   "performance",
+   "o_kpop",
+   "o_performance"
   ],
   "walk": 2,
   "slot": [
@@ -2395,7 +2418,8 @@
   "name_note": "first-trip.md:60 각 언어 문장에서 따온 이름",
   "area": "숙소",
   "tags": [
-   "rest"
+   "rest",
+   "o_rest"
   ],
   "walk": 1,
   "slot": [
@@ -2460,7 +2484,8 @@
   },
   "area": "숙소 근처",
   "tags": [
-   "rest"
+   "rest",
+   "o_rest"
   ],
   "walk": 1,
   "slot": [
@@ -2555,7 +2580,8 @@
   "area_display": "남산공원",
   "cluster": "namsan",
   "tags": [
-   "nature_walk"
+   "nature_walk",
+   "o_nature"
   ],
   "walk": 3,
   "walk_note": "판단: 산에 있는 공원이라 3. 오르막 정도는 출처에서 확인 못 함",
@@ -2671,8 +2697,9 @@
   "area_display": "남산골 한옥마을",
   "cluster": "namsan",
   "tags": [
-   "experience",
-   "palace_history"
+   "palace_history",
+   "o_heritage",
+   "o_tradition"
   ],
   "tag_note": "experience는 한옥 안을 둘러보는 것, palace_history는 조선 시대 집이라는 근거(비짓서울). 궁궐과 같은 종류인지는 원두 확인 필요",
   "walk": 1,
@@ -2785,7 +2812,8 @@
   "area_display": "남대문시장",
   "cluster": "myeongdong",
   "tags": [
-   "food_market"
+   "food_market",
+   "o_food"
   ],
   "walk": 2,
   "slot": [
@@ -2897,7 +2925,8 @@
   "area_display": "서울숲",
   "cluster": "seoul-forest",
   "tags": [
-   "nature_walk"
+   "nature_walk",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -3008,7 +3037,8 @@
   "cluster": "naksan",
   "tags": [
    "night_view",
-   "nature_walk"
+   "nature_walk",
+   "o_nature"
   ],
   "walk": 3,
   "slot": [
@@ -3121,7 +3151,8 @@
   "area_display": "통인시장",
   "cluster": "seochon",
   "tags": [
-   "food_market"
+   "food_market",
+   "o_food"
   ],
   "walk": 1,
   "slot": [
@@ -3230,7 +3261,8 @@
   "area_display": "국립민속박물관",
   "cluster": "jongno",
   "tags": [
-   "museum_exhibit"
+   "museum_exhibit",
+   "o_museum"
   ],
   "walk": 1,
   "slot": [
@@ -3344,7 +3376,8 @@
   "cluster": "jongno",
   "tags": [
    "nature_walk",
-   "night_view"
+   "night_view",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -3451,7 +3484,8 @@
   "cluster": "jongno",
   "tags": [
    "night_view",
-   "museum_exhibit"
+   "museum_exhibit",
+   "o_museum"
   ],
   "tag_note": "museum_exhibit는 광장 지하 세종이야기 전시관 근거. 전시관 시간은 확인 못 함",
   "walk": 1,
@@ -3671,7 +3705,9 @@
   "cluster": "yeouido",
   "tags": [
    "fashion_shopping",
-   "food_restaurant"
+   "food_restaurant",
+   "o_shop",
+   "o_food"
   ],
   "tag_note": "fashion_shopping은 백화점이라는 판단, food_restaurant는 지하 1층 디저트 매장 기사 근거. 매장 구성은 확인 못 함",
   "walk": 1,
@@ -3995,7 +4031,8 @@
   "area_display": "망원시장",
   "cluster": "mapo-mangwon",
   "tags": [
-   "food_market"
+   "food_market",
+   "o_food"
   ],
   "walk": 1,
   "slot": [
@@ -4310,7 +4347,8 @@
   "cluster": "hongdae",
   "tags": [
    "nature_walk",
-   "cafe_alley"
+   "cafe_alley",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -4515,7 +4553,8 @@
   "cluster": "songpa",
   "tags": [
    "nature_walk",
-   "night_view"
+   "night_view",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -4618,7 +4657,7 @@
   "area_display": "별마당 도서관",
   "cluster": "gangnam",
   "tags": [
-   "experience"
+   "o_shop"
   ],
   "tag_note": "무료로 앉아 쉬는 실내 도서관 — 맞는 관심 태그가 없어 experience로 둠. 원두 확인 필요",
   "walk": 1,
@@ -4716,7 +4755,7 @@
   "area_display": "봉은사",
   "cluster": "gangnam",
   "tags": [
-   "experience"
+   "o_heritage"
   ],
   "tag_note": "experience는 템플스테이·불교 문화 프로그램 근거. 둘러보기만 할 때는 맞는 태그 없음",
   "walk": 1,
@@ -4823,7 +4862,8 @@
   "cluster": "gangnam-sinsa",
   "tags": [
    "fashion_shopping",
-   "cafe_alley"
+   "cafe_alley",
+   "o_shop"
   ],
   "walk": 2,
   "slot": [
@@ -4925,7 +4965,8 @@
   "area_display": "리움미술관",
   "cluster": "itaewon-hannam",
   "tags": [
-   "museum_exhibit"
+   "museum_exhibit",
+   "o_museum"
   ],
   "walk": 1,
   "slot": [
@@ -5027,7 +5068,8 @@
   "area_display": "전쟁기념관",
   "cluster": "yongsan",
   "tags": [
-   "museum_exhibit"
+   "museum_exhibit",
+   "o_museum"
   ],
   "walk": 2,
   "slot": [
@@ -5122,7 +5164,8 @@
   "cluster": "yongsan",
   "tags": [
    "kpop",
-   "han_river"
+   "han_river",
+   "o_kpop"
   ],
   "walk": 3,
   "slot": [
@@ -5235,7 +5278,8 @@
   "area_display": "서울식물원",
   "cluster": "gangseo-magok",
   "tags": [
-   "nature_walk"
+   "nature_walk",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -5337,7 +5381,8 @@
   "area_display": "안산자락길",
   "cluster": "seodaemun",
   "tags": [
-   "nature_walk"
+   "nature_walk",
+   "o_nature"
   ],
   "walk": 2,
   "slot": [
@@ -5444,8 +5489,8 @@
   "area_display": "숲속한방랜드",
   "cluster": "seodaemun",
   "tags": [
-   "experience",
-   "rest"
+   "rest",
+   "o_rest"
   ],
   "walk": 1,
   "slot": [
@@ -5548,7 +5593,8 @@
   "cluster": "dongdaemun",
   "tags": [
    "museum_exhibit",
-   "night_view"
+   "night_view",
+   "o_museum"
   ],
   "tag_note": "museum_exhibit는 디자인 전시, night_view는 계절 행사 서울라이트 근거. 서울라이트 기간이 아니면 night_view 약함",
   "walk": 1,

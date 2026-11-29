@@ -7,11 +7,14 @@ const fs=require('fs'), path=require('path'), S=require('./sim-engine.js');
 const R=path.join(__dirname,'..','..');
 const mods=JSON.parse(fs.readFileSync(path.join(__dirname,'modules-merged.json'),'utf8')).map(m=>{ if((m.tags||[]).includes('rest')) m.rest=true; if(m.walk==null) m.walk=1; return m;});
 S.setClusters(JSON.parse(fs.readFileSync(path.join(__dirname,'clusters-merged.json'),'utf8')));
-const TAGS=['food_market','food_restaurant','cafe_alley','beauty_shopping','fashion_shopping','palace_history','kpop','night_view','nature_walk','han_river','museum_exhibit','experience','rest'];
+// v3: answer = official activity categories (2~5) + optional sub choice for 식도락·쇼핑 [7eb4ec94#6197]
+const TAGS=['o_food','o_shop','o_nature','o_rest','o_heritage','o_tradition','o_museum','o_kpop'];
+const SUB={o_food:['food_market','food_restaurant'],o_shop:['beauty_shopping','fashion_shopping']};
+const pickTags=(k)=>{ const t=[...TAGS].sort(()=>r()-0.5).slice(0,k); t.slice().forEach(o=>{ if(SUB[o]&&r()<0.5) t.push(SUB[o][Math.floor(r()*2)]); }); return t; };
 const DAYS=['day','2','3','4','5-6','7-9','10+'],WHO=['solo','couple','friends','kids','seniors'],VIS=['first','again','many'],PACE=['slow','normal','full'];
 const N={day:1,'2':2,'3':3,'4':4,'5-6':5,'7-9':7,'10+':10};
 let s=20261129; const r=()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;};
-const sets=[]; for(let i=0;i<200;i++){ const k=3+Math.floor(r()*5); sets.push({days:DAYS[Math.floor(r()*7)],who:WHO[Math.floor(r()*5)],visit:VIS[Math.floor(r()*3)],tags:[...TAGS].sort(()=>r()-0.5).slice(0,k),pace:PACE[Math.floor(r()*3)]}); }
+const sets=[]; for(let i=0;i<200;i++){ const k=2+Math.floor(r()*4); sets.push({days:DAYS[Math.floor(r()*7)],who:WHO[Math.floor(r()*5)],visit:VIS[Math.floor(r()*3)],tags:pickTags(k),pace:PACE[Math.floor(r()*3)]}); }
 const P=sets.map(a=>S.plans(mods,a,{}));
 const byDays={}; let pairs=0, ok=0;
 for(let i=0;i<sets.length;i++)for(let j=i+1;j<sets.length;j++){

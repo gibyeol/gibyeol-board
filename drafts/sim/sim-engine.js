@@ -1,6 +1,7 @@
 /* Nadri trip simulator — prototype engine (draft, not on the site).
    Design: trendmin-threads ops/review/simulator-design-draft-2026-11-29.md (owner: "6가지 사항에 대해서는 전부 추천대로 일단 진행해서 프로토타입 만들고" [7eb4ec94#5589]).
    Pure rules, no AI call: answers -> score half-day modules -> 3 different plans.
+   v3 (2026-11-29 night): no long-walk exclusion by who [7eb4ec94#6197]; answer tags include official activity categories (o_*) [7eb4ec94#6197].
    v2 after independent review (2026-11-29): last day = slow morning only, max 2 areas a day (1 on arrival),
    rest at most once a day and never alone, short modules come with a partner, honest reasons, short plans reported.
    Works in the browser (window.NadriSim) and in node (module.exports). */
@@ -37,7 +38,7 @@
   function score(m, a, opt) {
     var why = [], s = 0;
     if (m.rest) { // rest modules: only the rest reason
-      s = (a.pace === 'slow' || opt.rest || a.tags.indexOf('rest') >= 0) ? 5 : 0;
+      s = (a.pace === 'slow' || opt.rest || a.tags.indexOf('rest') >= 0 || a.tags.indexOf('o_rest') >= 0) ? 5 : 0;
       return { s: s, why: [{ k: 'rest' }] };
     }
     var hit = (m.tags || []).filter(function (t) { return a.tags.indexOf(t) >= 0; });
@@ -46,7 +47,7 @@
     if (a.visit !== 'first' && m.repeat_ok) { s += 2; why.push({ k: 'repeat' }); }
     if (a.visit === 'many' && m.first_timer && !m.repeat_ok) s -= 4;
     if (fitOk(m, a.who) === true) { s += 1.5; why.push({ k: 'who' }); }
-    if (a.who === 'kids' && m.walk === 3) s -= 8;
+    // long walks: no score cut for anyone — shown with a clear '많이 걸어요' mark instead (owner: "어르신한테도 아무한테도 빼지말고 그런 특징이 있으면 표시만 눈에 잘 들어오게" [7eb4ec94#6197])
     if (a.pace === 'full' && m.walk === 3) s += 0.5;
     if (opt.night && (m.slot || []).indexOf('evening') >= 0) s += 1;
     if (opt.rain && m.indoor === true) s += 2;
@@ -63,7 +64,7 @@
     if (m.requires && !must) return false;                        // e.g. a concert ticket: not asked yet
     if ((opt.avoid || []).some(function (t) { return (m.tags || []).indexOf(t) >= 0; })) return false;
     if ((opt.skip || []).indexOf(m.id) >= 0) return false;
-    if ((opt.lessWalk || a.who === 'seniors') && m.walk === 3 && !must) return false; // long walks: not for seniors / '많이 걷는 곳 빼기'
+    if (opt.lessWalk && m.walk === 3 && !must) return false; // only when the traveller turns on '많이 걷는 곳 빼기' themselves [7eb4ec94#6197]
     return true;
   }
 

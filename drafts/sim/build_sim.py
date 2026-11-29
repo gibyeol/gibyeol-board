@@ -61,6 +61,33 @@ for m in mods:
     if m['id'] in BADGE: m['badge'] = BADGE[m['id']]
     if m['id'] in MONTHS: m['months'] = MONTHS[m['id']]
     if m['id'] in PLACE: m['place'] = PLACE[m['id']]
+# ---- 질문 4 공식 분류 (owner (나) "1. 나, 2. 어르신한테도 아무한테도 빼지말고 …" [7eb4ec94#6197]) ----
+# 보기 = 2025 외래관광객조사 【문 8】 관광 활동 ①~⑯ 원문 이름(data/sim/q4-categories-source.md 2-1절).
+# 장소마다 어느 공식 항목에 넣는지는 Claude 판단(같은 파일 3절 대응표를 이어서) — 원문이 아님.
+OFFICIAL_OF = {'food_market': 'o_food', 'food_restaurant': 'o_food', 'beauty_shopping': 'o_shop', 'fashion_shopping': 'o_shop',
+               'nature_walk': 'o_nature', 'rest': 'o_rest', 'palace_history': 'o_heritage', 'museum_exhibit': 'o_museum',
+               'kpop': 'o_kpop', 'performance': 'o_performance'}
+# '한복·체험'(experience)은 우리 낱말이라 장소별로 나눔: 공식 ⑥ 예시 "(한복체험, 태권도, 한국음식 만들기 등)"에 맞는 곳만 ⑥
+OFFICIAL_SET = {'hanbok-palace': ['o_tradition'], 'namsangol-hanok-village': ['o_tradition'],
+                'bongeunsa-temple': ['o_heritage'],          # 천 년 넘은 절·문화재 → ⑤ 역사 유적지
+                'cu-ramyun-library-hongdae': ['o_food'],     # 편의점 라면 먹기 → ① 식도락
+                'starfield-library-coex': ['o_shop'],        # 스타필드 코엑스몰 안 → ② 쇼핑(추론)
+                'supsok-hanbang-land': []}                   # 찜질방 → ④ 휴양/휴식(rest 태그로 이미 들어감)
+for m in mods:
+    tags = list(m.get('tags') or [])
+    add = [OFFICIAL_OF[t] for t in tags if t in OFFICIAL_OF] + OFFICIAL_SET.get(m['id'], ['o_tradition'] if 'experience' in tags else [])
+    tags = [t for t in tags if t != 'experience']
+    for o in add:
+        if o not in tags: tags.append(o)
+    m['tags'] = tags
+# ---- 오래 걷는 곳: 누구에게도 빼지 않고 표시만 [7eb4ec94#6197] ----
+WALK_NOTE = {'changdeokgung-secret-garden': '해설사와 70~90분 걸어요'}   # palaces.md (예전 fit 이유 문장)
+for m in mods:
+    for w in ('kids', 'seniors'):
+        f = (m.get('fit') or {}).get(w)
+        if f and f.get('value') is False and '걷기' in (f.get('reason') or ''):
+            f['value'] = None; f['reason'] = '오래 걷는 곳: 빼지 않고 표시만 [7eb4ec94#6197] (이전 이유: ' + f['reason'] + ')'
+    if m['id'] in WALK_NOTE: m['walk_note'] = WALK_NOTE[m['id']]
 MAPQ = {'gyeongbokgung-morning': '경복궁', 'myeongdong-beauty': '명동', 'myeongdong-night-food-stalls': '명동', 'seongsu-yeonmujang-popups': '성수동 연무장길',
         'dongdaemun-night-fashion': '두타몰', 'evening-palace': '덕수궁', 'hanbok-palace': '경복궁', 'insadong-ikseon-lunch': '인사동', 'euljiro-hipjiro-evening': '을지로 노가리골목',
         'hangang-ramyeon': '여의도한강공원', 'namsan-park-walk': '남산공원', 'seoul-forest-walk': '서울숲', 'naksan-city-wall-night': '낙산공원', 'tongin-market-dosirak': '통인시장',
