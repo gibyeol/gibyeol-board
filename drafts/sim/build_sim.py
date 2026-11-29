@@ -103,6 +103,15 @@ for m in mods:
     if m.get('walk') is None: m['walk'] = 1
 photos = json.loads(pp.read_text(encoding='utf-8')) if pp.exists() else []
 if isinstance(photos, dict): photos = photos.get('photos', [])
+# v3: 공식 분류 칸·세부 칸 사진 (data/sim/q4-photos-v3.json) — 고르는 항목은 모두 사진 [7eb4ec94#6261]
+pv3 = R / 'data/sim/q4-photos-v3.json'
+if pv3.exists():
+    byt = {p['tag']: p for p in photos}
+    for e in json.loads(pv3.read_text(encoding='utf-8'))['photos']:
+        if e.get('same_as'):
+            base = dict(byt[e['same_as']]); base['tag'] = e['tag']; base['src_tag'] = e['same_as']; e = base
+        byt[e['tag']] = e
+    photos = list(byt.values())
 cl = json.loads((D / 'clusters.json').read_text(encoding='utf-8')) if (D / 'clusters.json').exists() else {}
 # photos for the preview: our own files (static/photo) or the downloaded Commons thumbnails, resized to webp in drafts/sim/pub/photos
 import shutil
@@ -111,8 +120,9 @@ PUB = D / 'pub'; (PUB / 'photos').mkdir(parents=True, exist_ok=True)
 DL = pathlib.Path('/tmp/claude-0/-home-user/7eb4ec94-764c-5989-af23-6a2e9e40b53c/scratchpad/sim/photos')
 WEAK = {'kpop', 'han_river'}  # looked at 2026-11-29: faded floor sign / bare winter ground -> text card instead (ops/improvements.md)
 for ph in photos:
-    src = R / ph['local_file'] if ph.get('local_file') else DL / (ph['tag'] + '.jpg')
-    if ph['tag'] in WEAK or not src.exists():
+    st = ph.get('src_tag', ph['tag'])
+    src = R / ph['local_file'] if ph.get('local_file') else (R / 'data/sim/photos' / (st + '.jpg') if (R / 'data/sim/photos' / (st + '.jpg')).exists() else DL / (st + '.jpg'))
+    if st in WEAK or not src.exists():
         ph['missing'] = True; continue
     im = Image.open(src).convert('RGB'); im.thumbnail((640, 640))
     im.save(PUB / 'photos' / (ph['tag'] + '.webp'), 'WEBP', quality=78)
