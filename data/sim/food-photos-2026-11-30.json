@@ -1,0 +1,283 @@
+{
+ "by_dish": {
+  "pyongyang_naengmyeon": {
+   "dish_ko": "평양냉면",
+   "file": "data/sim/photos/food/pyongyang_naengmyeon.jpg",
+   "credit_line": "Photo: chomjong, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mul-naengmyeon_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "manduguk": {
+   "dish_ko": "만둣국",
+   "file": "data/sim/photos/food/manduguk.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mandu-guk_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "gamjatang": {
+   "dish_ko": "감자탕",
+   "file": "data/sim/photos/food/gamjatang.jpg",
+   "credit_line": "Photo: SteFou!, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gamja-tang_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "kalguksu": {
+   "dish_ko": "칼국수·만두",
+   "file": "data/sim/photos/food/kalguksu.jpg",
+   "credit_line": "Photo: zio nörbi, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Kalguksu_and_mandu.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "pandoro": {
+   "dish_ko": "팡도르",
+   "file": "data/sim/photos/food/pandoro.jpg",
+   "credit_line": "Photo: N i c o l a from Fiumicino (Rome), Italy, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Classic_italian_pandoro_%2845983202242%29.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "seolleongtang": {
+   "dish_ko": "설렁탕(소뼈 국물)",
+   "file": "data/sim/photos/food/seolleongtang.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seolleongtang_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "yakitori": {
+   "dish_ko": "야키토리(네기마)",
+   "file": "data/sim/photos/food/yakitori.jpg",
+   "credit_line": "Photo: Haseo, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Negima.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "bingsu": {
+   "dish_ko": "인절미 빙수",
+   "file": "data/sim/photos/food/bingsu.jpg",
+   "credit_line": "Photo: Db9023, CC BY-SA 3.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%A0%88%EB%AF%B8_%EB%B9%99%EC%88%98.JPG",
+   "license_checked": "2026-11-30",
+   "note": "원본이 640px라 500px로 저장(작음)"
+  },
+  "bibimbap": {
+   "dish_ko": "전주비빔밥",
+   "file": "data/sim/photos/food/bibimbap.jpg",
+   "credit_line": "Photo: Seefooddiet, CC BY 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hankook_Jib_food.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "hansik": {
+   "dish_ko": "한정식·한식 상차림",
+   "file": "data/sim/photos/food/hansik.jpg",
+   "credit_line": "Photo: egg (Hong, Yun Seon), CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Hanjeongsik-03.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "pho": {
+   "dish_ko": "쌀국수(퍼)",
+   "file": "data/sim/photos/food/pho.jpg",
+   "credit_line": "Photo: David Pursehouse, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Pho_Hanoi_Soup_%284278623186%29.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "affogato": {
+   "dish_ko": "아포가토",
+   "file": "data/sim/photos/food/affogato.jpg",
+   "credit_line": "Photo: RudolfSimon, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Affogato_al_caff%C3%A8_in_S%C3%BCdtirol.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "mie_goreng": {
+   "dish_ko": "미고렝",
+   "file": "data/sim/photos/food/mie_goreng.jpg",
+   "credit_line": "Photo: jeff~, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mie_Goreng_in_Bali.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "sundaeguk": {
+   "dish_ko": "순댓국",
+   "file": "data/sim/photos/food/sundaeguk.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Sundae-guk_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "corn_dog": {
+   "dish_ko": "핫도그(콘도그)",
+   "file": "data/sim/photos/food/corn_dog.jpg",
+   "credit_line": "Photo: KKPCW, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E3%82%B3%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%89%E3%83%83%E3%82%B0.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "burger": {
+   "dish_ko": "햄버거",
+   "file": "data/sim/photos/food/burger.jpg",
+   "credit_line": "Photo: Gnangcomapp, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Grilld_hamburger_gn.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "dwaeji_gomtang": {
+   "dish_ko": "돼지곰탕",
+   "file": "data/sim/photos/food/dwaeji_gomtang.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gomtang.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "naeng_memil": {
+   "dish_ko": "냉메밀국수(판메밀)",
+   "file": "data/sim/photos/food/naeng_memil.jpg",
+   "credit_line": "Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Zaru_Soba.jpg",
+   "license_checked": "2026-11-30",
+   "note": "사진은 일본식 자루소바. 냉메밀 예시"
+  },
+  "bakery_bread": {
+   "dish_ko": "갓 구운 빵(크루아상)",
+   "file": "data/sim/photos/food/bakery_bread.jpg",
+   "credit_line": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:APileOfCroissants.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "makguksu": {
+   "dish_ko": "들기름 메밀국수",
+   "file": "data/sim/photos/food/makguksu.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Deul-gireum-mak-guksu_1.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "dwaeji_galbi": {
+   "dish_ko": "돼지갈비",
+   "file": "data/sim/photos/food/dwaeji_galbi.jpg",
+   "credit_line": "Photo: Valenzuela400, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Pork_kalbi3.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "scone": {
+   "dish_ko": "크랜베리 스콘",
+   "file": "data/sim/photos/food/scone.jpg",
+   "credit_line": "Photo: Infrogmation, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Fresh_cranberry_scones_03.png",
+   "license_checked": "2026-11-30"
+  },
+  "coffee": {
+   "dish_ko": "커피(라테)",
+   "file": "data/sim/photos/food/coffee.jpg",
+   "credit_line": "Photo: Abdulrohmatt, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Cup_of_coffee_with_latte_art_2016.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "miyeokguk": {
+   "dish_ko": "미역국",
+   "file": "data/sim/photos/food/miyeokguk.jpg",
+   "credit_line": "Photo: 국립국어원, CC BY-SA 2.0 KR, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Miyeok-guk.jpg",
+   "license_checked": "2026-11-30",
+   "note": "사진은 일반 미역국(들깨 미역국 아님)"
+  },
+  "kebab": {
+   "dish_ko": "케밥(되네르)",
+   "file": "data/sim/photos/food/kebab.jpg",
+   "credit_line": "Photo: Tim Reckmann, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "ssanghwacha": {
+   "dish_ko": "쌍화차(달걀노른자)",
+   "file": "data/sim/photos/food/ssanghwacha.jpg",
+   "credit_line": "Photo: 허수자, CC BY 2.0 KR, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Ssanghwacha_with_an_egg_yolk.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "ramen": {
+   "dish_ko": "라멘",
+   "file": "data/sim/photos/food/ramen.jpg",
+   "credit_line": "Photo: 0Zephiron0, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Free-photo-of-a-bowl-of-ramen-with-eggs-and-meat.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "pizza": {
+   "dish_ko": "뉴욕식 피자",
+   "file": "data/sim/photos/food/pizza.jpg",
+   "credit_line": "Photo: Hungrydudes, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:NYPizzaPie.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "beef_galbi": {
+   "dish_ko": "한우 구이(갈비·등심)",
+   "file": "data/sim/photos/food/beef_galbi.jpg",
+   "credit_line": "Photo: Yujinbaek, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_beef_barbecue.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "cream_puff": {
+   "dish_ko": "슈크림(크림 슈)",
+   "file": "data/sim/photos/food/cream_puff.jpg",
+   "credit_line": "Photo: AS Photography from Poland, CC BY 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Appetizing_cream_puffs_%2854892861283%29.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "kongguksu": {
+   "dish_ko": "콩국수",
+   "file": "data/sim/photos/food/kongguksu.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Kong-guksu_3.jpg",
+   "license_checked": "2026-11-30"
+  },
+  "pork_bbq": {
+   "dish_ko": "돼지고기 구이(목살·삼겹살)",
+   "file": "data/sim/photos/food/pork_bbq.jpg",
+   "credit_line": "Photo: eommina, CC0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg",
+   "license_checked": "2026-11-30"
+  }
+ },
+ "by_item": {
+  "Woo Lae Oak": "pyongyang_naengmyeon",
+  "Pyeongyang Myeonok": "pyongyang_naengmyeon",
+  "Jungin Myeonok": "pyongyang_naengmyeon",
+  "Pildong Myeonok": "pyongyang_naengmyeon",
+  "Gaeseong Mandu Koong": "manduguk",
+  "Andeok": "manduguk",
+  "Halmaejip": "gamjatang",
+  "Somunnan Seongsu Gamjatang": "gamjatang",
+  "Il Deung Restaurant": "gamjatang",
+  "Seoryung": "makguksu",
+  "Mijin": "naeng_memil",
+  "Cafe Layered Anguk Branch": "scone",
+  "Oilje": "miyeokguk",
+  "Jinjujip": "kongguksu",
+  "Onion": "pandoro",
+  "Minjeong Siktang": "seolleongtang",
+  "Dwaeji Gomtang HAU Seongsu Main Branch": "dwaeji_gomtang",
+  "Nishimuramen": "ramen",
+  "Yakitori Mook": "yakitori",
+  "Sulbing": "bingsu",
+  "Hanguk Jip Lotte World Mall": "bibimbap",
+  "Parc Hannam Main Branch": "hansik",
+  "Jeongon": "hansik",
+  "Aqua Garden Cafe": "coffee",
+  "Cafe Gaeppul": "coffee",
+  "Mokro Garden": "coffee",
+  "MINA & PAUL": "coffee",
+  "Dep Trai": "pho",
+  "Scooper Gelato Gyeongbokgung branch": "affogato",
+  "Bali in Mangwon": "mie_goreng",
+  "Seokgyo Restaurant": "sundaeguk",
+  "Flowers in Coffee": "corn_dog",
+  "Cafe & Pub Yeonmujang": "burger",
+  "Samgakjeong": "pork_bbq",
+  "Geumdwaeji Sikdang": "pork_bbq",
+  "Ggupdang": "pork_bbq",
+  "Joseonok": "beef_galbi",
+  "Budnamujip": "beef_galbi",
+  "Yoon Haeundae Galbi": "beef_galbi",
+  "Samwon Garden": "beef_galbi",
+  "Seongsu-dong Galbi Alley": "dwaeji_galbi",
+  "Kervan Banpo Branch": "kebab",
+  "Kervan COEX Branch": "kebab",
+  "NEW ORDER CLUB HANNAM": "pizza",
+  "Cafe Gongmyung Mangwon Book Bakery": "bakery_bread",
+  "Richemont Bakery The Hyundai Seoul Branch": "cream_puff",
+  "Eulji Dabang": "ssanghwacha"
+ },
+ "_note": [
+  "2026-11-30 Claude: 명동교자(그릇에 가게 이름 — \"이 가게 사진 아님\" 표시와 어긋남), 비채나(코스 요리와 다른 한정식 상) 연결 뺌"
+ ]
+}

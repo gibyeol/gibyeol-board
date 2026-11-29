@@ -145,7 +145,7 @@ for f in (R / 'content/ko').glob('*.md'):
     if m: pagen[f.stem] = m.group(1).strip().strip('"').split(':')[0].strip()
 # 근처에서 먹기 (원두 "그렇게 진행해" [7eb4ec94#6410]): data/sim/food-*-2026-11-30.json {cluster: [항목]}
 food = {}
-for ff in sorted(R.glob('data/sim/food-*-2026-11-30.json')):
+for ff in sorted(R.glob('data/sim/food-[A-Z]-2026-11-30.json')):
     for c, items in json.loads(ff.read_text(encoding='utf-8')).items():
         if isinstance(items, list): food.setdefault(c, []).extend(items)
 # 이름: 미쉐린 한국어 페이지로 확인한 한글 이름만 한글로, 나머지는 공식 영문 이름(소리 옮김은 불확실 [7eb4ec94#2954])
