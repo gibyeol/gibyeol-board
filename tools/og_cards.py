@@ -110,7 +110,7 @@ def default_card(photo, focus, catch, out):
     d = ImageDraw.Draw(card)
     d.text((64 + 112 + 22, H - 64 - 58 - 8), "Nadri", font=head, fill="#f6f1e7", anchor="ls")
     d.text((66, H - 64), catch, font=text, fill="#f6f1e7", anchor="ls")
-    d.text((W - 48, H - 66), "nadri-guide.pages.dev", font=small, fill=(246, 241, 231, 200), anchor="rs")
+    d.text((W - 48, H - 66), "nadri.net", font=small, fill=(246, 241, 231, 200), anchor="rs")
     size = save(card.convert("RGB"), out, exif_for(reg[photo]))
     print(f"{out}  {size // 1024} KB  <- {photo} ({reg[photo]['license']})")
 
