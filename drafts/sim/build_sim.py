@@ -177,7 +177,7 @@ if fpj.exists():
         src = R / info['file'] if not str(info['file']).startswith('/') else pathlib.Path(info['file'])
         if not src.exists(): continue
         im = Image.open(src).convert('RGB'); im.thumbnail((960, 960)); im.save(PUB / 'photos' / 'food' / (dish + '.webp'), 'WEBP', quality=78)
-        done[dish] = {'url': 'photos/food/' + dish + '.webp', 'credit': info.get('credit_line'), 'dish_ko': info.get('dish_ko'), 'page': info.get('commons_page_url') or info.get('source_url')}
+        done[dish] = {'url': 'photos/food/' + dish + '.webp', 'credit': info.get('credit_line'), 'dish_ko': info.get('dish_ko'), 'shop': bool(info.get('shop_photo')), 'page': info.get('commons_page_url') or info.get('source_url')}
     for c in food:
         for f in food[c]:
             d = (fp.get('by_item') or {}).get(f.get('name_en'))
