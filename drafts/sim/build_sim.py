@@ -193,7 +193,8 @@ if ppj.exists():
         src = R / info['file']
         if not src.exists(): continue
         im = Image.open(src).convert('RGB'); im.thumbnail((720, 720)); im.save(PUB / 'photos' / 'place' / (m['id'] + '.webp'), 'WEBP', quality=78)
-        m['photo'] = {'url': 'photos/place/' + m['id'] + '.webp', 'credit': info.get('credit_line'), 'example': bool(info.get('example')), 'caption': info.get('caption_ko'), 'page': info.get('commons_page_url') or info.get('source_url')}
+        tall = im.height > im.width
+        m['photo'] = {'url': 'photos/place/' + m['id'] + '.webp', 'credit': info.get('credit_line'), 'example': bool(info.get('example')), 'caption': info.get('caption_ko'), 'page': info.get('commons_page_url') or info.get('source_url'), 'tall': tall}
 out = t.replace('/*PAGEN*/', js(pagen)).replace('/*FOOD*/', js(food)).replace('/*ENGINE*/', eng).replace('/*MODULES*/', js(mods)).replace('/*PHOTOS*/', js(photos)).replace('/*CLUSTERS*/', js(cl))
 cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('cluster')})
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')

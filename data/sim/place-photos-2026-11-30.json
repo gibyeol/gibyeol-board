@@ -116,7 +116,7 @@
   "credit_line": "Photo: Matt Kieffer, CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Namsan_Seoul_Tower_at_night_%2849175252042%29.jpg",
   "example": false,
-  "caption_ko": "밤에 초록 조명이 켜진 N서울타워와 아래 성곽",
+  "caption_ko": "밤에 초록 조명이 켜진 N서울타워",
   "note": "새로 받음. 2026-11-30 교체: 이전 낮 사진 → 2019-04-12 20:53 밤 사진. 세로 사진(960×1200으로 자름)"
  },
  "ddp-design-plaza": {
@@ -353,7 +353,7 @@
  },
  "seoul-botanic-park": {
   "file": "data/sim/photos/place/seoul-botanic-park.jpg",
-  "credit_line": "Photo: Korea.net / Korean Culture and Information Service, CC BY-SA 2.0, via Wikimedia Commons",
+  "credit_line": "Photo: Korea.net / Korean Culture and Information Service (Kim Sunjoo), CC BY-SA 2.0, via Wikimedia Commons",
   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoul_botanic_park_03.jpg",
   "example": false,
   "caption_ko": "서울식물원 호수정원 물길과 나무, 뒤로 둥근 유리 온실(맑은 날)",
