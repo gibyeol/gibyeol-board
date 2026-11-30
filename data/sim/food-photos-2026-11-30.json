@@ -308,6 +308,42 @@
    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_pastries_02.jpg",
    "license_checked": "2026-11-30",
    "note": "2026-11-30 새로 넣음: 고호재용. 2007년 미국 시애틀 한국 문화 행사에서 찍은 한과 상자 — 고호재의 궁중 디저트 세트가 아님. 낱개 비닐 포장이 보여 고급스러운 상차림 느낌은 약함. 더 맞는 'Korean hangwa-Dasik-02.jpg'(청자 접시 위 다식)는 원본이 800px이라 원본 받기를 5번 시도했으나 모두 429로 실패"
+  },
+  "ggupdang_shop": {
+   "dish_ko": "꿉당 고기 한 접시(목살·삼겹살 등, 굽기 전)",
+   "file": "data/sim/photos/food/ggupdang_shop.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 4.0, via Flickr",
+   "source_url": "https://www.flickr.com/photos/fri13th/55246032581/",
+   "license_checked": "2026-11-30",
+   "shop_photo": true,
+   "note": "2026-11-30 새로 넣음(가게 자체 사진): Flickr 제목 'ggupdang', 설명 'yakiniku in shinsa'(2025-10-05 촬영). 사진 속 테이블 매트에 '꿉당' 로고가 보임. 라이선스는 Flickr 사진 페이지에서 CC BY 4.0 확인. 굽기 전 생고기 사진(앞쪽 큰 덩어리가 목살로 보임 — 부위 표기는 사진 설명에 없음)"
+  },
+  "sogalbi_yangnyeom": {
+   "dish_ko": "양념 소갈비 숯불구이",
+   "file": "data/sim/photos/food/sogalbi_yangnyeom.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Flickr",
+   "source_url": "https://www.flickr.com/photos/fri13th/51428043931/",
+   "license_checked": "2026-11-30",
+   "shop_photo": false,
+   "note": "2026-11-30 새로 넣음: 조선옥용(양념에 재운 소갈비를 숯불에 굽는 집). Flickr 제목 'noransang sogalbi'(강남의 다른 소갈비집, 2021-02-02) — 조선옥 사진 아님. 사진에 상호 글자 없음. 같은 자리 같은 시각 사진(51427290982)에 양념에 잰 갈비가 보여 양념 갈비로 판단"
+  },
+  "saeng_galbi": {
+   "dish_ko": "소 생갈비 숯불구이(양념 없이)",
+   "file": "data/sim/photos/food/saeng_galbi.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Flickr",
+   "source_url": "https://www.flickr.com/photos/fri13th/51428793864/",
+   "license_checked": "2026-11-30",
+   "shop_photo": false,
+   "note": "2026-11-30 새로 넣음: 버드나무집(천일염으로만 간한 암소 갈비)·윤 해운대 갈비(생갈비)용. Flickr 제목 'noransang sogalbi'(강남의 다른 소갈비집) — 두 가게 사진 아님. 뼈 붙은 갈빗살을 양념 없이 숯불에 올린 사진, 상호 글자 없음. 암소인지는 사진으로 알 수 없음"
+  },
+  "samgyeopsal": {
+   "dish_ko": "삼겹살 구이",
+   "file": "data/sim/photos/food/samgyeopsal.jpg",
+   "credit_line": "Photo: jetalone, CC BY-SA 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_barbeque-Samgyeopsal-06.jpg",
+   "license_checked": "2026-11-30",
+   "shop_photo": false,
+   "note": "2026-11-30 새로 넣음: 삼각정용. Commons 분류 Samgyeopsalgui, 설명 'Samgyeopsal, Korean pork barbeque'(Flickr jetalone, Commons 검토 통과). 가게 정보·상호 없음. 원본 1280px이라 960px 축소본 사용"
   }
  },
  "by_item": {
@@ -323,7 +359,6 @@
   "Seoryung": "makguksu",
   "Mijin": "naeng_memil",
   "Cafe Layered Anguk Branch": "scone",
-  "Oilje": "miyeokguk",
   "Jinjujip": "kongguksu",
   "Onion": "pandoro",
   "Minjeong Siktang": "seolleongtang",
@@ -332,10 +367,8 @@
   "Yakitori Mook": "yakitori",
   "Sulbing": "bingsu",
   "Hanguk Jip Lotte World Mall": "bibimbap",
-  "Parc Hannam Main Branch": "hansik",
   "Jeongon": "hansik",
   "Aqua Garden Cafe": "coffee",
-  "Cafe Gaeppul": "coffee",
   "Mokro Garden": "coffee",
   "MINA & PAUL": "coffee",
   "Dep Trai": "pho",
@@ -344,33 +377,96 @@
   "Seokgyo Restaurant": "sundaeguk",
   "Flowers in Coffee": "corn_dog",
   "Cafe & Pub Yeonmujang": "burger",
-  "Samgakjeong": "pork_bbq",
-  "Geumdwaeji Sikdang": "pork_bbq",
-  "Ggupdang": "pork_bbq",
-  "Joseonok": "beef_galbi",
-  "Budnamujip": "beef_galbi",
-  "Yoon Haeundae Galbi": "beef_galbi",
+  "Samgakjeong": "samgyeopsal",
+  "Ggupdang": "ggupdang_shop",
+  "Joseonok": "sogalbi_yangnyeom",
+  "Budnamujip": "saeng_galbi",
+  "Yoon Haeundae Galbi": "saeng_galbi",
   "Samwon Garden": "beef_galbi",
   "Seongsu-dong Galbi Alley": "dwaeji_galbi",
-  "Kervan Banpo Branch": "kebab",
-  "Kervan COEX Branch": "kebab",
   "NEW ORDER CLUB HANNAM": "pizza",
-  "Cafe Gongmyung Mangwon Book Bakery": "bakery_bread",
+  "Cafe Gongmyung Mangwon Book Bakery": "coffee",
   "Richemont Bakery The Hyundai Seoul Branch": "cream_puff",
   "Eulji Dabang": "ssanghwacha",
   "Myeongdong Kyoja": "kal_guksu",
-  "Jingogae Dongdaemun": "galbijjim",
-  "HORAPA": "nam_tok",
-  "Ihwa Ohana": "japanese_teishoku",
-  "Blgre": "buchimgae_makgeolli",
-  "Gom Ba Wie": "beef_galbi",
-  "Neungra Bapsang": "clear_gukbap_example",
-  "Bicena": "gujeolpan",
-  "Kohojae": "hangwa_box"
+  "Jingogae Dongdaemun": "galbijjim"
  },
  "_note": [
   "2026-11-30 Claude: 명동교자(그릇에 가게 이름 — \"이 가게 사진 아님\" 표시와 어긋남), 비채나(코스 요리와 다른 한정식 상) 연결 뺌",
   "2026-11-30 Claude(사진 채우기): 명동교자는 새 칼국수 사진(kal_guksu, 그릇에 가게 이름 없음)으로, 비채나는 구절판 예시(gujeolpan)로 다시 연결. 기존 kalguksu 항목(그릇에 '명동교자' 글자)은 지우지 않고 남겨 둠 — 어느 가게에도 연결 안 됨",
-  "2026-11-30 독립 검토 반영: 곰바위는 내장 구이 사진(불쾌감) 대신 한우 구이 예시, 김용안과자점은 일본 쌀과자 사진이라 연결 뺌(원두 판단 대기), 구절판·남똑 설명 고침, '(예시)' 이중 표기 뺌."
+  "2026-11-30 독립 검토 반영: 곰바위는 내장 구이 사진(불쾌감) 대신 한우 구이 예시, 김용안과자점은 일본 쌀과자 사진이라 연결 뺌(원두 판단 대기), 구절판·남똑 설명 고침, '(예시)' 이중 표기 뺌.",
+  "2026-11-30 Claude(원두 '1:1 매칭' [7eb4ec94#6632], 전 맛집 적용 [7eb4ec94#6648]): 화면의 맛집 55곳을 근거 인용의 대표 메뉴와 대조. 바꿈 — 삼각정 삼겹살, 조선옥 양념 소갈비, 버드나무집·윤 해운대 갈비 생갈비, 꿉당 가게 자체 사진(shop_photo), 카페 공명 커피(출처 'top-quality coffee and bakery goods'). 뺌 — no_match 목록(사진 대신 지도 앱 링크 예정). 교체 전 백업: scratchpad/food11/food-photos-2026-11-30.backup.json"
+ ],
+ "no_match": [
+  {
+   "name_en": "Oilje",
+   "menu_ko": "들깨 미역국",
+   "searched": "Commons 검색('들깨 미역국','deulkkae miyeokguk', Category:Miyeok-guk 비어 있음), Flickr 검색('deulkkae miyeokguk','perilla miyeokguk','perilla seaweed','들깨 미역국'), 서울관광아카이브('들깨미역국','미역국','오일제') — 같은 종류 없음. 기존 일반 미역국 사진은 들깨 미역국과 다른 종류라 뺌"
+  },
+  {
+   "name_en": "Kim Yong-an Patisserie",
+   "menu_ko": "달걀 향이 나는 바삭한 과자(정확한 과자 이름은 출처에 없음)",
+   "searched": "Commons('김용안과자점','jeonbyeong cookie'), Flickr('Kim Yong-an','김용안과자점','jeonbyeong','korean senbei','senbei seoul','korean crackers bakery'), 서울관광아카이브('김용안','전병','센베이') — 가게 사진·같은 과자 사진 없음. 출처가 과자 이름을 밝히지 않아 '같은 종류'를 정할 수도 없음"
+  },
+  {
+   "name_en": "Geumdwaeji Sikdang",
+   "menu_ko": "본삼겹(갈비뼈 붙은 삼겹살)·등목살",
+   "searched": "Commons('삼겹살','bone-in pork belly', Category:Samgyeopsal·Moksal-gui), Flickr('금돼지식당','Geumdwaeji','gold pig', lazy fri13th 사진 중 'geumdwaeji','kumdwaeji','sindang'), 서울관광아카이브('금돼지','삼겹살') — 가게 사진·뼈 붙은 삼겹살 사진 없음. 일반 삼겹살은 본삼겹과 다른 종류로 봄"
+  },
+  {
+   "name_en": "Bicena",
+   "menu_ko": "계절 한식 코스(고기 요리: 삼겹살, 한 달 숙성 한우 등심)",
+   "searched": "서울관광아카이브 '비채나' 사진 1장 있으나 공공누리 제4유형(비상업·변경 금지)이라 못 씀. Commons('비채나','Bicena'), Flickr('Bicena','비채나') 결과 없음. 기존 구절판 사진은 메뉴 확인 안 된 다른 음식이라 뺌"
+  },
+  {
+   "name_en": "Kohojae",
+   "menu_ko": "계절 궁중 디저트 세트(예약제)",
+   "searched": "Commons('고호재','Kohojae'), Flickr('Kohojae','고호재','kohojae dessert','korea house dessert','hangwa plate'), 서울관광아카이브('고호재','한국의집' — 한국의집 사진 중 디저트 세트 없음, 한정식 사진뿐) — 없음. 기존 한과 상자(미국 행사) 사진은 고호재 디저트가 아니라 뺌"
+  },
+  {
+   "name_en": "Ihwa Ohana",
+   "menu_ko": "일본 음식점(메뉴 이름은 출처에 없음)",
+   "searched": "출처에 메뉴가 없어 '같은 종류'를 정할 수 없음. Flickr('Ihwa Ohana', lazy fri13th 'ihwa'), 서울관광아카이브('오하나') — 가게 사진 없음. 기존 가라아게 정식 사진은 메뉴 근거 없어 뺌"
+  },
+  {
+   "name_en": "Cafe Gaeppul",
+   "menu_ko": "전망 카페(메뉴는 출처에 없음 — 커피도 언급 없음)",
+   "searched": "visitseoul 영문 페이지 본문에도 메뉴 언급 없음(2026-11-30 확인). Flickr('Gaeppul'), 서울관광아카이브('개뿔') — 가게 사진 없음. 기존 커피 사진은 근거 없어 뺌"
+  },
+  {
+   "name_en": "HORAPA",
+   "menu_ko": "남똑헷(숯불에 구운 버섯 샐러드)",
+   "searched": "Commons Category:Nam tok (food) 6장 모두 고기 남똑(돼지·소), 버섯 없음. Flickr('호라파 서촌','남똑헷','HORAPA','mushroom larb','mushroom laab','laab het','mushroom nam tok','vegan larb','น้ำตกเห็ด','ลาบเห็ด'), 서울관광아카이브('호라파') — 없음. Openverse는 429로 못 봄. 기존 돼지고기 남똑은 다른 종류라 뺌"
+  },
+  {
+   "name_en": "Kervan Banpo Branch",
+   "menu_ko": "터키 음식(구체 메뉴는 출처에 없음 — 케밥 언급 없음)",
+   "searched": "visitseoul 영문 페이지 본문에도 메뉴 이름 없음(2026-11-30 확인). Flickr('Kervan' — 이태원 'kervan bakery' 사진만 있음, 반포점 아님·빵집). 기존 케밥 사진은 근거 없어 뺌"
+  },
+  {
+   "name_en": "Kervan COEX Branch",
+   "menu_ko": "터키 음식(구체 메뉴는 출처에 없음 — 케밥 언급 없음)",
+   "searched": "visitseoul 영문 페이지 본문에도 메뉴 이름 없음(2026-11-30 확인). Flickr('Kervan', 'Kervan Seoul'), Commons('Kervan Seoul') — 코엑스점 사진 없음. 기존 케밥 사진은 근거 없어 뺌"
+  },
+  {
+   "name_en": "Blgre",
+   "menu_ko": "옛 문헌 레시피를 현대식으로 푼 한식 타파스",
+   "searched": "visitseoul 페이지 사진 설명에 메뉴(새우 유채 파스타, 블그레 갈비, 쑥 증편 등)가 있으나 그 사진들은 라이선스 표시 없음. Flickr('Blgre' — 무관한 1장), 서울관광아카이브('블그레') — 없음. 기존 부추전·막걸리는 메뉴 근거 없어 뺌"
+  },
+  {
+   "name_en": "Parc Hannam Main Branch",
+   "menu_ko": "한국 가정식 집밥(정식)",
+   "searched": "Commons Category:Baekban 비어 있음, 서울관광아카이브('백반','가정식','파르크'), Flickr('Parc Hannam', lazy fri13th 'parc','hannam') — 가게 사진·가정식 상 사진 없음(Commons 검색은 429로 일부만 진행). 기존 한정식 연회 상은 가정식과 다른 종류라 뺌"
+  },
+  {
+   "name_en": "Neungra Bapsang",
+   "menu_ko": "평양온반·개성무찜",
+   "searched": "Commons('온반','onban','능라밥상' — 결과 없음), Flickr('onban','pyongyang onban','onban rice soup','능라밥상','평양온반','Neungra' — 다른 가게 '능라도'만), 서울관광아카이브('능라밥상','온반') — 없음. Openverse 'pyongyang onban' 0건. 기존 돼지곰탕 사진은 다른 음식이라 뺌"
+  },
+  {
+   "name_en": "Gom Ba Wie",
+   "menu_ko": "한우 특양구이·대창구이",
+   "searched": "Commons Category:Yanggui 4장 중 3장(Grilled beef innards 1~3)은 날것에 가까운 내장 모양이 그대로 보여 불쾌감, 1장(Korean gui grilled bbq02)은 Commons 이미지 서버 429로 받지 못함. Flickr('곰바위','Gom Ba Wie','yang gopchang','daechang','beef tripe korean bbq') 없음. 기존 한우 구이 사진은 대표 메뉴(양·대창)와 달라 뺌"
+  }
  ]
 }
