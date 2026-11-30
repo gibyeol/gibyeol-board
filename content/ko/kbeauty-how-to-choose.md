@@ -5,6 +5,7 @@ lede: 랭킹보다 상자 뒷면이 더 많은 걸 알려 줘요. 뒤집어서 �
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>30초 라벨 읽기</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>선크림 숫자 고르기</a></div>
 

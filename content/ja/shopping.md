@@ -5,6 +5,7 @@ lede: どこで買うか、税金をどう取り戻すか、どのセールが�
 updated: 2026-11-26
 report: no
 byline: no
+approved: 2026-12-01
 ---
 {{trending}}
 

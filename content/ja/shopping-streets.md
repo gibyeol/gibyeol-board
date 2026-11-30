@@ -5,6 +5,7 @@ lede: コスメは明洞、新しいブランドとポップアップは平日�
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>どこへ行く?</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>支払い・免税</a></div>
 
@@ -90,7 +91,7 @@ disclosure: yes
 
 <figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞のオリーブヤングのレジ上の表示: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>レジの上にこういう表示(「Tax Free」「Tax Refund」、パスポート準備の案内)があるお店ならOK。なければ会計前に聞きましょう。<span class="tr-credit">写真: Sgroey、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>、<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">ウィキメディア・コモンズ</a>(切り抜き、明るさ自動補正)</span></figcaption></figure>
 
-レジでの即時還付にはパスポート原本が必要です。写真ではだめ。韓国を訪問中の人が対象です([対象かどうか](/ja/tax-refund/))。
+レジでの即時還付にはパスポート原本が必要です。写真ではだめ。韓国を訪問中の人が対象です([対象かどうか](/ja/tax-refund/#自分は対象))。
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-receipt" aria-hidden="true"></i>1店舗でレシート1枚を1万5千〜100万ウォンに</h3>
 

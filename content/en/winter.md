@@ -4,6 +4,7 @@ description: Seoul's real December–February temperatures, how often it snows, 
 lede: A January morning in Seoul averages −5.5°C. Dress for it properly and you can get around. Pack for the wind outside and the heat indoors, and if you land over Seollal, the palaces are your best bet, not the shops.
 section: seoul
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## A winter day in Seoul
 
@@ -34,7 +35,7 @@ January is the coldest month. When the wind blows, the wind chill can be far bel
 
 ## Does it snow in Seoul?
 
-Yes, but less than many people picture. The weather agency counts about 16 days with snow per winter on average across its main observation stations, Seoul included. Over winter 2025–26 Seoul got 21.6 cm of snow in total, close to normal, and the city's first snow came on 4 December, 14 days later than usual.
+Yes, but less than many people picture. The weather agency counts about 16 days with snow per winter on average across its 13 main observation stations, Seoul included. Over winter 2025–26 Seoul got 21.6 cm of snow in total, close to normal, and the city's first snow came on 4 December, 14 days later than usual.
 
 Our call: if snow is the point of your trip, Seoul is a gamble. A light dusting on palace roofs is realistic. A week of deep snow is not.
 

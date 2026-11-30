@@ -4,6 +4,7 @@ description: Which Seoul palace to pick, ticket prices, the Monday/Tuesday closi
 lede: If you only have half a day, do Gyeongbokgung in the morning, walk through Bukchon before 5 pm, and stop there. Tickets cost 1,000–3,000 won, so plan around closing days and winter hours, not money.
 section: seoul
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## A morning at Gyeongbokgung
 
@@ -28,7 +29,7 @@ We picked three: Gyeongbokgung for scale, the Secret Garden for something differ
 
 ## Which site is open which day
 
-Closing days are split, so some sites are open every day.
+Closing days are split, so on any day of the week at least one site is open.
 
 {{fig:palaces-2|Open days at the four palaces and Jongmyo}}
 
@@ -75,11 +76,11 @@ Changdeokgung was built in 1405 as a secondary palace, then became the palace Jo
 
 1. **Online:** 50 of the 100 places per session, from 10:00 six days before your visit (not counting the visit day) until the day before, first come first served.
 2. **On site:** the other 50, sold on the day; in spring the queue forms before the office opens.
-3. **On the day:** you also need a palace ticket; go to the garden at your session time. English sessions are frequent; Japanese and Chinese ones few.
+3. **On the day:** also buy a Changdeokgung ticket, enter the palace first, then go to the garden entrance at your session time. English sessions are frequent; Japanese and Chinese ones few.
 
 ## Jongmyo: check the day
 
-Jongmyo, the royal shrine for the spirit tablets of Joseon's kings and queens, reopened its main hall in April 2025 after about five years of repairs, with 49 tablets returned. On Monday, Wednesday, Thursday and Friday you go in with a guide at set times (individuals join on the spot). On weekends, public holidays and the last Wednesday of the month you can walk around on your own.
+Jongmyo, the royal shrine for the spirit tablets of Joseon's kings and queens, reopened its main hall in April 2025 after about five years of repairs, with 49 tablets returned. On Monday, Wednesday, Thursday and Friday you go in with a guide at set times (individuals, fewer than 10 people, join on the spot without booking). On weekends, public holidays and the last Wednesday of the month you can walk around on your own.
 
 ## Bukchon: go between 10 and 5
 

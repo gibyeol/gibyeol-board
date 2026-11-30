@@ -4,6 +4,7 @@ description: How to look up a clinic's or agency's government registration yours
 lede: We do not recommend clinics or procedures. This page lists, in order, the official checks anyone can do before paying.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>4 checks before booking</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>If something goes wrong</a></div>
 

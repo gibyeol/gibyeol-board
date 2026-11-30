@@ -4,6 +4,7 @@ description: Today's lightweight puffer trend (Musinsa August sales +718%, Black
 lede: Puffers have gotten lighter. See it in numbers, plus size, color and label words, all in one place.
 section: shopping
 updated: 2026-11-27
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

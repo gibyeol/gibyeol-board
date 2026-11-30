@@ -5,6 +5,7 @@ lede: 韓国最大のヘルス&ビューティーチェーン。パスポート�
 section: oy
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>支払い方</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>近くの店を探す</a><a class="tr-btn" href="/ja/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>次のセール</a></div>
 
@@ -135,7 +136,7 @@ disclosure: yes
 
 <h2 id="members">会員・クーポン</h2>
 
-<ul class="tr-choose"><li><i class="ic ic-user-check" aria-hidden="true"></i><b>韓国の会員(オリーブメンバーズ)</b><span>韓国に住んでいて本人名義の連絡先があれば、登録してポイントを使えます。会員特価も韓国アカウントの会員だけです。</span></li><li><i class="ic ic-globe" aria-hidden="true"></i><b>旅行者:グローバルモール会員</b><span>外国籍の人にはオリーブヤンググローバルモールへの登録を案内しています。明洞タウン2階のグローバルサービスラウンジで新規会員ギフトがもらえます。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>旅行者向けの割引:期間限定</b><span>例:2026年2〜3月のUnionPay・Alipay・WeChat Pay払い割引、WOWPASS払い5%(2月15〜22日)。今のキャンペーンは<a href="/ja/deals/">セール情報</a>で確認を。韓国で使えるオリーブヤングのモバイル商品券は、2025年からKlookなどの旅行サイトでも販売しています。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-user-check" aria-hidden="true"></i><b>韓国の会員(オリーブメンバーズ)</b><span>登録してポイントを使うには、韓国に住んでいて本人名義の連絡先が必要です。会員特価も韓国アカウントの会員だけです。</span></li><li><i class="ic ic-globe" aria-hidden="true"></i><b>旅行者:グローバルモール会員</b><span>外国籍の人にはオリーブヤンググローバルモールへの登録を案内しています。明洞タウン2階のグローバルサービスラウンジで新規会員ギフトがもらえます。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>旅行者向けの割引:期間限定</b><span>例:2026年2〜3月のUnionPay・Alipay・WeChat Pay払い割引、WOWPASS払い5%(2月15〜22日)。今のキャンペーンは<a href="/ja/deals/">セール情報</a>で確認を。韓国で使えるオリーブヤングのモバイル商品券は、2025年からKlookなどの旅行サイトでも販売しています。</span></li></ul>
 
 ## よくある失敗
 

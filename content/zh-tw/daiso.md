@@ -5,6 +5,7 @@ lede: 大創沒有超過 5,000 韓元的東西,旅途臨時要用的、零食和
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找附近的大創</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>結帳・退稅</a></div>
 

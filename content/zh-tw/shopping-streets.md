@@ -5,6 +5,7 @@ lede: 美妝去明洞,新品牌和快閃店平日去聖水,年輕服飾傍晚去
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>去哪一區</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>付款・退稅</a></div>
 
@@ -90,7 +91,7 @@ disclosure: yes
 
 <figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台上方有這類標示(「Tax Free」「Tax Refund」、準備護照的告示)的店就可以。沒有的話結帳前先問。<span class="tr-credit">照片: Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>(裁切、自動調亮)</span></figcaption></figure>
 
-結帳即時退稅要有護照正本,照片不行。適用於訪韓旅客([誰適用](/zh-tw/tax-refund/))。
+結帳即時退稅要有護照正本,照片不行。適用於訪韓旅客([誰適用](/zh-tw/tax-refund/#我可以退稅嗎))。
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-receipt" aria-hidden="true"></i>在同一家店讓一張收據落在1萬5千〜100萬韓元</h3>
 

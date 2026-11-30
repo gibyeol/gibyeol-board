@@ -593,6 +593,30 @@ def og_image(lang, slug, body_html):
             f'<meta property="og:image:alt" content="{html.escape(alt)}"><meta name="twitter:card" content="summary_large_image">')
 
 
+def json_ld(lang, meta, path, title, desc, canonical, crumbs):
+    """Structured data (owner goal 2026-12-01 [7eb4ec94#7115]: search visitors). Only facts the page already shows:
+    site name, page title/description, the date on the page (updated), the breadcrumb links. No ratings, no FAQ, no author person."""
+    L = SITE["languages"][lang]
+    home = f"{BASE}{L['prefix']}/"
+    org = {"@type": "Organization", "name": "Nadri", "url": f"{BASE}/", "logo": f"{BASE}/static/nadri-mark-light.svg"}
+    items = []
+    if meta.get("home"):
+        items.append({"@type": "WebSite", "name": "Nadri", "url": home, "inLanguage": L["hreflang"], "publisher": org})
+    else:
+        art = {"@type": "Article", "headline": title, "description": desc, "inLanguage": L["hreflang"],
+               "mainEntityOfPage": canonical, "author": org, "publisher": org}
+        if meta.get("updated"):
+            art["dateModified"] = str(meta["updated"])
+        items.append(art)
+        trail = [{"@type": "ListItem", "position": 1, "name": "Nadri", "item": home}]
+        for name, url in crumbs:
+            trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": name, "item": url})
+        trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": title, "item": canonical})
+        items.append({"@type": "BreadcrumbList", "itemListElement": trail})
+    data = {"@context": "https://schema.org", "@graph": items}
+    return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
 def page(lang, meta, body_html, path, alternates):
     ui, L = SITE["ui"][lang], SITE["languages"][lang]
     title = meta.get("title", "Nadri")
@@ -632,12 +656,15 @@ def page(lang, meta, body_html, path, alternates):
     # Shopping pages sit under the Shopping menu, not under "Guides › Korea travel guides".
     slug = path.strip("/").split("/")[-1]
     shop_slugs = set(next(g for g, _ in GUIDE_GROUPS if "daiso" in g)) | {"winter-light-puffer", TREND.get("page")}
+    crumbs = []
     if not meta.get("section"):
         crumb = ""
     elif slug in shop_slugs:
         crumb = f'<p class="crumb"><a href="{L["prefix"]}/shopping/">{dict(ui["nav"])["/shopping/"]}</a></p>'
+        crumbs = [(dict(ui["nav"])["/shopping/"], f'{BASE}{L["prefix"]}/shopping/')]
     else:
         crumb = f'<p class="crumb"><a href="{L["prefix"]}/guides/">{ui["crumb_guides"]}</a> › <a href="{L["prefix"]}/guides/">{ui["crumb_country"]}</a></p>'
+        crumbs = [(ui["crumb_guides"], f'{BASE}{L["prefix"]}/guides/')]
     header_block = "" if meta.get("home") else f"<header class=\"page-head\">{crumb}<h1>{inline(title)}</h1>{lede}{byline}</header>"
     side = "" if meta.get("home") else toc(lang, body_html)
     if not meta.get("home"):
@@ -648,7 +675,8 @@ def page(lang, meta, body_html, path, alternates):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="Fcgkwj8PVnjHdH-Db1owHvGOBt33_rLyHxFxVR01VsE">
 <title>{html.escape(full_title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<link rel="canonical" href="{canonical}">{hreflang}
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="{canonical}">{hreflang}{json_ld(lang, meta, path, title, desc, canonical, crumbs)}
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="Nadri">{og_image(lang, path.strip("/").split("/")[-1], body_html)}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">

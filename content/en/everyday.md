@@ -4,12 +4,15 @@ description: No tipping, solo dining, call bells, how much English to expect, em
 lede: Korea is easy on first-timers: no tipping, eating alone is normal, and crime against visitors is rare. What trips people up is the small stuff, like the two-serving rule, missing trash bins and pink subway seats, so here is all of it on one page.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## A dinner on your own
 
 You walk into a noodle shop alone, which in Korea is ordinary enough to have a name, *honbap*. Water is free, sometimes from a dispenser by the wall. When you are ready to order you press the call button on the table instead of waving; it may be louder than you expect. At the end you take the slip to the counter and pay what the menu said, tax and service already in it. Our pick for the ending scene: walking out after paying the listed price, with nothing left to work out.
 
 ## Things that surprise first-timers
+
+If it's your first time, this table is all you need.
 
 | Situation | What to do | Why |
 |---|---|---|
@@ -81,21 +84,21 @@ The 1330 hotline is run by KTO. It covers Korean, English, Japanese, Chinese, Ru
 
 ## Plugs and voltage
 
-Korea uses 220V at 60Hz with a two-round-pin plug (the type usually listed as C or F). The US runs on 120V with flat pins, so you need an adapter. Most phone and laptop chargers say "100–240V" on the label and only need the adapter; a hair dryer or straightener that says 120V only will need a converter, or leave it at home. KTO says hotel front desks can often lend adapters, and they are sold at Incheon Airport convenience stores.
+Korea uses 220V at 60Hz with a two-round-pin plug (the type usually listed as C or F). The US runs on 120V with flat pins, so you need an adapter. Most phone and laptop chargers say "100–240V" on the label and only need the adapter; a hair dryer or straightener that says 120V only will need a converter, or leave it at home. KTO says hotel front desks can often lend adapters, and they are sold at Incheon Airport convenience stores and duty-free shops.
 
 {{fig:everyday-2|Will your plug fit? Check the label first}}
 
 ## Drinking age and ID
 
-The legal age for buying alcohol and tobacco is set by birth year, not birthday: you count as an adult from 1 January of the year you turn 19. In 2026 that means anyone born in 2007 or earlier; in 2027, 2008 or earlier. You are legally required to carry ID in Korea, and a passport is the ID that works for visitors, so keep it on you.
+Under the Youth Protection Act, the legal age for buying alcohol and tobacco is set by birth year, not birthday: you count as an adult from 1 January of the year you turn 19. In 2026 that means anyone born in 2007 or earlier; in 2027, 2008 or earlier. Korea has since switched to international age for most purposes, but alcohol and tobacco still use this birth-year count. You are legally required to carry ID in Korea, and a passport is the ID that works for visitors, so keep it on you.
 
 ## Smoking
 
-All restaurants, cafés and bars have been no-smoking indoors since 2015. Outdoors in Seoul, smoking is banned within 10 metres of every subway exit, at bus stops, in city parks such as Namsan and Yeouido, and on some streets like Gangnam-daero. The fine is up to ₩100,000, and since 24 April 2026 the rules also cover liquid e-cigarettes made with synthetic nicotine. Look for signed smoking booths.
+Since 2015, all restaurants, cafés and bars, whatever their size, have been no-smoking indoors. Outdoors in Seoul, smoking is banned within 10 metres of every subway exit, at bus stops, in city parks such as Namsan and Yeouido, and on some streets like Gangnam-daero. The fine is up to ₩100,000, and since 24 April 2026 the rules also cover liquid e-cigarettes made with synthetic nicotine. Look for signed smoking booths.
 
 ## Trash and recycling
 
-Expect to carry your rubbish. Seoul removed street bins after the 1995 pay-per-bag waste system, when people started dumping household trash in them. The city has been adding bins back since 2023 for tourists, and had 7,142 in September 2026, still fewer than in 1995. Convenience stores and subway stations are your best bet, and where a bin has separate slots for recyclables, use the right one.
+Expect to carry your rubbish. Seoul cut back its street bins after the 1995 pay-per-bag waste system, when people started dumping household trash in them. The city has been adding bins back since 2023 for tourists, and had 7,142 in September 2026, still fewer than in 1995. Convenience stores and subway stations are your best bet, and where a bin has separate slots for recyclables, use the right one.
 
 ## Subway manners
 

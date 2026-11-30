@@ -5,6 +5,7 @@ lede: 편의점은 여행 중 가장 자주 들르는 가게예요. 교통카드
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>티머니 사고 충전하기</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>24시간 매장 찾기</a></div>
 

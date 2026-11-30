@@ -5,6 +5,7 @@ lede: The back of the box tells you more than any ranking. Turn it over, check f
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>Read a label in 30 s</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>Pick a sunscreen</a></div>
 

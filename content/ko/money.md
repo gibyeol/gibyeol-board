@@ -4,6 +4,7 @@ description: 카드는 어디까지 되고 현금은 얼마나, 환전은 어디
 lede: 결론부터. 카드를 먼저 내고, 시장 먹거리용 현금은 조금. 환전은 공항이 아니라 시내에서.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## 한 줄 판단
 

@@ -4,6 +4,7 @@ description: 韓國電子入境卡免費,抵達前 3 天開放填寫。付費假
 lede: 免費,用手機填,抵達前 3 天開放。先填好,到了入境審查櫃檯,審查官的畫面上已經有你的資料。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#我要填嗎"><i class="ic ic-circle-help" aria-hidden="true"></i>我要填嗎?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">去官網填 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 
@@ -68,7 +69,7 @@ updated: 2026-11-26
 {{fig:e-arrival-card-shot-6|容易填錯的欄位(虛構資料)。畫面:e-arrivalcard.go.kr(韓國法務部),2026年11月26日擷取}}
 
 1. 姓 = 護照上的 Surname(英文拼音)。
-2. 名 = 護照上的 Given name(英文拼音)。
+2. 名 = 護照上的 Given name(英文拼音),中間名也要填。
 3. 「unknown」:名字旁邊的勾選框。除非護照上真的沒有姓或名,否則不要動它(這是我們看畫面的判斷,官方FAQ沒有說明)。
 4. 「For USFK – DoD ID number」是駐韓美軍用的。其他人填護照號碼。
 
@@ -121,7 +122,7 @@ updated: 2026-11-26
 
 會真的賠錢的情況只有一種:填到假網站。韓國法務部出入境·外國人政策本部提醒過收手續費的假網站,官網也公告:名稱相似的網站可能會要你的個資或收手續費。官方網站從不收費。
 
-不要用搜尋找,直接輸入網址 `e-arrivalcard.go.kr`,結尾是 **go.kr**。
+不要用搜尋找,直接輸入網址 `e-arrivalcard.go.kr`,結尾是 **go.kr**。告訴同行的人時,也直接把這個網址傳給他們最安全。
 
 > 頁面要你輸入信用卡,就不是官網,馬上關掉。
 

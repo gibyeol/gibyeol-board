@@ -1,7 +1,7 @@
 ---
 title: Your first Seoul trip in 4 days: a plan you can actually follow
 description: A day-by-day skeleton for a first Seoul trip: arrival, palaces and old Seoul, one neighborhood, then departure. Closing days and hours checked November 2026.
-lede: Plan four days as three half-days and two full ones, and give each full day one area, not five. The most common first-trip mistake is a packed arrival day, so ours has almost nothing in it.
+lede: Plan four days as two full days and two half-days, and give each full day one area, not five. The most common first-trip mistake is a packed arrival day, so ours has almost nothing in it.
 section: seoul
 approved: 2026-11-26
 updated: 2026-11-26
@@ -22,7 +22,7 @@ Day 2, just before 9:00. You come up exit 3 of Anguk Station and walk about five
 
 {{fig:first-trip-1|The four days at a glance}}
 
-How we chose: one area per day, and the palace morning first, because it is the one thing you cannot do in your own city. What we left out: Busan, day trips outside Seoul, theme parks and a ranked list of "must-sees". This page is not for repeat visitors, who already know what they came back for.
+How we chose: one area per day, and the palace morning first, because it is the one thing you cannot do in your own city. What we left out: Busan, day trips outside Seoul, theme parks and a ranked list of "must-sees". This page is not for repeat visitors, who already know what they came back for. If Seoul is new to you and you are not sure how to fill four days, follow it in this order.
 
 ## Before you plan: two rules
 
@@ -79,7 +79,7 @@ Do not plan a new area on your last day. Have breakfast near the hotel, buy what
 
 ## Only 3 days (2 nights)?
 
-You get one full day and two half-days. Keep the palace morning and Bukchon on the full day, then spend the afternoon in one shopping area. Skip N Seoul Tower and the second neighborhood. On the last morning, stay near the hotel.
+You get one full day and two half-days. Keep the palace morning and Bukchon on the full day, then spend the afternoon in one neighborhood. Skip N Seoul Tower and the second neighborhood. On the last morning, stay near the hotel.
 
 ## 5 days?
 

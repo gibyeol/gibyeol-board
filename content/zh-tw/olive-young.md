@@ -5,6 +5,7 @@ lede: 韓國最大的美妝藥妝連鎖。帶護照正本,很多門市結帳時�
 section: oy
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>怎麼結帳</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找最近的門市</a><a class="tr-btn" href="/zh-tw/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>下次特賣</a></div>
 
@@ -143,7 +144,7 @@ Olive Young 的折扣分兩種,真正值得配合行程的只有一種。
 
 <h2 id="home">回國後想買</h2>
 
-<ul class="tr-choose"><li><i class="ic ic-globe" aria-hidden="true"></i><b>大部分國家:Olive Young Global</b><span>有配送到台灣,新客常有首購優惠。運費和條件請在結帳時確認。</span></li><li><i class="ic ic-truck" aria-hidden="true"></i><b>美國:Olive Young US</b><span>2026 年 5 月 29 日美國專屬網路商店上線,從這天起 Olive Young Global 不再服務美國顧客。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-globe" aria-hidden="true"></i><b>大部分國家:Olive Young Global</b><span>配送到很多國家。有沒有配送到你的國家,請在結帳時確認。</span></li><li><i class="ic ic-truck" aria-hidden="true"></i><b>美國:Olive Young US</b><span>2026 年 5 月 29 日美國專屬網路商店上線,從這天起 Olive Young Global 不再服務美國顧客。</span></li></ul>
 
 <ul class="tr-next"><li><a href="https://global.oliveyoung.com" rel="noopener" target="_blank"><i class="ic ic-globe" aria-hidden="true"></i>Olive Young Global<i class="ic ic-external-link" aria-hidden="true"></i></a></li><li><a href="https://us.oliveyoung.com" rel="noopener" target="_blank"><i class="ic ic-truck" aria-hidden="true"></i>住在美國:Olive Young US<i class="ic ic-external-link" aria-hidden="true"></i></a></li></ul>
 
@@ -158,7 +159,7 @@ Olive Young 的折扣分兩種,真正值得配合行程的只有一種。
 | 行程碰上 Olive Young Sale 期間(3、6、9、12 月,約 7 天) | 在 Olive Young Sale 期間買 | 全年折扣範圍最廣,門市與線上同步 |
 | 其他時間 | 符合資格就帶護照照樣買 | 單張收據 15,000 至未滿 1,000,000 韓元,結帳時直接扣稅 |
 | 第一次買韓國美妝 | 先買三樣 | 防曬、化妝水棉片、面膜:便宜、好帶、用得完 |
-| 已經回台灣 | Olive Young Global(美國是 Olive Young US) | 有配送到台灣;2026 年 5 月 29 日起 Global 不服務美國顧客 |
+| 已經回台灣 | Olive Young Global(美國是 Olive Young US) | 結帳時確認是否配送到台灣;2026 年 5 月 29 日起 Global 不服務美國顧客 |
 
 </details>
 

@@ -4,6 +4,7 @@ description: 한국 여행에 필요한 입국 서류, 앱, 돈, 쇼핑, 세일 
 home: yes
 updated: 2026-11-27
 modified: 2026-11-28
+approved: 2026-12-01
 ---
 <section class="front">
 {{headline}}

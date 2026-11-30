@@ -6,6 +6,7 @@ section: essentials
 disclosure: yes
 updated: 2026-11-27
 modified: 2026-11-28
+approved: 2026-12-01
 ---
 ## Your first hour, if these are done
 

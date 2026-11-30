@@ -4,6 +4,7 @@ description: 首爾市區公車搭乘重點,用真實的公車、刷卡機和站
 lede: 前門上、後門下,卡要刷兩次。藍色、綠色公車一趟1,500韓元。
 section: transport
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟著做"><i class="ic ic-bus" aria-hidden="true"></i>看5個步驟</a><a class="tr-btn" href="#先看顏色"><i class="ic ic-info" aria-hidden="true"></i>顏色代表什麼</a></div>
 

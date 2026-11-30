@@ -1,10 +1,11 @@
 ---
 title: 韓國超商怎麼用:找店、T-money 儲值、1+1、結帳、退稅、泡麵
-description: 認得 CU、GS25、7-ELEVEN、emart24 招牌,找 24 小時營業的店,在櫃台買 T-money 並用現金儲值,看懂 1+1・2+1,刷卡與行動支付(含 LINE Pay),CU 即時退稅,店內煮泡麵,買酒年齡。
+description: 認得 CU、GS25、7-ELEVEN、emart24 招牌,找 24 小時營業的店,在櫃台買 T-money 並用現金儲值,看懂 1+1・2+1,刷卡與行動支付(含 LINE Pay),CU 即時退稅,店內煮泡麵,菸酒年齡。
 lede: 超商是旅途中最常走進去的店:交通卡、暖暖包和宵夜都在巷口。認得四個招牌,在哪個街區都能用同樣的方法。
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>買 T-money 並儲值</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>找 24 小時的店</a></div>
 
@@ -91,7 +92,7 @@ T-money 是搭地鐵・公車的儲值交通卡。GS25、CU、7-ELEVEN 等全國
 超商金額小,通常不夠退稅門檻,但 CU 在有提供服務的門市 24 小時即時退稅(最多付款金額的 7%)。
 
 1. 確認店裡貼的 **Tax-Refund 服務店貼紙**。依 2025 年 9 月報導,600 家以上 CU 門市提供。
-2. 在櫃台說要**退稅結帳**(택스리펀 결제)。
+2. 在櫃台說要**退稅結帳**(택스리펀드 결제)。
 3. 出示**護照正本**(或行動護照)。一次 15,000~999,999 韓元才適用。
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>不適用:酒、菸、免稅商品(白牛奶、水果、蔬菜、衛生棉等)、店內現做食品、服務類商品。資格與規則:<a href="/zh-tw/tax-refund/">退稅</a></span></aside>

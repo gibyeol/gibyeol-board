@@ -4,10 +4,11 @@ description: Which dishes fit which moment, tablet and kiosk ordering, booking t
 lede: Eat by situation, not by bucket list: kimbap or a stew for a quick lunch, BBQ with company, cash at the market, and Baemin to your hotel late at night. If you have a dietary limit, the one thing that matters is a clear Korean sentence, so we wrote them for you below.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## A BBQ evening
 
-Our plan: At a barbecue place the charcoal grill may be built into the table. If your chair has a lid, lift it: storage chairs are there so your coat doesn't take on the smell of the food. Spoons, chopsticks and napkins are in a small drawer on the table, and there is a call button for staff, which KTO warns may be louder than you expect.
+New to Korean restaurants? Start with this scene, an evening put together from the Korea Tourism Organization (KTO)'s guide to Korean restaurants. At a barbecue place the charcoal grill may be built into the table. If your chair has a lid, lift it: storage chairs are there so your coat doesn't take on the smell of the food. Spoons, chopsticks and napkins are in a small drawer on the table, and there is a call button for staff, which KTO warns may be louder than you expect.
 
 Some places grill the meat for you; when it's ready, wrap a piece in a leaf (ssam). Want more? Call out "Yeogiyo!" (Excuse me!). Our pick for the ending is the one KTO names: a soybean-paste stew (doenjang jjigae) or fried rice to finish.
 

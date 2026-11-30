@@ -2,6 +2,7 @@
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
 updated: 2026-11-30
+approved: 2026-12-01
 ---
 ## What Nadri collects
 
