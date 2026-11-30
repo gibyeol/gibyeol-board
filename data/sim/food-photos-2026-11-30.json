@@ -36,7 +36,7 @@
    "license_checked": "2026-11-30"
   },
   "seolleongtang": {
-   "dish_ko": "설렁탕(소뼈 국물)",
+   "dish_ko": "소뼈 국물",
    "file": "data/sim/photos/food/seolleongtang.jpg",
    "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seolleongtang_1.jpg",
@@ -122,7 +122,7 @@
    "license_checked": "2026-11-30"
   },
   "naeng_memil": {
-   "dish_ko": "냉메밀국수(판메밀)",
+   "dish_ko": "차가운 메밀국수",
    "file": "data/sim/photos/food/naeng_memil.jpg",
    "credit_line": "Photo: Immanuelle, CC BY 4.0, via Wikimedia Commons",
    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Zaru_Soba.jpg",
@@ -201,7 +201,7 @@
    "license_checked": "2026-11-30"
   },
   "beef_galbi": {
-   "dish_ko": "한우 구이(갈비·등심)",
+   "dish_ko": "한우 구이",
    "file": "data/sim/photos/food/beef_galbi.jpg",
    "credit_line": "Photo: Yujinbaek, CC BY-SA 4.0, via Wikimedia Commons",
    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_beef_barbecue.jpg",
@@ -310,7 +310,7 @@
    "note": "2026-11-30 새로 넣음: 고호재용. 2007년 미국 시애틀 한국 문화 행사에서 찍은 한과 상자 — 고호재의 궁중 디저트 세트가 아님. 낱개 비닐 포장이 보여 고급스러운 상차림 느낌은 약함. 더 맞는 'Korean hangwa-Dasik-02.jpg'(청자 접시 위 다식)는 원본이 800px이라 원본 받기를 5번 시도했으나 모두 429로 실패"
   },
   "ggupdang_shop": {
-   "dish_ko": "꿉당 고기 한 접시(목살·삼겹살 등, 굽기 전)",
+   "dish_ko": "굽기 전 고기 한 접시",
    "file": "data/sim/photos/food/ggupdang_shop.jpg",
    "credit_line": "Photo: lazy fri13th, CC BY 4.0, via Flickr",
    "source_url": "https://www.flickr.com/photos/fri13th/55246032581/",
@@ -319,7 +319,7 @@
    "note": "2026-11-30 새로 넣음(가게 자체 사진): Flickr 제목 'ggupdang', 설명 'yakiniku in shinsa'(2025-10-05 촬영). 사진 속 테이블 매트에 '꿉당' 로고가 보임. 라이선스는 Flickr 사진 페이지에서 CC BY 4.0 확인. 굽기 전 생고기 사진(앞쪽 큰 덩어리가 목살로 보임 — 부위 표기는 사진 설명에 없음)"
   },
   "sogalbi_yangnyeom": {
-   "dish_ko": "양념 소갈비 숯불구이",
+   "dish_ko": "소갈비 숯불구이",
    "file": "data/sim/photos/food/sogalbi_yangnyeom.jpg",
    "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Flickr",
    "source_url": "https://www.flickr.com/photos/fri13th/51428043931/",
@@ -353,7 +353,6 @@
   "Pildong Myeonok": "pyongyang_naengmyeon",
   "Gaeseong Mandu Koong": "manduguk",
   "Andeok": "manduguk",
-  "Halmaejip": "gamjatang",
   "Somunnan Seongsu Gamjatang": "gamjatang",
   "Il Deung Restaurant": "gamjatang",
   "Seoryung": "makguksu",
@@ -367,7 +366,6 @@
   "Yakitori Mook": "yakitori",
   "Sulbing": "bingsu",
   "Hanguk Jip Lotte World Mall": "bibimbap",
-  "Jeongon": "hansik",
   "Aqua Garden Cafe": "coffee",
   "Mokro Garden": "coffee",
   "MINA & PAUL": "coffee",
@@ -385,7 +383,6 @@
   "Samwon Garden": "beef_galbi",
   "Seongsu-dong Galbi Alley": "dwaeji_galbi",
   "NEW ORDER CLUB HANNAM": "pizza",
-  "Cafe Gongmyung Mangwon Book Bakery": "coffee",
   "Richemont Bakery The Hyundai Seoul Branch": "cream_puff",
   "Eulji Dabang": "ssanghwacha",
   "Myeongdong Kyoja": "kal_guksu",
@@ -395,7 +392,8 @@
   "2026-11-30 Claude: 명동교자(그릇에 가게 이름 — \"이 가게 사진 아님\" 표시와 어긋남), 비채나(코스 요리와 다른 한정식 상) 연결 뺌",
   "2026-11-30 Claude(사진 채우기): 명동교자는 새 칼국수 사진(kal_guksu, 그릇에 가게 이름 없음)으로, 비채나는 구절판 예시(gujeolpan)로 다시 연결. 기존 kalguksu 항목(그릇에 '명동교자' 글자)은 지우지 않고 남겨 둠 — 어느 가게에도 연결 안 됨",
   "2026-11-30 독립 검토 반영: 곰바위는 내장 구이 사진(불쾌감) 대신 한우 구이 예시, 김용안과자점은 일본 쌀과자 사진이라 연결 뺌(원두 판단 대기), 구절판·남똑 설명 고침, '(예시)' 이중 표기 뺌.",
-  "2026-11-30 Claude(원두 '1:1 매칭' [7eb4ec94#6632], 전 맛집 적용 [7eb4ec94#6648]): 화면의 맛집 55곳을 근거 인용의 대표 메뉴와 대조. 바꿈 — 삼각정 삼겹살, 조선옥 양념 소갈비, 버드나무집·윤 해운대 갈비 생갈비, 꿉당 가게 자체 사진(shop_photo), 카페 공명 커피(출처 'top-quality coffee and bakery goods'). 뺌 — no_match 목록(사진 대신 지도 앱 링크 예정). 교체 전 백업: scratchpad/food11/food-photos-2026-11-30.backup.json"
+  "2026-11-30 Claude(원두 '1:1 매칭' [7eb4ec94#6632], 전 맛집 적용 [7eb4ec94#6648]): 화면의 맛집 55곳을 근거 인용의 대표 메뉴와 대조. 바꿈 — 삼각정 삼겹살, 조선옥 양념 소갈비, 버드나무집·윤 해운대 갈비 생갈비, 꿉당 가게 자체 사진(shop_photo), 카페 공명 커피(출처 'top-quality coffee and bakery goods'). 뺌 — no_match 목록(사진 대신 지도 앱 링크 예정). 교체 전 백업: scratchpad/food11/food-photos-2026-11-30.backup.json",
+  "2026-11-30 독립 검토 반영: 할매집·카페 공명·정온 no_match, dish_ko에서 근거 없는 단정(갈비·등심, 판메밀, 설렁탕, 부위, 양념) 뺌"
  ],
  "no_match": [
   {
@@ -467,6 +465,21 @@
    "name_en": "Gom Ba Wie",
    "menu_ko": "한우 특양구이·대창구이",
    "searched": "Commons Category:Yanggui 4장 중 3장(Grilled beef innards 1~3)은 날것에 가까운 내장 모양이 그대로 보여 불쾌감, 1장(Korean gui grilled bbq02)은 Commons 이미지 서버 429로 받지 못함. Flickr('곰바위','Gom Ba Wie','yang gopchang','daechang','beef tripe korean bbq') 없음. 기존 한우 구이 사진은 대표 메뉴(양·대창)와 달라 뺌"
+  },
+  {
+   "name_en": "Halmaejip",
+   "menu_ko": "감자탕(들깻가루 없이 콩나물·부추)",
+   "searched": "독립 검토 지적: 기존 감자탕 사진에 들깻가루가 얹혀 있어, 가게가 '들깻가루 대신'이라고 밝힌 것과 다른 종류. 대체 사진 찾지 못함(Commons 429)"
+  },
+  {
+   "name_en": "Cafe Gongmyung Mangwon Book Bakery",
+   "menu_ko": "빵(매일 아침 굽는 빵)·커피 근거는 맛집 json 인용에 없음",
+   "searched": "독립 검토 지적: 맛집 json 인용에 coffee 문장이 없어 커피 사진 근거 없음. 빵 사진은 메뉴 이름이 없어 고를 수 없음"
+  },
+  {
+   "name_en": "Jeongon",
+   "menu_ko": "한식(구체 메뉴는 출처에 없음)",
+   "searched": "화면에는 안 나오지만 출처가 'Korean Restaurant'뿐이라 이화 오하나와 같은 기준으로 뺌"
   }
  ]
 }
