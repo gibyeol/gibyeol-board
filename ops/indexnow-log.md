@@ -264,3 +264,72 @@
 
 </details>
 
+| 2026-12-01 00:27 KST | https://www.bing.com/indexnow | 63 | HTTP 200 OK, URL submitted | --since 2026-12-01 |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/about/
+- https://nadri.net/airport-to-seoul/
+- https://nadri.net/concert-trip/
+- https://nadri.net/convenience-store/
+- https://nadri.net/daiso/
+- https://nadri.net/duty-free/
+- https://nadri.net/e-arrival-card/
+- https://nadri.net/emergency/
+- https://nadri.net/everyday/
+- https://nadri.net/first-trip/
+- https://nadri.net/food/
+- https://nadri.net/getting-around/
+- https://nadri.net/health/
+- https://nadri.net/
+- https://nadri.net/jeju/
+- https://nadri.net/ktx-busan/
+- https://nadri.net/palaces/
+- https://nadri.net/seoul-subway/
+- https://nadri.net/shopping-streets/
+- https://nadri.net/winter/
+- https://nadri.net/ja/about/
+- https://nadri.net/ja/abroad-esim/
+- https://nadri.net/ja/concert-trip/
+- https://nadri.net/ja/convenience-store/
+- https://nadri.net/ja/daiso/
+- https://nadri.net/ja/duty-free/
+- https://nadri.net/ja/e-arrival-card/
+- https://nadri.net/ja/emergency/
+- https://nadri.net/ja/essentials/
+- https://nadri.net/ja/everyday/
+- https://nadri.net/ja/first-trip/
+- https://nadri.net/ja/food/
+- https://nadri.net/ja/getting-around/
+- https://nadri.net/ja/guides/
+- https://nadri.net/ja/health/
+- https://nadri.net/ja/
+- https://nadri.net/ja/jeju/
+- https://nadri.net/ja/ktx-busan/
+- https://nadri.net/ja/money/
+- https://nadri.net/ja/olive-young/
+- https://nadri.net/ja/seoul-subway/
+- https://nadri.net/ja/shopping-streets/
+- https://nadri.net/zh-tw/about/
+- https://nadri.net/zh-tw/abroad-esim/
+- https://nadri.net/zh-tw/concert-trip/
+- https://nadri.net/zh-tw/convenience-store/
+- https://nadri.net/zh-tw/duty-free/
+- https://nadri.net/zh-tw/e-arrival-card/
+- https://nadri.net/zh-tw/emergency/
+- https://nadri.net/zh-tw/essentials/
+- https://nadri.net/zh-tw/everyday/
+- https://nadri.net/zh-tw/first-trip/
+- https://nadri.net/zh-tw/food/
+- https://nadri.net/zh-tw/getting-around/
+- https://nadri.net/zh-tw/health/
+- https://nadri.net/zh-tw/
+- https://nadri.net/zh-tw/jeju/
+- https://nadri.net/zh-tw/ktx-busan/
+- https://nadri.net/zh-tw/money/
+- https://nadri.net/zh-tw/olive-young/
+- https://nadri.net/zh-tw/palaces/
+- https://nadri.net/zh-tw/seoul-subway/
+- https://nadri.net/zh-tw/shopping-streets/
+
+</details>
+
