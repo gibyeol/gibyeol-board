@@ -5,6 +5,8 @@ lede: Nothing at Daiso costs more than ₩5,000, so it's the easy place for trav
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>Find a Daiso near you</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>Paying and tax refund</a></div>
 
@@ -95,7 +97,7 @@ We could not confirm whether the self-checkouts handle tax refunds, so use a sta
 
 - **Exchange:** within 2 weeks of purchase, with the receipt, at the store where you bought it or a nearby company-run store.
 - **Refund:** within 2 weeks, with the receipt, **only at the store where you bought it**.
-- If you paid by card, bring that card. Items damaged by you or with damaged packaging can't be exchanged or refunded. If an item is faulty, show it to staff at the store where you bought it.
+- If you paid by card, bring that card. Items damaged by you or with damaged packaging can't be exchanged or refunded. If an item is faulty, show it to staff at the store where you bought it for an exchange or refund.
 
 ## If you can't find what you want
 
@@ -116,7 +118,7 @@ Stock differs by store, so not every store has every item.
 | You need cheap souvenirs and snacks, or a travel fix (multi-adapter, portable scale, charger) | Daiso | Prices are ₩500–5,000, and the Korea Tourism Organization's Daiso guide lists these travel items |
 | You want to try budget skincare | Start at the beauty section | About 170 beauty brands in 2026, many Daiso-only lines; viral items sell out |
 | You want the widest range in central Seoul | Myeongdong Station store (12 floors) | Daiso calls it Seoul's second-largest store, with an English, Japanese and Chinese floor guide |
-| You want full-size K-beauty or a big seasonal sale | [Olive Young](/olive-young/) | Daiso skincare is mostly Daiso-only lines or small sizes. Current sales on [Deals](/deals/) |
+| You want full-size K-beauty or a big seasonal sale | [Olive Young](/olive-young/) | Daiso skincare is often Daiso-only lines or small sizes. Current sales on [Deals](/deals/) |
 
 </details>
 

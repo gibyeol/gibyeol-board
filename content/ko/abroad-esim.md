@@ -5,6 +5,7 @@ lede: 한국에서 다른 나라로 떠난다면, 데이터는 eSIM이 제일 �
 section: essentials
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## 한 줄 판단
 

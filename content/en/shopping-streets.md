@@ -5,6 +5,8 @@ lede: Myeongdong for beauty, Seongsu on a weekday for new brands and pop-ups, Ho
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>Where to go</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>Paying, tax-free</a></div>
 
@@ -90,7 +92,7 @@ Big stores take cards, and some, such as Olive Young Myeongdong Global and Cover
 
 <figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="Sign over Olive Young tills in Myeongdong: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>Look for a sign like this ('Tax Free', 'Tax Refund', or a passport notice) at the till. If there isn't one, ask before you pay.<span class="tr-credit">Photo: Sgroey, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">Wikimedia Commons</a> (cropped, auto-contrast)</span></figcaption></figure>
 
-The instant refund at the till needs your physical passport; a photo won't do. It is for people visiting Korea ([who qualifies](/tax-refund/)).
+The instant refund at the till needs your physical passport; a photo won't do. It is for people visiting Korea ([who qualifies](/tax-refund/#do-i-qualify)).
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-receipt" aria-hidden="true"></i>Keep one receipt at one store between ₩15,000 and ₩1,000,000</h3>
 

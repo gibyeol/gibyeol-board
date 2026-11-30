@@ -4,10 +4,14 @@ description: 112, 119 and 1330, plus the problems visitors actually run into: a 
 lede: Korea is an easy place to get help, if you know which number does what and have something to show the person next to you. Before you go, save three numbers and keep this page open.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
+The phrase cards below are for when speaking Korean is hard: show the screen and ask for help.
+
 ## What it looks like in practice
 
-Say your friend slips on a station stair and can't put weight on one ankle. You call 119 and say where you are; if the call is hard to follow, you ask for an interpreter, or call 1330, which can join the call. If you would rather not talk, you show the 119 card from the bottom of this page to the person next to you and they make the call. That is the whole system: one number per kind of problem, and one screen to show a stranger.
+Say you slip on a station stair and can't put weight on one ankle. You call 119 and say where you are; if the call is hard to follow, you ask for an interpreter, or call 1330, which can join the call. If talking is hard, you show the 119 card from the bottom of this page to the person next to you and they make the call. That is the whole system: one number per kind of problem, and one screen to show a stranger.
 
 ## The short answer
 
@@ -42,7 +46,7 @@ How we chose: the problems below are the ones official visitor guidance and comp
 
 112 centres interpret English and Chinese in-house; other languages go through outside interpreters ([Korea Herald, October 2026](https://www.koreaherald.com/article/10913898)). 1330's chat channels are on our [Everyday Korea](/everyday/) page.
 
-Korea's dedicated **tourist police** were disbanded in 2023, so don't look for them; call 112. In 2026 the police added foreign-affairs teams of officers chosen for their language skills, starting with Jongno, Yongsan and Jung in Seoul.
+Korea's dedicated **tourist police** were disbanded in 2023, so don't look for them; call 112. In 2026 the police added foreign-affairs teams of officers chosen for their language skills within its mobile patrol units, starting with Jongno, Yongsan and Jung in Seoul.
 
 ## What visitors actually run into
 
@@ -54,7 +58,7 @@ Start from how you paid:
 
 - **Booked with an app** (Kakao T and similar): the trip record shows the driver's number.
 - **Paid by transport card**: the card company can trace the taxi from your card number. T-money is 1644-1188, Cashbee 1644-1472 (Seoul city guidance). Have the card number ready.
-- **Paid cash, no app**: note the plate if you can, the pickup and drop-off place and the time, and ask 1330 to help you call the taxi association.
+- **Paid cash, no app**: note the plate number, the pickup and drop-off place and the time, and ask 1330 to help you call the taxi association.
 
 Taxi companies keep lost items for about a week before handing them to the police.
 
@@ -84,7 +88,7 @@ Then report through 1330, which handles tourist complaints. An app taxi or a car
 
 ### A night that goes wrong
 
-Harassment around bars in Itaewon, Hongdae and Gangnam is a risk the US and Canadian travel advisories warn about. Don't leave drinks unattended, use app taxis late at night, and call 112 if anyone threatens you. More on this in [Everyday Korea](/everyday/).
+Sexual harassment and groping around bars in Itaewon, Hongdae and Gangnam is a risk the US and Canadian travel advisories warn about. Don't leave drinks unattended, use app taxis late at night, and call 112 if anyone threatens you. More on this in [Everyday Korea](/everyday/).
 
 ### Earthquakes, storms and emergency alerts
 

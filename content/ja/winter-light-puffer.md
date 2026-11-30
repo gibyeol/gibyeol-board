@@ -4,6 +4,7 @@ description: 今日の軽量ダウンのトレンド(ムシンサ8月の売上+7
 lede: ダウンが軽くなりました。数字で見て、サイズ・色・用語までまとめてどうぞ。
 section: shopping
 updated: 2026-11-27
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

@@ -5,6 +5,7 @@ lede: Where to buy, how to get the tax back, and which sale is actually worth it
 updated: 2026-11-26
 report: no
 byline: no
+approved: 2026-12-01
 ---
 {{trending}}
 

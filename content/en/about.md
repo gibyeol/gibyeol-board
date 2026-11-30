@@ -3,6 +3,8 @@ title: About Nadri
 description: Who makes Nadri, how guides are researched and checked, and how to reach us.
 lede: Nadri comes from nadeuri, the Korean word for a light-hearted day out. We started in Korea, and that is where we test everything first.
 updated: 2026-11-25
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## What Nadri is for
 
@@ -34,4 +36,4 @@ Nadri gets better every time someone tells us what actually happened. You are pa
 - **Tell us what we got right or missed**: the question you couldn't find answered here is the next guide we write.
 - **Correct us.** If a fact is out of date, we would rather hear it today than find it next month.
 
-Write to **gibyeol.official@gmail.com**. We read everything, we fix confirmed errors, and we date every change on our [Updates](/updates/) page. We never publish your name or details without asking.
+Write to **gibyeol.official@gmail.com**. We read everything, we fix confirmed errors, and we date every change on our [Updates](/updates/) page. We don't ask for your name or personal details, and we never publish them.

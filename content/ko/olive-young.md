@@ -5,6 +5,7 @@ lede: 한국에서 가장 큰 헬스·뷰티 체인이에요. 실물 여권을 �
 section: oy
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>계산하는 법</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>가까운 매장 찾기</a><a class="tr-btn" href="/ko/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>다음 세일</a></div>
 

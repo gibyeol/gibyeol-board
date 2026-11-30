@@ -5,6 +5,7 @@ lede: 盒子背面比排行榜更有用。翻過來看四個地方,30 秒就好;
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>30 秒看懂標籤</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>防曬數字怎麼選</a></div>
 

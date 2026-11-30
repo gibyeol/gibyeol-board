@@ -1,9 +1,11 @@
 ---
 title: Adding Jeju to a Korea trip: flights from Seoul, getting around without a car, and the visa rule
 description: How to get from Seoul to Jeju, whether you can skip the rental car, what you need to drive, and what the Jeju visa-free rule means for you. Checked November 2026.
-lede: Our call: fly from Gimpo, book earlier than you think, and base yourself in Jeju City or on the east coast if you are not driving. Most US visitors can ignore the "Jeju visa-free" headlines; they are about other passports.
+lede: Our call: fly from Gimpo, book earlier than you think, and base yourself in Jeju City or on the east coast if you are not driving. If you plan to drive on a foreign licence, get an international driving permit sorted before you worry about the "Jeju visa-free" news.
 section: transport
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Your first afternoon on Jeju
 
@@ -28,7 +30,7 @@ Gimpo–Jeju is the world's busiest airline route. Aviation data firm OAG counte
 
 Gimpo is on the AREX line from Incheon, so the [Incheon to Seoul guide](/airport-to-seoul/) covers getting there. Jeju Air flies Incheon–Jeju on Mondays, Wednesdays and Fridays from 2 November 2026 and has extended the route through 27 March 2027.
 
-> Bring your passport to the domestic flight. Korean Air lists it as accepted ID for foreign adults and closes check-in 30 minutes before departure (boarding closes 10 minutes before). Low-cost airlines can be stricter, so check yours.
+> Bring your passport to the domestic flight. Korean Air lists it (the original) as accepted ID for foreign adults and closes check-in 30 minutes before departure (boarding closes 10 minutes before). Low-cost airlines can be stricter, so check yours.
 
 ## Getting around without a car
 
@@ -52,7 +54,7 @@ Those fares were last updated by VisitKorea in January 2025; Korean press still 
 
 ## Driving as a tourist
 
-Your home licence on its own does not let you drive. Korea lets holders of an international driving permit drive for **one year from the date of entry**, and only the vehicle classes written on the permit. Get it at home before you fly. Japanese and Taiwanese readers have country-specific notes in their editions.
+Your home licence on its own does not let you drive. Korea lets holders of an international driving permit drive for **one year from the date of entry**, and only the vehicle classes written on the permit. Get it at home before you fly. If you hold a Japanese or Taiwanese licence, the country-specific notes are in our [Japanese](/ja/jeju/) and [Traditional Chinese](/zh-tw/jeju/) editions.
 
 ## Where to stay
 

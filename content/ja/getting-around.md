@@ -4,10 +4,12 @@ description: ソウルの地下鉄とバスの乗り方と運賃、終電後の�
 lede: 私たちのおすすめは、移動の中心は地下鉄、バスは降車タッチさえ守れば頼れる脇役、タクシーアプリは夜の保険。最初の乗車前にチャージ済みの交通カードを用意すれば、まず困りません。
 section: transport
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 最初の乗車
 
-街が開く瞬間は最初のタッチです。改札にカードをかざすと画面に残高が出て、もう中。路線番号をたどってホームへ、改札を出ずに乗り換え、地図アプリが選んだ番号の出口でタッチして外へ。初日の終わりの場面は、ホテルまでバスに乗り、降りるときにもう一度タッチすること。次の乗車が乗り換え時間内なら、基本運賃は二重にかかりません。
+街が開く瞬間は最初のタッチです。改札にカードをかざすと画面に残高が出て、もう中。路線番号をたどってホームへ、改札を出ずに乗り換え、地図アプリが選んだ番号の出口でタッチして外へ。初日の終わりの場面は、ホテルまでバスに乗り、降りるときにもう一度タッチすること。次の乗車が乗り換え時間内なら、基本運賃は二重にかかりません。初めてなら、この順番どおりにやってみてください。
 
 ## 先に結論
 
@@ -20,7 +22,7 @@ updated: 2026-11-26
 
 {{fig:getting-around-1|大人・交通カードの基本運賃}}
 
-選んだのは地下鉄・バス・タクシーの3つ。あえて外したもの:Uber、シェアサイクル、KTX(別ページ)。空港とホテルの往復は[仁川空港からソウルへ](/ja/airport-to-seoul/)、手順を詳しく知りたいなら[ソウルの地下鉄](/ja/seoul-subway/)と[ソウルの市内バス](/ja/seoul-bus/)へ。
+選んだのは地下鉄・バス・タクシーの3つ。このページは、ソウルの交通が初めての方と、久しぶりのソウルで変わった点を確かめたい方のために書きました。あえて外したもの:Uber、シェアサイクル、KTX(別ページ)。空港とホテルの往復は[仁川空港からソウルへ](/ja/airport-to-seoul/)、手順を詳しく知りたいなら[ソウルの地下鉄](/ja/seoul-subway/)と[ソウルの市内バス](/ja/seoul-bus/)へ。
 
 ## まず交通カード
 
@@ -34,6 +36,8 @@ updated: 2026-11-26
 **Climate Card短期券は元が取れる?** ソウル市の案内では1・2・3・5・7日券が5,000・8,000・10,000・15,000・20,000ウォン、カード代3,000ウォンは別。1日券はカード代込みで8,000ウォン=地下鉄約5回分、3日券は13,000ウォン=約8回分です。ソウル市内の地下鉄と市内バス(深夜バス含む)、2026年10月1日からは仁川空港での降車も対象。新盆唐線、GTX、赤い広域バス、空港バス、ソウル市外の駅は対象外です。観光で動き回る日向き、カフェでのんびりする日は割高です。私たちの判断:ソウル市内で1日3回以上、3日以上乗るなら得。
 
 {{fig:getting-around-2|Climate Card短期券で乗れるもの・乗れないもの}}
+
+なお、2026年9月に始まった気候同行パス(モドゥエカード/모두의카드)はK-パスを土台にしたソウル市民向けの制度で、旅行者は対象外です。
 
 ## 地下鉄はタッチ3回
 
@@ -59,7 +63,7 @@ updated: 2026-11-26
 2. **降りる前にもう一度タッチ。** ソウル市の案内では、これを忘れると乗り換えにならず、次のバスや地下鉄で運賃を丸ごと払うことになります。
 3. **降りてから30分以内(夜9時〜翌朝7時は60分以内)に次のバスか地下鉄に乗れば乗り換え。** 最初の10kmは基本運賃1回分、その先は5kmごとに100ウォン、乗り換えは4回まで。同じ路線に乗り直すのは対象外です。
 
-> 現金は保険になりません。ソウル市の「現金のないバス」一覧(2026年1月)では、市内バス396路線のうち183路線が現金不可。カードがない人向けの市の代替策は後から銀行振込で払う方法で、旅行者にはあまり現実的ではありません。チャージ済みのカードなしでバスに乗らないでください。
+> 現金は保険になりません。ソウル市の「現金のないバス」一覧(2026年1月)では、市内バス396路線のうち183路線が現金不可。カードがない人向けの市の代替策は後から銀行振込で払う方法で、韓国の銀行口座がなければ現実的ではありません。チャージ済みのカードなしでバスに乗らないでください。
 
 | 色 | 種類 | 大人運賃(カード) |
 |---|---|---|
@@ -91,7 +95,7 @@ updated: 2026-11-26
 - **模範・大型:** 3kmまで7,000ウォン、夜10時〜朝4時は20%増し。
 - **外国人観光タクシー:** メーター運賃に最大20%の割増、または仁川空港⇔ソウルの区域別定額(中型で7万〜9万5千ウォン、[空港のページ](/ja/airport-to-seoul/))。
 
-**アプリはどっち?** カカオモビリティのアプリは2つあります。**k.ride**は旅行者向けで、携帯電話の認証かSNSアカウントで登録し、クレジット・デビットカード(Alipay+やWeChat Payも可)を登録すれば、降車後に自動で決済されます。行き先検索と運転手とのメッセージは133言語に対応、アプリ画面は英語・日本語・中国語(簡体・繁体)です。韓国ではカカオTブルー、ベンティ、ブラック、模範タクシーを呼べます。Kakao Tは韓国向けの本体アプリ。手持ちのカードが通らないときはk.rideに切り替えてください。
+**アプリはどっち?** カカオモビリティのアプリは2つあります。**k.ride**は旅行者向けで、携帯電話の認証かSNSアカウントで登録し、クレジット・デビットカード(Alipay+やWeChat Payも可)を登録すれば、降車後に自動で決済されます。行き先検索と運転手とのメッセージは133言語に対応、アプリ画面は英語・日本語・中国語(簡体・繁体)です。韓国ではカカオTブルー、ベンティ、ブラック、模範タクシーを呼べます。韓国の電話番号と韓国のカードがあるならKakao Tのままで、海外カードが通らないことが続くならk.rideを使ってください。
 
 {{fig:getting-around-7|旅行者向けk.rideの使い方}}
 
@@ -99,4 +103,4 @@ updated: 2026-11-26
 
 ## 出典
 
-<p class="sources">2026年11月26日確認:ソウル市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通運賃・統合乗り換え</a>(2025年7月11日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市内バスの体系と運賃</a>(2026年3月9日更新)、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">現金のないバス路線(2026年1月)</a>(2026年3月6日更新)、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜バス</a>(2026年3月20日更新)、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">気候同行カード短期券</a>(2026年10月12日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">タクシー運賃</a>(2026年10月14日更新);AREX <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圏の運賃ルール</a>;k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store掲載情報</a>(カカオモビリティ);The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地下鉄券売機の海外カード対応</a>(2026年3月16日)、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年からソウルのバスで海外カード</a>(2026年9月18日)。今回は開き直せなかったもの:ソウル市 地下鉄券売機の海外カード対応(2026年3月16日)、海外カード交通決済ロードマップ(2025年10月16日)、ソウル市メディアハブ 深夜の地下鉄(2022年5月30日)、ソウル市 始発・終電の調整方針(2025年5月27日)、アジア経済 運賃改定(2025年6月28日)・k.ride(2025年3月27日)、ソウル市メディアハブ Climate Card観光券(2024年10月)・現金のないバス(2024年2月15日)、デジタルデイリー 外国人観光客の決済の不便(2026年9月15日)、インサイト 2026年旧正月の交通延長(2026年2月9日)。</p>
+<p class="sources">2026年11月26日確認:ソウル市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通運賃・統合乗り換え</a>(2025年7月11日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市内バスの体系と運賃</a>(2026年3月9日更新)、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">現金のないバス路線(2026年1月)</a>(2026年3月6日更新)、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜バス</a>(2026年3月20日更新)、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">気候同行カード短期券</a>(2026年10月12日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">タクシー運賃</a>(2026年10月14日更新);AREX <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圏の運賃ルール</a>;k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store掲載情報</a>(カカオモビリティ);The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地下鉄券売機の海外カード対応</a>(2026年3月16日)、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年からソウルのバスで海外カード</a>(2026年9月18日)。今回は開き直せなかったもの:ソウル市 地下鉄券売機の海外カード対応(2026年3月16日)、海外カード交通決済ロードマップ(2025年10月16日)、ソウル市メディアハブ 深夜の地下鉄(2022年5月30日)・気候同行パス開始(2026年8月27日)、ソウル市 始発・終電の調整方針(2025年5月27日)、アジア経済 運賃改定(2025年6月28日)・k.ride(2025年3月27日)、ソウル市メディアハブ Climate Card観光券(2024年10月)・現金のないバス(2024年2月15日)、デジタルデイリー 外国人観光客の決済の不便(2026年9月15日)、インサイト 2026年旧正月の交通延長(2026年2月9日)。</p>

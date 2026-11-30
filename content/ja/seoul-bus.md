@@ -4,6 +4,7 @@ description: ソウルの市内バスの乗り方を、実際のバス・読み�
 lede: 前から乗って後ろから降り、カードは2回タッチ。青と緑のバスは1,500ウォン。
 section: transport
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#手順"><i class="ic ic-bus" aria-hidden="true"></i>5ステップを見る</a><a class="tr-btn" href="#まず色を見る"><i class="ic ic-info" aria-hidden="true"></i>バスの色の意味</a></div>
 

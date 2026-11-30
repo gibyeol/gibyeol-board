@@ -5,6 +5,8 @@ lede: One card, tapped in and out. ₩1,550 a ride. Shown on the real gates and 
 section: transport
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-train-front" aria-hidden="true"></i>Show me the 7 steps</a><a class="tr-btn" href="#which-card"><i class="ic ic-credit-card" aria-hidden="true"></i>Which card?</a></div>
 
@@ -96,7 +98,7 @@ No extra gate. Follow the signs with the next line's number. Up to 4 transfers (
 | Leftover money back | Where depends on how much is left. Up to ₩20,000: GS25, 7-Eleven and other convenience stores. Up to ₩30,000: CU, emart24 and others. More: Seoul-area subway station info centres. ₩50,000 or more: T-money Town only (Seoul Station Exit 10, weekdays 9:00–18:00). Fee ₩500 | Payment balance: won cash at a WOWPASS machine (₩1,000 fee, up to ₩100,000 a time). T-money balance: same as T-money |
 | At the airport | T-money machines in the airport railroad stations (Terminals 1 and 2) sell the ₩15,000 card. Foreign credit cards accepted | Airport SK Telecom roaming centre: WOWPASS + T-money + SIM package |
 
-**All three ways to pay.** Our call: a stored-value card suits almost everyone. One question sorts the three: how many rides a day, and do you stay inside Seoul?
+**All three ways to pay.** Our call: a stored-value card suits almost everyone; a single ticket is for emergencies. One question sorts the three: how many rides a day, and do you stay inside Seoul?
 
 <ul class="tr-choose"><li><i class="ic ic-credit-card" aria-hidden="true"></i><b>T-money, or WOWPASS (T-money inside)</b><span class="tag">a normal 3–7 day trip</span><span>₩100 cheaper per ride than a single ticket, plus bus transfers. WOWPASS's T-money balance is topped up separately from its card balance (WOWPASS guide).</span></li><li><i class="ic ic-calendar-days" aria-hidden="true"></i><b>Climate Card short-term pass</b><span class="tag">3+ rides a day, 3+ days, all in Seoul</span><span>3 days: ₩10,000 + ₩3,000 card, about eight fares. Not for one or two rides a day, or a day trip to Suwon or Pangyo.</span></li><li><i class="ic ic-ticket" aria-hidden="true"></i><b>Single ticket</b><span class="tag">no card yet</span><span>Fare plus ₩100, plus a ₩500 deposit. Rail only, so no bus.</span></li></ul>
 
@@ -119,7 +121,7 @@ Where to collect a pre-ordered card, how to load WOWPASS and get leftover money 
 ## Common first-day mistakes
 
 
-<ul class="tr-oops"><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Skipping the exit tap.</b> You lose the transfer and pay extra.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Throwing away the single ticket.</b> That's ₩500.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Topping up T-money by credit card.</b> It's cash.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Taking the Climate Card out of Seoul.</b> You pay at the exit.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Boarding a Line 9 express that skips your stop.</b></span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Assuming a fixed last-train time.</b></span></li></ul>
+<ul class="tr-oops"><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Skipping the exit tap.</b> You lose the transfer and pay extra.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Throwing away the single ticket.</b> That's ₩500.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Topping up T-money by credit card.</b> It's cash.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Taking the Climate Card out of Seoul or onto the Shinbundang Line.</b> You pay at the exit.</span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Boarding a Line 9 express that skips your stop.</b></span></li><li><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>Assuming a fixed last-train time.</b> Check it each day.</span></li></ul>
 
 ## Airport train (AREX)
 
@@ -128,7 +130,7 @@ Where to collect a pre-ordered card, how to load WOWPASS and get leftover money 
 Our call: the **all-stop** AREX is just another subway line; the **Express** is a separate ticket.
 
 - **All-stop:** every station (Hongik Univ., Gongdeok…), tap your card, transfers apply.
-- **Express:** non-stop Seoul Station–Incheon Airport, reserved seats, ₩13,000 adult.
+- **Express:** non-stop Seoul Station–Incheon Airport, reserved seats, buy a separate ticket before boarding. ₩13,000 adult.
 
 Optional, if you want to book the Express ticket before you land:
 
@@ -161,7 +163,7 @@ Made a mistake that isn't here? Tell us through the update box at the end of thi
 | No card, no cash | Climate Card or single ticket at a new machine | Overseas credit and debit cards accepted since 17 March 2026 |
 | It's late evening | Check your last train now | As of 2022, weekends stop earlier than weekdays. If the 2025 plan (not confirmed) took effect, we expect last trains about 30 minutes earlier |
 
-Subway only here. City buses: [Seoul buses](/seoul-bus/). Taxis: [Getting around Seoul](/getting-around/). Airport: [Incheon Airport to Seoul](/airport-to-seoul/).
+Subway only here. City buses: [Seoul buses](/seoul-bus/). Taxis: [Getting around Seoul](/getting-around/). Airport: [Incheon Airport to Seoul](/airport-to-seoul/). Tapping out and topping up with cash are flagged in the steps above.
 
 How we chose: one question sorts the three ways to pay, how many rides a day and whether you stay inside Seoul. Left out on purpose: the commuter pass sold at the same machines (made for daily commuting, not a short trip) and trips outside Seoul such as Suwon or Incheon.
 
@@ -171,7 +173,7 @@ How we chose: one question sorts the three ways to pay, how many rides a day and
 
 - The pass starts on the day you load it; you can't load it in advance (Seoul's Climate Card page).
 - 1, 2, 3, 5 or 7 days for ₩5,000 / 8,000 / 10,000 / 15,000 / 20,000, plus ₩3,000 for the card. It covers Seoul's subway and buses until the last train of the final day (a 1-day pass ends that night).
-- Not covered: the Shinbundang Line, GTX, express (gwangyeok) and airport buses, and stations outside Seoul. Get off outside Seoul (Seoul's example: Jongno 3-ga to Indeogwon) and staff charge the fare. Exception: you may get off at Incheon Airport T1/T2.
+- Not covered: the Shinbundang Line, GTX, express (gwangyeok) and airport buses, and stations outside Seoul. Get off outside Seoul (Seoul's example: Jongno 3-ga to Indeogwon) and staff charge the fare. Exception: you may get off at Incheon Airport T1/T2 (but not board there).
 - Who does NOT need it: anyone riding once or twice a day, or leaving Seoul (Suwon, Pangyo) that day.
 
 </details>
@@ -180,7 +182,7 @@ How we chose: one question sorts the three ways to pay, how many rides a day and
 
 {{fig:seoul-subway-3|Card vs single ticket, adult fares (drawn by Nadri from Seoul's fare table)}}
 
-Our call: let the map app do the maths.
+Our call: let the map app do the maths; you only need to know why the card is cheaper.
 
 - Adult base fare (10 km): **₩1,550** by card, **₩1,650** by single ticket, since 28 June 2025. Then ₩100 per 5 km to 50 km, ₩100 per 8 km beyond.
 - Up to 4 transfers (5 rides) per card. Re-boarding the same route doesn't count.
@@ -216,7 +218,7 @@ Our call: decide how you get home before dinner.
 
 - In 2022 Seoul set weekday last trains to reach the end of the line around 1 a.m.; weekends and holidays were excluded (as of before the 2025 announcement).
 - In May 2025 Seoul announced moving Lines 1–8 first and last trains 30 minutes earlier, from as early as August 2025 (Seoul Metropolitan Government, 27 May 2025; The Korea Herald, 22 May 2025; see sources). We could not confirm whether this has taken effect. If it has, we expect last trains about 30 minutes earlier than the 1 a.m. figure.
-- So check your station's last train in Naver Map or Kakao Map. Korail sections of Lines 1, 3 and 4 differ.
+- So check your station's last train in Naver Map or Kakao Map. Korail sections of Lines 1, 3 and 4 may differ.
 
 Missed it? [Getting around](/getting-around/).
 

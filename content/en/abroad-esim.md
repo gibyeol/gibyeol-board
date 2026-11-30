@@ -5,6 +5,7 @@ lede: If you are flying out of Korea to another country, an eSIM is usually the 
 section: essentials
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## Quick call
 

@@ -4,6 +4,7 @@ description: Where foreign cards work, how much cash to carry, where to exchange
 lede: Short version: pay by card first, carry a little cash for market food, and change money in the city, not at the airport.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 ## The short answer
 

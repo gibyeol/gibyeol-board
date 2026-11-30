@@ -1,11 +1,13 @@
 ---
 title: Getting sick in Korea: pharmacies, convenience-store medicine, clinics and emergencies
 description: Where to get cold medicine at night, how to find an open pharmacy, seeing a doctor without Korean insurance, 119 and 1339, and bringing your own meds. Checked November 2026.
-lede: For minor illness on the road, go to a pharmacy, a 24-hour convenience store or a small neighborhood clinic, in that order. Save the big hospitals for emergencies or when you need English-speaking help with a booking.
+lede: For minor illness on the road, go to a pharmacy, a 24-hour convenience store or a small neighborhood clinic, in that order. Save the big hospitals for emergencies or when you need foreign-language help with a booking.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
-This page is practical help for finding care, not medical advice. If you are unsure how serious something is, call 1339 (below) or 119.
+This page is practical help for finding care, not medical advice. If you are unsure how serious something is, call 1339 (below) or 119. It is for when you fall ill on a trip or without Korean national health insurance.
 
 ## Our call
 
@@ -14,7 +16,7 @@ This page is practical help for finding care, not medical advice. If you are uns
 | A cold or headache at 11 p.m. | A 24-hour convenience store | Registered 24-hour stores can sell a short list of household medicines |
 | You want a pharmacist's advice after hours | A late-night or holiday pharmacy, found on E-Gen | Local governments designate pharmacies open late, often until midnight or later |
 | Fever or symptoms that won't settle after a few days | A neighborhood clinic (*uiwon*) | Clinics are where Koreans go for colds, skin problems and indigestion |
-| You need English, Japanese or Chinese help and a planned visit | The international center at a big university hospital | They book foreign patients and can estimate costs first |
+| You need English, Japanese or Chinese help and a planned visit | The international center at a big university hospital | They book foreign patients and can estimate costs first if you ask |
 | Chest pain, trouble breathing, fainting, heavy bleeding, a bad injury | Call 119 | That is the ambulance and fire number, 24 hours |
 | Not sure which of these you need | Call 1339 | The government health line answers 24 hours and can link an interpreter |
 
@@ -26,7 +28,7 @@ The three to remember: convenience stores for small things at night, E-Gen to fi
 
 **11 p.m., a headache.** At a 24-hour convenience store the medicine shelf has four kinds: fever and pain relievers, cold medicines, digestives and pain patches. One pack per product, and no pharmacist to ask.
 
-**Next morning, still not right.** A neighborhood clinic, your passport, the full price at the desk, and an itemized receipt in English.
+**Next morning, still not right.** A neighborhood clinic, your passport, the full price at the desk, and a receipt plus an itemized statement of charges (ask for an English copy for your insurance claim).
 
 **The ending to plan for:** the receipts in one envelope for your insurer, and the rest of the trip.
 
@@ -66,13 +68,13 @@ To find one open at night or on a holiday:
 - **Holiday pharmacies** post their weekend and holiday hours on [pharm114.or.kr](https://www.pharm114.or.kr), the pharmacists' holiday pharmacy site.
 - **1339** can also point you to late-night pharmacies and after-hours clinics.
 
-These are built for Korean users (the government's emergency app is Korean-only). Our honest advice: if map-reading a Korean government site at midnight sounds bad, call 1339 or ask your hotel front desk.
+The government's emergency app is Korean-only. If Korean is hard for you, call 1339 or ask your hotel front desk.
 
 ## Seeing a doctor as a tourist
 
 **Clinic or hospital?** For a cold, skin trouble or an upset stomach, a small clinic (*uiwon*) is the normal choice. Hospitals and university hospitals are for scans, admission or surgery. Bring your passport.
 
-**What it costs.** Unless you are enrolled in Korea's national health insurance, you pay the full price yourself. Naeil Shinmun (December 2025) put a typical clinic visit at roughly ₩30,000–60,000 without insurance, against ₩5,000–20,000 with it. The UK government says care is good but "can be expensive", and tells travelers to have insurance that covers treatment and medical evacuation. Keep every receipt and ask for an itemized one in English for your claim.
+**What it costs.** Unless you are enrolled in Korea's national health insurance, you pay the full price yourself. Naeil Shinmun (December 2025) put a typical clinic visit at roughly ₩30,000–60,000 without insurance, against ₩5,000–20,000 with it. The UK government says care is good but "can be expensive", and tells travelers to have insurance that covers treatment and medical evacuation. For your insurance claim, be sure to get both the receipt and an itemized statement of charges.
 
 {{fig:health-4|A clinic visit without Korean insurance, step by step}}
 

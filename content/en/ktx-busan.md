@@ -5,6 +5,8 @@ lede: For a simple Seoul–Busan round trip, buy two regular KTX tickets and ski
 section: transport
 disclosure: yes
 updated: 2026-11-27
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Your Busan day, from the platform
 
@@ -19,7 +21,7 @@ You booked this seat weeks ago, because tickets now open two months before depar
 | You want to pay in your own currency | Book on Klook | It has sold live Korail seats since April 2026 |
 | Travelling around Seollal (6–9 February 2027) | Book the day holiday sales open, or move your dates | Holiday trains are sold in a separate sale and the busiest days fill fast |
 
-How we chose: the trip most visitors actually make, the cheapest way to book it, and the one pass question. What we left out: sleeper-style tourist trains and regional lines.
+How we chose: the trip most visitors actually make, the cheapest way to book it, and the one pass question. What we left out: tourist trains and regional lines.
 
 <h2 id="what-changed-in-2026">When does KTX booking open? What changed in 2026</h2>
 
@@ -115,7 +117,7 @@ Gimhae Airport is Busan's international airport, so you don't have to start in S
 - **Light rail** is the cheapest and fastest way into the city. Change to the Busan Metro at Sasang (Line 2) or Daejeo (Line 3). Busan Station is on Line 1; your map app will show you where to change.
 - **Airport Limousine 2** runs to Seomyeon and Bujeon for ₩6,000 (adult), about 50 minutes, every 60–80 minutes.
 - **Airport Limousine 1** runs to Haeundae for ₩9,500, from the first-floor bus stop.
-- Limousines are cashless. Buy at the machine on the 1st floor by Gate 4, or tap a card on board if seats are left. Two bags up to 30 kg in total ride free.
+- Limousines are cashless. Buy at the machine on the 1st floor by Gate 4, or tap a card on board if seats are left. You can also book in the BusTago app. Two bags up to 30 kg in total ride free.
 
 ## Busan basics
 

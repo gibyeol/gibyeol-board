@@ -5,6 +5,7 @@ lede: 어디서 살지, 세금은 어떻게 돌려받을지, 어떤 세일이 �
 updated: 2026-11-26
 report: no
 byline: no
+approved: 2026-12-01
 ---
 {{trending}}
 

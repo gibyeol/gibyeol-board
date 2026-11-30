@@ -5,6 +5,7 @@ lede: 면세품은 비행기를 타는 날, 출국심사를 지난 뒤 인도장
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>인도장 가는 길</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>얼마까지 면세?</a></div>
 

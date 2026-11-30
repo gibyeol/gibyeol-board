@@ -4,6 +4,7 @@ description: 外国人患者を受け入れる医療機関・エージェンシ�
 lede: このページは病院や施術をすすめません。支払う前に誰でも自分でできる公式の確認方法だけを、順番にまとめました。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>予約前の確認4つ</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>困ったとき</a></div>
 

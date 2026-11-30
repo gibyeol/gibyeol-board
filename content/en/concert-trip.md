@@ -4,8 +4,12 @@ description: How foreigners buy K-pop tickets in Korea, what the 2026 anti-scalp
 lede: Buy only on the global site the agency names, in your passport name, and never from a reseller. Then book your hotel by venue, not by neighborhood vibe, because getting home after the encore is the hard part.
 section: seoul
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## The one-line judgment
+
+This page collects what to check for a concert in Seoul, from booking to your hotel and getting around on the day.
 
 | Situation | What to do | Why |
 |---|---|---|

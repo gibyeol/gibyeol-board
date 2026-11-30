@@ -4,6 +4,7 @@ description: 외국인환자를 받는 의료기관·에이전시의 정부 등�
 lede: 이 페이지는 병원이나 시술을 추천하지 않아요. 결제하기 전에 누구나 직접 할 수 있는 공식 확인 방법만 순서대로 모았어요.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>예약 전 확인 4가지</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>문제가 생기면</a></div>
 

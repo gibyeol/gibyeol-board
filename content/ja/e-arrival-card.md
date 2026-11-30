@@ -4,6 +4,8 @@ description: 韓国の電子入国申告書は無料。提出期限、有料の�
 lede: 無料、スマホで、到着の3日前から。出しておけば、入国審査ではもう係官の画面にあなたの情報が出ています。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#必要ですか"><i class="ic ic-circle-help" aria-hidden="true"></i>必要ですか?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">入力しに行く <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 
@@ -68,7 +70,7 @@ updated: 2026-11-26
 {{fig:e-arrival-card-shot-6|間違えやすい欄(架空の値)。画面:e-arrivalcard.go.kr(韓国法務部)、2026年11月26日撮影}}
 
 1. 姓 = パスポートの Surname(ローマ字)。
-2. 名 = パスポートの Given name(ローマ字)。
+2. 名 = パスポートの Given name(ローマ字)、ミドルネームも含めて。
 3. 「unknown」:名前の横のチェック欄。パスポートに姓や名が本当にない場合以外は触らないでください(画面を見た私たちの判断で、公式FAQには説明がありません)。
 4. 「For USFK – DoD ID number」は在韓米軍の方向け。それ以外の方はパスポート番号を入れます。
 
@@ -121,7 +123,7 @@ updated: 2026-11-26
 
 ここで実際にお金を失うのは、偽サイトに入ってしまった時だけです。法務部出入国・外国人政策本部が手数料を取る偽サイトへの注意を呼びかけており、公式サイトも、名前の似たサイトが個人情報や手数料を求めることがあると案内しています。公式サイトは一切お金を取りません。
 
-検索で探さず、アドレス `e-arrivalcard.go.kr`(末尾が **go.kr**)を直接入力してください。
+検索で探さず、アドレス `e-arrivalcard.go.kr`(末尾が **go.kr**)を直接入力してください。同行者に伝えるときも、このアドレスをそのまま送るのがいちばん安全です。
 
 > カード番号を聞かれたら、そこは公式ではありません。すぐに閉じましょう。
 

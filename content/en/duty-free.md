@@ -1,10 +1,12 @@
 ---
 title: Duty-free shopping in Korea: how to buy, and how to pick it up at the airport
-description: How buying works at online, downtown and airport duty-free shops, what passport and flight details you need, order deadlines, the walk to the Incheon pickup counter (floor, gate, landmarks), and the allowance where you land (Korea $800, Japan, Taiwan, US). Checked 26 November 2026.
+description: How buying works at online, downtown and airport duty-free shops, what passport and flight details you need, order deadlines, the walk to the Incheon pickup counter (floor, gate, landmarks), and the allowance where you land (Korea $800 and 2 L of alcohol; also Japan, Taiwan, US). Checked 26 November 2026.
 lede: Duty-free goods are handed over on the day you fly, at a pickup counter after passport control. As long as your passport and flight details match, it works the same wherever you bought.
 section: shopping
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>Pickup counter</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>Allowance</a></div>
 
@@ -186,7 +188,7 @@ That country's customs rules set the limit. Three people ask about often:
 | Taiwan | Duty-paid value up to **NT$35,000** in total. Not for people clearly trading for profit, or frequent travelers (twice or more in 30 days, or 6 times in 6 months) with a violation record | The customs traveler notice says 1 L (age 20+); the amended rule in force from 1 February 2026 says 1.5 L and age 18. They disagree: plan on the stricter 1 L and check before you fly | 200 cigarettes, or 25 cigars, or 1 lb of tobacco (age 20+) |
 | United States | **US$800** (abroad at least 48 hours, not used in the last 31 days) | **1 L** (age 21+, personal use) | 200 cigarettes and 100 cigars (age 21+) |
 
-- Japan: no alcohol or tobacco allowance under 20.
+- Japan and Korea: no alcohol or tobacco allowance under 20 (in Korea, under 19 in full years).
 - US Customs says plainly that duty-free shop purchases are not automatically duty-free when you return; state alcohol laws can be stricter.
 
 </details>
@@ -197,7 +199,7 @@ That country's customs rules set the limit. Three people ask about often:
 
 - **Direct flight:** liquids packed in the shared duty-free tamper-evident bag (with the receipt attached) can be carried on board whatever the volume or number. Downtown and online liquor is handed over after security, so the liquids limit doesn't apply when you board in Korea.
 - **Don't open it before your final destination.** If it has been opened or damaged, it can't be carried on.
-- **Transferring?** Liquids can be confiscated under the transit country's security rules. Via the US, liquids in opaque or metal containers are restricted; if your final destination after a transfer is a US territory, Australia (or its territories), Canada or the Virgin Islands, you can't buy liquids. Ask your airline first. More in [departure day](/departure-day/).
+- **Transferring?** Liquids can be confiscated under the transit country's security rules. Via the US, liquids in opaque or metal containers are restricted; if your final destination after a transfer is a US or Australian territory, Canada or the Virgin Islands, you can't buy liquids. Ask your airline first. More in [departure day](/departure-day/).
 
 ## Common mistakes
 

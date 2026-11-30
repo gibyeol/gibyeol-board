@@ -4,6 +4,7 @@ description: 自己查詢接待外國患者的醫療機構與仲介政府登錄�
 lede: 這頁不推薦任何診所或療程。只依序整理付款前人人都能自己做的官方確認方法。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>預約前確認4件事</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>出問題時</a></div>
 

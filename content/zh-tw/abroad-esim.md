@@ -1,10 +1,12 @@
 ---
-title: 從韓國飛往其他國家,上網用 eSIM 好嗎?2 分鐘檢查你的手機
+title: 從韓國飛往其他國家,上網用 eSIM 好嗎?檢查你的手機
 description: 漫遊、當地 SIM 卡還是 eSIM,以及如何確認手機能不能用 eSIM。依據 Apple 與三星官方說明。
 lede: 如果你要從韓國飛往其他國家,上網通常用 eSIM 最方便,但前提是手機通過兩項檢查。為了出境那天不在機場手忙腳亂,先從這兩項檢查開始。
 section: essentials
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 一眼判斷
 

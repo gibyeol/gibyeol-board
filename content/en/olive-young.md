@@ -5,6 +5,7 @@ lede: Korea's biggest health and beauty chain. Bring your real passport and many
 section: oy
 updated: 2026-11-26
 disclosure: yes
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>How to pay</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>Find the nearest store</a><a class="tr-btn" href="/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>Next sale</a></div>
 

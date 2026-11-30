@@ -4,6 +4,7 @@ description: 서울 시내버스 타는 법을 실제 버스·단말기·정류�
 lede: 앞문으로 타고 뒷문으로 내리고, 카드는 두 번 찍기. 파랑·초록 버스는 1,500원.
 section: transport
 updated: 2026-11-26
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#따라-하기"><i class="ic ic-bus" aria-hidden="true"></i>5단계 바로 보기</a><a class="tr-btn" href="#먼저-색깔을-봐요"><i class="ic ic-info" aria-hidden="true"></i>버스 색깔의 뜻</a></div>
 

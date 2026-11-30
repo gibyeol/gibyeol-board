@@ -4,6 +4,8 @@ description: Who must submit Korea's free e-Arrival Card, the 3-day window, fake
 lede: Free, on your phone, in the 3 days before you land. Then the officer already has your details when you arrive.
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#do-i-need-it"><i class="ic ic-circle-help" aria-hidden="true"></i>Do I need it?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">Fill it in <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 
@@ -121,7 +123,7 @@ The site announced a verification-code step at submission from 6 May 2026. Our p
 
 The one real way to lose money here is a look-alike website. Korea's immigration service has warned about look-alike sites that charge a fee, and the official site warns that sites with similar names may ask for your details or a fee. The official site never charges.
 
-Type the address yourself: `e-arrivalcard.go.kr`, ending in **go.kr**. Don't click a search ad.
+Type the address yourself: `e-arrivalcard.go.kr`, ending in **go.kr**. Don't click a search ad. When you tell your travel companions, sending them this exact address is the safest way.
 
 > If a page asks for card details, you are in the wrong place. Close it.
 
@@ -167,20 +169,20 @@ Connecting within 24 hours without leaving the transit area: no card. Going thro
 
 <details class="more"><summary><i class="ic ic-file-down" aria-hidden="true"></i>Paper cards in 2026</summary>
 
-The e-Arrival Card launched on 24 February 2025, and Korea's tourism organisation said then that paper would run alongside only until December 2025. Incheon Airport describes the arrival card as required, in principle, for all foreigners who are not exempt. The official FAQ, re-read on 26 November 2026, still says you can fill in an electronic or paper card before immigration if you did not file in advance. Our call: do not plan on paper. Filing online beforehand is what the system is built around.
+The e-Arrival Card launched on 24 February 2025, and Korea's tourism organisation said then that paper would run alongside only until December 2025. Incheon Airport says that, in principle, all foreigners must fill in an arrival card. The official FAQ, re-read on 26 November 2026, still says you can fill in an electronic or paper card before immigration if you did not file in advance. Our call: do not plan on paper. Filing online beforehand is what the system is built around.
 
 </details>
 
 <details class="more"><summary><i class="ic ic-id-card" aria-hidden="true"></i>How it relates to K-ETA</summary>
 
-K-ETA is a travel authorisation for visa-free nationals, costs ₩10,000 and is applied for before you fly. The e-Arrival Card is the free online version of the paper arrival card.
+They are separate systems. K-ETA is a travel authorisation for visa-free nationals, costs ₩10,000 and is applied for before you fly. The e-Arrival Card is the free online version of the paper arrival card.
 
 {{fig:e-arrival-card-5|K-ETA and the e-Arrival Card side by side}}
 
 - Most short-stay visitors from 22 countries and regions, including the US, are exempt from K-ETA until **31 December 2027**: the Ministry of Justice extended the exemption by a year in a [K-ETA notice of 23 November 2026](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883). They file the e-Arrival Card instead. During a K-ETA application, scanning an exempt passport's photo page shows a "K-ETA exempt" notice.
 - You can still apply for a K-ETA voluntarily; the only gain is skipping the arrival card, and the fee applies. For a short trip, the free card is the better deal. A K-ETA you already hold stays valid until it expires, and its fee is not refunded.
 
-The card does not sign you up for the automated immigration gates, and it does not replace a customs or quarantine declaration.
+The card does not sign you up for the automated immigration gates, and it does not replace a customs declaration.
 
 </details>
 
