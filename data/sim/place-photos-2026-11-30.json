@@ -113,11 +113,11 @@
  },
  "n-seoul-tower-evening": {
   "file": "data/sim/photos/place/n-seoul-tower-evening.jpg",
-  "credit_line": "Photo: Matt Kieffer, CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
-  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Namsan_Seoul_Tower_at_night_%2849175252042%29.jpg",
+  "credit_line": "Photo: Jimmy McIntyre, CC BY-SA 2.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Locks_on_Seoul_Tower_(6907571281).jpg",
   "example": false,
-  "caption_ko": "밤에 초록 조명이 켜진 N서울타워",
-  "note": "새로 받음. 2026-11-30 교체: 이전 낮 사진 → 2019-04-12 20:53 밤 사진. 세로 사진(960×1200으로 자름)"
+  "caption_ko": "N서울타워 사랑의 자물쇠와 해 질 녘 내려다본 서울",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2012-02-18 17:54 사진(Flickr 원본 https://www.flickr.com/photos/73064996@N08/6907571281/ 라이선스 CC BY-SA 2.0 직접 확인). 원본 1000×659(HDR 보정이 강함). 밤이 아니라 해 질 녘. Commons 분류 'Love padlocks on the N Seoul Tower', NoFoP 분류 없음. 작가가 설명란에 블로그 링크 표시를 부탁함(라이선스 조건은 아님)"
  },
  "ddp-design-plaza": {
   "file": "data/sim/photos/place/ddp-design-plaza.jpg",
@@ -305,11 +305,11 @@
  },
  "leeum-museum-of-art": {
   "file": "data/sim/photos/place/leeum-museum-of-art.jpg",
-  "credit_line": "Photo: lumoplank, CC0, via Wikimedia Commons",
-  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Museums_of_Seoul_-_SeoulMuseums2380.jpg",
-  "example": false,
-  "caption_ko": "리움미술관 안 나선형 계단을 위에서 내려다본 모습",
-  "note": "새로 받음. 현대 건축 내부 — 한국 파노라마의 자유 제한 판단 필요"
+  "credit_line": "Photo: Marie-Lan Taÿ Pamart, CC BY 4.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bronze_candlestick_Leeum_Museum_of_Art.jpg",
+  "example": true,
+  "caption_ko": "예시: 리움미술관 소장품인 신라 시대 촛대(2026년 파리 기메 박물관 전시에서 찍은 사진)",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 사진 날짜 2026-07-20. 파일 페이지: gallery 'Leeum, Samsung Museum of Art', 전시 이력 'Silla : l’Or et le Sacré'(파리 기메 박물관 2026-05-20~08-31). 그래서 리움 안에서 찍은 사진이 아니고, 지금 리움에 전시 중인지도 모름 → example true. 유물은 PD-old(8~10세기), 사진은 CC BY 4.0. 세로 사진(960×1440)"
  },
  "tongin-market-dosirak": {
   "file": "data/sim/photos/place/tongin-market-dosirak.jpg",
@@ -345,19 +345,19 @@
  },
  "dongdaemun-night-fashion": {
   "file": "data/sim/photos/place/dongdaemun-night-fashion.jpg",
-  "credit_line": "Photo: Eugene Lim, CC BY 2.0, via Wikimedia Commons",
-  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+  "credit_line": "Photo: Mumbo jiggy, CC BY-SA 3.0, via Wikimedia Commons (modified: cropped, auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Pyounghwa_Clothing_Market.jpg",
   "example": false,
-  "caption_ko": "밤의 동대문: 불 켜진 동대문디자인플라자(DDP)와 그 뒤 쇼핑몰 건물들",
-  "note": "새로 받음. 2014-04 사진. 가로로 아주 긴 사진(960×320). 파일이 NoFoP-South_Korea(파노라마의 자유) 분류에 있음 — DDP 건축물, 판단 필요. 쇼핑몰 안·옷 가게 모습은 아님"
+  "caption_ko": "밤의 동대문 평화시장 앞: 불 켜진 가게와 걷는 사람들",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2011-08-07 사진. 오른쪽에 얼굴이 보이는 사람을 빼려고 잘라 냄. 위쪽 1/3이 시장 건물 앞면의 네온 장식(조명 디자인)이라 이것도 저작물로 볼 여지가 남음. 어둡고 입자가 거침. NoFoP 분류 없음"
  },
  "seoul-botanic-park": {
   "file": "data/sim/photos/place/seoul-botanic-park.jpg",
-  "credit_line": "Photo: Korea.net / Korean Culture and Information Service (Kim Sunjoo), CC BY-SA 2.0, via Wikimedia Commons",
-  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoul_botanic_park_03.jpg",
+  "credit_line": "Photo: 슐라, CC BY-SA 4.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:20261023_Seoul_Botanic_Park_5.jpg",
   "example": false,
-  "caption_ko": "서울식물원 호수정원 물길과 나무, 뒤로 둥근 유리 온실(맑은 날)",
-  "note": "새로 받음. 2019-05-23 사진(Korea.net 공식 사진가). 온실은 현대 건축물 — 파일 페이지엔 파노라마의 자유 표시 없음"
+  "caption_ko": "서울식물원 온실 안 선인장·용설란 화단",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2026-10-23 사진. 파일 설명은 'Seoul Botanic Park'뿐이고, '온실'은 사진 위쪽 유리 지붕과 같은 날 올린 온실 사진들로 본 판단. 가운데 뒤쪽에 녹슨 금속 선인장 모양 장식물이 작게 보임(주인공 아님). NoFoP 분류 없음"
  },
  "mangridan-gil": {
   "file": "data/sim/photos/place/mangridan-gil.jpg",

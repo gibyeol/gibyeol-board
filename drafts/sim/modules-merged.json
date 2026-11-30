@@ -1436,11 +1436,11 @@
   "map_q": "N서울타워",
   "photo": {
    "url": "photos/place/n-seoul-tower-evening.webp",
-   "credit": "Photo: Matt Kieffer, CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
+   "credit": "Photo: Jimmy McIntyre, CC BY-SA 2.0, via Wikimedia Commons (modified: resized)",
    "example": false,
-   "caption": "밤에 초록 조명이 켜진 N서울타워",
-   "page": "https://commons.wikimedia.org/wiki/File:Namsan_Seoul_Tower_at_night_%2849175252042%29.jpg",
-   "tall": true
+   "caption": "N서울타워 사랑의 자물쇠와 해 질 녘 내려다본 서울",
+   "page": "https://commons.wikimedia.org/wiki/File:Locks_on_Seoul_Tower_(6907571281).jpg",
+   "tall": false
   }
  },
  {
@@ -2661,10 +2661,10 @@
   "map_q": "두타몰",
   "photo": {
    "url": "photos/place/dongdaemun-night-fashion.webp",
-   "credit": "Photo: Eugene Lim, CC BY 2.0, via Wikimedia Commons",
+   "credit": "Photo: Mumbo jiggy, CC BY-SA 3.0, via Wikimedia Commons (modified: cropped, auto-contrast)",
    "example": false,
-   "caption": "밤의 동대문: 불 켜진 동대문디자인플라자(DDP)와 그 뒤 쇼핑몰 건물들",
-   "page": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg",
+   "caption": "밤의 동대문 평화시장 앞: 불 켜진 가게와 걷는 사람들",
+   "page": "https://commons.wikimedia.org/wiki/File:Pyounghwa_Clothing_Market.jpg",
    "tall": false
   }
  },
@@ -7906,11 +7906,11 @@
   "map_q": "리움미술관",
   "photo": {
    "url": "photos/place/leeum-museum-of-art.webp",
-   "credit": "Photo: lumoplank, CC0, via Wikimedia Commons",
-   "example": false,
-   "caption": "리움미술관 안 나선형 계단을 위에서 내려다본 모습",
-   "page": "https://commons.wikimedia.org/wiki/File:Museums_of_Seoul_-_SeoulMuseums2380.jpg",
-   "tall": false
+   "credit": "Photo: Marie-Lan Taÿ Pamart, CC BY 4.0, via Wikimedia Commons (modified: resized)",
+   "example": true,
+   "caption": "예시: 리움미술관 소장품인 신라 시대 촛대(2026년 파리 기메 박물관 전시에서 찍은 사진)",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronze_candlestick_Leeum_Museum_of_Art.jpg",
+   "tall": true
   }
  },
  {
@@ -8477,10 +8477,10 @@
   "map_q": "서울식물원",
   "photo": {
    "url": "photos/place/seoul-botanic-park.webp",
-   "credit": "Photo: Korea.net / Korean Culture and Information Service (Kim Sunjoo), CC BY-SA 2.0, via Wikimedia Commons",
+   "credit": "Photo: 슐라, CC BY-SA 4.0, via Wikimedia Commons (modified: resized)",
    "example": false,
-   "caption": "서울식물원 호수정원 물길과 나무, 뒤로 둥근 유리 온실(맑은 날)",
-   "page": "https://commons.wikimedia.org/wiki/File:Seoul_botanic_park_03.jpg",
+   "caption": "서울식물원 온실 안 선인장·용설란 화단",
+   "page": "https://commons.wikimedia.org/wiki/File:20261023_Seoul_Botanic_Park_5.jpg",
    "tall": false
   }
  },
