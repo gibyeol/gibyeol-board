@@ -333,3 +333,21 @@
 
 </details>
 
+| 2026-12-01 08:51 KST | https://www.bing.com/indexnow | 12 | HTTP 200 OK, URL submitted | /deals/ /ko/deals/ /ja/deals/ /zh-tw/deals/ /duty-free/ /ko/duty-free/ /ja/duty-free/ /zh-tw/duty-free/ /winter-light-puffer/ /ko/winter-light-puffer/ /ja/winter-light-puffer/ /zh-tw/winter-light-puffer/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/deals/
+- https://nadri.net/ko/deals/
+- https://nadri.net/ja/deals/
+- https://nadri.net/zh-tw/deals/
+- https://nadri.net/duty-free/
+- https://nadri.net/ko/duty-free/
+- https://nadri.net/ja/duty-free/
+- https://nadri.net/zh-tw/duty-free/
+- https://nadri.net/winter-light-puffer/
+- https://nadri.net/ko/winter-light-puffer/
+- https://nadri.net/ja/winter-light-puffer/
+- https://nadri.net/zh-tw/winter-light-puffer/
+
+</details>
+
