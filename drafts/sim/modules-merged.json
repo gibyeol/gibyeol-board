@@ -2658,15 +2658,7 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "두타몰",
-  "photo": {
-   "url": "photos/place/dongdaemun-night-fashion.webp",
-   "credit": "Photo: Mumbo jiggy, CC BY-SA 3.0, via Wikimedia Commons (modified: cropped, auto-contrast)",
-   "example": false,
-   "caption": "밤의 동대문 평화시장 앞: 불 켜진 가게와 걷는 사람들",
-   "page": "https://commons.wikimedia.org/wiki/File:Pyounghwa_Clothing_Market.jpg",
-   "tall": false
-  }
+  "map_q": "두타몰"
  },
  {
   "id": "cu-ramyun-library-hongdae",

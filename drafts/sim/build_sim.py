@@ -190,6 +190,8 @@ if ppj.exists():
     for m in mods:
         info = pp3.get(m['id'])
         if not info or not info.get('file'): continue
+        if info.get('hide'):  # 맞는 사진 없음 → 사진 없이 (원두 '(다)로 두고' 2026-11-30)
+            (PUB / 'photos' / 'place' / (m['id'] + '.webp')).unlink(missing_ok=True); continue
         src = R / info['file']
         if not src.exists(): continue
         im = Image.open(src).convert('RGB'); im.thumbnail((720, 720)); im.save(PUB / 'photos' / 'place' / (m['id'] + '.webp'), 'WEBP', quality=78)
