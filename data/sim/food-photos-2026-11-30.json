@@ -58,11 +58,12 @@
    "note": "원본이 640px라 500px로 저장(작음)"
   },
   "bibimbap": {
-   "dish_ko": "전주비빔밥",
+   "dish_ko": "비빔밥",
    "file": "data/sim/photos/food/bibimbap.jpg",
-   "credit_line": "Photo: Seefooddiet, CC BY 4.0, via Wikimedia Commons",
-   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hankook_Jib_food.jpg",
-   "license_checked": "2026-11-30"
+   "credit_line": "Photo: Chloe Lim, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bibimbap_6.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 교체: 이전 사진(Hankook Jib food.jpg)은 '한국집'에서 낸 비빔밥이라 가게 사진일 수 있어 뺌. 새 사진은 가게 정보 없는 가정식 비빔밥(Flickr kfoodaddict)"
   },
   "hansik": {
    "dish_ko": "한정식·한식 상차림",
@@ -216,9 +217,10 @@
   "kongguksu": {
    "dish_ko": "콩국수",
    "file": "data/sim/photos/food/kongguksu.jpg",
-   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
-   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Kong-guksu_3.jpg",
-   "license_checked": "2026-11-30"
+   "credit_line": "Photo: egg (Hong, Yun Seon), CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_noodles-Kongguksu-01.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 교체: 이전 사진(Kong-guksu_3)은 너무 가까워 알아보기 어려움. 새 사진 설명 '금산의 어느 음식점에서'(가게 이름 없음, 진주집 아님). 배경이 어두운 편"
   },
   "pork_bbq": {
    "dish_ko": "돼지고기 구이(목살·삼겹살)",
@@ -226,6 +228,86 @@
    "credit_line": "Photo: eommina, CC0, via Wikimedia Commons",
    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg",
    "license_checked": "2026-11-30"
+  },
+  "kal_guksu": {
+   "dish_ko": "칼국수(예시)",
+   "file": "data/sim/photos/food/kal_guksu.jpg",
+   "credit_line": "Photo: insatiablemunch, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Kal-guksu_4.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 명동교자용. 기존 kalguksu 사진은 그릇에 '명동교자' 글자가 있어 안 씀. 이 사진은 파일 설명·분류에 가게 이름 없음(2015 Flickr). 만두는 사진에 없음. 참고: Commons의 'Kalguksu 20230430 002.jpg'는 설명이 '명동교자 칼국수'라 뺌"
+  },
+  "galbijjim": {
+   "dish_ko": "갈비찜(소갈비찜, 예시)",
+   "file": "data/sim/photos/food/galbijjim.jpg",
+   "credit_line": "Photo: John, CC BY-SA 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_cuisine-Galbijjim-01.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 진고개 동대문용. 2007 Flickr 'Kalbi Jim', 가게 정보 없음. 색이 약간 칙칙"
+  },
+  "nam_tok": {
+   "dish_ko": "태국식 매콤한 돼지고기 샐러드 '무 남똑'(예시)",
+   "file": "data/sim/photos/food/nam_tok.jpg",
+   "credit_line": "Photo: Takeaway, CC BY-SA 3.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Moo_nam_tok.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: HORAPA용. 태국에서 찍은 사진(사용자 Takeaway), 가게 정보 없음"
+  },
+  "japanese_teishoku": {
+   "dish_ko": "일본식 정식(닭 가라아게 정식: 밥·미소국·반찬, 예시)",
+   "file": "data/sim/photos/food/japanese_teishoku.jpg",
+   "credit_line": "Photo: ノボホショコロトソ, CC BY 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Chicken_Karaage_Teishoku_01.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 이화 오하나용(일본 가정식 예시). 일본 오카야마에서 찍은 정식, 가게 이름은 파일에 없음. 가정에서 차린 상이 아니라 식당 정식 — '가정식' 그 자체의 사진은 아님"
+  },
+  "buchimgae_makgeolli": {
+   "dish_ko": "부추전과 막걸리(전통주 한 상 예시)",
+   "file": "data/sim/photos/food/buchimgae_makgeolli.jpg",
+   "credit_line": "Photo: Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Buchimgae_and_makgeolli.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 블그레용(한식 안주·전통주 예시). 2015 Korea.net 공식 사진. 가로로 긴 사진(960×456). 한식 타파스 접시는 아님"
+  },
+  "beef_offal_gui": {
+   "dish_ko": "소 양·대창 구이(예시)",
+   "file": "data/sim/photos/food/beef_offal_gui.jpg",
+   "credit_line": "Photo: chomjong, CC BY 2.0, via Wikimedia Commons (modified: cropped)",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Grilled_beef_innards_3.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 곰바위용. 파일 분류 Daechanggui·Yanggui·Sogopchanggui, 가게 정보 없음(2017 Flickr). 철판 구이 — 참숯 석쇠 구이 사진은 아님. 정사각 사진을 4:3으로 자름. 내장 모양이 그대로 보여 호불호가 있을 수 있음"
+  },
+  "clear_gukbap_example": {
+   "dish_ko": "맑은 국물에 밥을 만 국밥(예시 — 평양온반이 아니라 돼지곰탕 사진)",
+   "file": "data/sim/photos/food/dwaeji_gomtang.jpg",
+   "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Dwaeji-gomtang.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 능라밥상(평양온반)용. Commons에 평양온반 사진이 없음(Category:Pyongyang onban 없음, 검색 'onban'·'온반' 결과 없음). 밥을 맑은 국물에 만 모양이 가장 가까운 기존 사진을 재사용"
+  },
+  "gujeolpan": {
+   "dish_ko": "궁중 음식 구절판(한식 코스 요리 예시 — 비채나 메뉴 아님)",
+   "file": "data/sim/photos/food/gujeolpan.jpg",
+   "credit_line": "Photo: 뚱표아빠의 세상사는 이야기, CC BY 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gujeolpan_1.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 비채나용. 출처는 블로그(magic1111.tistory.com) 글 '상견례 칠량으로 정할까봐요' — 다른 한식당에서 찍은 사진일 수 있음(가게 이름은 사진에 안 보임). Commons가 외부 출처 라이선스를 검토함(Files_from_external_sources_with_reviewed_licenses). 비채나 장점인 고기 요리 사진은 아님"
+  },
+  "senbei": {
+   "dish_ko": "구운 전병(센베이, 예시)",
+   "file": "data/sim/photos/food/senbei.jpg",
+   "credit_line": "Photo: DryPot, CC BY-SA 3.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Japanese_Senbeis.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 김용안과자점용. 일본 쌀 전병(센베이) 사진 — 김용안과자점의 달걀 향 밀가루 과자와 재료·맛이 다를 수 있음. 라이선스 CC BY 2.5 / CC BY-SA 3.0 / GFDL 중 CC BY-SA 3.0 표기"
+  },
+  "hangwa_box": {
+   "dish_ko": "한과 모둠 상자(유과·약과·강정류, 전통 다과 예시)",
+   "file": "data/sim/photos/food/hangwa_box.jpg",
+   "credit_line": "Photo: Joe Mabel, CC BY-SA 3.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_pastries_02.jpg",
+   "license_checked": "2026-11-30",
+   "note": "2026-11-30 새로 넣음: 고호재용. 2007년 미국 시애틀 한국 문화 행사에서 찍은 한과 상자 — 고호재의 궁중 디저트 세트가 아님. 낱개 비닐 포장이 보여 고급스러운 상차림 느낌은 약함. 더 맞는 'Korean hangwa-Dasik-02.jpg'(청자 접시 위 다식)는 원본이 800px이라 원본 받기를 5번 시도했으나 모두 429로 실패"
   }
  },
  "by_item": {
@@ -275,9 +357,20 @@
   "NEW ORDER CLUB HANNAM": "pizza",
   "Cafe Gongmyung Mangwon Book Bakery": "bakery_bread",
   "Richemont Bakery The Hyundai Seoul Branch": "cream_puff",
-  "Eulji Dabang": "ssanghwacha"
+  "Eulji Dabang": "ssanghwacha",
+  "Myeongdong Kyoja": "kal_guksu",
+  "Jingogae Dongdaemun": "galbijjim",
+  "HORAPA": "nam_tok",
+  "Ihwa Ohana": "japanese_teishoku",
+  "Blgre": "buchimgae_makgeolli",
+  "Gom Ba Wie": "beef_offal_gui",
+  "Neungra Bapsang": "clear_gukbap_example",
+  "Bicena": "gujeolpan",
+  "Kim Yong-an Patisserie": "senbei",
+  "Kohojae": "hangwa_box"
  },
  "_note": [
-  "2026-11-30 Claude: 명동교자(그릇에 가게 이름 — \"이 가게 사진 아님\" 표시와 어긋남), 비채나(코스 요리와 다른 한정식 상) 연결 뺌"
+  "2026-11-30 Claude: 명동교자(그릇에 가게 이름 — \"이 가게 사진 아님\" 표시와 어긋남), 비채나(코스 요리와 다른 한정식 상) 연결 뺌",
+  "2026-11-30 Claude(사진 채우기): 명동교자는 새 칼국수 사진(kal_guksu, 그릇에 가게 이름 없음)으로, 비채나는 구절판 예시(gujeolpan)로 다시 연결. 기존 kalguksu 항목(그릇에 '명동교자' 글자)은 지우지 않고 남겨 둠 — 어느 가게에도 연결 안 됨"
  ]
 }

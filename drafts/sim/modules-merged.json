@@ -1429,10 +1429,10 @@
   "map_q": "N서울타워",
   "photo": {
    "url": "photos/place/n-seoul-tower-evening.webp",
-   "credit": "Photo: 4hv494ra8, CC0, via Wikimedia Commons",
+   "credit": "Photo: Matt Kieffer, CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
    "example": false,
-   "caption": "남산 숲 위로 솟은 N서울타워, 맑은 날",
-   "page": "https://commons.wikimedia.org/wiki/File:N_Seoul_Tower_-_20260929_%28cropped%29.jpg"
+   "caption": "밤에 초록 조명이 켜진 N서울타워와 아래 성곽",
+   "page": "https://commons.wikimedia.org/wiki/File:Namsan_Seoul_Tower_at_night_%2849175252042%29.jpg"
   }
  },
  {
@@ -2064,7 +2064,14 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "올리브영 N 성수"
+  "map_q": "올리브영 N 성수",
+  "photo": {
+   "url": "photos/place/seongsu-olive-young-n.webp",
+   "credit": "Photo: Pkccccj, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)",
+   "example": true,
+   "caption": "올리브영 매장 입구 간판(예시 — 올리브영 N 성수가 아님, 어느 지점인지 파일에 없음)",
+   "page": "https://commons.wikimedia.org/wiki/File:OliveYoung_store.png"
+  }
  },
  {
   "id": "seongsu-yeonmujang-popups",
@@ -2506,7 +2513,14 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "홍대 K-Pop Square"
+  "map_q": "홍대 K-Pop Square",
+  "photo": {
+   "url": "photos/place/hongdae-kpop-square.webp",
+   "credit": "Photo: lumoplank, CC0, via Wikimedia Commons (modified: cropped)",
+   "example": true,
+   "caption": "저녁 홍대 골목의 네온 간판들(예시 — K-Pop Square 매장 사진이 아님)",
+   "page": "https://commons.wikimedia.org/wiki/File:Hongdae%2C_Seoul-_Part_II_-_Hongdae2237.jpg"
+  }
  },
  {
   "id": "dongdaemun-night-fashion",
@@ -2629,7 +2643,14 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "두타몰"
+  "map_q": "두타몰",
+  "photo": {
+   "url": "photos/place/dongdaemun-night-fashion.webp",
+   "credit": "Photo: Eugene Lim, CC BY 2.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "밤의 동대문: 불 켜진 동대문디자인플라자(DDP)와 그 뒤 쇼핑몰 건물들",
+   "page": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night%2C_Seoul%2C_Korea.jpg"
+  }
  },
  {
   "id": "cu-ramyun-library-hongdae",
@@ -3544,7 +3565,14 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "여의도한강공원"
+  "map_q": "여의도한강공원",
+  "photo": {
+   "url": "photos/place/hangang-ramyeon.webp",
+   "credit": "Photo: Jordi Sanchez, CC BY-SA 2.0, via Wikimedia Commons",
+   "example": true,
+   "caption": "냄비째 끓인 한국 라면(예시 — 한강 매장의 라면 조리기 사진이 아님, 어디서 찍었는지 파일에 없음)",
+   "page": "https://commons.wikimedia.org/wiki/File:Rameyon.jpg"
+  }
  },
  {
   "id": "kspo-dome-concert",
@@ -3830,7 +3858,14 @@
   "area_display": "숙소",
   "unverified_display": [],
   "map_q": "",
-  "rest": true
+  "rest": true,
+  "photo": {
+   "url": "photos/place/midday-hotel-break.webp",
+   "credit": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+   "example": true,
+   "caption": "호텔 객실의 정돈된 침대와 스탠드 조명(예시 — 어느 호텔·나라인지 파일에 없음)",
+   "page": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg"
+  }
  },
  {
   "id": "slow-last-morning",
@@ -3924,7 +3959,14 @@
   "unverified_display": [],
   "map_q": "",
   "rest": true,
-  "only_last": true
+  "only_last": true,
+  "photo": {
+   "url": "photos/place/slow-last-morning.webp",
+   "credit": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+   "example": true,
+   "caption": "아침 식사 예시: 갓 구운 크루아상(어느 가게·숙소인지 파일에 없음)",
+   "page": "https://commons.wikimedia.org/wiki/File:APileOfCroissants.jpg"
+  }
  },
  {
   "id": "namsan-park-walk",
@@ -4827,10 +4869,10 @@
   "map_q": "낙산공원",
   "photo": {
    "url": "photos/place/naksan-city-wall-night.webp",
-   "credit": "Photo: Motoko C. K., CC BY 4.0, via Wikimedia Commons",
+   "credit": "Photo: 서울특별시 소방재난본부(Seoul Metropolitan Fire & Disaster Headquarters), CC BY-SA 4.0, via Wikimedia Commons",
    "example": false,
-   "caption": "낙산공원 한양도성 성곽과 그 너머 서울 시내(낮)",
-   "page": "https://commons.wikimedia.org/wiki/File:Naksan_Park_20260416_01.jpg"
+   "caption": "밤에 조명이 켜진 낙산 구간 한양도성 성곽과 그 너머 도심 야경",
+   "page": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1%28%EC%84%9C%EC%9A%B8_%E6%BC%A2%E9%99%BD%E9%83%BD%E5%9F%8E%2C_Fortress_Wall_of_Seoul%29_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_%28Seoul_best_attractions%29_%EC%82%AC%EB%B3%B8_-%EB%82%99%EC%82%B0%EC%95%BC%EA%B2%BD1-1.jpg"
   }
  },
  {
@@ -5510,7 +5552,14 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "광화문광장"
+  "map_q": "광화문광장",
+  "photo": {
+   "url": "photos/place/gwanghwamun-square-night.webp",
+   "credit": "Photo: Seoul Tourism Organization (서울관광아카이브), KOGL Type 1, via Wikimedia Commons (modified: cropped)",
+   "example": false,
+   "caption": "해 질 녘 높은 곳에서 본 광화문광장: 이순신 동상·세종대왕 동상, 그 뒤 광화문과 북악산",
+   "page": "https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg"
+  }
  },
  {
   "id": "yeouido-hangang-park",
@@ -6329,7 +6378,14 @@
     2018
    ]
   },
-  "map_q": "망원시장"
+  "map_q": "망원시장",
+  "photo": {
+   "url": "photos/place/mangwon-market.webp",
+   "credit": "Photo: Enamoradadecorea, CC0, via Wikimedia Commons",
+   "example": false,
+   "caption": "망원시장 해산물 가게, 얼음 위 대게·조개·생선과 손글씨 가격표",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg"
+  }
  },
  {
   "id": "mangridan-gil",
@@ -6460,7 +6516,14 @@
     2018
    ]
   },
-  "map_q": "망리단길"
+  "map_q": "망리단길",
+  "photo": {
+   "url": "photos/place/mangridan-gil.webp",
+   "credit": "Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1, via Wikimedia Commons (modified: cropped)",
+   "example": false,
+   "caption": "망리단길 골목 모퉁이의 카페·버거 가게와 좁은 길",
+   "page": "https://commons.wikimedia.org/wiki/File:Mangnidan-gil.jpg"
+  }
  },
  {
   "id": "mangwon-hangang-park",
@@ -8138,7 +8201,14 @@
     2018
    ]
   },
-  "map_q": "국립중앙박물관 거울못"
+  "map_q": "국립중앙박물관 거울못",
+  "photo": {
+   "url": "photos/place/kpop-hangang-walking-tour.webp",
+   "credit": "Photo: The Seoul Research Data Service, CC BY 4.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "하늘에서 본 노들섬과 한강대교, 앞쪽 한강철교(맑은 겨울 낮)",
+   "page": "https://commons.wikimedia.org/wiki/File:%EB%85%B8%EB%93%A4%EC%84%AC%2C_%ED%95%9C%EA%B0%95%EB%8C%80%EA%B5%90%2C_%ED%95%9C%EA%B0%95%EC%B2%A0%EA%B5%90_06U01202Ba42000.jpg"
+  }
  },
  {
   "id": "seoul-botanic-park",
@@ -8354,7 +8424,14 @@
    "no_direction": false,
    "warn_ko": null
   },
-  "map_q": "서울식물원"
+  "map_q": "서울식물원",
+  "photo": {
+   "url": "photos/place/seoul-botanic-park.webp",
+   "credit": "Photo: Korea.net / Korean Culture and Information Service, CC BY-SA 2.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "서울식물원 호수정원 물길과 나무, 뒤로 둥근 유리 온실(맑은 날)",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul_botanic_park_03.jpg"
+  }
  },
  {
   "id": "ansan-jarakgil-trail",
@@ -8527,7 +8604,14 @@
     2019
    ]
   },
-  "map_q": "안산자락길 무장애 숲길"
+  "map_q": "안산자락길 무장애 숲길",
+  "photo": {
+   "url": "photos/place/ansan-jarakgil-trail.webp",
+   "credit": "Photo: Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
+   "example": false,
+   "caption": "서대문구 안산의 나무 데크 숲길, 난간과 가을 나무",
+   "page": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_First_Snowfall_in_Seoul_05_%2810922179396%29.jpg"
+  }
  },
  {
   "id": "supsok-hanbang-land",
@@ -8630,7 +8714,14 @@
   ],
   "pair_note": "주소가 같은 봉원사길. 걸어서 몇 분인지는 확인 안 함",
   "map_q": "숲속한방랜드 숯가마 찜질방",
-  "rest": true
+  "rest": true,
+  "photo": {
+   "url": "photos/place/supsok-hanbang-land.webp",
+   "credit": "Photo: Choikwangmo9, CC0, via Wikimedia Commons",
+   "example": true,
+   "caption": "찜질방 불가마 방 입구들과 벽화가 있는 복도(예시 — 숲속한방랜드가 아님, 어느 찜질방인지 파일에 없음)",
+   "page": "https://commons.wikimedia.org/wiki/File:2020-03-11_20.39.31_%EC%B0%9C%EC%A7%88%EB%B0%A9_%EB%B6%88%EA%B0%80%EB%A7%88.jpg"
+  }
  },
  {
   "id": "ddp-design-plaza",
