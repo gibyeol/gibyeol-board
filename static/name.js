@@ -1093,7 +1093,7 @@
       }
       g.font = cfont('text', 27, 600); L.moreLab = T.cardMore + ' →';
       L.moreW = g.measureText(L.moreLab + ' ').width; g.font = cfont('mono', 27, 600);
-      L.moreOne = L.moreW + g.measureText('nadri-guide.pages.dev/name').width <= CIN; L.moreH = L.moreOne ? 40 : 76;
+      L.moreOne = L.moreW + g.measureText('nadri.net/name').width <= CIN; L.moreH = L.moreOne ? 40 : 76;
       for (L.level = 0; L.level < CARD_LEVELS.length; L.level++) {
         L.blocks = cardBlocks(g, m, CARD_LEVELS[L.level]);
         L.sf = srcOf(L.blocks);
@@ -1126,11 +1126,11 @@
       y += gap / 2; g.fillStyle = C_HAIR; g.fillRect(CM, y, CIN, 2);
       y += gap / 2; b.draw(y); y += b.h;
     });
-    // "See the full result → nadri-guide.pages.dev/name"
+    // "See the full result → nadri.net/name"
     y += gap / 2; g.fillStyle = C_HAIR; g.fillRect(CM, y, CIN, 2); y += gap / 2;
     g.textAlign = 'left'; g.font = cfont('text', 27, 600); g.fillStyle = C_INK; g.fillText(L.moreLab, CM, y + 30);
     g.font = cfont('mono', 27, 600); g.fillStyle = C_RED;
-    if (L.moreOne) g.fillText('nadri-guide.pages.dev/name', CM + L.moreW, y + 30); else g.fillText('nadri-guide.pages.dev/name', CM, y + 66);
+    if (L.moreOne) g.fillText('nadri.net/name', CM + L.moreW, y + 30); else g.fillText('nadri.net/name', CM, y + 66);
     g.restore();
     CIN = CIN0;
     m.contentBottom = top + (y + (L.moreOne ? 40 : 76) - top) * L.s;   // for tests: must stay above the sources line

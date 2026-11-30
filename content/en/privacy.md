@@ -1,7 +1,7 @@
 ---
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
-updated: 2026-11-29
+updated: 2026-11-30
 ---
 ## What Nadri collects
 
@@ -15,7 +15,7 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 - **Hosting.** The site is served by Cloudflare, which processes standard request data such as your IP address to deliver pages and block abuse.
 - **Fonts.** Fonts are served from this site itself, so no font service sees your visit.
 - **Visit statistics.** Cloudflare Web Analytics counts page views, referring sites and country without cookies and without building a profile of you. Nadri sees totals only.
-- **Affiliate link script.** Only pages that show the affiliate notice (12 pages, such as the airport, eSIM and shopping pages), and only after you choose "Accept" in the cookie notice, load a script from Travelpayouts (our travel affiliate network) that turns some travel links into affiliate links and measures clicks on them. It may store a small identifier in your browser to credit bookings.
+- **Affiliate link script.** Only pages that show the affiliate notice (13 pages, such as the airport, eSIM and shopping pages), and only after you choose "Accept" in the cookie notice, load a script from Travelpayouts (our travel affiliate network) that turns some travel links into affiliate links and measures clicks on them. It may store a small identifier in your browser to credit bookings.
 - **Your choice.** This affiliate script loads only after you tap "Accept" in the cookie notice. If you reject, or your browser sends a Global Privacy Control signal, it stays off. [Change your cookie choice](#consent-reset).
 - **Affiliate partners.** When you click an affiliate link, the affiliate network (for example Awin or Travelpayouts) and the partner site (for example Klook, Yesim or Stylevana) may record the click and set cookies to credit the referral. Their own privacy policies apply once you are on their site.
 
@@ -23,4 +23,4 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-We will update this page before adding analytics or advertising, and say what changes. Last change: removed the Skimlinks shopping affiliate script (2026-11-29).
+We will update this page before adding analytics or advertising, and say what changes. Last change: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30). Before that: removed the Skimlinks shopping affiliate script (2026-11-29).

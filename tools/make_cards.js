@@ -10,10 +10,10 @@ const lang = process.argv[2] || 'ko';
 const today = process.argv[3] || new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/deals.json'), 'utf8'));
 const T = {
-  ko: { head: '이번 주 마감 세일', sub: '마감 임박 순 · 출처 확인', ends: n => n === 0 ? '오늘 마감' : `D-${n}`, starts: n => `${n}일 뒤 시작`, exp: '예정', code: '할인 코드', foot: '전체 일정과 출처는 Nadri 할인 상황판', url: 'nadri-guide.pages.dev/ko/deals' },
-  en: { head: 'Korea sales ending soon', sub: 'Sorted by end date · sources checked', ends: n => n === 0 ? 'Ends today' : `${n}d left`, starts: n => `Starts in ${n}d`, exp: 'expected', code: 'Code', foot: 'Full list and sources on Nadri', url: 'nadri-guide.pages.dev/deals' },
-  ja: { head: 'まもなく終わる韓国セール', sub: '終了が近い順 · 出典確認済み', ends: n => n === 0 ? '今日まで' : `残り${n}日`, starts: n => `${n}日後に開始`, exp: '予定', code: 'コード', foot: '全リストと出典は Nadri で', url: 'nadri-guide.pages.dev/ja/deals' },
-  'zh-tw': { head: '即將截止的韓國特賣', sub: '依截止日排序 · 已確認來源', ends: n => n === 0 ? '今天截止' : `剩 ${n} 天`, starts: n => `${n} 天後開始`, exp: '預計', code: '代碼', foot: '完整清單與來源在 Nadri', url: 'nadri-guide.pages.dev/zh-tw/deals' },
+  ko: { head: '이번 주 마감 세일', sub: '마감 임박 순 · 출처 확인', ends: n => n === 0 ? '오늘 마감' : `D-${n}`, starts: n => `${n}일 뒤 시작`, exp: '예정', code: '할인 코드', foot: '전체 일정과 출처는 Nadri 할인 상황판', url: 'nadri.net/ko/deals' },
+  en: { head: 'Korea sales ending soon', sub: 'Sorted by end date · sources checked', ends: n => n === 0 ? 'Ends today' : `${n}d left`, starts: n => `Starts in ${n}d`, exp: 'expected', code: 'Code', foot: 'Full list and sources on Nadri', url: 'nadri.net/deals' },
+  ja: { head: 'まもなく終わる韓国セール', sub: '終了が近い順 · 出典確認済み', ends: n => n === 0 ? '今日まで' : `残り${n}日`, starts: n => `${n}日後に開始`, exp: '予定', code: 'コード', foot: '全リストと出典は Nadri で', url: 'nadri.net/ja/deals' },
+  'zh-tw': { head: '即將截止的韓國特賣', sub: '依截止日排序 · 已確認來源', ends: n => n === 0 ? '今天截止' : `剩 ${n} 天`, starts: n => `${n} 天後開始`, exp: '預計', code: '代碼', foot: '完整清單與來源在 Nadri', url: 'nadri.net/zh-tw/deals' },
 }[lang];
 const day = s => new Date(s + 'T00:00:00');
 const t0 = day(today);
