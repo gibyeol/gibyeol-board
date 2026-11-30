@@ -1,6 +1,6 @@
 # Brief for writing a Nadri guide page (read fully before writing)
 
-Nadri (https://nadri-guide.pages.dev) is a Korea travel guide in four editions: en (US-first English), ja (Japan), zh-tw (Taiwan, Traditional Chinese), ko (Korean readers). Goal: a visitor can solve Korea travel A to Z here, with information we checked.
+Nadri (https://nadri.net) is a Korea travel guide in four editions: en (US-first English), ja (Japan), zh-tw (Taiwan, Traditional Chinese), ko (Korean readers). Goal: a visitor can solve Korea travel A to Z here, with information we checked.
 
 ## Principles (non-negotiable)
 1. Start from the reader's real job: who is reading, what they are trying to get done right now. Answer the question people actually search, in their words (see /home/claude/trendmin-threads/ops/questions-2026-11.md).
