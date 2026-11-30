@@ -5,6 +5,7 @@ lede: Our call: fly from Gimpo, book earlier than you think, and base yourself i
 section: transport
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Your first afternoon on Jeju
 

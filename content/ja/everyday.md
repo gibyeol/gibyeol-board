@@ -5,6 +5,7 @@ lede: 韓国は日本からの旅行者にとって戸惑いの少ない国で�
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## ひとりの夕ごはん
 

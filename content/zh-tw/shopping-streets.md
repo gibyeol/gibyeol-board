@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>去哪一區</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>付款・退稅</a></div>
 

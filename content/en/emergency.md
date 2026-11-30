@@ -5,6 +5,7 @@ lede: Korea is an easy place to get help, if you know which number does what and
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 The phrase cards below are for when speaking Korean is hard: show the screen and ask for help.
 
@@ -108,11 +109,11 @@ Show the screen rather than trying to explain in English. Each card says what yo
 <div class="say"><p class="say-ko">한국어를 못 해요. 1330(관광통역안내)에 전화해 주실 수 있나요?</p><p class="say-tr">I don't speak Korean. Could you call 1330, the tourist interpretation line, for me?</p></div>
 <div class="say"><p class="say-ko">여권을 잃어버렸어요. 가장 가까운 경찰서(지구대)가 어디예요?</p><p class="say-tr">I lost my passport. Where is the nearest police station?</p></div>
 <div class="say"><p class="say-ko">택시에 휴대폰(가방)을 두고 내렸어요. 찾는 것 좀 도와주세요.</p><p class="say-tr">I left my phone (bag) in a taxi. Please help me find it.</p></div>
-<div class="say"><p class="say-ko">길을 잃었어요. 이 주소로 가고 싶어요.</p><p class="say-tr">I'm lost. I want to go to this address.</p></div>
+<div class="say"><p class="say-ko">길을 잃었어요. 이 주소로 가고 싶어요.</p><p class="say-tr">I'm lost. I want to go to this address. (Show the address in Korean.)</p></div>
 <div class="say"><p class="say-ko">전화 한 통만 빌려 쓸 수 있을까요?</p><p class="say-tr">Could I borrow your phone for one call?</p></div>
 <div class="say"><p class="say-ko">영수증 주세요.</p><p class="say-tr">A receipt, please.</p></div>
 <div class="say"><p class="say-ko">근처에 문 연 약국이나 병원이 있나요?</p><p class="say-tr">Is there a pharmacy or clinic open nearby?</p></div>
-<div class="say"><p class="say-ko">저는 ___ 알레르기가 있어요.</p><p class="say-tr">I'm allergic to ___.</p></div>
+<div class="say"><p class="say-ko">저는 ___ 알레르기가 있어요.</p><p class="say-tr">I'm allergic to ___. (Write the food or medicine in Korean if you can.)</p></div>
 
 The prep above is so you don't have to think if you ever need this page.
 

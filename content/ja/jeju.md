@@ -5,6 +5,7 @@ lede: 金浦から飛んで、思ったより早めに予約、運転しない�
 section: transport
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 済州で過ごす最初の午後
 

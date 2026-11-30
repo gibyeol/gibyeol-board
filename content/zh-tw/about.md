@@ -4,6 +4,7 @@ description: Nadri 由誰製作、指南如何查證與確認,以及如何聯絡
 lede: Nadri 這個名字來自韓文 나들이(nadeuri),意思是輕鬆出門玩一天。我們從韓國開始,所有東西也都先在韓國試過。
 updated: 2026-11-25
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Nadri 想做的事
 

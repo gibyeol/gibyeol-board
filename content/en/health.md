@@ -5,6 +5,7 @@ lede: For minor illness on the road, go to a pharmacy, a 24-hour convenience sto
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 This page is practical help for finding care, not medical advice. If you are unsure how serious something is, call 1339 (below) or 119. It is for when you fall ill on a trip or without Korean national health insurance.
 

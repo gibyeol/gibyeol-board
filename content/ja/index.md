@@ -3,7 +3,7 @@ title: Nadri|韓国旅行の準備と買い物を、迷わず計画
 description: 韓国旅行に必要な入国書類、アプリ、お金、買い物、セールの時期を、公式情報で確認して最新の状態にまとめました。
 home: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 <section class="front">

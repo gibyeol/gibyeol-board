@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>Pickup counter</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>Allowance</a></div>
 

@@ -6,6 +6,7 @@ section: essentials
 disclosure: yes
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 一眼判斷
 

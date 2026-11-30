@@ -5,6 +5,7 @@ lede: 韓國對第一次去的人很友善:不用給小費,一個人吃飯很正
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 一個人的晚餐
 

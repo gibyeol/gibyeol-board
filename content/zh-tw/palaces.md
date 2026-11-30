@@ -5,6 +5,7 @@ lede: 只有半天的話,早上景福宮、下午 5 點前逛北村就夠了。�
 section: seoul
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 景福宮的一個早上
 

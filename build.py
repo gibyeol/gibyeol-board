@@ -595,27 +595,33 @@ def og_image(lang, slug, body_html):
 
 def json_ld(lang, meta, path, title, desc, canonical, crumbs):
     """Structured data (owner goal 2026-12-01 [7eb4ec94#7115]: search visitors). Only facts the page already shows:
-    site name, page title/description, the date on the page (updated), the breadcrumb links. No ratings, no FAQ, no author person."""
+    site name, page title/description, the date shown on the page, the breadcrumb links shown on the page.
+    No ratings, no FAQ, no person author. Not on the 404 page (noindex)."""
+    if meta.get("noindex"):
+        return ""
     L = SITE["languages"][lang]
-    home = f"{BASE}{L['prefix']}/"
-    org = {"@type": "Organization", "name": "Nadri", "url": f"{BASE}/", "logo": f"{BASE}/static/nadri-mark-light.svg"}
-    items = []
+    org = {"@type": "Organization", "name": "Nadri", "url": f"{BASE}/", "logo": f"{BASE}/static/nadri-mark.svg"}
+    slug = path.strip("/").split("/")[-1]
     if meta.get("home"):
-        items.append({"@type": "WebSite", "name": "Nadri", "url": home, "inLanguage": L["hreflang"], "publisher": org})
+        items = [{"@type": "WebSite", "name": "Nadri", "url": f"{BASE}/", "inLanguage": L["hreflang"], "publisher": org}]
     else:
-        art = {"@type": "Article", "headline": title, "description": desc, "inLanguage": L["hreflang"],
-               "mainEntityOfPage": canonical, "author": org, "publisher": org}
-        if meta.get("updated"):
-            art["dateModified"] = str(meta["updated"])
-        items.append(art)
-        trail = [{"@type": "ListItem", "position": 1, "name": "Nadri", "item": home}]
-        for name, url in crumbs:
-            trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": name, "item": url})
-        trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": title, "item": canonical})
-        items.append({"@type": "BreadcrumbList", "itemListElement": trail})
+        kind = {"guides": "CollectionPage", "shopping": "CollectionPage", "about": "AboutPage"}.get(
+            slug, "WebPage" if slug in {"privacy", "reuse", "disclosure", "updates", "name"} else "Article")
+        node = {"@type": kind, "name" if kind != "Article" else "headline": title, "description": desc,
+                "inLanguage": L["hreflang"], "url": canonical}
+        if kind == "Article":
+            node.update({"mainEntityOfPage": canonical, "author": org, "publisher": org})
+        if meta.get("updated") and meta.get("byline") != "no":
+            node["dateModified"] = str(meta["updated"])
+        items = [node]
+        if crumbs:  # only where the page shows a breadcrumb
+            trail = [{"@type": "ListItem", "position": 1, "name": "Nadri", "item": f"{BASE}{L['prefix']}/"}]
+            for name, url in crumbs:
+                trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": name, "item": url})
+            trail.append({"@type": "ListItem", "position": len(trail) + 1, "name": title, "item": canonical})
+            items.append({"@type": "BreadcrumbList", "itemListElement": trail})
     data = {"@context": "https://schema.org", "@graph": items}
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
-
 
 def page(lang, meta, body_html, path, alternates):
     ui, L = SITE["ui"][lang], SITE["languages"][lang]

@@ -5,6 +5,7 @@ lede: チケットは事務所が指定するグローバルサイトで、パ�
 section: seoul
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 先に結論
 

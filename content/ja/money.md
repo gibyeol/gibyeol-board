@@ -5,6 +5,7 @@ lede: 結論から言うと、支払いはまずカード、現金は市場の�
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## ひとことで言うと
 

@@ -5,6 +5,7 @@ lede: 行きたい店リストより、場面で選ぶほうが楽です。昼�
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 焼肉の夜
 

@@ -5,7 +5,7 @@ lede: 出発前に決めておきたい6つのことを、必要になる順に�
 section: essentials
 disclosure: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 ## 準備が済んでいれば、到着後の最初の1時間

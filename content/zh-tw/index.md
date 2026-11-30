@@ -1,9 +1,9 @@
 ---
 title: Nadri|韓國自由行準備與購物,一次規劃好
-description: 韓國旅行需要的入境文件、App、錢、購物和特賣時程,依官方資料確認並整理成最新狀態。
+description: 韓國旅行需要的入境文件、App、金錢、購物和特賣時程,依官方資料確認並整理成最新狀態。
 home: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 <section class="front">

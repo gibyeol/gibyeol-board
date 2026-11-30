@@ -5,7 +5,7 @@ lede: 出發前要決定的 6 件事,依照用到的順序排好。韓國入境�
 section: essentials
 disclosure: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 ## 這些先辦好,落地後的第一個小時

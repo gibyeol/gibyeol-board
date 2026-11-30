@@ -5,6 +5,7 @@ lede: Free, on your phone, in the 3 days before you land. Then the officer alrea
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#do-i-need-it"><i class="ic ic-circle-help" aria-hidden="true"></i>Do I need it?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">Fill it in <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 

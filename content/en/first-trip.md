@@ -3,8 +3,9 @@ title: Your first Seoul trip in 4 days: a plan you can actually follow
 description: A day-by-day skeleton for a first Seoul trip: arrival, palaces and old Seoul, one neighborhood, then departure. Closing days and hours checked November 2026.
 lede: Plan four days as two full days and two half-days, and give each full day one area, not five. The most common first-trip mistake is a packed arrival day, so ours has almost nothing in it.
 section: seoul
-approved: 2026-11-26
+approved: 2026-12-01
 updated: 2026-11-26
+modified: 2026-12-01
 ---
 ## The day this plan is built around
 

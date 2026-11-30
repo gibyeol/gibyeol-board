@@ -5,6 +5,7 @@ lede: 我們的建議:從金浦飛、比你想的更早訂位,不開車就住濟
 section: transport
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 在濟州的第一個下午
 

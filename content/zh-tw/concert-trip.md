@@ -5,6 +5,7 @@ lede: 票只在經紀公司指定的國際版網站買,用護照上的英文名,
 section: seoul
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 先說結論
 

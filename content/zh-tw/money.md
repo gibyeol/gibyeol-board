@@ -5,6 +5,7 @@ lede: 先講結論:先刷卡,現金只留給市場小吃;韓元不要在台灣�
 section: essentials
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 一句話判斷
 

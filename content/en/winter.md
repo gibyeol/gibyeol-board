@@ -5,6 +5,7 @@ lede: A January morning in Seoul averages −5.5°C. Dress for it properly and y
 section: seoul
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## A winter day in Seoul
 
