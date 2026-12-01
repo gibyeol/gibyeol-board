@@ -246,10 +246,9 @@ def deals_board(lang, limit=None):
                  f'<button type="button" class="chip" data-cat="" aria-pressed="true">{du["all"]}</button>'
                  + "".join(f'<button type="button" class="chip" data-cat="{c}" aria-pressed="false">{cats[c][lang]}</button>' for c in used)
                  + "</div>")
-    checked = DEALS.get("checked", "")
     script = '<script src="/static/deals.js" defer></script>'
     return (f'{chips}<ul class="deals" data-ends="{du["ends"]}" data-today="{du["today"]}" data-starts="{du["starts"]}">{"".join(rows)}</ul>'
-            f'<p class="deals-checked">{ui["deals_checked"].format(date=checked)}</p>{script}')
+            f'<p class="deals-checked">{ui["deals_checked"]}</p>{script}')
 
 
 
@@ -325,30 +324,30 @@ def guides_index(lang, only=None):
 
 # ---------- home components (v7 design: numbers lead, a seal marks what we checked) ----------
 HOME_UI = {
-    "ko": {"seoul": "서울 지금", "phases": ["새벽", "낮", "저녁", "밤"], "count": "확인한 세일 {d}건 · 공개 코드 {c}개 · 가이드 {g}편",
+    "ko": {"seoul": "서울 지금", "phases": ["새벽", "낮", "저녁", "밤"], "count": "확인한 세일 {d}건 · 공개 코드 {c}개 · 가이드 {g}편", "count0": "확인한 세일 {d}건 · 가이드 {g}편",
            "board": "마감 시세표", "all": "전체", "left": "남은 날", "sale": "세일", "today": "오늘", "starts": "{n}일 뒤",
-           "checked": "확인", "codes_h": "공개된 할인 코드", "codes_p": "브랜드나 언론이 공개한 것만, 조건 그대로",
-           "cols": ["코드", "어디서", "조건", "마감", "확인"], "cards": "이번 주 꼭 볼 할인",
+           "checked": "출처", "codes_h": "공개된 할인 코드", "codes_p": "브랜드나 언론이 공개한 것만, 조건 그대로",
+           "cols": ["코드", "어디서", "조건", "마감", "출처"], "cards": "이번 주 꼭 볼 할인",
            "pct": "% 최대", "wd": "월화수목금토일"},
-    "en": {"seoul": "Seoul now", "phases": ["dawn", "day", "evening", "night"], "count": "{d} sales checked · {c} public codes · {g} guides",
+    "en": {"seoul": "Seoul now", "phases": ["dawn", "day", "evening", "night"], "count": "{d} sales checked · {c} public codes · {g} guides", "count0": "{d} sales checked · {g} guides",
            "board": "Ending soon", "all": "All", "left": "Left", "sale": "Sale", "today": "Today", "starts": "in {n}d",
-           "checked": "Checked", "codes_h": "Public discount codes", "codes_p": "Only codes a brand or the press published, conditions as stated",
-           "cols": ["Code", "Where", "Conditions", "Ends", "Checked"], "cards": "Worth a look this week",
+           "checked": "Source", "codes_h": "Public discount codes", "codes_p": "Only codes a brand or the press published, conditions as stated",
+           "cols": ["Code", "Where", "Conditions", "Ends", "Source"], "cards": "Worth a look this week",
            "pct": "% off, max", "wd": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]},
-    "ja": {"seoul": "ソウル現在", "phases": ["夜明け", "昼", "夕方", "夜"], "count": "確認したセール{d}件 · 公開コード{c}個 · ガイド{g}本",
+    "ja": {"seoul": "ソウル現在", "phases": ["夜明け", "昼", "夕方", "夜"], "count": "確認したセール{d}件 · 公開コード{c}個 · ガイド{g}本", "count0": "確認したセール{d}件 · ガイド{g}本",
            "board": "締切が近い順", "all": "すべて", "left": "残り", "sale": "セール", "today": "今日", "starts": "{n}日後",
-           "checked": "確認", "codes_h": "公開されている割引コード", "codes_p": "ブランドや報道が公開したものだけ、条件もそのまま",
-           "cols": ["コード", "どこで", "条件", "締切", "確認"], "cards": "今週見ておきたいセール",
+           "checked": "出典", "codes_h": "公開されている割引コード", "codes_p": "ブランドや報道が公開したものだけ、条件もそのまま",
+           "cols": ["コード", "どこで", "条件", "締切", "出典"], "cards": "今週見ておきたいセール",
            "pct": "% 最大オフ", "wd": "月火水木金土日"},
-    "zh-tw": {"seoul": "首爾現在", "phases": ["清晨", "白天", "傍晚", "夜晚"], "count": "已確認特賣 {d} 檔 · 公開代碼 {c} 組 · 指南 {g} 篇",
+    "zh-tw": {"seoul": "首爾現在", "phases": ["清晨", "白天", "傍晚", "夜晚"], "count": "已確認特賣 {d} 檔 · 公開代碼 {c} 組 · 指南 {g} 篇", "count0": "已確認特賣 {d} 檔 · 指南 {g} 篇",
               "board": "即將截止", "all": "全部", "left": "剩餘", "sale": "特賣", "today": "今天", "starts": "{n} 天後",
-              "checked": "已確認", "codes_h": "公開的折扣代碼", "codes_p": "只收品牌或媒體公開的代碼,條件照原文",
-              "cols": ["代碼", "哪裡用", "條件", "截止", "確認"], "cards": "這週值得看的特賣",
+              "checked": "來源", "codes_h": "公開的折扣代碼", "codes_p": "只收品牌或媒體公開的代碼，條件照原文",
+              "cols": ["代碼", "哪裡用", "條件", "截止", "來源"], "cards": "這週值得看的特賣",
               "pct": "% 最高折扣", "wd": "一二三四五六日"},
-    "zh-cn": {"seoul": "首尔现在", "phases": ["清晨", "白天", "傍晚", "夜晚"], "count": "简体中文指南 {g} 篇",  # no zh-cn deals yet: count guides only
+    "zh-cn": {"seoul": "首尔现在", "phases": ["清晨", "白天", "傍晚", "夜晚"], "count": "已确认特卖 {d} 档 · 公开代码 {c} 组 · 指南 {g} 篇", "count0": "已确认特卖 {d} 档 · 指南 {g} 篇",
               "board": "即将截止", "all": "全部", "left": "剩余", "sale": "特卖", "today": "今天", "starts": "{n} 天后",
-              "checked": "已确认", "codes_h": "公开的折扣代码", "codes_p": "只收品牌或媒体公开的代码，条件照原文",
-              "cols": ["代码", "在哪里用", "条件", "截止", "确认"], "cards": "这周值得看的特卖",
+              "checked": "来源", "codes_h": "公开的折扣代码", "codes_p": "只收品牌或媒体公开的代码，条件照原文",
+              "cols": ["代码", "在哪里用", "条件", "截止", "来源"], "cards": "这周值得看的特卖",
               "pct": "% 最高折扣", "wd": "一二三四五六日"},
 }
 COUNTS = {}
@@ -458,7 +457,7 @@ LEAD_UI = {
     "ja": {"k": "いちばん早く終わるセール・イベント", "all": "セールをすべて見る", "fb_k": "セール情報",
            "fb_h": "開催中のセールは、セール情報で締切が近い順に", "fb_p": "どの項目にも期間と出典をつけています。"},
     "zh-tw": {"k": "最快結束的特賣・活動", "all": "看全部特賣", "fb_k": "優惠看板",
-              "fb_h": "進行中的特賣,在優惠看板依截止日排好了", "fb_p": "每一項都附上期間和來源。"},
+              "fb_h": "進行中的特賣，在優惠看板依截止日排好了", "fb_p": "每一項都附上期間和來源。"},
     "zh-cn": {"k": "最快结束的特卖・活动", "all": "看全部特卖", "fb_k": "优惠看板",
               "fb_h": "进行中的特卖，在优惠看板按截止日排好了", "fb_p": "每一项都附上期间和来源。"},
 }
@@ -503,11 +502,12 @@ def trending(lang):
         if not t or (lang, slug) not in PAGES:
             continue
         title = PAGES[(lang, slug)][0].get("title", slug)
-        src = f'{DEAL_UI[lang]["source"]}{"：" if lang == "zh-cn" else ": "}{html.escape(t["source"])}'
+        src = f'{DEAL_UI[lang]["source"]}{"：" if lang in ("zh-cn", "zh-tw") else ": "}{html.escape(t["source"])}'
         if it.get("source_url"):
             src = f'<a href="{html.escape(it["source_url"])}" rel="noopener" target="_blank">{src}</a>'
         out.append(f'<section class="trend-now" aria-label="{html.escape(t["label"])}"><p class="tn-k">{html.escape(t["label"])}</p>'
-                   f'<a class="tn-go" href="{url_for(lang, slug)}"><span class="tn-num">{html.escape(t["num"])}</span>'
+                   f'<a class="tn-go" href="{url_for(lang, slug)}"><span class="tn-num">{html.escape(t["num"])}'
+                   + (f'<small class="tn-when">{html.escape(t["when"])}</small>' if t.get("when") else "") + '</span>'
                    f'<span class="tn-fact">{html.escape(t["fact"])}</span><strong class="tn-title">{inline(title)}&nbsp;→</strong></a>'
                    f'<p class="tn-src">{src}</p></section>')
     return "".join(out)
@@ -537,7 +537,8 @@ def dateline(lang):
           "ja": f"{t.year}年{t.month}月{t.day}日({wd})", "zh-tw": f"{t.year}年{t.month}月{t.day}日 週{wd}",
           "zh-cn": f"{t.year}年{t.month}月{t.day}日 周{wd}"}[lang]
     c = COUNTS.get(lang, {})
-    count = hu["count"].format(d=c.get("deals", 0), c=c.get("codes", 0), g=c.get("guides", 0))
+    # "count0" = the same line without the codes part: a row that says "0 public codes" is left out (audit 2026-12-01)
+    count = hu["count" if c.get("codes", 0) else "count0"].format(d=c.get("deals", 0), c=c.get("codes", 0), g=c.get("guides", 0))
     # site.js recounts by the Seoul date, so a sale that ended after the last build drops out of the count
     ends = ",".join(f'{d["end"]}:{len(d.get("code", []))}' for d in live_items(lang))
     wd_all = "|".join(hu["wd"])
@@ -545,16 +546,16 @@ def dateline(lang):
     ds = f'<span class="dl-date" data-fmt="{fmt}" data-wd="{wd_all}">{ds}</span>'
     return (f'<div class="dateline"><span>{ds} · <span id="seoul-now" data-label="{hu["seoul"]}" '
             f'data-phases="{"|".join(hu["phases"])}">{hu["seoul"]}</span></span>'
-            f'<span class="dl-count" data-tpl="{html.escape(hu["count"])}" data-g="{c.get("guides", 0)}" data-ends="{ends}">{count}</span></div>')
+            f'<span class="dl-count" data-tpl="{html.escape(hu["count"])}" data-tpl0="{html.escape(hu["count0"])}" data-g="{c.get("guides", 0)}" data-ends="{ends}">{count}</span></div>')
 
 
 SKY = """<svg class="sky" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
 <defs><radialGradient id="sunG"><stop offset="0" stop-color="#c8402c" stop-opacity=".4"/><stop offset="1" stop-color="#c8402c" stop-opacity="0"/></radialGradient>
 <radialGradient id="moonG"><stop offset="0" stop-color="#efe6d2" stop-opacity=".3"/><stop offset="1" stop-color="#efe6d2" stop-opacity="0"/></radialGradient>
 <linearGradient id="peak" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2c3a50"/><stop offset="1" stop-color="#1b2140"/></linearGradient></defs>
-<g id="stars" fill="#f3ead8"></g>
-<g id="sun" style="display:none"><circle r="80" fill="url(#sunG)"/><circle r="20" fill="#d74a46" opacity=".9"/></g>
-<g id="moon" style="display:none"><circle r="70" fill="url(#moonG)"/><circle r="16" fill="#efe6d2" opacity=".9"/></g>
+<g id="sky-stars" fill="#f3ead8"></g>
+<g id="sky-sun" style="display:none"><circle r="80" fill="url(#sunG)"/><circle r="20" fill="#d74a46" opacity=".9"/></g>
+<g id="sky-moon" style="display:none"><circle r="70" fill="url(#moonG)"/><circle r="16" fill="#efe6d2" opacity=".9"/></g>
 <path d="M0 420 L0 350 Q60 320 110 280 Q150 320 220 322 Q290 322 340 262 Q390 318 470 318 Q540 318 600 240 Q660 318 730 318 Q810 318 860 262 Q910 322 980 322 Q1050 322 1090 280 Q1140 320 1200 350 L1200 420Z" fill="url(#peak)" opacity=".8"/>
 </svg>"""
 
@@ -632,7 +633,7 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
                 "inLanguage": L["hreflang"], "url": canonical}
         if kind == "Article":
             node.update({"mainEntityOfPage": canonical, "author": org, "publisher": org})
-        if meta.get("updated") and meta.get("byline") != "no":
+        if meta.get("updated") and meta.get("byline") != "no" and not meta.get("_board"):
             node["dateModified"] = str(meta["updated"])
         items = [node]
         if crumbs:  # only where the page shows a breadcrumb
@@ -648,8 +649,13 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
 VERIFIED_DEFAULT = {"ko": "공식 정보로", "en": "official sources", "ja": "公式情報で", "zh-tw": "依官方資料", "zh-cn": "依官方资料"}
 
 
+BOARD_MARK = '<p class="deals-checked">'  # written by deals_board(); marks a page whose dates are per entry
+
+
 def page(lang, meta, body_html, path, alternates):
     ui, L = SITE["ui"][lang], SITE["languages"][lang]
+    if BOARD_MARK in body_html:
+        meta = dict(meta, _board=True)
     title = meta.get("title", "Nadri")
     full_title = title if meta.get("home") else f"{title} | Nadri"
     desc = meta.get("description", ui["tagline"])
@@ -663,6 +669,10 @@ def page(lang, meta, body_html, path, alternates):
                        for l, u in alternates.items())
     if "en" in alternates:
         hreflang += f'<link rel="alternate" hreflang="x-default" href="{BASE}{alternates["en"]}">'
+    # Not-found pages (noindex): no canonical or hreflang, and ask search engines not to index them;
+    # their language menu still links to each language's home (alternates).
+    noindex = meta.get("noindex") == "yes"
+    head_links = "" if noindex else f'<link rel="canonical" href="{canonical}">{hreflang}'
     head_extra = "".join(SITE.get("head_meta", []))
     token = SITE.get("analytics", {}).get("cloudflare_token")
     if token:  # Cloudflare Web Analytics: no cookies, no personal data (see privacy page)
@@ -677,11 +687,20 @@ def page(lang, meta, body_html, path, alternates):
     skim = (f'<span id="nadri-consent-cfg" hidden data-text="{html.escape(ui["consent_text"])}" data-accept="{html.escape(ui["consent_accept"])}" '
             f'data-reject="{html.escape(ui["consent_reject"])}" data-more="{html.escape(ui["consent_more"])}" data-privacy="{L["prefix"]}/privacy/"></span>'
             f'<script>window.NADRI_DEFER={json.dumps(defer)};</script><script src="/static/consent.js" defer></script>')
+    # The consent box and its script only on pages that load an affiliate script (owner [7eb4ec94#8227]: cookie
+    # recommendation = ask only where affiliate links/scripts are). The privacy page keeps the script for its
+    # "change your cookie choice" link (#consent-reset), without opening the box by itself.
+    if not defer and "#consent-reset" not in body_html:
+        skim = ""
     byline = ""
     if not meta.get("home") and meta.get("updated") and meta.get("byline") != "no":
         # "approved by an editor" only when the owner approved this version: `approved:` date >= `updated:` date.
         # Anyone who edits a page after approval removes `approved:` (see drafts/BRIEF-access.md).
         key = "byline" if meta.get("approved") and meta["approved"] >= meta["updated"] else "byline_pending"
+        # A page holding the deals board (audit 2026-12-01): entries carry their own source dates and there is no record
+        # of one day when the whole board was re-checked, so the byline names no page-wide date.
+        if BOARD_MARK in body_html:
+            key += "_nodate"
         text = ui[key].format(date=meta["updated"])
         if meta.get("verified_note"):
             # A page checked mostly against news reports says so: `verified_note:` replaces the words for
@@ -722,21 +741,21 @@ def page(lang, meta, body_html, path, alternates):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="Fcgkwj8PVnjHdH-Db1owHvGOBt33_rLyHxFxVR01VsE">
 <title>{html.escape(full_title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<meta name="robots" content="max-image-preview:large">
-<link rel="canonical" href="{canonical}">{hreflang}{json_ld(lang, meta, path, title, desc, canonical, crumbs)}
+<meta name="robots" content="{'noindex' if noindex else 'max-image-preview:large'}">
+{head_links}{json_ld(lang, meta, path, title, desc, canonical, crumbs)}
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canonical}"><meta property="og:site_name" content="Nadri">{og_image(lang, path.strip("/").split("/")[-1], body_html)}
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/static/fonts.css"><link rel="stylesheet" href="/static/style.css">{head_extra}
 </head>
-<body class="lang-{lang}{' home' if meta.get('home') else ''}{' s-' + meta['section'] if meta.get('section') else ''}">
+<body class="lang-{lang}{' home' if meta.get('home') else ''}{' s-' + meta['section'] if meta.get('section') else ''} p-{slug or 'home'}">
 <a class="skip" href="#main">{ui['skip']}</a>
 <header class="site-head{' mast' if meta.get('home') else ''}">
   {SKY}
   <div class="wrap">
     {dateline(lang)}
     <div class="brand-row">
-      <a class="brand" href="{L['prefix']}/" aria-label="Nadri home"><img src="/static/nadri-mark-light.svg" alt="" width="44" height="44"><{'h1' if meta.get('home') else 'span'} class="wordmark">Nadri</{'h1' if meta.get('home') else 'span'}></a><span class="catch">{html.escape(ui['catch'])}</span>
+      <a class="brand" href="{L['prefix']}/" aria-label="{html.escape(ui.get('brand_label', 'Nadri home'))}"><img src="/static/nadri-mark-light.svg" alt="" width="44" height="44"><{'h1' if meta.get('home') else 'span'} class="wordmark">Nadri</{'h1' if meta.get('home') else 'span'}></a><span class="catch">{html.escape(ui['catch'])}</span>
     </div>
     <div class="nav-row">
       <nav class="main-nav" aria-label="{ui['nav_label']}">{nav}</nav>
@@ -783,7 +802,7 @@ def report_box(lang, meta, path):
     if "fb_title" not in ui:
         return ""
     date = ""
-    if not meta.get("home") and meta.get("updated") and meta.get("report") != "no":
+    if not meta.get("home") and meta.get("updated") and meta.get("report") != "no" and not meta.get("_board"):
         date = f'<p>{ui["fb_date"].format(date=meta["updated"])}</p>'
     mail = f"mailto:{SITE['contact_email']}?subject=" + quote(ui["report_subject"] + ": " + meta.get("title", ""))
     if not TS_KEY:  # form not connected yet (no Turnstile site key): keep the email button so no report is lost
@@ -840,7 +859,7 @@ def build():
             if (lang, it["page"]) not in pages:
                 raise SystemExit(f"data/trending.json: content/{lang}/{it['page']}.md does not exist")
             body = pages[(lang, it["page"])][1]
-            gone = [k for k in ("num", "fact", "source") if t[k] not in body]
+            gone = [k for k in ("num", "fact", "source", "when") if k in t and t[k] not in body]
             if gone:
                 raise SystemExit(f"data/trending.json [{lang}] {gone}: not found word for word in content/{lang}/{it['page']}.md")
     for lang in SITE["languages"]:
@@ -871,9 +890,20 @@ def build():
     # Only /api/* runs the feedback Function; every page and file stays a free static request
     # (developers.cloudflare.com/pages/functions/routing "Functions invocation routes", read 2026-11-28).
     (DIST / "_routes.json").write_text(json.dumps({"version": 1, "include": ["/api/*"], "exclude": []}) + "\n", encoding="utf-8")
-    (DIST / "404.html").write_text(page("en", {"title": "Page not found", "noindex": "yes"},
-        '<p>This page does not exist. Start from the <a href="/">Nadri home page</a>.</p>', "/404", {}),
-        encoding="utf-8")
+    # Not-found page in every language (audit 2026-12-01): /404.html (en) and /<lang>/404.html. The host serves the
+    # closest 404.html up the folder tree; if it serves only the root one, its script below loads the page for the
+    # language in the address (/ko/..., /ja/..., /zh-tw/..., /zh-cn/...).
+    homes = {l: url_for(l, "index") for l in SITE["languages"]}
+    nf_switch = ("<script>(function(){var m=location.pathname.match(/^\\/(" + "|".join(re.escape(SITE["languages"][l]["prefix"].strip("/"))
+                 for l in SITE["languages"] if SITE["languages"][l]["prefix"]) + ")\\//);if(!m||document.documentElement.lang!=='en')return;"
+                 "fetch('/'+m[1]+'/404.html').then(function(r){return r.ok?r.text():null}).then(function(t){if(t){document.open();document.write(t);document.close();}})})();</script>")
+    for lang in SITE["languages"]:
+        ui = SITE["ui"][lang]
+        pre = SITE["languages"][lang]["prefix"]
+        out = DIST / pre.strip("/") / "404.html" if pre else DIST / "404.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        body = f'<p>{ui["nf_body"]}</p>' + (nf_switch if not pre else "")
+        out.write_text(page(lang, {"title": ui["nf_title"], "noindex": "yes"}, body, f"{pre}/404", homes), encoding="utf-8")
     print(f"built {len(pages)} pages -> {DIST}")
 
 

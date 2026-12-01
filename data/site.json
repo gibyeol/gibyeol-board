@@ -45,7 +45,7 @@
         ],
         [
           "/updates/",
-          "News"
+          "Updates"
         ],
         [
           "/plan/",
@@ -61,10 +61,12 @@
       "skip": "Skip to content",
       "byline": "Built with vibe coding. Checked against official sources on {date}, approved by a Nadri editor.",
       "byline_pending": "Built with vibe coding. Checked against official sources on {date}. Not yet reviewed by a Nadri editor.",
+      "byline_nodate": "Built with vibe coding. The source and its date are on each entry. Approved by a Nadri editor.",
+      "byline_pending_nodate": "Built with vibe coding. The source and its date are on each entry. Not yet reviewed by a Nadri editor.",
       "disclosure_inline": "Some links on this page are affiliate links. If you book or buy through them, Nadri may earn a commission at no extra cost to you.",
       "aff_link": "Affiliate link",
       "deals_empty": "No deals on the board right now. Check back soon.",
-      "deals_checked": "Board last checked {date} (KST). Dates marked expected follow past years and change when the store announces them.",
+      "deals_checked": "Each entry shows its source and the source date. Dates marked expected follow past years and change when the store announces them.",
       "deal_confirmed": "Confirmed",
       "deal_expected": "Expected",
       "deal_go": "See the offer",
@@ -98,6 +100,9 @@
       "report_mail": "Page: {url}\n\nWhat has changed:\n\nWhere you saw it (link or place), if you can share it:\n",
       "updates": "Updates",
       "catch": "Less hassle, more joy.",
+      "brand_label": "Nadri home",
+      "nf_title": "Page not found",
+      "nf_body": "This page does not exist. Start from the <a href=\"/\">Nadri home page</a>.",
       "crumb_country": "Korea travel guides",
       "crumb_guides": "Guides",
       "consent_text": "We use affiliate cookies (Travelpayouts) to credit bookings and purchases made through our links. They load only if you accept.",
@@ -140,7 +145,7 @@
         ],
         [
           "/updates/",
-          "お知らせ"
+          "更新履歴"
         ],
         [
           "/plan/",
@@ -156,10 +161,12 @@
       "skip": "本文へ移動",
       "byline": "バイブコーディングで制作。{date}に公式情報で確認し、Nadri編集部が承認。",
       "byline_pending": "バイブコーディングで制作。{date}に公式情報で確認。Nadri編集部の確認前です。",
+      "byline_nodate": "バイブコーディングで制作。出典と日付は項目ごとに記載し、Nadri編集部が承認。",
+      "byline_pending_nodate": "バイブコーディングで制作。出典と日付は項目ごとに記載。Nadri編集部の確認前です。",
       "disclosure_inline": "このページには広告(アフィリエイト)リンクが含まれます。リンク経由で予約・購入された場合、Nadriが紹介料を受け取ることがあります(お客様の負担は変わりません)。",
       "aff_link": "PR",
       "deals_empty": "現在掲載中のセール情報はありません。",
-      "deals_checked": "最終確認:{date}(韓国時間)。「予定」は例年の傾向に基づくもので、公式発表で更新します。",
+      "deals_checked": "出典と出典の日付は項目ごとに記載しています。「予定」は例年の傾向に基づくもので、公式発表で更新します。",
       "deal_confirmed": "確定",
       "deal_expected": "予定",
       "deal_go": "詳細を見る",
@@ -193,6 +200,9 @@
       "report_mail": "ページ: {url}\n\n変わっていた点:\n\n確認した場所やリンク(わかれば):\n",
       "updates": "更新履歴",
       "catch": "迷わず、もっと楽しく。",
+      "brand_label": "Nadriホーム",
+      "nf_title": "ページが見つかりません",
+      "nf_body": "このページはありません。<a href=\"/ja/\">Nadriのホーム</a>から探してください。",
       "crumb_country": "韓国旅行ガイド",
       "crumb_guides": "ガイド",
       "consent_text": "リンク経由の予約・購入を記録するため、提携クッキー(Travelpayouts)を使います。同意された場合のみ読み込みます。",
@@ -235,7 +245,7 @@
         ],
         [
           "/updates/",
-          "消息"
+          "更新紀錄"
         ],
         [
           "/plan/",
@@ -251,10 +261,12 @@
       "skip": "跳到內容",
       "byline": "以 Vibe Coding 製作,{date} 依官方資料確認,Nadri 編輯部核准。",
       "byline_pending": "以 Vibe Coding 製作,{date} 依官方資料確認。尚未經 Nadri 編輯部審核。",
+      "byline_nodate": "以 Vibe Coding 製作，來源與日期標在每一項，Nadri 編輯部核准。",
+      "byline_pending_nodate": "以 Vibe Coding 製作，來源與日期標在每一項。尚未經 Nadri 編輯部審核。",
       "disclosure_inline": "本頁含有聯盟行銷(廣告)連結。透過連結預訂或購買時,Nadri 可能獲得佣金,你支付的價格不會因此改變。",
       "aff_link": "廣告連結",
       "deals_empty": "目前沒有上架的優惠資訊。",
-      "deals_checked": "最後確認:{date}(韓國時間)。標示「預計」的日期依往年慣例推估,官方公布後會更新。",
+      "deals_checked": "每一項都標出來源和來源日期。標示「預計」的日期依往年慣例推估，官方公布後會更新。",
       "deal_confirmed": "已確認",
       "deal_expected": "預計",
       "deal_go": "查看優惠",
@@ -288,6 +300,9 @@
       "report_mail": "頁面: {url}\n\n哪裡不一樣了:\n\n在哪裡看到的(連結或地點,方便的話):\n",
       "updates": "更新紀錄",
       "catch": "少點麻煩，多點快樂。",
+      "brand_label": "Nadri 首頁",
+      "nf_title": "找不到頁面",
+      "nf_body": "這個頁面不存在。請從 <a href=\"/zh-tw/\">Nadri 首頁</a>開始。",
       "crumb_country": "韓國旅遊指南",
       "crumb_guides": "指南",
       "consent_text": "我們使用聯盟 Cookie(Travelpayouts)記錄經由連結的預訂與購買,只有在你同意後才會載入。",
@@ -330,7 +345,7 @@
         ],
         [
           "/updates/",
-          "消息"
+          "更新记录"
         ],
         [
           "/plan/",
@@ -346,10 +361,12 @@
       "skip": "跳到正文",
       "byline": "以 Vibe Coding 制作，{date} 依官方资料确认，经 Nadri 编辑部审核通过。",
       "byline_pending": "以 Vibe Coding 制作，{date} 依官方资料确认。尚未经 Nadri 编辑部审核。",
+      "byline_nodate": "以 Vibe Coding 制作，来源与日期标在每一项，经 Nadri 编辑部审核通过。",
+      "byline_pending_nodate": "以 Vibe Coding 制作，来源与日期标在每一项。尚未经 Nadri 编辑部审核。",
       "disclosure_inline": "本页含有联盟营销（广告）链接。通过链接预订或购买时，Nadri 可能获得佣金，你支付的价格不会因此改变。",
       "aff_link": "广告链接",
       "deals_empty": "目前没有上架的优惠信息。",
-      "deals_checked": "最后确认：{date}（韩国时间）。标示「预计」的日期按往年惯例推估，官方公布后会更新。",
+      "deals_checked": "每一项都标出来源和来源日期。标示「预计」的日期按往年惯例推估，官方公布后会更新。",
       "deal_confirmed": "已确认",
       "deal_expected": "预计",
       "deal_go": "查看优惠",
@@ -365,6 +382,14 @@
         [
           "/privacy/",
           "隐私政策"
+        ],
+        [
+          "/updates/",
+          "更新记录"
+        ],
+        [
+          "/reuse/",
+          "著作权与引用"
         ]
       ],
       "foot_note": "Nadri 是独立的旅游指南。入境与退税规定可能变动，请以各篇指南附上的官方链接为准。 © 2026 Nadri。欢迎引用一两句并附上链接，请勿整篇转载。",
@@ -375,6 +400,9 @@
       "report_mail": "页面：{url}\n\n哪里不一样了：\n\n在哪里看到的（链接或地点，方便的话）：\n",
       "updates": "更新记录",
       "catch": "少点麻烦，多点快乐。",
+      "brand_label": "Nadri 首页",
+      "nf_title": "找不到页面",
+      "nf_body": "这个页面不存在。请从 <a href=\"/zh-cn/\">Nadri 首页</a>开始。",
       "crumb_country": "韩国旅游指南",
       "crumb_guides": "指南",
       "consent_text": "我们使用联盟 Cookie（Travelpayouts）记录经由链接的预订与购买，只有在你同意后才会加载。",
@@ -417,7 +445,7 @@
         ],
         [
           "/updates/",
-          "소식"
+          "업데이트 기록"
         ],
         [
           "/plan/",
@@ -433,10 +461,12 @@
       "skip": "본문으로",
       "byline": "바이브코딩으로 만들고, {date} 공식 정보로 확인하고, Nadri 에디터가 승인했어요.",
       "byline_pending": "바이브코딩으로 만들고 {date} 공식 정보로 확인했어요. 아직 Nadri 에디터 검토 전이에요.",
+      "byline_nodate": "바이브코딩으로 만들고, 출처와 날짜는 항목마다 달았고, Nadri 에디터가 승인했어요.",
+      "byline_pending_nodate": "바이브코딩으로 만들었고 출처와 날짜는 항목마다 달았어요. 아직 Nadri 에디터 검토 전이에요.",
       "disclosure_inline": "이 페이지의 일부 링크는 제휴(광고) 링크예요. 이 링크로 예약하거나 구매하면 Nadri가 수수료를 받을 수 있고, 이용자가 내는 금액은 달라지지 않아요.",
       "aff_link": "광고 링크",
       "deals_empty": "지금 올라온 할인 정보가 없어요.",
-      "deals_checked": "마지막 확인: {date}. '예정'은 예년 일정 기준이며 공식 발표가 나오면 바로 고칩니다.",
+      "deals_checked": "출처와 출처 날짜는 항목마다 달았어요. '예정'은 예년 일정 기준이며 공식 발표가 나오면 바로 고칩니다.",
       "deal_confirmed": "확정",
       "deal_expected": "예정",
       "deal_go": "바로 가기",
@@ -470,6 +500,9 @@
       "report_mail": "페이지: {url}\n\n바뀐 내용:\n\n확인한 곳(링크나 장소, 가능하면):\n",
       "updates": "업데이트 기록",
       "catch": "덜 헤매고, 더 즐겁게",
+      "brand_label": "Nadri 홈",
+      "nf_title": "페이지를 찾을 수 없어요",
+      "nf_body": "없는 페이지예요. <a href=\"/ko/\">Nadri 홈</a>에서 다시 찾아 주세요.",
       "crumb_country": "한국 여행 가이드",
       "crumb_guides": "가이드",
       "consent_text": "예약·구매가 우리 링크에서 왔는지 기록하려고 제휴 쿠키(Travelpayouts)를 써요. 동의하실 때만 불러와요.",
