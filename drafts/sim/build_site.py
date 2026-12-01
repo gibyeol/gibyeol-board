@@ -73,6 +73,9 @@ if __name__ == '__main__':
     for lang in LANGS:
         tf = D / 'i18n' / (lang + '.json')
         tr = json.loads(tf.read_text(encoding='utf-8')) if tf.exists() else {}
+        for xf in sorted((D / 'i18n').glob('extra-*.json')):  # sentences added after the main translation batch (translated by the coordinator session)
+            for k, v in json.loads(xf.read_text(encoding='utf-8')).items():
+                if lang in v: tr.setdefault(k, v[lang])
         missing = set()
         data = build(lang, tr, missing)
         if missing: bad[lang] = len(missing)

@@ -212,13 +212,15 @@ OFFICIAL.forEach(function (o) { var k = o[0]; TAGNAME[k] = k === 'o_kpop' ? T.sh
  (o[2] || []).forEach(function (x) { TAGNAME[x[0]] = T.subs[x[0]]; TAGPARENT[x[0]] = k; TAGS.push([x[0], T.subs[x[0]]]); }); });
 Object.keys(EXTRA).forEach(function (k) { TAGNAME[EXTRA[k]] = T.extra[k]; TAGS.push([EXTRA[k], T.extra[k]]); });
 function josa(w) { if (LANG !== 'ko') return ''; var c = String(w).charCodeAt(String(w).length - 1); if (c >= 0xAC00 && c <= 0xD7A3) return (c - 0xAC00) % 28 ? '을' : '를'; return '을(를)'; }
-function opts(map, sub) { return Object.keys(map).map(function (k) { return [k, map[k], sub ? sub[k] : '']; }); }
+// explicit order: JS puts number-like keys ('2','3','4') before others in Object.keys
+var ORDER = {days: ['day', '2', '3', '4', '5-6', '7-9', '10+'], who: ['solo', 'couple', 'friends', 'kids', 'seniors'], visit: ['first', 'again', 'many'], pace: ['slow', 'normal', 'full']};
+function opts(k, map, sub) { return ORDER[k].map(function (x) { return [x, map[x], sub ? sub[x] : '']; }); }
 var Q = [
- {k: 'days', q: T.q_days, o: opts(T.days).map(function (o) { if (o[0] === 'day') o[2] = T.day_sub; return o; })},
- {k: 'who', q: T.q_who, o: opts(T.who)},
- {k: 'visit', q: T.q_visit, o: opts(T.visit, T.visit_sub)},
+ {k: 'days', q: T.q_days, o: opts('days', T.days).map(function (o) { if (o[0] === 'day') o[2] = T.day_sub; return o; })},
+ {k: 'who', q: T.q_who, o: opts('who', T.who)},
+ {k: 'visit', q: T.q_visit, o: opts('visit', T.visit, T.visit_sub)},
  {k: 'tags', q: T.q_tags, photo: true},
- {k: 'pace', q: T.q_pace, o: opts(T.pace, T.pace_sub)}];
+ {k: 'pace', q: T.q_pace, o: opts('pace', T.pace, T.pace_sub)}];
 // one Seoul how-to a day (owner: "근본적인 사용법을 이해시켜야" [7eb4ec94#1188]); each line comes from the linked guide
 var LESSON_PAGES = ['seoul-subway', 'shopping-streets', 'food', 'seoul-bus', 'convenience-store', 'tax-refund', 'everyday'];
 var TAILOR = {kids: ['rest', 'lessWalk', 'rain'], seniors: ['lessWalk', 'rest', 'arriveEarly'], solo: ['night', 'x_cafe', 'rest'], couple: ['night', 'x_night', 'crowdAvoid'], friends: ['night', 'x_cafe', 'crowdAvoid'],
