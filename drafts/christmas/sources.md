@@ -77,6 +77,7 @@
 | S50 | 코리아헤럴드 호텔 케이크 https://www.koreaherald.com/article/10942858 | 2026-11-21 · 12/1 다시 받음 | 풀만 "promotional benefits available for reservations made by Nov. 30"(11/30까지 예약 혜택 → 끝남) / 반얀트리 "Reservations begin Dec. 1"(12/1 예약 시작 = 오늘) | kh-cake.txt | 케이크 표 풀만 줄 |
 | S51 | 신세계그룹 뉴스룸 이마트(ssg-emart)·까사미아(ssg-casamia) | 12/1 다시 받음 | 이마트 "11월 26일부터 12월 2일까지"(그대로), 트레이더스 "오는 29일(일)까지 삼성카드"(→ 끝남). 까사미아 "11월 23일부터 12월 24일까지"(그대로). 이마트 11/27자 같은 내용 재게재 https://www.shinsegaegroupnewsroom.com/e-mart-offers-discounts-on-trees-and-decorations/ (새 숫자 없음) | ssg-emart-now.txt, ssg-emart-old.txt, ssg-casamia-now.txt | 띠·상품 줄·할인 팁 |
 | S52 | VISIT SEOUL 'Namdaemun Market'(vs-namdaemun) | 수정일 2026-11-20 · 12/1 다시 확인 | "Holidays sunday" / "Days of Operation Mon–Sat" / "Subway Line 4, Hoehyeon Station, Exit 7,  17m" (그대로). 조화 상가 동·층은 없음. 남대문시장 공식 누리집(namdaemunmarket.co.kr)은 이 세션에서 안 열림 | vs-ndm.txt | 마켓 표 남대문 줄(바뀐 것 없음) |
+| S53 | 다이소몰 기획전 '크리스마스 마켓'(공식 온라인몰) https://www.daisomall.co.kr/ds/diy/C109 | 원두 제공 2026-12-01, 메뉴 이름 HTML 확인 | HTML의 gnbMenuList에 id C109, name "크리스마스 마켓"(메뉴 이름만). 상품 목록은 스크립트로 그려져 내용 확인 못 함 → 그 안의 상품·값·순위는 쓰지 않음. 헤드리스 브라우저로 긁지 않음 | (부모 작업이 확인, 원문 파일 없음) | 이동 버튼 '다이소몰 크리스마스 마켓(공식 온라인몰)', '다이소 7개' 더 보기의 온라인 링크, 출처 목록 |
 
 ### 12/1에 뺀 것·끝남 처리 (데이터 파일 `ended`에 기록, 화면에는 안 나옴)
 - 띠: 11번가 '미리 만나는 크리스마스' 최대 20%(~11/29, S22) — 끝남.

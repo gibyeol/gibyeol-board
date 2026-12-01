@@ -296,7 +296,7 @@ GUIDE_GROUPS = [
      {"en": "Arriving", "ko": "도착했을 때", "ja": "到着したら", "zh-tw": "抵達時"}),
     (["getting-around", "seoul-subway", "seoul-bus", "ktx-busan", "jeju"],
      {"en": "Getting around", "ko": "이동하기", "ja": "移動する", "zh-tw": "交通移動"}),
-    (["deals", "olive-young", "kbeauty-how-to-choose", "daiso", "shopping-streets", "convenience-store", "tax-refund", "duty-free", "skin-clinic"],
+    (["deals", "olive-young", "kbeauty-how-to-choose", "daiso", "christmas", "shopping-streets", "convenience-store", "tax-refund", "duty-free", "skin-clinic"],
      {"en": "Shopping and deals", "ko": "쇼핑과 할인", "ja": "買い物とセール", "zh-tw": "購物與特賣"}),
     (["seoul-areas", "palaces", "food", "winter", "concert-trip", "everyday"],
      {"en": "Travelling in Korea", "ko": "한국 안에서 여행하기", "ja": "韓国を旅する", "zh-tw": "在韓國旅行"}),
@@ -623,6 +623,10 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
     data = {"@context": "https://schema.org", "@graph": items}
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
+# Byline words that `verified_note:` replaces (must match data/site.json ui.byline and ui.byline_pending exactly once).
+VERIFIED_DEFAULT = {"ko": "공식 정보로", "en": "official sources", "ja": "公式情報で", "zh-tw": "依官方資料"}
+
+
 def page(lang, meta, body_html, path, alternates):
     ui, L = SITE["ui"][lang], SITE["languages"][lang]
     title = meta.get("title", "Nadri")
@@ -657,7 +661,15 @@ def page(lang, meta, body_html, path, alternates):
         # "approved by an editor" only when the owner approved this version: `approved:` date >= `updated:` date.
         # Anyone who edits a page after approval removes `approved:` (see drafts/BRIEF-access.md).
         key = "byline" if meta.get("approved") and meta["approved"] >= meta["updated"] else "byline_pending"
-        byline = f'<p class="byline">{ui[key].format(date=meta["updated"])}</p>'
+        text = ui[key].format(date=meta["updated"])
+        if meta.get("verified_note"):
+            # A page checked mostly against news reports says so: `verified_note:` replaces the words for
+            # "official sources" in the byline (Christmas page, owner decision 3(가) [7eb4ec94#7351]).
+            old = VERIFIED_DEFAULT[lang]
+            if text.count(old) != 1:
+                raise SystemExit(f"verified_note [{lang}{path}]: '{old}' not found once in the byline")
+            text = text.replace(old, html.escape(meta["verified_note"], quote=False))
+        byline = f'<p class="byline">{text}</p>'
     lede = f'<p class="lede">{inline(meta["lede"])}</p>' if meta.get("lede") else ""
     # Shopping pages sit under the Shopping menu, not under "Guides › Korea travel guides".
     slug = path.strip("/").split("/")[-1]

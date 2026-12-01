@@ -176,24 +176,6 @@
  },
  "strip": [
   {
-   "label": "어드벤트 캘린더 첫 칸 12/1",
-   "url": "https://www.daiso.co.kr/brand/product/season/180",
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "today_text": "오늘 첫 칸",
-   "src": "daiso-season",
-   "note": "카운트다운 대상 = 12/1(첫 칸 여는 날). start는 이 줄을 띄우기 시작한 날"
-  },
-  {
-   "label": "이마트 트리·장식",
-   "pct": 30,
-   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
-   "start": "2026-11-26",
-   "end": "2026-12-02",
-   "src": "ssg-emart",
-   "note": "신세계포인트 적립 시"
-  },
-  {
    "label": "뚜레쥬르 케이크 예약",
    "pct": 30,
    "url": "https://cjnews.cj.net/%eb%9a%9c%eb%a0%88%ec%a5%ac%eb%a5%b4-%ec%9d%b4%eb%8f%84%ed%98%84%ea%b3%bc-%ed%95%a8%ea%bb%98%ed%95%9c-%ed%99%80%eb%a6%ac%eb%8d%b0%ec%9d%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ec%98%81%ec%83%81-%ea%b3%b5/",
@@ -253,30 +235,8 @@
  ],
  "picks": {
   "title": "가게가 앞세운 상품과 값",
-  "src_note": "각 가게 발표 · '출처:' 뒤는 출처가 그 상품을 부른 말 · 판매 순위 아님 · 할인가는 조건·기간 있음",
+  "src_note": "가게 발표 · '출처:' 뒤는 출처가 그 상품을 부른 말 · 판매 순위 아님",
   "items": [
-   {
-    "name": "원터치 팝업트리 150cm",
-    "store": "이마트",
-    "price": "79,200원",
-    "cond": "9만 9천 원에서 20%↓ · 신세계포인트 적립 시 · ~12/2",
-    "src_word": "대표상품",
-    "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
-    "src": "ssg-emart",
-    "src_word_src": "ssg-emart",
-    "end": "2026-12-02"
-   },
-   {
-    "name": "베이직 트리 60·120·150cm",
-    "store": "이마트",
-    "price": "6,320~9,520원",
-    "cond": "20%↓ · ~12/2",
-    "src_word": "실속형 상품",
-    "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
-    "src": "ssg-emart",
-    "src_word_src": "ssg-emart",
-    "end": "2026-12-02"
-   },
    {
     "name": "집모양 어드벤트 캘린더(24칸)",
     "store": "다이소 1081347",
@@ -296,16 +256,6 @@
     "url": "https://www.daiso.co.kr/brand/product/season/180",
     "src": "daiso-season",
     "src_word_src": "daiso-season"
-   },
-   {
-    "name": "케이크 '딸무크'(딸기·초콜릿)",
-    "store": "이마트 베이커리",
-    "price": "27,980원",
-    "cond": "11/26부터 · 지난해 크리스마스 직전 10일 하루 평균 약 1000개",
-    "src_word": "대표 상품",
-    "url": "https://www.news2day.co.kr/article/20261126500087",
-    "src": "n2d-emart",
-    "src_word_src": "n2d-emart"
    }
   ]
  },
@@ -330,20 +280,13 @@
     "value": 32
    }
   ],
-  "reading": "Nadri 읽기: 트리보다 소품·리스 검색이 더 많이 늘었어요. 값은 1,000원(다이소 워터볼 미니)부터 79,200원(이마트 원터치 트리)까지"
+  "reading": "Nadri 읽기: 트리보다 소품·리스 검색이 더 많이 늘었어요. 다이소 크리스마스 소품 76개는 값이 1,000~5,000원"
  },
  "links": [
   {
-   "label": "이마트 행사 내용(보도자료)",
-   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/"
-  },
-  {
-   "label": "다이소몰 '크리스마스 마켓'",
-   "url": "https://www.daisomall.co.kr/ds/diy/C109"
-  },
-  {
-   "label": "다이소몰 랭킹",
-   "url": "https://www.daisomall.co.kr/ds/rank/C105"
+   "label": "다이소몰 크리스마스 마켓(공식 온라인몰)",
+   "url": "https://www.daisomall.co.kr/ds/diy/C109",
+   "note": "원두 제공 2026-12-01. 메뉴 이름은 HTML gnbMenuList(id C109, name '크리스마스 마켓')로 확인, 상품 목록은 스크립트로 그려져 내용 확인 못 함 → 상품·값·순위는 쓰지 않음"
   },
   {
    "label": "다이소 76개 전체(공식)",
@@ -432,7 +375,7 @@
  },
  "not_found": [
   "올해 크리스마스 상품 '판매 순위'(몇 위)를 공개한 출처: 못 찾음. 다이소몰 랭킹은 스크립트로만 그려져 못 읽음(우회 안 함).",
-  "크리스마스 할인 '코드': 공식 발표에서 0개. 대신 조건부 할인(이마트 신세계포인트 적립 ~12/2)만 있음. 트레이더스 삼성카드 할인은 11/29에 끝남.",
+  "크리스마스 할인 '코드': 공식 발표에서 0개. 조건부 할인은 뚜레쥬르(앱 사전예약 ~12/22)·까사미아(온라인 기획전 ~12/24)만 남음. 이마트 신세계포인트 적립 할인은 12/2, 트레이더스 삼성카드 할인은 11/29에 끝남.",
   "롯데 잠실 마켓 잔디광장 쪽 출구(롯데월드몰 기준 출구만 있음), 롯데 12월 빠른 입장권 예약 일정, 한강 마켓 시간, 남대문 조화 상가 동·층, 신세계 홀리데이 마켓 층: 연 출처에 없음(2026-12-01)."
  ],
  "ended": [
@@ -458,6 +401,80 @@
    "src": "ssg-emart",
    "src_word_src": "ssg-emart",
    "ended_note": "할인 ~11/29(삼성카드 결제 시) 끝남. 2026-12-01 갱신 때 상품 줄에서 뺌"
+  },
+  {
+   "label": "어드벤트 캘린더 첫 칸 12/1",
+   "url": "https://www.daiso.co.kr/brand/product/season/180",
+   "start": "2026-11-27",
+   "end": "2026-12-01",
+   "today_text": "오늘 첫 칸",
+   "src": "daiso-season",
+   "note": "카운트다운 대상 = 12/1(첫 칸 여는 날). start는 이 줄을 띄우기 시작한 날",
+   "where": "strip",
+   "ended_note": "12/1 하루짜리 띠(오늘 첫 칸). 공개는 12/2 이후라 뺌(2026-12-01)"
+  },
+  {
+   "label": "이마트 트리·장식",
+   "pct": 30,
+   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
+   "start": "2026-11-26",
+   "end": "2026-12-02",
+   "src": "ssg-emart",
+   "note": "신세계포인트 적립 시",
+   "where": "strip",
+   "ended_note": "2026-12-01 공개 준비 때 뺌: 이마트 할인은 12/2에 끝나고 공개는 12/3 이후일 수 있음(지시). 데이터 기록용"
+  },
+  {
+   "name": "원터치 팝업트리 150cm",
+   "store": "이마트",
+   "price": "79,200원",
+   "cond": "9만 9천 원에서 20%↓ · 신세계포인트 적립 시 · ~12/2",
+   "src_word": "대표상품",
+   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
+   "src": "ssg-emart",
+   "src_word_src": "ssg-emart",
+   "end": "2026-12-02",
+   "where": "picks",
+   "ended_note": "2026-12-01 공개 준비 때 뺌: 이마트 할인은 12/2에 끝나고 공개는 12/3 이후일 수 있음(지시). 데이터 기록용"
+  },
+  {
+   "name": "베이직 트리 60·120·150cm",
+   "store": "이마트",
+   "price": "6,320~9,520원",
+   "cond": "20%↓ · ~12/2",
+   "src_word": "실속형 상품",
+   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
+   "src": "ssg-emart",
+   "src_word_src": "ssg-emart",
+   "end": "2026-12-02",
+   "where": "picks",
+   "ended_note": "2026-12-01 공개 준비 때 뺌: 이마트 할인은 12/2에 끝나고 공개는 12/3 이후일 수 있음(지시). 데이터 기록용"
+  }
+ ],
+ "moved_to_more": [
+  {
+   "name": "케이크 '딸무크'(딸기·초콜릿)",
+   "store": "이마트 베이커리",
+   "price": "27,980원",
+   "cond": "11/26부터 · 지난해 크리스마스 직전 10일 하루 평균 약 1000개",
+   "src_word": "대표 상품",
+   "url": "https://www.news2day.co.kr/article/20261126500087",
+   "src": "n2d-emart",
+   "src_word_src": "n2d-emart",
+   "where": "picks",
+   "moved_note": "원두 결정 2(가) '신세계그룹 줄 일부를 더 보기로' [7eb4ec94#7351] — 첫 화면 상품 줄에서 빼고 '케이크 예약 더 보기' 표에만 둠(2026-12-01)"
+  }
+ ],
+ "removed_links": [
+  {
+   "label": "이마트 행사 내용(보도자료)",
+   "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
+   "note": "2026-12-01 공개 준비 때 뺌: 이마트 할인은 12/2에 끝나고 공개는 12/3 이후일 수 있음(지시). 데이터 기록용"
+  },
+  {
+   "label": "다이소몰 랭킹",
+   "url": "https://www.daisomall.co.kr/ds/rank/C105",
+   "note": "원두 결정 4 '판매순위 안나와' [7eb4ec94#7351] — 순위가 화면에 안 나오는 곳이라 링크도 뺌(2026-12-01)"
   }
  ]
 }

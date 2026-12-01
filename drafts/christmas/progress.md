@@ -25,3 +25,12 @@
 - [x] 3. 생성기 실행(오류 없음), review.md '2026-12-01 사실 갱신' 절
 - 원문 텍스트: 작업 공간 scratchpad/xmas-raw-1201/ (세션 끝나면 사라짐, wondu-archive 보관은 아직 안 함)
 - 남은 일: 12/2 이마트 할인 끝난 뒤 손으로 쓴 곳 고치기(review.md 해당 절), 독립 재검토
+
+## 2026-12-01 공개 준비 (하위 작업, 4개 언어·사이트 통합, 공개 안 함)
+지시: 원두 "1 가, 2가, 3가, 4. 판매순위 안나와" [7eb4ec94#7351], "PC 웹페이지 기준 한화면에 내용이 다끝나야된다고 생각해봐." [7eb4ec94#1722], 이마트 할인 12/2 끝 → 이마트 관련 손으로 쓴 4곳·상품 줄 뺌.
+- [x] 데이터: 이마트 띠·상품 2줄·어드벤트 '첫 칸' 띠 → `ended`, 딸무크 상품 줄 → `moved_to_more`(케이크 표에만), 링크 2개 정리(`removed_links`), 읽기 문구
+- [x] ko: content/ko/christmas.md(머리말 verified_note), draft <style> → static/proto.css, 사진 → static/photo + data/photos.json
+- [x] build.py: verified_note(바이라인 문구 바꿈), GUIDE_GROUPS 쇼핑 묶음에 christmas
+- [x] en·ja·zh-tw 번역(scratchpad/xshot/tr.py로 한국어판 조각 치환 — 링크·숫자 칸 그대로)
+- [x] 빌드·링크·스크린숏·PC 한 화면 측정·다른 페이지 dist 비교 → 보고 scratchpad/rev5/X2-christmas.md
+- 남은 일: 독립 검토, 원두 공개 승인(approved 줄은 승인 뒤)
