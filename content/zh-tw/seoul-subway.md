@@ -229,7 +229,7 @@ modified: 2026-12-01
 
 <p class="sources">2026年11月27日確認:機場鐵路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直達車使用說明</a>(QR閘門);WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額用車站、便利商店現金或App的NFC另外儲值);韓國先驅報 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">機場鐵路T-money卡</a>(內含交通費,15,000韓元、海外信用卡)。Klook商品頁的細節這裡沒有介紹,請依預訂確認單。</p>
 
-<p class="sources">2026年11月27日22:25〜22:28(韓國時間)開啟確認(T-money和WOWPASS比較表):WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額在地鐵站、便利商店用韓元現金或App的NFC儲值;WOWPASS餘額在機台提領,一次最多10萬韓元、每次手續費1,000韓元;T-money退款在便利商店、首爾地鐵站務室、T-money總公司,手續費500韓元,5萬韓元以上只能到T-money總公司,首爾站10號出口、平日9〜18點;可用16種外幣現金或信用卡儲值)與<a href="https://www.wowpass.io/zh-TW/product" rel="noopener" target="_blank">如何領取</a>(6,000韓元,地鐵站、飯店、便利商店機台預約5,500韓元;SKT行動漫遊中心的WOWPASS+Tmoney+SIM組合)。機場鐵路T-money 15,000韓元見上方韓國先驅報。未採用:T-money網站(www.tmoney.co.kr打得開,但找不到卡片價格與退款規定的頁面;eng.tmoney.co.kr連不上)。 依金額的退款地點(2萬、3萬、5萬韓元)來自同一個WOWPASS指南畫面文字(網頁程式,2026年11月27日確認)。</p>
+<p class="sources">2026年11月27日22:25〜22:28(韓國時間)開啟確認(T-money和WOWPASS比較表):WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額在地鐵站、便利商店用韓元現金或App的NFC儲值;WOWPASS餘額在機台提領,一次最多10萬韓元、每次手續費1,000韓元;T-money退款在便利商店、首爾地鐵站務室、T-money總公司,手續費500韓元,5萬韓元以上只能到T-money總公司,首爾站10號出口、平日9〜18點;可用16種外幣現金或信用卡儲值)與<a href="https://www.wowpass.io/zh-TW/product" rel="noopener" target="_blank">如何領取</a>(6,000韓元,地鐵站、飯店、便利商店機台預約5,500韓元;SKT行動漫遊中心的WOWPASS+Tmoney+SIM組合)。機場鐵路T-money 15,000韓元見上方韓國先驅報。 依金額的退款地點(2萬、3萬、5萬韓元)來自同一個WOWPASS指南畫面文字(網頁程式,2026年11月27日確認)。</p>
 
 照片:來自維基共享資源,授權寫在每張照片的說明裡。票價比較與普通車・直達車的圖由Nadri繪製。
 
