@@ -229,7 +229,7 @@
       "fb_mail": "メールで送る"
     },
     "zh-tw": {
-      "tagline": "讓韓國旅行更好規劃。旅遊、購物與文化資訊,確認過才寫給你。",
+      "tagline": "讓韓國旅行更好規劃。旅遊、購物與文化資訊，確認過才寫給你。",
       "nav": [
         [
           "/guides/",
@@ -253,17 +253,17 @@
         ],
         [
           "/name/",
-          "好玩:名字"
+          "好玩：名字"
         ]
       ],
       "nav_label": "主選單",
       "lang_label": "語言",
       "skip": "跳到內容",
-      "byline": "以 Vibe Coding 製作,{date} 依官方資料確認,Nadri 編輯部核准。",
-      "byline_pending": "以 Vibe Coding 製作,{date} 依官方資料確認。尚未經 Nadri 編輯部審核。",
+      "byline": "以 Vibe Coding 製作，{date} 依官方資料確認，Nadri 編輯部核准。",
+      "byline_pending": "以 Vibe Coding 製作，{date} 依官方資料確認。尚未經 Nadri 編輯部審核。",
       "byline_nodate": "以 Vibe Coding 製作，來源與日期標在每一項，Nadri 編輯部核准。",
       "byline_pending_nodate": "以 Vibe Coding 製作，來源與日期標在每一項。尚未經 Nadri 編輯部審核。",
-      "disclosure_inline": "本頁含有聯盟行銷(廣告)連結。透過連結預訂或購買時,Nadri 可能獲得佣金,你支付的價格不會因此改變。",
+      "disclosure_inline": "本頁含有聯盟行銷（廣告）連結。透過連結預訂或購買時，Nadri 可能獲得佣金，你支付的價格不會因此改變。",
       "aff_link": "廣告連結",
       "deals_empty": "目前沒有上架的優惠資訊。",
       "deals_checked": "每一項都標出來源和來源日期。標示「預計」的日期依往年慣例推估，官方公布後會更新。",
@@ -292,12 +292,12 @@
           "著作權與引用"
         ]
       ],
-      "foot_note": "Nadri 是獨立的旅遊指南。入境與退稅規定可能變動,請以各篇指南附上的官方連結為準。 © 2026 Nadri。歡迎引用一兩句並附上連結,請勿整篇轉載。",
-      "report_title": "發現資訊過時了嗎?",
-      "report_body": "韓國的入境、退稅和交通規定常常改變。這篇指南最後確認日期是 {date}。如果和你實際看到的不一樣,請告訴我們,我們會再依官方資料確認。",
+      "foot_note": "Nadri 是獨立的旅遊指南。入境與退稅規定可能變動，請以各篇指南附上的官方連結為準。 © 2026 Nadri。歡迎引用一兩句並附上連結，請勿整篇轉載。",
+      "report_title": "發現資訊過時了嗎？",
+      "report_body": "韓國的入境、退稅和交通規定常常改變。這篇指南最後確認日期是 {date}。如果和你實際看到的不一樣，請告訴我們，我們會再依官方資料確認。",
       "report_cta": "回報需要更新",
       "report_subject": "Nadri 更新回報",
-      "report_mail": "頁面: {url}\n\n哪裡不一樣了:\n\n在哪裡看到的(連結或地點,方便的話):\n",
+      "report_mail": "頁面：{url}\n\n哪裡不一樣了：\n\n在哪裡看到的（連結或地點，方便的話）：\n",
       "updates": "更新紀錄",
       "catch": "少點麻煩，多點快樂。",
       "brand_label": "Nadri 首頁",
@@ -305,25 +305,25 @@
       "nf_body": "這個頁面不存在。請從 <a href=\"/zh-tw/\">Nadri 首頁</a>開始。",
       "crumb_country": "韓國旅遊指南",
       "crumb_guides": "指南",
-      "consent_text": "我們使用聯盟 Cookie(Travelpayouts)記錄經由連結的預訂與購買,只有在你同意後才會載入。",
+      "consent_text": "我們使用聯盟 Cookie（Travelpayouts）記錄經由連結的預訂與購買，只有在你同意後才會載入。",
       "consent_accept": "同意",
       "consent_reject": "拒絕",
       "consent_more": "詳細",
-      "fb_title": "這一頁有錯誤或缺少的資訊嗎?",
-      "fb_date": "最後確認日期是 {date}。告訴我們,我們會再依官方資料確認。",
+      "fb_title": "這一頁有錯誤或缺少的資訊嗎？",
+      "fb_date": "最後確認日期是 {date}。告訴我們，我們會再依官方資料確認。",
       "fb_open": "告訴我們",
-      "fb_kind": "是哪一類問題?",
+      "fb_kind": "是哪一類問題？",
       "fb_kinds": [
         "資訊有誤",
         "缺少資訊",
         "其他"
       ],
       "fb_body": "內容",
-      "fb_ph": "例如:不是 2 號出口,是 3 號出口",
+      "fb_ph": "例如：不是 2 號出口，是 3 號出口",
       "fb_send": "送出",
       "fb_note": "系統會自動附上你所在的頁面。不需要姓名或電子郵件。",
       "fb_sending": "送出中…",
-      "fb_ok": "已收到,謝謝你!我們會確認。",
+      "fb_ok": "已收到，謝謝你！我們會確認。",
       "fb_fail": "沒有送出成功。請稍後再試一次。",
       "fb_check": "請先完成「送出」按鈕上方的驗證。",
       "fb_mail": "改用電子郵件寄送"

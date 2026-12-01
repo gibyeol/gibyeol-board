@@ -1,12 +1,11 @@
 ---
 title: Korea deals board: sales on now and coming up
-description: Korean sales worth timing a trip around, sorted by what ends first, with public codes and a source for every entry.
-lede: Sorted by what ends first. Every entry links to its source, public codes copy in one tap, and dates that are only expected are marked as such.
+description: Korean sales worth timing a trip around, sorted by what ends first, with a source for every entry.
+lede: Sorted by what ends first. Every entry links to its source, and dates that are only expected are marked as such.
 section: deals
 updated: 2026-11-24
-approved: 2026-11-28
 disclosure: yes
-modified: 2026-11-28
+modified: 2026-12-01
 ---
 {{deals}}
 
