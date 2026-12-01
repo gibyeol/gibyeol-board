@@ -488,19 +488,29 @@ def headline(lang, n=12):
     return "".join(out)
 
 
+def trend_items():
+    """data/trending.json: the main slot plus `more` entries, each {page, source_url, text{lang:{label,num,fact,source}}}."""
+    main = {k: TREND.get(k) for k in ("page", "source_url", "text")}
+    return [x for x in [main] + TREND.get("more", []) if x.get("page")]
+
+
 def trending(lang):
-    """'Trending now' card: one headline fact from the current trend page (data/trending.json), linked to that page."""
-    slug, t = TREND.get("page"), TREND.get("text", {}).get(lang)
-    if not slug or not t or (lang, slug) not in PAGES:
-        return ""
-    title = PAGES[(lang, slug)][0].get("title", slug)
-    src = f'{DEAL_UI[lang]["source"]}: {html.escape(t["source"])}'
-    if TREND.get("source_url"):
-        src = f'<a href="{html.escape(TREND["source_url"])}" rel="noopener" target="_blank">{src}</a>'
-    return (f'<section class="trend-now" aria-label="{html.escape(t["label"])}"><p class="tn-k">{html.escape(t["label"])}</p>'
-            f'<a class="tn-go" href="{url_for(lang, slug)}"><span class="tn-num">{html.escape(t["num"])}</span>'
-            f'<span class="tn-fact">{html.escape(t["fact"])}</span><strong class="tn-title">{inline(title)}&nbsp;→</strong></a>'
-            f'<p class="tn-src">{src}</p></section>')
+    """'Trending now' cards: one headline fact per trend page (data/trending.json), each linked to its page.
+    More than one page (2026-12-01, owner: "숨겨놓을거면 뭐하러 넣었어. 홈에서 바로 갈 수있게 띄워")."""
+    out = []
+    for it in reversed(trend_items()):
+        slug, t = it["page"], (it.get("text") or {}).get(lang)
+        if not t or (lang, slug) not in PAGES:
+            continue
+        title = PAGES[(lang, slug)][0].get("title", slug)
+        src = f'{DEAL_UI[lang]["source"]}: {html.escape(t["source"])}'
+        if it.get("source_url"):
+            src = f'<a href="{html.escape(it["source_url"])}" rel="noopener" target="_blank">{src}</a>'
+        out.append(f'<section class="trend-now" aria-label="{html.escape(t["label"])}"><p class="tn-k">{html.escape(t["label"])}</p>'
+                   f'<a class="tn-go" href="{url_for(lang, slug)}"><span class="tn-num">{html.escape(t["num"])}</span>'
+                   f'<span class="tn-fact">{html.escape(t["fact"])}</span><strong class="tn-title">{inline(title)}&nbsp;→</strong></a>'
+                   f'<p class="tn-src">{src}</p></section>')
+    return "".join(out)
 
 
 def codes_table(lang):
@@ -684,7 +694,7 @@ def page(lang, meta, body_html, path, alternates):
     lede = f'<p class="lede">{inline(meta["lede"])}</p>' if meta.get("lede") else ""
     # Shopping pages sit under the Shopping menu, not under "Guides › Korea travel guides".
     slug = path.strip("/").split("/")[-1]
-    shop_slugs = set(next(g for g, _ in GUIDE_GROUPS if "daiso" in g)) | {"winter-light-puffer", TREND.get("page")}
+    shop_slugs = set(next(g for g, _ in GUIDE_GROUPS if "daiso" in g)) | {"winter-light-puffer"} | {it["page"] for it in trend_items()}
     crumbs = []
     if not meta.get("section"):
         crumb = ""
@@ -825,14 +835,14 @@ def build():
     if missing:
         raise SystemExit("Missing translations (every shared page must exist in every language):\n  " + "\n  ".join(missing))
     # The trending slot quotes its trend page word for word: fail the build if a fact is not on that page.
-    if TREND.get("page"):
-        for lang, t in TREND["text"].items():
-            if (lang, TREND["page"]) not in pages:
-                raise SystemExit(f"data/trending.json: content/{lang}/{TREND['page']}.md does not exist")
-            body = pages[(lang, TREND["page"])][1]
+    for it in trend_items():
+        for lang, t in it["text"].items():
+            if (lang, it["page"]) not in pages:
+                raise SystemExit(f"data/trending.json: content/{lang}/{it['page']}.md does not exist")
+            body = pages[(lang, it["page"])][1]
             gone = [k for k in ("num", "fact", "source") if t[k] not in body]
             if gone:
-                raise SystemExit(f"data/trending.json [{lang}] {gone}: not found word for word in content/{lang}/{TREND['page']}.md")
+                raise SystemExit(f"data/trending.json [{lang}] {gone}: not found word for word in content/{lang}/{it['page']}.md")
     for lang in SITE["languages"]:
         items = live_items(lang)
         COUNTS[lang] = {"deals": len(items), "codes": sum(len(d.get("code", [])) for d in items),

@@ -1,12 +1,65 @@
 {
-  "_note": "'Trending now' slot on the home page and /shopping/. To show the next trend page, change `page` and the text below; nothing else. Empty `page` = slot hidden. Each fact must be copied exactly from that page (build.py checks it). Owner decision [7eb4ec94#2256].",
+  "_note": "'Trending now' slot on the home page and /shopping/. To show the next trend page, change `page` and the text below; nothing else. Empty `page` = slot hidden. Each fact must be copied exactly from that page (build.py checks it). Owner decision [7eb4ec94#2256]. `more`: extra trend pages shown above the main one (2026-12-01).",
   "page": "winter-light-puffer",
   "source_url": "https://www.koreaherald.com/article/10908829",
   "source_date": "2026-10-20",
   "text": {
-    "ko": {"label": "지금 뜨는 것", "num": "+718%", "fact": "무신사 8월 경량 패딩 매출(전년 대비)", "source": "코리아헤럴드 10/20"},
-    "en": {"label": "Trending now", "num": "+718%", "fact": "Musinsa lightweight puffer sales in August (vs a year before)", "source": "Korea Herald Oct 20"},
-    "ja": {"label": "いま話題", "num": "+718%", "fact": "ムシンサの8月の軽量ダウン売上(前年比)", "source": "コリアヘラルド 10/20"},
-    "zh-tw": {"label": "正夯", "num": "+718%", "fact": "MUSINSA 8 月輕羽絨銷售額(和去年比)", "source": "韓國先驅報 10/20"}
-  }
+    "ko": {
+      "label": "지금 뜨는 것",
+      "num": "+718%",
+      "fact": "무신사 8월 경량 패딩 매출(전년 대비)",
+      "source": "코리아헤럴드 10/20"
+    },
+    "en": {
+      "label": "Trending now",
+      "num": "+718%",
+      "fact": "Musinsa lightweight puffer sales in August (vs a year before)",
+      "source": "Korea Herald Oct 20"
+    },
+    "ja": {
+      "label": "いま話題",
+      "num": "+718%",
+      "fact": "ムシンサの8月の軽量ダウン売上(前年比)",
+      "source": "コリアヘラルド 10/20"
+    },
+    "zh-tw": {
+      "label": "正夯",
+      "num": "+718%",
+      "fact": "MUSINSA 8 月輕羽絨銷售額(和去年比)",
+      "source": "韓國先驅報 10/20"
+    }
+  },
+  "more": [
+    {
+      "page": "christmas",
+      "source_url": "https://www.shinsegaegroupnewsroom.com/casamia-unveils-christmas-home-decor-picks/",
+      "source_date": "2026-11-23",
+      "text": {
+        "ko": {
+          "label": "지금 뜨는 것",
+          "num": "3.7배",
+          "fact": "까사미아 온라인몰 크리스마스 상품 매출(11/1~20, 10월 같은 기간보다)",
+          "source": "신세계까사 발표 11/23"
+        },
+        "en": {
+          "label": "Trending now",
+          "num": "3.7×",
+          "fact": "Casamia online Christmas item sales, Nov 1–20 vs the same days in Oct",
+          "source": "Shinsegae Casa 11/23"
+        },
+        "ja": {
+          "label": "いま話題",
+          "num": "3.7倍",
+          "fact": "カサミア通販のクリスマス商品売上(11/1〜20、10月同期比)",
+          "source": "新世界カサ発表 11/23"
+        },
+        "zh-tw": {
+          "label": "正夯",
+          "num": "3.7 倍",
+          "fact": "Casamia 線上商城聖誕商品銷售額(11/1〜20,和 10 月同期比)",
+          "source": "新世界 Casa 公布 11/23"
+        }
+      }
+    }
+  ]
 }
