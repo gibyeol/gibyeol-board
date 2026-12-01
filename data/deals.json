@@ -367,52 +367,6 @@
    ]
   },
   {
-   "id": "coupang-direct-bf",
-   "start": "2026-11-23",
-   "end": "2026-12-01",
-   "status": "confirmed",
-   "category": "overseas",
-   "source": {
-    "url": "https://www.job-post.co.kr/news/articleView.html?idxno=240058",
-    "date": "2026-11-23"
-   },
-   "text": {
-    "ko": {
-     "title": "쿠팡 로켓직구 블프",
-     "note": "미국·일본·유럽·중국·홍콩 등 해외 상품 약 3만 개. 행사 상품 2개 이상 사면 10% 쿠폰, 로켓직구 일본 상품 전용 7천 원 쿠폰."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.coupang.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "zara-bf",
-   "start": "2026-11-27",
-   "end": "2026-12-01",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.esquirekorea.co.kr/article/1913174",
-    "date": "2026-11-18"
-   },
-   "text": {
-    "ko": {
-     "title": "자라 블랙프라이데이",
-     "note": "할인율 미공개."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.zara.com/kr/ko/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "jejuair-flex",
    "start": "2026-11-16",
    "end": "2026-12-16",
