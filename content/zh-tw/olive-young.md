@@ -12,7 +12,7 @@ modified: 2026-12-01
 
 <figure class="tr-hero acc-hero"><img src="/static/photo/olive-young-1.webp" alt="夜晚的 Olive Young 門市入口,招牌寫著 Olive Young Health and Beauty Store" width="780" height="500"><figcaption><b>Olive Young</b>,韓國最大的美妝藥妝連鎖。看到這個招牌,照這頁的順序走就好。<span class="tr-credit">照片:Pkccccj,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>,來自<a href="https://commons.wikimedia.org/wiki/File:OliveYoung_store.png" rel="noopener" target="_blank">維基共享資源</a>(自動調整亮度)。照片說明沒有寫是哪家分店。</span></figcaption></figure>
 
-<ul class="tr-facts"><li><i class="ic ic-id-card" aria-hidden="true"></i><span>護照正本<small>符合資格就在結帳時扣稅</small></span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><span>15,000 韓元以上<small>同一家店、單張收據</small></span></li><li><i class="ic ic-shopping-basket" aria-hidden="true"></i><span>袋子要付費<small>紙袋 100 韓元(明洞 Town)</small></span></li><li><i class="ic ic-calendar-check" aria-hidden="true"></i><span>下次特賣:預估 11/29(日)–12/5(六)前後<small>尚未正式公布,依最近三次的日期預估</small></span></li></ul>
+<ul class="tr-facts"><li><i class="ic ic-id-card" aria-hidden="true"></i><span>護照正本<small>符合資格就在結帳時扣稅</small></span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><span>15,000 韓元以上<small>同一家店、單張收據</small></span></li><li><i class="ic ic-shopping-basket" aria-hidden="true"></i><span>袋子要付費<small>紙袋 100 韓元(明洞 Town)</small></span></li><li><i class="ic ic-calendar-check" aria-hidden="true"></i><span>Olive Young 特賣進行中:11/29(日)–12/5(六)<small>Olive Young 官方公布(11/29)</small></span></li></ul>
 
 <aside class="tr-note"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>可以退稅的人</b>:在韓國停留未滿 6 個月的外國旅客,以及旅居海外超過 2 年、這次回韓停留 3 個月以內的韓國國民(Visit Seoul、VISITKOREA)。這頁說的「符合資格」就是指這些人。詳細:<a href="/zh-tw/tax-refund/#我可以退稅嗎">我可以退稅嗎?</a></span></aside>
 
@@ -112,7 +112,7 @@ Olive Young 的折扣分兩種,真正值得配合行程的只有一種。
 
 {{fig:olive-young-1|Olive Young 的一年:四次大特賣,每月一次小活動}}
 
-<ul class="tr-choose"><li><i class="ic ic-calendar-check" aria-hidden="true"></i><b>Olive Young Sale:配合這個</b><span>一年四次,在 3、6、9、12 月,每次約 7 天。全年折扣範圍最廣,門市與線上同步。2026 年分別在 3 月 1–7 日、5 月 31 日–6 月 6 日、8 月 30 日–9 月 5 日。12 月場尚未正式公布,日期是預估:11/29(日)–12/5(六)前後。根據:最近三次(<a href="https://cjnews.cj.net/올영세일로-본-k뷰티-트렌드-집에서도-전문가처럼/" rel="noopener" target="_blank">2025 年 12 月 11/30–12/6</a>、2026 年 6 月 5/31–6/6、9 月 8/30–9/5,皆為 CJ 新聞室)都是週日開始、連續 7 天。公布後會把確定日期更新在<a href="/zh-tw/deals/">優惠看板</a>。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>Olive Young Day(Olive Day):碰上算賺到</b><span>每月 25–27 日。額外折價券發給 Olive Young 會員(Olive Members)帳號。加入會員需要住在韓國、有本人名義的韓國聯絡電話。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-calendar-check" aria-hidden="true"></i><b>Olive Young Sale:配合這個</b><span>一年四次,在 3、6、9、12 月,每次約 7 天。全年折扣範圍最廣,門市與線上同步。2026 年分別在 3 月 1–7 日、5 月 31 日–6 月 6 日、8 月 30 日–9 月 5 日。12 月場依 <a href="https://corp.oliveyoung.com/ko/newsroom/press/386" rel="noopener" target="_blank">Olive Young 官方公布</a>(2026 年 11 月 29 日),為 11 月 29 日(日)–12 月 5 日(六),共 7 天,門市與線上都有。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>Olive Young Day(Olive Day):碰上算賺到</b><span>每月 25–27 日。額外折價券發給 Olive Young 會員(Olive Members)帳號。加入會員需要住在韓國、有本人名義的韓國聯絡電話。</span></li></ul>
 
 <aside class="tr-note tip"><i class="ic ic-lightbulb" aria-hidden="true"></i><span>等待也是樂趣:把特賣週寫進行事曆,出發前先寫下三樣要買的。</span></aside>
 
