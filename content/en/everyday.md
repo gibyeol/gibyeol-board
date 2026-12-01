@@ -1,11 +1,11 @@
 ---
 title: Everyday Korea: eating alone, tipping, English, safety and the small rules
 description: No tipping, solo dining, call bells, how much English to expect, emergency numbers, plugs, drinking age, smoking and subway manners. Checked November 2026.
+seo_title: Everyday Korea: eating alone, tipping, safety, rules
 lede: Korea is easy on first-timers: no tipping, eating alone is normal, and crime against visitors is rare. What trips people up is the small stuff, like the two-serving rule, missing trash bins and pink subway seats, so here is all of it on one page.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## A dinner on your own
 

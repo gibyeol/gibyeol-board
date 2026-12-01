@@ -1,11 +1,12 @@
 ---
 title: Seoul city buses in 5 steps: colours, tapping off, transfers
 description: How to ride a Seoul city bus as a visitor, shown on real buses, readers and stop screens: what each colour means, why you tap twice, the transfer window, N night buses and airport buses.
+seo_title: Seoul city buses in 5 steps: colours, tapping off
+seo_description: Riding a Seoul city bus as a visitor, shown on real buses and readers: what each colour means, why you tap twice, transfers, night buses and airport buses.
 lede: On at the front, off at the back, and tap your card both times. ₩1,500 a ride on blue and green buses.
 section: transport
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-bus" aria-hidden="true"></i>Show me the 5 steps</a><a class="tr-btn" href="#read-the-colour-first"><i class="ic ic-info" aria-hidden="true"></i>What the colours mean</a></div>
 

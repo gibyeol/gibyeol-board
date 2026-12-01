@@ -1,12 +1,12 @@
 ---
 title: Flying out of Korea to another country: is an eSIM right for your phone?
 description: Roaming, a local SIM or an eSIM for your next country, and how to check whether your phone can take an eSIM. Based on Apple and Samsung's official guidance.
+seo_title: Leaving Korea for another country: is an eSIM right?
 lede: If you are flying out of Korea to another country, an eSIM is usually the easiest way to get data, but only if your phone passes two checks. Do those checks first, so you are not stuck at the airport the day you leave.
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## Quick call
 

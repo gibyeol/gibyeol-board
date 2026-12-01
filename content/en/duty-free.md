@@ -1,12 +1,13 @@
 ---
 title: Duty-free shopping in Korea: how to buy, and how to pick it up at the airport
 description: How buying works at online, downtown and airport duty-free shops, what passport and flight details you need, order deadlines, the walk to the Incheon pickup counter (floor, gate, landmarks), and the allowance where you land (Korea $800 and 2 L of alcohol; also Japan, Taiwan, US). Checked 26 November 2026.
+seo_title: Duty-free in Korea: how to buy and pick up at the airport
+seo_description: How online, downtown and airport duty-free shops work, what you need, order deadlines, the walk to Incheon's pickup counter, and the allowance where you land.
 lede: Duty-free goods are handed over on the day you fly, at a pickup counter after passport control. As long as your passport and flight details match, it works the same wherever you bought.
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>Pickup counter</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>Allowance</a></div>
 

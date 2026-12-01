@@ -1,12 +1,12 @@
 ---
 title: Seoul Christmas markets, decorations and gifts 2026
 description: 6 Christmas markets in Seoul (Gwanghwamun, Lotte Jamsil, Sejong Center and more) with dates, hours and how to get there; prices of Christmas decorations and gifts (all 76 Daiso items ₩1,000–5,000); cake pre-orders; sale D-days; how to choose a tree and what the words mean.
+seo_description: 6 Christmas markets in Seoul with dates, hours and directions, all 76 Daiso Christmas items at ₩1,000–5,000, cake pre-orders and sale D-days.
 lede: Christmas markets, tree decorations, gifts and cakes: where and how much. See it in numbers, plus what to know before you buy, all in one place.
 section: shopping
 updated: 2026-12-01
 verified_note: official announcements and news reports
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

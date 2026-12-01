@@ -1,12 +1,12 @@
 ---
 title: Incheon Airport to Seoul: pick by where you sleep
 description: Incheon Airport to Seoul: staying near Seoul Station, take the AREX Express (43 min, ₩13,000); Hongdae or Gongdeok, the AREX all-stop (₩4,650 by card); hotels away from the line, the limousine bus. Landing late? The last Express leaves Terminal 1 at 22:48. Where to find each at the airport. Checked 26 November 2026.
+seo_description: By where you sleep: Seoul Station, AREX Express (43 min, ₩13,000); Hongdae, the AREX all-stop (₩4,650 by card); elsewhere, the limousine bus.
 lede: Pick the ride that stops closest to your bed. Train or bus, 43 to 80 minutes, ₩4,650 to ₩18,000.
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-hotel" aria-hidden="true"></i>Which ride for my hotel?</a><a class="tr-btn" href="#late"><i class="ic ic-moon" aria-hidden="true"></i>Landing after 9 p.m.?</a></div>
 

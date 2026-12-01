@@ -1,12 +1,13 @@
 ---
 title: Using Korean convenience stores: find one, load T-money, read 1+1, pay, tax refund, ramyeon
 description: Recognise CU, GS25, 7-Eleven and emart24, find one open 24 hours, buy T-money at the counter and load it with cash, read 1+1 and 2+1 deals, pay by card or mobile wallet, get CU's instant tax refund, cook ramyeon in the store, and the age rule for alcohol and tobacco.
+seo_title: Korean convenience stores: T-money, 1+1, pay, tax refund
+seo_description: CU, GS25, 7-Eleven and emart24: find one open 24 hours, load T-money with cash, read 1+1 deals, pay by card, get CU's instant tax refund, cook ramyeon.
 lede: The convenience store is the shop you'll walk into most on your trip: transport card, hot pack and a late-night meal are all on the corner. Learn four signs and you can use one the same way in any neighbourhood.
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>Buy and load T-money</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>Find one open 24 hours</a></div>
 

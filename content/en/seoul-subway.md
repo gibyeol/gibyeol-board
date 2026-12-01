@@ -1,12 +1,12 @@
 ---
 title: Seoul subway in 7 steps: pay, ride, exit
 description: Seoul subway: tap a T-money card (or WOWPASS) in and out, ₩1,550 base fare (up to 10 km). How to pay and top up with cash, T-money or WOWPASS, bus transfers, finding your exit and last trains, shown on real gates, machines and signs. Checked November 2026.
+seo_description: Tap a T-money card (or WOWPASS) in and out, ₩1,550 base fare. Paying and topping up, bus transfers, finding your exit and last trains, shown on real gates.
 lede: One card, tapped in and out. ₩1,550 a ride. Shown on the real gates and signs.
 section: transport
 disclosure: yes
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-train-front" aria-hidden="true"></i>Show me the 7 steps</a><a class="tr-btn" href="#which-card"><i class="ic ic-credit-card" aria-hidden="true"></i>Which card?</a></div>
 

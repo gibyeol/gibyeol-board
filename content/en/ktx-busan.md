@@ -1,12 +1,13 @@
 ---
 title: Seoul to Busan: booking the KTX as a visitor, and Busan basics
 description: Foreigners book the KTX from two months before departure, in the Korail+ app or on Korail's website for visitors, paying with an overseas credit card. For one Seoul–Busan round trip, two regular tickets cost less than a Korail Pass. How many rides make the pass pay off, and getting around Busan. Checked November 2026.
+seo_title: Seoul to Busan: booking the KTX as a visitor
+seo_description: Book the KTX from two months ahead in the Korail+ app or Korail's visitor site with an overseas card. When a Korail Pass pays off, and getting around Busan.
 lede: For a simple Seoul–Busan round trip, buy two regular KTX tickets and skip the pass. The rail system changed a lot in 2026, so book in the app most locals use and do it early.
 section: transport
 disclosure: yes
 updated: 2026-11-27
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## Your Busan day, from the platform
 

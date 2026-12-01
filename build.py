@@ -657,8 +657,11 @@ def page(lang, meta, body_html, path, alternates):
     if BOARD_MARK in body_html:
         meta = dict(meta, _board=True)
     title = meta.get("title", "Nadri")
-    full_title = title if meta.get("home") else f"{title} | Nadri"
-    desc = meta.get("description", ui["tagline"])
+    # seo_title / seo_description: shorter text for the browser tab and search results only (the page h1 and
+    # the visible description stay as written). Added 2026-12-02 for titles over 65 and descriptions over 160 characters.
+    stitle = meta.get("seo_title", title)
+    full_title = stitle if meta.get("home") else f"{stitle} | Nadri"
+    desc = meta.get("seo_description", meta.get("description", ui["tagline"]))
     canonical = f"{BASE}{path}"
     nav = "".join(f'<a href="{L["prefix"]}{href}">{label}</a>' for href, label in ui["nav"])
     langs = "".join(

@@ -1,11 +1,11 @@
 ---
 title: Where to stay in Seoul: pick the area by what your trip is for
 description: Myeongdong, Hongdae, Seoul Station, Jongno, Dongdaemun, Seongsu or Gangnam? Who each area suits, how it connects to Incheon Airport, and its real downside.
+seo_title: Where to stay in Seoul: pick the area by your trip
 lede: For most first trips, stay in Myeongdong, Hongdae or by Seoul Station. All three have a direct ride from the airport, so start there and only move if your trip has a clear reason.
 section: seoul
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## Arrival day and the last morning
 

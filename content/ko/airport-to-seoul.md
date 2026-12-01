@@ -1,12 +1,12 @@
 ---
 title: 인천공항에서 서울까지: 숙소 위치로 고르기
 description: 인천공항에서 서울까지: 서울역 근처 숙소면 공항철도 직통열차(43분, 13,000원), 홍대·공덕이면 일반열차(교통카드 4,650원), 노선에서 먼 숙소는 공항 리무진버스예요. 늦게 도착하면 1터미널 직통 막차는 22:48. 공항 안 타는 곳까지 정리했어요. 2026년 11월 26일 확인.
+seo_description: 서울역 근처 숙소면 공항철도 직통열차(43분, 13,000원), 홍대·공덕이면 일반열차(교통카드 4,650원), 노선에서 먼 숙소는 공항 리무진버스예요. 1터미널 직통 막차는 22:48. 2026년 11월 26일 확인.
 lede: 숙소에서 제일 가까이 내려 주는 걸 고르세요. 열차나 버스로 43~80분, 4,650~18,000원.
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-hotel" aria-hidden="true"></i>내 숙소엔 뭘 타지?</a><a class="tr-btn" href="#late"><i class="ic ic-moon" aria-hidden="true"></i>밤 9시 이후 착륙?</a></div>
 

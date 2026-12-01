@@ -1,12 +1,12 @@
 ---
 title: 韓国の免税:パスポートを見せるだけ
 description: 韓国のタックスリファンドは、即時還付に対応したお店のレジでパスポートの実物を見せれば、1店舗・1レシート15,000ウォン以上100万ウォン未満ならその場で税金が引かれます。大きな買い物は還付書類をもらい、仁川空港でチェックイン → キオスクで税関確認 → 出国審査 → 免税エリアで受け取り。手数料を引くと約5〜8%が戻ります。
+seo_description: 即時還付のお店では、レジでパスポートの実物を見せれば、1店舗・1レシート15,000ウォン以上100万ウォン未満の税金がその場で引かれます。大きな買い物は仁川空港で還付。手数料を引くと約5〜8%が戻ります。
 lede: 韓国旅行中なら、10%の付加価値税の一部がレジでそのまま引かれます。パスポートを見せるだけです。大きな買い物は還付書類をもらい、空港で受け取ります。
 section: tax
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn" href="#自分は対象"><i class="ic ic-circle-help" aria-hidden="true"></i>自分は対象?</a><a class="tr-btn go" href="#レジで受け取る"><i class="ic ic-receipt" aria-hidden="true"></i>受け取り方</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>空港で</a></div>
 

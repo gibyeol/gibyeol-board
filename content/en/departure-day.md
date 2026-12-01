@@ -1,11 +1,12 @@
 ---
 title: Your last day in Korea: Incheon on time, refunds, power banks, leftover won
 description: How early to reach Incheon, which terminal, Seoul Station check-in, airport tax refunds, duty-free pickup, the 2026 power bank rules, liquids and leftover won. Checked November 2026.
+seo_title: Last day in Korea: Incheon on time, refunds, power banks
+seo_description: How early to reach Incheon, which terminal, airport tax refunds, duty-free pickup, the 2026 power bank rules and leftover won. Checked November 2026.
 lede: Be at Incheon three hours before departure, and if your airline allows it, drop your bags at Seoul Station first. Most last-day stress comes from three things: the wrong terminal, a refund you forgot, and a power bank in the wrong bag.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## Your last morning
 

@@ -1,11 +1,11 @@
 ---
 title: Flying to Seoul for a K-pop concert: tickets, venues, bags and the night after
 description: How foreigners buy K-pop tickets in Korea, what the 2026 anti-scalping law changed, and how to reach KSPO Dome, Gocheok Sky Dome and Inspire Arena.
+seo_title: K-pop concert trip to Seoul: tickets, venues, bags
 lede: Buy only on the global site the agency names, in your passport name, and never from a reseller. Then book your hotel by venue, not by neighborhood vibe, because getting home after the encore is the hard part.
 section: seoul
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## The one-line judgment
 

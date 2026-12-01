@@ -1,11 +1,12 @@
 ---
 title: Adding Jeju to a Korea trip: flights from Seoul, getting around without a car, and the visa rule
 description: How to get from Seoul to Jeju, whether you can skip the rental car, what you need to drive, and what the Jeju visa-free rule means for you. Checked November 2026.
+seo_title: Adding Jeju to a Korea trip: flights, no-car travel, visa
+seo_description: Getting from Seoul to Jeju, whether you can skip the rental car, what you need to drive, and what the Jeju visa-free rule means for you.
 lede: Our call: fly from Gimpo, book earlier than you think, and base yourself in Jeju City or on the east coast if you are not driving. If you plan to drive on a foreign licence, get an international driving permit sorted before you worry about the "Jeju visa-free" news.
 section: transport
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## Your first afternoon on Jeju
 

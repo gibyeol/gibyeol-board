@@ -2,8 +2,7 @@
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
 updated: 2026-11-30
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## What Nadri collects
 
@@ -21,8 +20,16 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 - **Your choice.** This affiliate script loads only after you tap "Accept" in the cookie notice. If you reject, or your browser sends a Global Privacy Control signal, it stays off. [Change your cookie choice](#consent-reset).
 - **Affiliate partners.** When you click an affiliate link, the affiliate network (for example Awin or Travelpayouts) and the partner site (for example Klook, Yesim or Stylevana) may record the click and set cookies to credit the referral. Their own privacy policies apply once you are on their site. Which partners Nadri works with is listed in [how Nadri makes money](/disclosure/).
 
+## Ads (Google AdSense)
+
+Nadri is preparing to show ads from Google AdSense. No ads are shown yet. Once Google approves the site and ads appear, this applies:
+
+- **Google ad cookies.** Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to Nadri and/or other sites on the internet.
+- **Turning off personalized ads.** You can opt out of personalized advertising in Google's [Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](http://www.aboutads.info/choices/).
+- **Other ad networks.** Nadri uses no ad network other than Google. If that changes, we will list each network here, with a link to its opt-out page, before its ads appear.
+
 ## Contact
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-The visit statistics above are already in use. We will update this page before adding any other analytics tool or advertising, and say what changes. Last change: made clear that the visit statistics are already in use (2026-12-01). Before that: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).
+The visit statistics above are already in use. We will update this page before adding any other analytics tool or ad network, and say what changes. Last change: added the Ads (Google AdSense) section (2026-12-02). Before that: made clear that the visit statistics are already in use (2026-12-01); corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).

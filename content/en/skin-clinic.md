@@ -1,11 +1,12 @@
 ---
 title: Before a skin-clinic procedure in Korea: checking the clinic, cost, written explanations, and what to do if something goes wrong
 description: How to look up a clinic's or agency's government registration yourself, check non-covered prices, what you must get in writing at the consultation, the VAT refund that ended in 2026, and where to get help in your language (1577-7129). Checked 26 November 2026.
+seo_title: Skin clinics in Korea: checks before a procedure
+seo_description: Look up a clinic's government registration, check non-covered prices, what to get in writing, the VAT refund that ended in 2026, and help in your language.
 lede: We do not recommend clinics or procedures. This page lists, in order, the official checks anyone can do before paying.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>4 checks before booking</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>If something goes wrong</a></div>
 

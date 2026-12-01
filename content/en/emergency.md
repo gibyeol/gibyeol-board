@@ -1,11 +1,12 @@
 ---
 title: Emergencies in Korea: who to call, what to do, and what to show a stranger
 description: 112, 119 and 1330, plus the problems visitors actually run into: a phone left in a taxi, a lost passport, an overcharged fare, a night that goes wrong. With Korean phrases to show someone nearby. Checked November 2026.
+seo_title: Emergencies in Korea: who to call and what to do
+seo_description: 112, 119 and 1330, plus a phone left in a taxi, a lost passport, an overcharged fare. With Korean phrases to show someone nearby. Checked November 2026.
 lede: Korea is an easy place to get help, if you know which number does what and have something to show the person next to you. Before you go, save three numbers and keep this page open.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 The phrase cards below are for when speaking Korean is hard: show the screen and ask for help.
 

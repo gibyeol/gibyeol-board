@@ -1,9 +1,11 @@
 ---
 title: Seoul trip planner: 5 questions, 3 plans to compare
 description: How many days, who with, which visit, what you like, how many places a day. Answer 5 questions and compare 3 Seoul plans, with directions, places to eat nearby and a source for every fact. No sign-up.
+seo_description: How many days, who with, what you like: answer 5 questions and compare 3 Seoul plans, with directions, places to eat nearby and a source for every fact.
 updated: 2026-12-01
 report: no
 byline: no
+modified: 2026-12-02
 ---
 <div id="nplan" data-lang="en"></div>
 <script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-en.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261201" defer></script>

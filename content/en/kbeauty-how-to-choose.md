@@ -1,12 +1,13 @@
 ---
 title: How to choose K-beauty in Korea: 30 seconds with the back of the box
 description: The four spots to read on any Korean cosmetics box (functional mark, SPF/PA, full ingredients, expiry), sunscreen for your actual day, fragrance allergens, medical-sounding claims to skip, and what can go in your cabin bag.
+seo_title: Choosing K-beauty in Korea: read the back of the box
+seo_description: The four spots to read on any Korean cosmetics box (functional mark, SPF/PA, ingredients, expiry), sunscreen for your day, and what can go in your cabin bag.
 lede: The back of the box tells you more than any ranking. Turn it over, check four spots, and you're done in 30 seconds. It works the same way for any product in any shop.
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>Read a label in 30 s</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>Pick a sunscreen</a></div>
 

@@ -1,12 +1,12 @@
 ---
 title: 한국 택스리펀드: 여권만 보여 주세요
 description: 한국 택스리펀드는 즉시 환급이 되는 매장 계산대에서 여권 실물을 보여 주면 한 매장 영수증 ₩15,000 이상 ₩1,000,000 미만은 그 자리에서 세금이 빠져요. 큰 구매는 전표를 받아 인천공항에서 체크인 → 키오스크 세관 확인 → 출국심사 → 면세구역에서 돈 받기. 수수료를 떼면 약 5~8%가 돌아와요.
+seo_description: 즉시 환급 매장 계산대에서 여권 실물을 보여 주면 한 매장 영수증 ₩15,000 이상 ₩1,000,000 미만은 그 자리에서 세금이 빠져요. 큰 구매는 인천공항에서 환급받아요. 수수료를 떼면 약 5~8%가 돌아와요.
 lede: 한국을 방문 중이라면 10% 부가세 일부가 계산대에서 바로 빠져요. 여권을 보여 주면 돼요. 큰 구매는 전표를 받아 공항에서 돌려받아요.
 section: tax
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn" href="#나도-대상일까"><i class="ic ic-circle-help" aria-hidden="true"></i>나도 대상일까?</a><a class="tr-btn go" href="#계산대에서-받기"><i class="ic ic-receipt" aria-hidden="true"></i>받는 방법</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>공항에서</a></div>
 

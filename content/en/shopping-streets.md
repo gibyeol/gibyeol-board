@@ -1,12 +1,13 @@
 ---
 title: Seoul shopping streets: how to get to Myeongdong, Seongsu and Hongdae, and how to pay
 description: Three Seoul shopping streets matched to what you want to buy, how to find the right subway exit, what is on each street with opening hours, tax-free at the till with your passport, and when to skip each one. Checked 26 November 2026.
+seo_title: Seoul shopping streets: Myeongdong, Seongsu, Hongdae
+seo_description: Three Seoul shopping streets matched to what you want to buy: the right subway exit, what is on each street, tax-free at the till, and when to skip each.
 lede: Myeongdong for beauty, Seongsu on a weekday for new brands and pop-ups, Hongdae later in the day for young fashion. All three have a Line 2 station, so two fit in one afternoon.
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>Where to go</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>Paying, tax-free</a></div>
 

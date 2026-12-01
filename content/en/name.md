@@ -1,12 +1,13 @@
 ---
 title: Your name in Korean, Japanese and Chinese: sound, meaning and where it leads
 description: Type your name and see how it sounds in Korean, Japanese and Chinese, what it means, names with the same meaning around the world, and the stories and places it leads to, in Korea and beyond. Then stamp it as a Korean seal.
+seo_title: Your name in Korean, Japanese and Chinese
+seo_description: Type your name to see how it sounds in Korean, Japanese and Chinese, what it means, names with the same meaning, the places it leads to, and a Korean seal.
 lede: Names carry meaning. Sophia means wisdom: in Istanbul it leads to Hagia Sophia, and in Korea to King Sejong, who created Hangul, and the hall where he gathered his scholars. Type yours and follow the thread around the world.
 updated: 2026-11-25
 report: no
 byline: no
-modified: 2026-11-28
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div id="namer" data-lang="en"></div>
 <script src="/static/hanja-ko.js" defer></script><script src="/static/name-data.js" defer></script><script src="/static/name-en4.js" defer></script><script src="/static/name-btn.js" defer></script><script src="/static/name-i18n.js" defer></script><script src="/static/name-ko.js" defer></script><script src="/static/name-concepts.js" defer></script><script src="/static/name-world.js" defer></script><script src="/static/name-koread.js" defer></script><script src="/static/name-zhko.js" defer></script><script src="/static/name-l10n.js" defer></script><script src="/static/name-t2s.js" defer></script><script src="/static/name.js" defer></script>

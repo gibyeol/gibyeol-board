@@ -1,11 +1,12 @@
 ---
 title: Getting sick in Korea: pharmacies, convenience-store medicine, clinics and emergencies
 description: Where to get cold medicine at night, how to find an open pharmacy, seeing a doctor without Korean insurance, 119 and 1339, and bringing your own meds. Checked November 2026.
+seo_title: Sick in Korea: pharmacies, medicine, clinics, emergencies
+seo_description: Where to get cold medicine at night, finding an open pharmacy, seeing a doctor without Korean insurance, 119 and 1339, and bringing your own meds.
 lede: For minor illness on the road, go to a pharmacy, a 24-hour convenience store or a small neighborhood clinic, in that order. Save the big hospitals for emergencies or when you need foreign-language help with a booking.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 This page is practical help for finding care, not medical advice. If you are unsure how serious something is, call 1339 (below) or 119. It is for when you fall ill on a trip or without Korean national health insurance.
 

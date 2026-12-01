@@ -1,11 +1,12 @@
 ---
 title: Eating in Korea: what to order, how ordering works, and eating with dietary limits
 description: Which dishes fit which moment, tablet and kiosk ordering, booking through Naver Map, Baemin delivery with a foreign card, plus vegetarian, halal and allergy help. Checked November 2026.
+seo_title: Eating in Korea: what to order and how ordering works
+seo_description: Which dishes fit which moment, tablet and kiosk ordering, Naver Map booking, Baemin delivery with a foreign card, plus vegetarian, halal and allergy help.
 lede: Eat by situation, not by bucket list: kimbap or a stew for a quick lunch, BBQ with company, cash at the market, and Baemin to your hotel late at night. If you have a dietary limit, the one thing that matters is a clear Korean sentence, so we wrote them for you below.
 section: essentials
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## A BBQ evening
 

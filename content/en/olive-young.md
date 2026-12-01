@@ -1,12 +1,12 @@
 ---
 title: Olive Young, first time, any store
 description: The kinds of store, finding the nearest one, getting to the big Myeongdong and Seongsu stores, the way through a store, paying with the tax taken off using your passport, bags, exchanges and refunds, sale dates, and three things to buy first.
+seo_description: Olive Young for first-timers: kinds of store, finding one, the Myeongdong and Seongsu stores, paying tax-free with your passport, refunds and sale dates.
 lede: Korea's biggest health and beauty chain. Bring your real passport and many stores take the tax off at the till. Learn the order once and every store works the same way.
 section: oy
 updated: 2026-11-26
 disclosure: yes
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>How to pay</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>Find the nearest store</a><a class="tr-btn" href="/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>Next sale</a></div>
 

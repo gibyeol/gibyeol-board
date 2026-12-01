@@ -1,11 +1,11 @@
 ---
 title: Lightweight puffers this winter
 description: Today's lightweight puffer trend (Musinsa August sales +718%, Black Friday brand sales ranking, sale D-days) and the basics to check before you buy (how to measure for size, color pairings from the news, fill power and down ratio).
+seo_description: Lightweight puffer trend (Musinsa August sales +718%, Black Friday brand ranking) and what to check before you buy: size, color pairings, fill power.
 lede: Puffers have gotten lighter. See it in numbers, plus size, color and label words, all in one place.
 section: shopping
 updated: 2026-11-27
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

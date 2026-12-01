@@ -1,11 +1,11 @@
 ---
 title: Seoul in winter: what to wear, snow, and the Seollal 2027 closures
 description: Seoul's real December–February temperatures, how often it snows, what to pack, and what opens and closes over Seollal, 6–9 February 2027.
+seo_title: Seoul in winter: what to wear, snow, Seollal 2027
 lede: A January morning in Seoul averages −5.5°C. Dress for it properly and you can get around. Pack for the wind outside and the heat indoors, and if you land over Seollal, the palaces are your best bet, not the shops.
 section: seoul
 updated: 2026-11-26
-modified: 2026-12-01
-approved: 2026-12-01
+modified: 2026-12-02
 ---
 ## A winter day in Seoul
 
