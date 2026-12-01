@@ -511,3 +511,14 @@
 
 </details>
 
+| 2026-12-01 21:14 KST | https://www.bing.com/indexnow | 5 | HTTP 200 OK, URL submitted | /name/ /ko/name/ /ja/name/ /zh-tw/name/ /zh-cn/name/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/name/
+- https://nadri.net/ko/name/
+- https://nadri.net/ja/name/
+- https://nadri.net/zh-tw/name/
+- https://nadri.net/zh-cn/name/
+
+</details>
+
