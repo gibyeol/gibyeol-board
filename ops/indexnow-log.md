@@ -727,3 +727,47 @@
 
 </details>
 
+| 2026-12-02 08:57 KST | https://www.bing.com/indexnow | 38 | HTTP 200 OK, URL submitted | /abroad-esim/ /airport-to-seoul/ /buy-from-home/ /christmas/ /concert-trip/ /convenience-store/ /daiso/ /departure-day/ /duty-free/ /emergency/ /everyday/ /first-trip/ /food/ /getting-around/ /health/ /ja/privacy/ /ja/tax-refund/ /jeju/ /kbeauty-how-to-choose/ /ko/airport-to-seoul/ /ko/privacy/ /ko/tax-refund/ /ktx-busan/ /name/ /olive-young/ /palaces/ /plan/ /privacy/ /seoul-areas/ /seoul-bus/ /seoul-subway/ /shopping-streets/ /skin-clinic/ /tax-refund/ /winter-light-puffer/ /winter/ /zh-cn/privacy/ /zh-tw/privacy/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/abroad-esim/
+- https://nadri.net/airport-to-seoul/
+- https://nadri.net/buy-from-home/
+- https://nadri.net/christmas/
+- https://nadri.net/concert-trip/
+- https://nadri.net/convenience-store/
+- https://nadri.net/daiso/
+- https://nadri.net/departure-day/
+- https://nadri.net/duty-free/
+- https://nadri.net/emergency/
+- https://nadri.net/everyday/
+- https://nadri.net/first-trip/
+- https://nadri.net/food/
+- https://nadri.net/getting-around/
+- https://nadri.net/health/
+- https://nadri.net/ja/privacy/
+- https://nadri.net/ja/tax-refund/
+- https://nadri.net/jeju/
+- https://nadri.net/kbeauty-how-to-choose/
+- https://nadri.net/ko/airport-to-seoul/
+- https://nadri.net/ko/privacy/
+- https://nadri.net/ko/tax-refund/
+- https://nadri.net/ktx-busan/
+- https://nadri.net/name/
+- https://nadri.net/olive-young/
+- https://nadri.net/palaces/
+- https://nadri.net/plan/
+- https://nadri.net/privacy/
+- https://nadri.net/seoul-areas/
+- https://nadri.net/seoul-bus/
+- https://nadri.net/seoul-subway/
+- https://nadri.net/shopping-streets/
+- https://nadri.net/skin-clinic/
+- https://nadri.net/tax-refund/
+- https://nadri.net/winter-light-puffer/
+- https://nadri.net/winter/
+- https://nadri.net/zh-cn/privacy/
+- https://nadri.net/zh-tw/privacy/
+
+</details>
+
