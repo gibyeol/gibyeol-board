@@ -5,7 +5,6 @@ lede: 超商是旅途中最常走進去的店:交通卡、暖暖包和宵夜都�
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>買 T-money 並儲值</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>找 24 小時的店</a></div>
@@ -22,9 +21,9 @@ modified: 2026-12-01
 
 <h2 id="find">1. 找附近的超商,確認是不是 24 小時</h2>
 
-四大超商是 **CU、GS25、7-ELEVEN、emart24**(上面照片)。據 2026 年 4 月報導(CEO Score Daily),2025 年底四家合計 53,266 家店(這個來源今天無法重新開啟,是 2026 年 11 月 25 日查證的內容)。因為收掉經營不善的店,一年內減少近 3%,但在城市裡走一下就會遇到一家。
+四大超商是 **CU、GS25、7-ELEVEN、emart24**(上面照片)。據 2026 年 4 月報導(CEO Score Daily),2025 年底四家合計 53,266 家店(2026 年 11 月 25 日查證)。因為收掉經營不善的店,一年內減少近 3%,但在城市裡走一下就會遇到一家。
 
-不過不是每家都 24 小時。據 2025 年 12 月報導(Money Today,今天無法重新開啟),2025 年 6 月 24 小時營業的店有 42,791 家,約占 78%。現在的數字可能不同。剩下大約每五家就有一家不是 24 小時店。找店的順序是這樣:
+不過不是每家都 24 小時。據 2025 年 12 月報導(Money Today,2026 年 11 月 25 日查證),2025 年 6 月 24 小時營業的店有 42,791 家,約占 78%。現在的數字可能不同。剩下大約每五家就有一家不是 24 小時店。找店的順序是這樣:
 
 1. **搜尋:** 在地圖 App(例:NAVER Map、KakaoMap)搜尋「편의점」(超商)或「CU」「GS25」。地圖 App 的安裝與使用:[打開地圖 App](/zh-tw/seoul-subway/#map-app)
 2. **營業時間:** 點附近的店確認營業時間。深夜一定要看是不是 24 小時。
@@ -145,7 +144,7 @@ T-money 是搭地鐵・公車的儲值交通卡。GS25、CU、7-ELEVEN 等全國
 
 <details class="tr-more"><summary><i class="ic ic-calendar-check" aria-hidden="true"></i>第一次旅行會去的三次</summary>
 
-第一天:把 T-money 卡和韓元現金交給店員,說要儲多少,就能搭地鐵了。寒冷的晚上:買明天逛古宮用的暖暖包和一碗杯麵。我們選的最後一次,是回國那天早上,買忘了的東西,順便退掉 T-money 餘額。
+第一天:把 T-money 卡和韓元現金交給店員,說要儲多少,就能搭地鐵了。寒冷的晚上:買明天逛古宮用的暖暖包和一碗杯麵。最後一次建議在回國那天早上:買忘了的東西,順便退掉 T-money 餘額。
 
 **出發前:** 帶一點儲值用的韓元現金,要買啤酒就帶護照。如果是含餐的團體旅遊、交通卡也已儲值,除了買酒年齡以外都可以略過。
 
@@ -165,7 +164,7 @@ T-money 是搭地鐵・公車的儲值交通卡。GS25、CU、7-ELEVEN 等全國
 
 <p class="sources">2026 年 11 月 26 日開啟確認(cu.bgfretail.com 在下午允許連線後開啟):CU <a href="https://cu.bgfretail.com/service/tax_info.do?category=service&amp;depth3=19" rel="noopener" target="_blank">Tax-Refund(即時退稅)說明</a>(服務店貼紙、最多 7%、15,000~999,999 韓元、不適用商品、護照正本或行動護照)・<a href="https://cu.bgfretail.com/service/traffic_info.do?category=service&amp;depth3=3" rel="noopener" target="_blank">交通卡說明</a>(全門市 T-money 儲值)・<a href="https://cu.bgfretail.com/service/ticket_info.do?category=service&amp;depth3=2" rel="noopener" target="_blank">ATM</a>・<a href="https://cu.bgfretail.com/service/frugal_info.do?category=service&amp;depth3=9" rel="noopener" target="_blank">行動電源租借</a>・<a href="https://cu.bgfretail.com/store/list.do?category=store" rel="noopener" target="_blank">門市搜尋</a>(24 小時・ATM 篩選)・<a href="https://cu.bgfretail.com/event/plus.do" rel="noopener" target="_blank">優惠商品</a>(1+1・2+1、提早賣完);國家法令資訊中心<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%BD%EC%82%AC%EB%B2%95" rel="noopener" target="_blank">藥事法</a>第 44 條之 2(2026 年 11 月 12 日施行:20 項以內、24 小時全年無休店)・<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95" rel="noopener" target="_blank">青少年保護法</a>第 2 條(滿 19 歲那年 1 月 1 日);VISITKOREA <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663" rel="noopener" target="_blank">Transportation Cards</a>(2026 年 8 月更新:超商販售與儲值、3,000~5,000 韓元、售票機最多 50 萬韓元、超商退款與超過 5 萬韓元到 T-money Town);T-money <a href="https://www.tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev" rel="noopener" target="_blank">外國人專用卡</a>(TMONEY TRAVEL CARD 4,000 韓元、超商);App Store <a href="https://apps.apple.com/us/app/-/id1470361790" rel="noopener" target="_blank">行動 T-money</a> 開發者回覆(Foreigner 按鈕;Mastercard、Amex、銀聯、JCB);首爾市<a href="https://news.seoul.go.kr/traffic/archives/515573" rel="noopener" target="_blank">2025 年外國人交通付款改善</a>(現金購卡・儲值、Android 的 Korea Tour Card App)・<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">2026 年 3 月 16 日公告</a>(273 站 440 台、氣候同行卡・單程票、3.7%);韓國先驅報<a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">機場快線預儲值 T-money</a>(2026 年 11 月 24 日)・<a href="https://www.koreaherald.com/article/3279412" rel="noopener" target="_blank">CU 弘大想像店泡麵店</a>(2023 年 12 月 11 日,2024 年 12 月 23 日更新:900 韓元、3 台煮麵機、2016 年起);Korea.net <a href="https://www.korea.net/NewsFocus/FoodTravel/view?articleId=249125" rel="noopener" target="_blank">泡麵圖書館</a>(2024 年 3 月 20 日:約 230 種;容器・條碼・開始按鈕;英中日說明;超過 5 包打 5 折)。</p>
 
-<p class="sources">本次未能重新開啟(查證工具連線被擋),沿用 2026 年 11 月 25 日查證內容:CEO Score Daily(店數,2026 年 4 月 7 日);Money Today(24 小時店數,2025 年 12 月 21 日);亞洲經濟 Aju(冬季銷售,2026 年 1 月 22 日);Asia Economy(CU 泡麵主題店,2025 年 4 月 22 日;每月優惠,2025 年 1 月 12 日);sidae.com(1+1 單價,2025 年 3 月 26 日);SBS Biz(T-money 儲值方式,2026 年 3 月 19 日);Korea Times(T-money 以韓元儲值,2025 年 4 月 23 日);<a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFG 卡韓國指南</a>(2025 年 12 月 9 日更新);世界日報(付款,2026 年 6 月 26 日;換匯機、口譯與 LINE Pay,2026 年 7 月 1 日);<a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">PayPay 韓國特約店</a>;The Fact(CU 退稅 600 家以上與 7-ELEVEN 換匯機,2025 年 9 月 23 日)。GS25 官方網站這次也打不開。</p>
+<p class="sources">2026 年 11 月 25 日查證:CEO Score Daily(店數,2026 年 4 月 7 日);Money Today(24 小時店數,2025 年 12 月 21 日);亞洲經濟 Aju(冬季銷售,2026 年 1 月 22 日);Asia Economy(CU 泡麵主題店,2025 年 4 月 22 日;每月優惠,2025 年 1 月 12 日);sidae.com(1+1 單價,2025 年 3 月 26 日);SBS Biz(T-money 儲值方式,2026 年 3 月 19 日);Korea Times(T-money 以韓元儲值,2025 年 4 月 23 日);<a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFG 卡韓國指南</a>(2025 年 12 月 9 日更新);世界日報(付款,2026 年 6 月 26 日;換匯機、口譯與 LINE Pay,2026 年 7 月 1 日);<a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">PayPay 韓國特約店</a>;The Fact(CU 退稅 600 家以上與 7-ELEVEN 換匯機,2025 年 9 月 23 日)。</p>
 
 </details>
 

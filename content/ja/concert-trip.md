@@ -4,7 +4,6 @@ description: 外国人がK-POPチケットを買う方法、2026年の転売規�
 lede: チケットは事務所が指定するグローバルサイトで、パスポートと同じ名前で買う。転売チケットには手を出さない。ホテルは街の雰囲気より会場で選んでください。いちばん大変なのはアンコールの後の帰り道です。
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 先に結論
@@ -30,7 +29,7 @@ modified: 2026-12-01
 
 **終演後。** KSPO DOMEなら、オリンピック公園駅の混雑ではなく、漢城百済駅(9号線)まで徒歩約20分という別の道を決めてあります。タクシーは夜11時〜深夜2時がいちばん高い時間帯です。
 
-**最後の場面:** 開演前に決めておいた帰り道で、ホテルへ。
+**締めくくり:** 開演前に決めておいた帰り道で、ホテルへ。
 
 ## 外国人のチケットの買い方
 
@@ -94,4 +93,4 @@ NOL Worldはオリンピック公園駅のコインロッカーに触れてい�
 
 ## 出典
 
-<p class="sources">NOL World、interpark Globalリブランディングのお知らせ(2025年11月24日);PR Newswire、interpark GlobalがNOL Worldに(2025年12月3日);バイラインネットワーク、NOL World開始(2025年12月2日);NOL World販売ページ、2026 KO1KEYZ 1st Fan Meeting in Seoul(2026年11月25日確認);NOL World、KSPO DOME会場案内(2026年11月25日確認);NOL WorldアプリApp Store掲載情報(2026年11月25日確認);Korea JoongAng Daily「How to buy K-pop concert tickets for Korea」(2024年9月);ザ・ファクト、改正公演法の解説(2026年9月14日);ニューシス、公演法改正案可決(2026年1月29日);The Korea Times「What K-pop concert venues will look like in 2027」(2026年9月15日);ソウル市メディアハブ、九一駅の新出口(2016年3月)、高尺スカイドーム周辺(2026年11月25日確認)、ジャンボリーコンサートの交通対策(2023年8月);韓国経済新聞、インスパイアアリーナ(2025年1月23日);るるぶ&more、インスパイアアリーナへの行き方(2026年6月26日更新);ノーカットニュース、インスパイアアリーナのシャトル(2023年12月27日);ソウル市 タクシー運賃体系(2026年10月14日更新)。 2026年11月26日に再確認:<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">公演法 第4条の2・第4条の4・第41条(国家法令情報センター、2026年2月27日改正、公布6か月後施行)</a>、<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">コリアタイムズ 2027年の会場(2026年9月15日)</a>、<a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">コリアヘラルド ソウルのタクシー料金(2026年10月27日)</a>、Wikipedia <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>・<a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>(収容1万5千人)。その他の出典は前の版で確認したもので、今回は開き直していません。</p>
+<p class="sources">NOL World、interpark Globalリブランディングのお知らせ(2025年11月24日);PR Newswire、interpark GlobalがNOL Worldに(2025年12月3日);バイラインネットワーク、NOL World開始(2025年12月2日);NOL World販売ページ、2026 KO1KEYZ 1st Fan Meeting in Seoul(2026年11月25日確認);NOL World、KSPO DOME会場案内(2026年11月25日確認);NOL WorldアプリApp Store掲載情報(2026年11月25日確認);Korea JoongAng Daily「How to buy K-pop concert tickets for Korea」(2024年9月);ザ・ファクト、改正公演法の解説(2026年9月14日);ニューシス、公演法改正案可決(2026年1月29日);The Korea Times「What K-pop concert venues will look like in 2027」(2026年9月15日);ソウル市メディアハブ、九一駅の新出口(2016年3月)、高尺スカイドーム周辺(2026年11月25日確認)、ジャンボリーコンサートの交通対策(2023年8月);韓国経済新聞、インスパイアアリーナ(2025年1月23日);るるぶ&more、インスパイアアリーナへの行き方(2026年6月26日更新);ノーカットニュース、インスパイアアリーナのシャトル(2023年12月27日);ソウル市 タクシー運賃体系(2026年10月14日更新)。 2026年11月26日確認:<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">公演法 第4条の2・第4条の4・第41条(国家法令情報センター、2026年2月27日改正、公布6か月後施行)</a>、<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">コリアタイムズ 2027年の会場(2026年9月15日)</a>、<a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">コリアヘラルド ソウルのタクシー料金(2026年10月27日)</a>、Wikipedia <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>・<a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>(収容1万5千人)。その他の出典は前の版で確認したものです。</p>

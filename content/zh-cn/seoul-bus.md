@@ -4,7 +4,6 @@ description: 首尔市区公交车搭乘重点，用真实的公交车、刷卡�
 lede: 前门上、后门下，卡要刷两次。蓝色、绿色公交车一趟1,500韩元。
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟着做"><i class="ic ic-bus" aria-hidden="true"></i>看5个步骤</a><a class="tr-btn" href="#先看颜色"><i class="ic ic-info" aria-hidden="true"></i>颜色代表什么</a></div>
@@ -51,7 +50,7 @@ modified: 2026-12-01
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>依首尔市说明，下车没刷卡，换乘就从那一趟断掉，搭下一班公交车或地铁时会补收少付的基本票价。</span></aside>
 
-<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>完成。</b>我们选的结尾：在地铁到不了的地方，刷了两次卡下车；30分钟内搭下一趟，就不用再付一次基本票价。</span></aside>
+<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>完成。</b>这样就成功了：在地铁到不了的地方，刷了两次卡下车；30分钟内搭下一趟，就不用再付一次基本票价。</span></aside>
 
 ## 先看颜色
 

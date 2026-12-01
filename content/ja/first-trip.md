@@ -3,13 +3,12 @@ title: 初めてのソウル3泊4日・2泊3日:無理なく回れるモデル�
 description: 初めてのソウル旅行の日別プラン。到着日、王宮と北村、街ひとつ、帰国日。2泊3日の削り方つき。王宮の休館日と開館時間は2026年11月確認。
 lede: 3泊4日は「丸一日が2日と半日が2日」と考えて、丸一日にはエリアをひとつだけ入れるのがおすすめです。初めての方に一番多い失敗は到着日の詰め込みすぎなので、このプランの1日目はほとんど空けてあります。
 section: seoul
-approved: 2026-12-01
 updated: 2026-11-26
 modified: 2026-12-01
 ---
 ## このプランが守りたい1日
 
-2日目、朝9時少し前。安国駅3番出口を出て5分ほど歩くと昌徳宮です。開門は9時。王宮を見たら、すぐ隣の北村の路地は10時から観光客が入れます。17時になるとレッドゾーンの訪問時間が終わり、「北村ガーディアン」と呼ばれる職員が路地を回って、帰る時間だと声をかけます。このプランのほかの部分は、この1日を守るためにあります。前には空けておいた到着日、後ろには街ひとつ。旅の最後の場面には、もうひとつの観光地ではなく、4日目のホテル近くでのゆっくりした朝ごはんを選びました。
+2日目、朝9時少し前。安国駅3番出口を出て5分ほど歩くと昌徳宮です。開門は9時。王宮を見たら、すぐ隣の北村の路地は10時から観光客が入れます。17時になるとレッドゾーンの訪問時間が終わり、「北村ガーディアン」と呼ばれる職員が路地を回って、帰る時間だと声をかけます。このプランのほかの部分は、この1日を守るためにあります。前には空けておいた到着日、後ろには街ひとつ。旅の締めくくりは、もうひとつの観光地ではなく、4日目のホテル近くでのゆっくりした朝ごはんがおすすめです。
 
 ## 先に結論
 
@@ -88,4 +87,4 @@ modified: 2026-12-01
 
 ## 出典
 
-<p class="sources">ソウル市メディアハブ:<a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">王宮の休館日と景福宮の11月の開館時間</a>(2026年11月3日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌徳宮の開館時間・入場料・後苑・安国駅3番出口</a>(2026年8月26日)、<a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">Nソウルタワーの営業時間とバス</a>(2025年8月8日)。聯合ニュース(Daum)<a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">王宮の入場料と無料対象</a>(2026年8月5日)。コリアタイムズ <a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">値上げ時期は未定、韓服無料は見直し中</a>(2026年10月8日)、<a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">北村の訪問時間と夕方の巡回</a>(2026年2月15日)。以上は2026年11月26日に再確認、聯合ニュース(Daum)の記事は今回再確認できていません。ソルラルの日程、空港・帰国日の情報:リンク先の Nadri ガイドとその出典をご覧ください。</p>
+<p class="sources">ソウル市メディアハブ:<a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">王宮の休館日と景福宮の11月の開館時間</a>(2026年11月3日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌徳宮の開館時間・入場料・後苑・安国駅3番出口</a>(2026年8月26日)、<a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">Nソウルタワーの営業時間とバス</a>(2025年8月8日)。聯合ニュース(Daum)<a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">王宮の入場料と無料対象</a>(2026年8月5日)。コリアタイムズ <a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">値上げ時期は未定、韓服無料は見直し中</a>(2026年10月8日)、<a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">北村の訪問時間と夕方の巡回</a>(2026年2月15日)。以上は2026年11月26日に確認、聯合ニュース(Daum)の記事はそれ以前に確認しました。ソルラルの日程、空港・帰国日の情報:リンク先の Nadri ガイドとその出典をご覧ください。</p>

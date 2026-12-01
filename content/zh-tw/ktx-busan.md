@@ -5,12 +5,11 @@ lede: 只是首爾、釜山來回的話,買兩張一般車票比買通票便宜�
 section: transport
 disclosure: yes
 updated: 2026-11-27
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 從月台開始的釜山一日
 
-這個座位你幾週前就訂好了,因為現在車票在出發前2個月就開賣。在首爾站上KTX,預估最快的車次約2小時17分、一般車次約2小時35〜41分到釜山(2024年報導的數字,見下方「要搭多久」)。釜山站在地鐵1號線,1號出口旁邊就是中華街。我們選的結尾:把行李交給車站1樓有人員的行李寄放處,他們可以送到海雲台、廣安里的飯店,你空著手走出車站。
+這個座位你幾週前就訂好了,因為現在車票在出發前2個月就開賣。在首爾站上KTX,預估最快的車次約2小時17分、一般車次約2小時35〜41分到釜山(2024年報導的數字,見下方「要搭多久」)。釜山站在地鐵1號線,1號出口旁邊就是中華街。建議這樣收尾:把行李交給車站1樓有人員的行李寄放處,他們可以送到海雲台、廣安里的飯店,你空著手走出車站。
 
 ## 先說結論
 
@@ -42,7 +41,7 @@ modified: 2026-12-01
 5. **想搭的車次賣完了:** 在同一個Korail+ App裡也查查從水西站出發的車次(原本的SRT)。2026年9月整合後都在同一個App訂。
 6. **沒訂票就到首爾站:** 有可用AI即時口譯的專用售票窗口,2025年4月起也收Apple Pay(韓國觀光公社2025年5月說明)。
 
-需不需要加入會員、護照英文姓名要填在哪裡,這次沒能在Korail官方畫面確認,所以沒有寫。
+需不需要加入會員、護照英文姓名要填在哪裡,沒能在Korail官方畫面確認,所以沒有寫。
 
 {{fig:ktx-busan-1|訂KTX:何時開賣、去哪裡買、要選什麼}}
 
@@ -76,7 +75,7 @@ SRT不是從首爾站,而是從首爾東南邊的**水西站**出發。住江南
 
 {{fig:ktx-busan-3|首爾–釜山來回一次 vs. KORAIL PASS(成人)}}
 
-我們的看法:買之前先算一下。首爾↔釜山來回一趟還不到2日券的價格,短時間內要跑好幾段長程才值得。青年票和團體票價格在Korail外國旅客網頁上,這次沒有另外確認。
+我們的看法:買之前先算一下。首爾↔釜山來回一趟還不到2日券的價格,短時間內要跑好幾段長程才值得。青年票和團體票價格請在Korail外國旅客網頁確認。
 
 先數一數首爾↔釜山單程要搭幾趟,下表的合計比你要買的通票貴,通票就划算。通票價格請以購買前結帳畫面上的價格來比。
 
@@ -88,7 +87,7 @@ SRT不是從首爾站,而是從首爾東南邊的**水西站**出發。住江南
 | 5趟 | 272,000韓元 |
 | 6趟(來回3次) | 326,400韓元 |
 
-通票每天最多劃位2次,所以N日券最多能坐2×N趟對號座(我們的計算:2日券是4趟)。其他路段的票價這次沒能用官方資料確認,沒有放進表裡。
+通票每天最多劃位2次,所以N日券最多能坐2×N趟對號座(我們的計算:2日券是4趟)。其他路段的票價沒能用官方資料確認,沒有放進表裡。
 
 **去哪裡買:** 在Korail網站或火車站買。Korail+ App的「預約旅行服務」也有賣旅行通票。
 
@@ -135,4 +134,4 @@ Klook頁面寫著「包含KTX在內所有列車無限次搭乘」,但韓國觀�
 
 ## 資料來源
 
-<p class="sources"><a href="https://news.mtn.co.kr/news-detail/2026092013305778903">MTN,10月1日起提前2個月訂票(2026年9月20日)</a>;<a href="https://www.korea.kr/news/reporterView.do?newsId=148973714">韓國政策簡報,訂票語言與行動支付(2026年11月2日)</a>;<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970171">韓國政策簡報,KTX與SRT整合及首爾↔釜山票價(2026年8月18日)</a>;<a href="https://www.metroseoul.co.kr/article/20260901500417">Metro新聞,降價上路(2026年9月1日)</a>;<a href="https://www.newsis.com/view/NISX20260802_0003732803">紐西斯,Korail+上線(2026年8月2日)</a>;<a href="https://apps.apple.com/app/id1000558562">Korail+ App Store頁面(2026年11月25日確認)</a>;<a href="https://view.asiae.co.kr/en/article/2026050608454233678">亞洲經濟,Klook販售Korail車票(2026年5月6日)</a>;<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871">韓國觀光公社,火車與KORAIL PASS規定(2026年8月7日更新)</a>;<a href="https://www.insight.co.kr/news/535606">Insight,KORAIL PASS價格與售票機(2025年12月29日)</a>;<a href="https://marketin.edaily.co.kr/News/ReadE?newsId=03194726638858744">Edaily,首爾↔釜山行車時間(2024年4月22日)</a>;<a href="https://www.segye.com/newsView/20260629506183">世界日報,2027年國定假日(2026年6月29日)</a>;<a href="https://www.hankyung.com/article/202601075989h">韓國經濟新聞,2026年春節訂票(2026年1月7日)</a>;<a href="https://biz.sbs.co.kr/amp/article/20000286487">SBS Biz,2026年春節訂位率(2026年1月21日)</a>;<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593337">韓國觀光公社,飛金海機場(2026年9月)</a>;<a href="https://www.busan.go.kr/eng/bsnews01/1714674">釜山市,機場巴士路線與票價(2026年1月13日)</a>;<a href="https://www.busan.go.kr/eng/bsnews01/1711637">釜山市,KTX-Eum停靠海雲台(2025年12月26日)</a>;<a href="https://m.koreaherald.com/view.php?ud=20230618000164">Korea Herald,釜山站(2025年1月3日更新)</a>;<a href="https://mobile.busan.com/view/busan/view.php?code=2025021513410741725">釜山日報,釜山站行李寄放(2025年2月15日)</a>;<a href="https://www.fnnews.com/news/202609071836460066">Financial News,釜山站改造(2026年9月7日)</a>;<a href="https://m.go.seoul.co.kr/news/2026/09/01/20260901018007">首爾新聞,釜山無現金公車試辦(2026年9月1日)</a>。 2026年11月26日重新確認:<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970171" rel="noopener" target="_blank">政策簡報,KTX・SRT整合與54,400韓元票價</a>、<a href="https://www.korea.kr/news/reporterView.do?newsId=148973714" rel="noopener" target="_blank">政策簡報,2個月前開賣・Rail&Air・語言與付款</a>(2026年11月2日)、<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871" rel="noopener" target="_blank">VISITKOREA,火車與KORAIL PASS、座位方向</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593337" rel="noopener" target="_blank">VISITKOREA,從金海入境</a>(2026年8月更新)。2026年11月27日打開確認:<a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782517" rel="noopener" target="_blank">韓國國土交通部・Korail新聞稿,出發前2個月開賣、外國旅客網頁7種語言、海外信用卡付款、行動支付開發中</a>(2026年9月20日,韓文)、<a href="https://apps.apple.com/tw/app/id1000558562" rel="noopener" target="_blank">Korail+ App Store說明(我的票券、預約旅行服務、儲存車票、支援語言)</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=227786" rel="noopener" target="_blank">韓國觀光公社,首爾站AI口譯售票窗口與Apple Pay</a>(2025年5月30日,英文)、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1563646" rel="noopener" target="_blank">韓國觀光公社,KORAIL PASS可在Korail網站或車站購買</a>(2026年1月22日,英文)、<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871" rel="noopener" target="_blank">韓國觀光公社,KORAIL PASS不能搭的車種與每天劃位2次</a>、letskorail.com連線結果(轉到korail.com)。Klook商品頁面「KORAIL PASS - KTX Train Ticket」(網站經營者用瀏覽器打開的畫面,2026年11月27日):通票使用步驟與購買條件。</p>
+<p class="sources"><a href="https://news.mtn.co.kr/news-detail/2026092013305778903">MTN,10月1日起提前2個月訂票(2026年9月20日)</a>;<a href="https://www.korea.kr/news/reporterView.do?newsId=148973714">韓國政策簡報,訂票語言與行動支付(2026年11月2日)</a>;<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970171">韓國政策簡報,KTX與SRT整合及首爾↔釜山票價(2026年8月18日)</a>;<a href="https://www.metroseoul.co.kr/article/20260901500417">Metro新聞,降價上路(2026年9月1日)</a>;<a href="https://www.newsis.com/view/NISX20260802_0003732803">紐西斯,Korail+上線(2026年8月2日)</a>;<a href="https://apps.apple.com/app/id1000558562">Korail+ App Store頁面(2026年11月25日確認)</a>;<a href="https://view.asiae.co.kr/en/article/2026050608454233678">亞洲經濟,Klook販售Korail車票(2026年5月6日)</a>;<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871">韓國觀光公社,火車與KORAIL PASS規定(2026年8月7日更新)</a>;<a href="https://www.insight.co.kr/news/535606">Insight,KORAIL PASS價格與售票機(2025年12月29日)</a>;<a href="https://marketin.edaily.co.kr/News/ReadE?newsId=03194726638858744">Edaily,首爾↔釜山行車時間(2024年4月22日)</a>;<a href="https://www.segye.com/newsView/20260629506183">世界日報,2027年國定假日(2026年6月29日)</a>;<a href="https://www.hankyung.com/article/202601075989h">韓國經濟新聞,2026年春節訂票(2026年1月7日)</a>;<a href="https://biz.sbs.co.kr/amp/article/20000286487">SBS Biz,2026年春節訂位率(2026年1月21日)</a>;<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593337">韓國觀光公社,飛金海機場(2026年9月)</a>;<a href="https://www.busan.go.kr/eng/bsnews01/1714674">釜山市,機場巴士路線與票價(2026年1月13日)</a>;<a href="https://www.busan.go.kr/eng/bsnews01/1711637">釜山市,KTX-Eum停靠海雲台(2025年12月26日)</a>;<a href="https://m.koreaherald.com/view.php?ud=20230618000164">Korea Herald,釜山站(2025年1月3日更新)</a>;<a href="https://mobile.busan.com/view/busan/view.php?code=2025021513410741725">釜山日報,釜山站行李寄放(2025年2月15日)</a>;<a href="https://www.fnnews.com/news/202609071836460066">Financial News,釜山站改造(2026年9月7日)</a>;<a href="https://m.go.seoul.co.kr/news/2026/09/01/20260901018007">首爾新聞,釜山無現金公車試辦(2026年9月1日)</a>。 2026年11月26日確認:<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148970171" rel="noopener" target="_blank">政策簡報,KTX・SRT整合與54,400韓元票價</a>、<a href="https://www.korea.kr/news/reporterView.do?newsId=148973714" rel="noopener" target="_blank">政策簡報,2個月前開賣・Rail&Air・語言與付款</a>(2026年11月2日)、<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871" rel="noopener" target="_blank">VISITKOREA,火車與KORAIL PASS、座位方向</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1593337" rel="noopener" target="_blank">VISITKOREA,從金海入境</a>(2026年8月更新)。2026年11月27日打開確認:<a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156782517" rel="noopener" target="_blank">韓國國土交通部・Korail新聞稿,出發前2個月開賣、外國旅客網頁7種語言、海外信用卡付款、行動支付開發中</a>(2026年9月20日,韓文)、<a href="https://apps.apple.com/tw/app/id1000558562" rel="noopener" target="_blank">Korail+ App Store說明(我的票券、預約旅行服務、儲存車票、支援語言)</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=227786" rel="noopener" target="_blank">韓國觀光公社,首爾站AI口譯售票窗口與Apple Pay</a>(2025年5月30日,英文)、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1563646" rel="noopener" target="_blank">韓國觀光公社,KORAIL PASS可在Korail網站或車站購買</a>(2026年1月22日,英文)、<a href="https://english.visitkorea.or.kr/svc/contents/infoBscView.do?vcontsId=140871" rel="noopener" target="_blank">韓國觀光公社,KORAIL PASS不能搭的車種與每天劃位2次</a>、letskorail.com連線結果(轉到korail.com)。Klook商品頁面「KORAIL PASS - KTX Train Ticket」(2026年11月27日的畫面):通票使用步驟與購買條件。</p>

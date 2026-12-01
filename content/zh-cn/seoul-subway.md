@@ -5,7 +5,6 @@ lede: 一张卡，进站刷卡、出站刷卡。一趟1,550韩元。用真实的
 section: transport
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟着做"><i class="ic ic-train-front" aria-hidden="true"></i>看7个步骤</a><a class="tr-btn" href="#用哪张卡"><i class="ic ic-credit-card" aria-hidden="true"></i>用哪张卡？</a></div>
@@ -73,7 +72,7 @@ modified: 2026-12-01
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>出站一定要刷卡。</b>票价按距离计算，没刷卡出站，换乘会断掉、还会被多收钱。</span></aside>
 
-<figure class="tr-photo"><img src="/static/photo/subway-4.webp" alt="街上的地铁出入口，有号码标示" loading="lazy" decoding="async"><figcaption>从地面看出口的样子（惠化站1号出口）。我们选的结尾：就从那个出口上到地面，第一步就朝着要去的方向。 <span class="tr-credit">惠化站1号出口，2006年照片。照片：Jolly6656（韩文维基百科），公有领域，<a href="https://commons.wikimedia.org/wiki/File:Seoul_subway_Hyehwa_Station_Exit_01.jpg" rel="noopener" target="_blank">维基共享资源</a></span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/subway-4.webp" alt="街上的地铁出入口，有号码标示" loading="lazy" decoding="async"><figcaption>从地面看出口的样子（惠化站1号出口）。建议这样收尾：就从那个出口上到地面，第一步就朝着要去的方向。 <span class="tr-credit">惠化站1号出口，2006年照片。照片：Jolly6656（韩文维基百科），公有领域，<a href="https://commons.wikimedia.org/wiki/File:Seoul_subway_Hyehwa_Station_Exit_01.jpg" rel="noopener" target="_blank">维基共享资源</a></span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">7</span><i class="ic ic-ticket" aria-hidden="true"></i>用单程票？拿回500韩元</h3>
 
@@ -107,7 +106,7 @@ modified: 2026-12-01
 **第一次买卡：** 在市区，便利店柜台或车站机器就买得到（[在便利店怎么买](/zh-cn/convenience-store/#tmoney)）。充值像上面第2步一样，在售票机用现金。没有现金的话，仁川机场第1、第2航站楼机场铁路站的T-money自动售卖机，可以用海外信用卡买已内含交通费的T-money（15,000韩元）。
 
 不是必要：机场也买得到交通卡，不一定要先订。想一落地就拿到：
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>，机场取卡。充值还是在车站用现金。 <span class="tr-credit">照片：<a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain （PD-self: released by the author），维基共享资源</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>，机场取卡。充值还是在车站用现金。 <span class="tr-credit">照片：<a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, 公有领域（作者放弃权利），维基共享资源</span></p></div>
 
 {{aff:klook_tmoney|预订T-money卡，机场取卡}}
 
@@ -226,7 +225,7 @@ modified: 2026-12-01
 
 <p class="sources">2026年11月26日（韩国时间）实际打开确认。首尔市交通网站：<a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票价</a>（2025年6月28日调整）、<a href="https://news.seoul.go.kr/traffic/transfer_discount" rel="noopener" target="_blank">集成换乘优惠</a>（2026年2月2日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1763" rel="noopener" target="_blank">单程交通卡</a>、<a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">气候同行卡短期券介绍</a>（2026年10月12日更新）与<a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener" target="_blank">FAQ</a>、<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">海外信用卡购买新闻稿</a>（2026年3月16日）、<a href="https://news.seoul.go.kr/traffic/archives/27958" rel="noopener" target="_blank">孕妇优先座说明</a>。首尔市 Media Hub：<a href="https://mediahub.seoul.go.kr/archives/2015499" rel="noopener" target="_blank">新型售票机与预付卡现金充值</a>（2025年9月2日）、<a href="https://mediahub.seoul.go.kr/archives/2016718" rel="noopener" target="_blank">海外卡事实说明</a>（2026年1月7日）、<a href="https://mediahub.seoul.go.kr/archives/2004711" rel="noopener" target="_blank">深夜运营恢复</a>（2022年5月30日）、<a href="https://mediahub.seoul.go.kr/archives/864021" rel="noopener" target="_blank">2014年交通卡分析</a>（2015年4月29日）、<a href="https://mediahub.seoul.go.kr/archives/2019693" rel="noopener" target="_blank">9号线急行扩大</a>（2026年10月14日）。首尔市英文网站：<a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener" target="_blank">海外卡</a>（2026年3月17日）、<a href="https://english.seoul.go.kr/autonomous-bus-and-earlier-subway-service-for-early-morning-commuters/" rel="noopener" target="_blank">首末班车提前30分钟计划</a>（2025年5月27日）。<a href="https://www.metro9.co.kr/kor/sub01_03.do" rel="noopener" target="_blank">首尔市地铁9号线早晨列车搭乘说明</a>。机场铁路<a href="https://www.airportrailroad.com/train/normal/introduce" rel="noopener" target="_blank">普通车</a>、<a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener" target="_blank">直达车</a>说明。<a href="https://wowpass.io/en/guide" rel="noopener" target="_blank">WOWPASS官方说明</a>。Korea Herald：<a href="https://www.koreaherald.com/article/10493311" rel="noopener" target="_blank">首末班车提前</a>（2025年5月22日）、<a href="https://www.koreaherald.com/article/3154442" rel="noopener" target="_blank">孕妇座与徽章</a>（2023年6月27日）。Korea Times：<a href="https://www.koreatimes.co.kr/southkorea/health/20171206/priority-seats-for-pregnant-women-complaint-rich-territory-on-subway" rel="noopener" target="_blank">孕妇优先座</a>（2017年12月6日）。 2026年11月26日另外查阅：Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地铁售票机接受海外发行卡</a>（2026年3月16日）、<a href="https://www.koreaherald.com/article/10608612" rel="noopener" target="_blank">公共交通使用诀窍</a>（2025年11月6日，地图App）。</p>
 
-<p class="sources">2026年11月27日确认：机场铁路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直达车使用说明</a>（QR闸机）；WOWPASS <a href="https://www.wowpass.io/zh-CN/guide" rel="noopener" target="_blank">使用说明</a>（T-money余额用车站、便利店现金或App的NFC另外充值）；韩国先驱报 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">机场铁路T-money卡</a>（内含交通费，15,000韩元、海外信用卡）。未能确认：Klook商品页（拦截自动访问）。</p>
+<p class="sources">2026年11月27日确认：机场铁路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直达车使用说明</a>（QR闸机）；WOWPASS <a href="https://www.wowpass.io/zh-CN/guide" rel="noopener" target="_blank">使用说明</a>（T-money余额用车站、便利店现金或App的NFC另外充值）；韩国先驱报 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">机场铁路T-money卡</a>（内含交通费，15,000韩元、海外信用卡）。Klook商品页的细节这里没有介绍，请依预订确认单。</p>
 
 <p class="sources">2026年11月27日22:25〜22:28（韩国时间）打开确认（T-money和WOWPASS比较表）：WOWPASS <a href="https://www.wowpass.io/zh-CN/guide" rel="noopener" target="_blank">使用说明</a>（简体中文页面2026年12月1日再次确认；T-money余额在地铁站、便利店用韩元现金或App的NFC充值；WOWPASS余额在机器提取，一次最多10万韩元、每次手续费1,000韩元；T-money退款在便利店、首尔地铁站务室、T-money总公司，手续费500韩元，5万韩元以上只能到T-money总公司，首尔站10号出口、平日9〜18点；可用16种外币现金或信用卡充值）与<a href="https://www.wowpass.io/zh-CN/product" rel="noopener" target="_blank">如何领取</a>（简体中文页面2026年12月1日再次确认；6,000韩元，地铁站、酒店、便利店机器预约5,500韩元；SKT漫游中心的WOWPASS+Tmoney+SIM组合）。机场铁路T-money 15,000韩元见上方韩国先驱报。未采用：T-money网站（www.tmoney.co.kr打得开，但找不到卡片价格与退款规定的页面；eng.tmoney.co.kr连不上）。 依金额的退款地点（2万、3万、5万韩元）来自同一个WOWPASS指南页面文字（需用浏览器打开的页面，2026年11月27日确认）。</p>
 

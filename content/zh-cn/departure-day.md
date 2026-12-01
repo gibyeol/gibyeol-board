@@ -4,14 +4,13 @@ description: 要提前几小时到仁川、哪个航站楼、首尔站预办登�
 lede: 起飞前 3 小时到仁川；如果航空公司可以，先在首尔站把行李托运掉。最后一天的压力多半来自三件事：跑错航站楼、忘了退税、充电宝放错包。
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 最后一个早上
 
 这是我们依机场公告流程排的最后一个早上。住首尔站附近的话，到车站地下 2 楼办值机、托运行李、出境审查，再搭机场铁路直达车不停站到机场。到了仁川从 3 楼专用出境通道进去，行李箱已经先上路。
 
-过了安检和出境审查就回不来，所以外面的事先办完。进去后领网购的免税品、处理还没退的税，再走到登机口。结尾我们选的是：用剩下的硬币买一瓶饮料，照机场的要求在登机前 30~40 分钟坐在登机口前。
+过了安检和出境审查就回不来，所以外面的事先办完。进去后领网购的免税品、处理还没退的税，再走到登机口。最后这样收尾：用剩下的硬币买一瓶饮料，照机场的要求在登机前 30~40 分钟坐在登机口前。
 
 {{fig:departure-day-1|仁川机场出境，依顺序}}
 
@@ -101,4 +100,4 @@ modified: 2026-12-01
 
 ## 资料来源
 
-<p class="sources">2026 年 11 月 26 日（韩国时间）打开确认：仁川国际机场 <a href="https://www.airport.kr/" rel="noopener" target="_blank">出境流程</a> （airport.kr: ap_en/1413/subview.do）（步骤顺序、出境审查后不能折返、各区登机口号码、登机前 30~40 分钟到登机口、各航站楼航空公司）与 <a href="https://www.airport.kr/" rel="noopener" target="_blank">城市航站楼</a> （airport.kr: ap_ko/893/subview.do）（首尔站地下 2 楼、时间、截止、直达车旅客、当天仁川出发、3 楼专用出境通道）；仁川国际机场 <a href="https://www.airport.kr/" rel="noopener" target="_blank">Flight Information</a>（airport.kr: ap_en/1408/subview.do，2026 年 12 月 1 日打开确认：中国国航、东方航空、南方航空、上海航空、深圳航空、山东航空、四川航空、海南航空、春秋航空、新加坡航空、酷航、马来西亚航空、亚洲航空在第1航站楼，厦门航空在第2航站楼）；Korea.net <a href="https://www.korea.net/NewsFocus/policies/view?articleId=290372" rel="noopener" target="_blank">4 月 20 日起的充电宝限制</a>（2026 年 4 月 8 日）。免税品提货处同我们的<a href="/zh-cn/duty-free/">免税店指南</a>（现代、新罗页面 2026 年 11 月 26 日确认）。未重新打开，2026 年 11 月 25 日确认：仁川机场城市航站楼 18:50 停止受理（这次打开的页面只写 05:20~19:00）、抵达时间与登机 FAQ、预估拥挤度、退税、禁止携带物品；首尔市 Mediahub 首尔站城市航站楼（2025 年 3 月 6 日）；大韩航空、韩亚城市航站楼值机页；世界日报（整修 2026 年 8 月 3 日、中秋建议 2026 年 9 月 22 日）；Wikitree（韩亚搬到第 2 航站楼 2026 年 1 月 14 日）；Newsis（禁放储物柜与绝缘胶带 2025 年 8 月 27 日）；Time Out（韩国航空公司禁止机上使用 2026 年 1 月 26 日）。</p>
+<p class="sources">2026 年 11 月 26 日（韩国时间）打开确认：仁川国际机场 <a href="https://www.airport.kr/" rel="noopener" target="_blank">出境流程</a> （airport.kr: ap_en/1413/subview.do）（步骤顺序、出境审查后不能折返、各区登机口号码、登机前 30~40 分钟到登机口、各航站楼航空公司）与 <a href="https://www.airport.kr/" rel="noopener" target="_blank">城市航站楼</a> （airport.kr: ap_ko/893/subview.do）（首尔站地下 2 楼、时间、截止、直达车旅客、当天仁川出发、3 楼专用出境通道）；仁川国际机场 <a href="https://www.airport.kr/" rel="noopener" target="_blank">Flight Information</a>（airport.kr: ap_en/1408/subview.do，2026 年 12 月 1 日打开确认：中国国航、东方航空、南方航空、上海航空、深圳航空、山东航空、四川航空、海南航空、春秋航空、新加坡航空、酷航、马来西亚航空、亚洲航空在第1航站楼，厦门航空在第2航站楼）；Korea.net <a href="https://www.korea.net/NewsFocus/policies/view?articleId=290372" rel="noopener" target="_blank">4 月 20 日起的充电宝限制</a>（2026 年 4 月 8 日）。免税品提货处同我们的<a href="/zh-cn/duty-free/">免税店指南</a>（现代、新罗页面 2026 年 11 月 26 日确认）。2026 年 11 月 25 日确认：仁川机场城市航站楼 18:50 停止受理（页面只写 05:20~19:00）、抵达时间与登机 FAQ、预估拥挤度、退税、禁止携带物品；首尔市 Mediahub 首尔站城市航站楼（2025 年 3 月 6 日）；大韩航空、韩亚城市航站楼值机页；世界日报（整修 2026 年 8 月 3 日、中秋建议 2026 年 9 月 22 日）；Wikitree（韩亚搬到第 2 航站楼 2026 年 1 月 14 日）；Newsis（禁放储物柜与绝缘胶带 2025 年 8 月 27 日）；Time Out（韩国航空公司禁止机上使用 2026 年 1 月 26 日）。</p>

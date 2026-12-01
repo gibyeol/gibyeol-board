@@ -4,12 +4,11 @@ description: ソウルの地下鉄とバスの乗り方と運賃、終電後の�
 lede: 私たちのおすすめは、移動の中心は地下鉄、バスは降車タッチさえ守れば頼れる脇役、タクシーアプリは夜の保険。最初の乗車前にチャージ済みの交通カードを用意すれば、まず困りません。
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 最初の乗車
 
-街が開く瞬間は最初のタッチです。改札にカードをかざすと画面に残高が出て、もう中。路線番号をたどってホームへ、改札を出ずに乗り換え、地図アプリが選んだ番号の出口でタッチして外へ。初日の終わりの場面は、ホテルまでバスに乗り、降りるときにもう一度タッチすること。次の乗車が乗り換え時間内なら、基本運賃は二重にかかりません。初めてなら、この順番どおりにやってみてください。
+街が開く瞬間は最初のタッチです。改札にカードをかざすと画面に残高が出て、もう中。路線番号をたどってホームへ、改札を出ずに乗り換え、地図アプリが選んだ番号の出口でタッチして外へ。初日の締めくくりは、ホテルまでバスに乗り、降りるときにもう一度タッチすること。次の乗車が乗り換え時間内なら、基本運賃は二重にかかりません。初めてなら、この順番どおりにやってみてください。
 
 ## 先に結論
 
@@ -105,4 +104,4 @@ modified: 2026-12-01
 
 ## 出典
 
-<p class="sources">2026年11月26日確認:ソウル市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通運賃・統合乗り換え</a>(2025年7月11日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市内バスの体系と運賃</a>(2026年3月9日更新)、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">現金のないバス路線(2026年1月)</a>(2026年3月6日更新)、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜バス</a>(2026年3月20日更新)、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">気候同行カード短期券</a>(2026年10月12日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">タクシー運賃</a>(2026年10月14日更新);AREX <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圏の運賃ルール</a>;k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store掲載情報</a>(カカオモビリティ);The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地下鉄券売機の海外カード対応</a>(2026年3月16日)、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年からソウルのバスで海外カード</a>(2026年9月18日)。今回は開き直せなかったもの:ソウル市 地下鉄券売機の海外カード対応(2026年3月16日)、海外カード交通決済ロードマップ(2025年10月16日)、ソウル市メディアハブ 深夜の地下鉄(2022年5月30日)・気候同行パス開始(2026年8月27日)、ソウル市 始発・終電の調整方針(2025年5月27日)、アジア経済 運賃改定(2025年6月28日)・k.ride(2025年3月27日)、ソウル市メディアハブ Climate Card観光券(2024年10月)・現金のないバス(2024年2月15日)、デジタルデイリー 外国人観光客の決済の不便(2026年9月15日)、インサイト 2026年旧正月の交通延長(2026年2月9日)。</p>
+<p class="sources">2026年11月26日確認:ソウル市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通運賃・統合乗り換え</a>(2025年7月11日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市内バスの体系と運賃</a>(2026年3月9日更新)、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">現金のないバス路線(2026年1月)</a>(2026年3月6日更新)、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜バス</a>(2026年3月20日更新)、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">気候同行カード短期券</a>(2026年10月12日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">タクシー運賃</a>(2026年10月14日更新);AREX <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圏の運賃ルール</a>;k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store掲載情報</a>(カカオモビリティ);The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地下鉄券売機の海外カード対応</a>(2026年3月16日)、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年からソウルのバスで海外カード</a>(2026年9月18日)。以前に確認したもの:ソウル市 地下鉄券売機の海外カード対応(2026年3月16日)、海外カード交通決済ロードマップ(2025年10月16日)、ソウル市メディアハブ 深夜の地下鉄(2022年5月30日)・気候同行パス開始(2026年8月27日)、ソウル市 始発・終電の調整方針(2025年5月27日)、アジア経済 運賃改定(2025年6月28日)・k.ride(2025年3月27日)、ソウル市メディアハブ Climate Card観光券(2024年10月)・現金のないバス(2024年2月15日)、デジタルデイリー 外国人観光客の決済の不便(2026年9月15日)、インサイト 2026年旧正月の交通延長(2026年2月9日)。</p>

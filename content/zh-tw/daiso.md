@@ -5,7 +5,6 @@ lede: 大創沒有超過 5,000 韓元的東西,旅途臨時要用的、零食和
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找附近的大創</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>結帳・退稅</a></div>
@@ -140,7 +139,7 @@ modified: 2026-12-01
 1. **按要送的人各寫一行。** 也包括自己。保養品給自己、零食用來分送、小卡用品給 K-pop 粉絲、旅途要用的東西給旅途中的自己(我們的判斷)。
 2. **要退稅就帶護照正本**,規劃一張收據滿 15,000 韓元。
 
-我們選的結尾不是走出店門時塞滿的袋子,而是一週後:旅途中幫你解決問題的東西(行李秤或萬用轉接頭),和回家後分送出去的零食。
+真正的收穫不是走出店門時塞滿的袋子,而是一週後:旅途中幫你解決問題的東西(行李秤或萬用轉接頭),和回家後分送出去的零食。
 
 </details>
 

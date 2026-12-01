@@ -5,7 +5,6 @@ lede: 一張卡,進站嗶、出站嗶。一趟1,550韓元。用真實的閘門�
 section: transport
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟著做"><i class="ic ic-train-front" aria-hidden="true"></i>看7個步驟</a><a class="tr-btn" href="#用哪張卡"><i class="ic ic-credit-card" aria-hidden="true"></i>用哪張卡?</a></div>
@@ -73,7 +72,7 @@ modified: 2026-12-01
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>出站一定要嗶卡。</b>票價按距離計算,沒嗶卡出站,轉乘會斷掉、還會被多收錢。</span></aside>
 
-<figure class="tr-photo"><img src="/static/photo/subway-4.webp" alt="街上的地鐵出入口,有號碼標示" loading="lazy" decoding="async"><figcaption>從地面看出口的樣子(惠化站1號出口)。我們選的結尾畫面:就從那個出口上到地面,第一步就朝著要去的方向。 <span class="tr-credit">惠化站1號出口,2006年照片。照片:Jolly6656(韓文維基百科),公有領域,<a href="https://commons.wikimedia.org/wiki/File:Seoul_subway_Hyehwa_Station_Exit_01.jpg" rel="noopener" target="_blank">維基共享資源</a></span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/subway-4.webp" alt="街上的地鐵出入口,有號碼標示" loading="lazy" decoding="async"><figcaption>從地面看出口的樣子(惠化站1號出口)。建議這樣收尾:就從那個出口上到地面,第一步就朝著要去的方向。 <span class="tr-credit">惠化站1號出口,2006年照片。照片:Jolly6656(韓文維基百科),公有領域,<a href="https://commons.wikimedia.org/wiki/File:Seoul_subway_Hyehwa_Station_Exit_01.jpg" rel="noopener" target="_blank">維基共享資源</a></span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">7</span><i class="ic ic-ticket" aria-hidden="true"></i>用單程票?拿回500韓元</h3>
 
@@ -108,7 +107,7 @@ modified: 2026-12-01
 
 不是必要:機場也買得到交通卡,不一定要先訂。想一落地就拿到:
 
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>,機場取卡。儲值還是在車站用現金。 <span class="tr-credit">照片: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), 維基共享資源</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>,機場取卡。儲值還是在車站用現金。 <span class="tr-credit">照片: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, 公有領域(作者放棄權利), 維基共享資源</span></p></div>
 
 {{aff:klook_tmoney|預訂T-money卡,機場取卡}}
 
@@ -228,7 +227,7 @@ modified: 2026-12-01
 
 <p class="sources">2026年11月26日(韓國時間)實際開啟確認。首爾市交通網站:<a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票價</a>(2025年6月28日調整)、<a href="https://news.seoul.go.kr/traffic/transfer_discount" rel="noopener" target="_blank">整合轉乘優惠</a>(2026年2月2日更新)、<a href="https://news.seoul.go.kr/traffic/archives/1763" rel="noopener" target="_blank">單程交通卡</a>、<a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">氣候同行卡短期券介紹</a>(2026年10月12日更新)與<a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener" target="_blank">FAQ</a>、<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">海外信用卡購買新聞稿</a>(2026年3月16日)、<a href="https://news.seoul.go.kr/traffic/archives/27958" rel="noopener" target="_blank">孕婦優先座說明</a>。首爾市 Media Hub:<a href="https://mediahub.seoul.go.kr/archives/2015499" rel="noopener" target="_blank">新型售票機與預付卡現金儲值</a>(2025年9月2日)、<a href="https://mediahub.seoul.go.kr/archives/2016718" rel="noopener" target="_blank">海外卡事實說明</a>(2026年1月7日)、<a href="https://mediahub.seoul.go.kr/archives/2004711" rel="noopener" target="_blank">深夜營運恢復</a>(2022年5月30日)、<a href="https://mediahub.seoul.go.kr/archives/864021" rel="noopener" target="_blank">2014年交通卡分析</a>(2015年4月29日)、<a href="https://mediahub.seoul.go.kr/archives/2019693" rel="noopener" target="_blank">9號線急行擴大</a>(2026年10月14日)。首爾市英文網站:<a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener" target="_blank">海外卡</a>(2026年3月17日)、<a href="https://english.seoul.go.kr/autonomous-bus-and-earlier-subway-service-for-early-morning-commuters/" rel="noopener" target="_blank">首末班車提前30分鐘計畫</a>(2025年5月27日)。<a href="https://www.metro9.co.kr/kor/sub01_03.do" rel="noopener" target="_blank">首爾市地鐵9號線早晨列車搭乘說明</a>。機場鐵路<a href="https://www.airportrailroad.com/train/normal/introduce" rel="noopener" target="_blank">普通車</a>、<a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener" target="_blank">直達車</a>說明。<a href="https://wowpass.io/en/guide" rel="noopener" target="_blank">WOWPASS官方說明</a>。Korea Herald:<a href="https://www.koreaherald.com/article/10493311" rel="noopener" target="_blank">首末班車提前</a>(2025年5月22日)、<a href="https://www.koreaherald.com/article/3154442" rel="noopener" target="_blank">孕婦座與徽章</a>(2023年6月27日)。Korea Times:<a href="https://www.koreatimes.co.kr/southkorea/health/20171206/priority-seats-for-pregnant-women-complaint-rich-territory-on-subway" rel="noopener" target="_blank">孕婦優先座</a>(2017年12月6日)。 2026年11月26日另外查閱:Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地鐵售票機接受海外發行卡</a>(2026年3月16日)、<a href="https://www.koreaherald.com/article/10608612" rel="noopener" target="_blank">大眾運輸使用訣竅</a>(2025年11月6日,地圖App)。</p>
 
-<p class="sources">2026年11月27日確認:機場鐵路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直達車使用說明</a>(QR閘門);WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額用車站、便利商店現金或App的NFC另外儲值);韓國先驅報 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">機場鐵路T-money卡</a>(內含交通費,15,000韓元、海外信用卡)。未能確認:Klook商品頁(擋下自動連線)。</p>
+<p class="sources">2026年11月27日確認:機場鐵路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直達車使用說明</a>(QR閘門);WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額用車站、便利商店現金或App的NFC另外儲值);韓國先驅報 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">機場鐵路T-money卡</a>(內含交通費,15,000韓元、海外信用卡)。Klook商品頁的細節這裡沒有介紹,請依預訂確認單。</p>
 
 <p class="sources">2026年11月27日22:25〜22:28(韓國時間)開啟確認(T-money和WOWPASS比較表):WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>(T-money餘額在地鐵站、便利商店用韓元現金或App的NFC儲值;WOWPASS餘額在機台提領,一次最多10萬韓元、每次手續費1,000韓元;T-money退款在便利商店、首爾地鐵站務室、T-money總公司,手續費500韓元,5萬韓元以上只能到T-money總公司,首爾站10號出口、平日9〜18點;可用16種外幣現金或信用卡儲值)與<a href="https://www.wowpass.io/zh-TW/product" rel="noopener" target="_blank">如何領取</a>(6,000韓元,地鐵站、飯店、便利商店機台預約5,500韓元;SKT行動漫遊中心的WOWPASS+Tmoney+SIM組合)。機場鐵路T-money 15,000韓元見上方韓國先驅報。未採用:T-money網站(www.tmoney.co.kr打得開,但找不到卡片價格與退款規定的頁面;eng.tmoney.co.kr連不上)。 依金額的退款地點(2萬、3萬、5萬韓元)來自同一個WOWPASS指南畫面文字(網頁程式,2026年11月27日確認)。</p>
 

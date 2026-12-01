@@ -5,7 +5,6 @@ lede: 如果你要从韩国飞往其他国家，上网通常用 eSIM 最方便�
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 一眼判断
@@ -80,4 +79,4 @@ eSIM 方便的原因很简单：不用取卡针，不怕弄丢小小的 SIM 卡�
 - [Apple：iPhone 使用手册 — 查看或更改蜂窝数据设置（数据漫游）](https://support.apple.com/zh-cn/guide/iphone/iph3dd5f213/ios)（简体中文页面，2026-12-01 确认）
 - [三星台湾：Galaxy eSIM（SIM 卡管理工具 → 添加 eSIM → 扫描二维码）](https://www.samsung.com/tw/support/mobile-devices/galaxy-esim-and-supported-network-carriers/)（繁体中文页面，2026-11-27 确认）
 - [三星英国：打开或关闭数据漫游](https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/)、[切换双 SIM 卡](https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/)（英文，菜单名称为我们翻译，2026-11-27 确认）
-- 未能确认：Yesim 方案、安装说明、退款（网站拦截自动访问）；三星电子服务（samsungsvc.co.kr）两个页面（2026-11-27 维护中）
+- 这里没有介绍：Yesim 方案、安装说明、退款条件。购买前请在 Yesim 页面确认。

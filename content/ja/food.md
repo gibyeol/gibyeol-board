@@ -4,14 +4,13 @@ description: 場面別の韓国グルメ定番、タブレット・キオスク�
 lede: 行きたい店リストより、場面で選ぶほうが楽です。昼はキンパやチゲ、焼肉は2人以上で、市場は現金、夜はホテルに배민(ペミン)。食べられないものがあるなら、大事なのは正確な韓国語の一文なので、下にカードを用意しました。
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 焼肉の夜
 
 韓国の飲食店が初めてなら、まずこの場面から。韓国観光公社(KTO)の韓国の飲食店案内をもとに組んだ夜です。焼肉店では炭火のグリルがテーブルに埋め込まれていることがあります。椅子にふたがあれば開けてみてください。上着に料理のにおいが移らないようにした収納椅子です。スプーン・箸・ナプキンはテーブルの小さな引き出しに、店員を呼ぶ呼び出しボタンもあります。KTOによると、その音は思ったより大きいかもしれません。
 
-店員が肉を焼いてくれる店もあり、焼けたと言われたら葉野菜で包んで(サム)食べます。追加したいときは「ヨギヨ!」(すみません!)と声をかければ大丈夫。締めくくりはKTOが挙げるとおり、テンジャンチゲ(味噌チゲ)かポックンパ(焼き飯)にしました。
+店員が肉を焼いてくれる店もあり、焼けたと言われたら葉野菜で包んで(サム)食べます。追加したいときは「ヨギヨ!」(すみません!)と声をかければ大丈夫。締めくくりはKTOが挙げるとおり、テンジャンチゲ(味噌チゲ)かポックンパ(焼き飯)です。
 
 {{fig:food-1|韓国の飲食店のテーブルにあるもの}}
 
@@ -108,4 +107,4 @@ KTOは、ムスリムフレンドリーと表示したホテルのビュッフ�
 
 ## 出典
 
-<p class="sources">2026年11月26日(韓国時間)に確認: 韓国観光公社(VisitKorea)<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(最終更新2023年3月24日:呼び出しボタン、引き出し、グリル付きテーブル、収納椅子、無料のおかわり、セルフ・無人注文機、「ヨギヨ!」、締めのチゲや焼き飯);The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVERの海外カード予約設定の名称変更</a>(2026年7月16日);The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">ソウル市と배민の旅行者向け配達</a>(2026年7月29日)。再確認なし、2026年11月25日確認: KTO 韓国の必食グルメ(2026年11月9日)、ベジタリアン向けガイド(2023年10月更新)、ムスリムフレンドリー旅行;The Korea Herald タブレット・キオスク注文(2024年1月31日)、배민のApple Pay(2026年5月31日);NAVERプレスリリースとThe Korea Times パスポート認証(2026年6月9日);アジア経済 배민の多言語対応(2026年2月4日);デジタルトゥデイ 会員登録なしの注文(2026年8月5日);政策ブリーフィング アレルギー表示(2021年7月14日)。</p>
+<p class="sources">2026年11月26日(韓国時間)に確認: 韓国観光公社(VisitKorea)<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(最終更新2023年3月24日:呼び出しボタン、引き出し、グリル付きテーブル、収納椅子、無料のおかわり、セルフ・無人注文機、「ヨギヨ!」、締めのチゲや焼き飯);The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVERの海外カード予約設定の名称変更</a>(2026年7月16日);The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">ソウル市と배민の旅行者向け配達</a>(2026年7月29日)。2026年11月25日確認: KTO 韓国の必食グルメ(2026年11月9日)、ベジタリアン向けガイド(2023年10月更新)、ムスリムフレンドリー旅行;The Korea Herald タブレット・キオスク注文(2024年1月31日)、배민のApple Pay(2026年5月31日);NAVERプレスリリースとThe Korea Times パスポート認証(2026年6月9日);アジア経済 배민の多言語対応(2026年2月4日);デジタルトゥデイ 会員登録なしの注文(2026年8月5日);政策ブリーフィング アレルギー表示(2021年7月14日)。</p>

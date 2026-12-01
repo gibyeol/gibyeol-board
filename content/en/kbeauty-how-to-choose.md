@@ -5,7 +5,7 @@ lede: The back of the box tells you more than any ranking. Turn it over, check f
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>Read a label in 30 s</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>Pick a sunscreen</a></div>
 
@@ -69,7 +69,31 @@ Fragrance may be listed as the single word 향료, but 25 fragrance allergens mu
 
 <details class="tr-more"><summary><i class="ic ic-list-checks" aria-hidden="true"></i>All 25 allergen names</summary>
 
-아밀신남알 amyl cinnamal, 벤질알코올 benzyl alcohol, 신나밀알코올 cinnamyl alcohol, 시트랄 citral, 유제놀 eugenol, 하이드록시시트로넬알 hydroxycitronellal, 아이소유제놀 isoeugenol, 아밀신나밀알코올 amylcinnamyl alcohol, 벤질살리실레이트 benzyl salicylate, 신남알 cinnamal, 쿠마린 coumarin, 제라니올 geraniol, 아니스알코올 anise alcohol, 벤질신나메이트 benzyl cinnamate, 파네솔 farnesol, 부틸페닐메틸프로피오날 butylphenyl methylpropional, 리날룰 linalool, 벤질벤조에이트 benzyl benzoate, 시트로넬올 citronellol, 헥실신남알 hexyl cinnamal, 리모넨 limonene, 메틸 2-옥티노에이트 methyl 2-octynoate, 알파-아이소메틸아이오논 alpha-isomethyl ionone, 참나무이끼추출물 oakmoss extract, 나무이끼추출물 treemoss extract.
+- 아밀신남알 amyl cinnamal
+- 벤질알코올 benzyl alcohol
+- 신나밀알코올 cinnamyl alcohol
+- 시트랄 citral
+- 유제놀 eugenol
+- 하이드록시시트로넬알 hydroxycitronellal
+- 아이소유제놀 isoeugenol
+- 아밀신나밀알코올 amylcinnamyl alcohol
+- 벤질살리실레이트 benzyl salicylate
+- 신남알 cinnamal
+- 쿠마린 coumarin
+- 제라니올 geraniol
+- 아니스알코올 anise alcohol
+- 벤질신나메이트 benzyl cinnamate
+- 파네솔 farnesol
+- 부틸페닐메틸프로피오날 butylphenyl methylpropional
+- 리날룰 linalool
+- 벤질벤조에이트 benzyl benzoate
+- 시트로넬올 citronellol
+- 헥실신남알 hexyl cinnamal
+- 리모넨 limonene
+- 메틸 2-옥티노에이트 methyl 2-octynoate
+- 알파-아이소메틸아이오논 alpha-isomethyl ionone
+- 참나무이끼추출물 oakmoss extract
+- 나무이끼추출물 treemoss extract
 
 </details>
 

@@ -4,7 +4,7 @@ description: 외국인 K팝 티켓 예매 경로, 2026년 암표 규제에서 �
 lede: 표는 소속사가 지정한 글로벌 사이트에서 여권 이름으로만 사고, 되파는 표는 사지 않는 게 맞다고 봐요. 숙소는 동네 분위기보다 공연장 기준으로 잡으세요. 앙코르 뒤에 돌아오는 길이 제일 어려워요.
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 한 줄 판단
 
@@ -29,7 +29,7 @@ approved: 2026-12-01
 
 **앙코르 뒤.** KSPO돔이라면 붐비는 올림픽공원역 대신 한성백제역(9호선)까지 약 20분 걷는 길을 미리 정해 뒀어요. 택시는 밤 11시~새벽 2시가 가장 비싸요.
 
-**끝 장면:** 공연 전에 정해 둔 길로 숙소에 돌아가요.
+**마무리:** 공연 전에 정해 둔 길로 숙소에 돌아가요.
 
 ## 외국인이 표를 사는 법
 
@@ -93,4 +93,4 @@ NOL World는 올림픽공원역에 물품보관함이 있다고만 적고 크기
 
 ## 출처
 
-<p class="sources">NOL World, 인터파크 글로벌 리브랜딩 공지(2025년 11월 24일); PR Newswire, 인터파크 글로벌 NOL World로 개편(2025년 12월 3일); 바이라인네트워크, NOL World 개편(2025년 12월 2일); NOL World 판매 페이지, 2026 KO1KEYZ 1st Fan Meeting in Seoul(2026년 11월 25일 확인); NOL World, KSPO돔 공연장 안내(2026년 11월 25일 확인); NOL World 앱스토어 정보(2026년 11월 25일 확인); 코리아중앙데일리, How to buy K-pop concert tickets for Korea(2024년 9월); 더팩트, 개정 공연법 해설(2026년 9월 14일); 뉴시스, 공연법 개정안 통과(2026년 1월 29일); 코리아타임스, 2027년 K팝 공연장(2026년 9월 15일); 내 손안에 서울, 구일역 새 출구(2016년 3월), 고척스카이돔 주변 활용법(2026년 11월 25일 확인), 잼버리 콘서트 교통대책(2023년 8월); 한국경제, 인스파이어 아레나(2025년 1월 23일); 루루부, 인스파이어 아레나 가는 법(2026년 6월 26일 수정); 노컷뉴스, 인스파이어 아레나 셔틀(2023년 12월 27일); 서울시 택시요금 체계(2026년 10월 14일 수정). 2026년 11월 26일 다시 확인: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">공연법 제4조의2·제4조의4·제41조(국가법령정보센터, 2026년 2월 27일 개정, 공포 6개월 뒤 시행)</a>; <a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">코리아타임스 2027년 공연장(2026년 9월 15일)</a>; <a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">코리아헤럴드 서울 택시 요금(2026년 10월 27일)</a>; 위키백과 <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>, <a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>(수용 1만 5천 명). 나머지 출처는 이전 판에서 확인했고 다시 열지 않았어요.</p>
+<p class="sources">NOL World, 인터파크 글로벌 리브랜딩 공지(2025년 11월 24일); PR Newswire, 인터파크 글로벌 NOL World로 개편(2025년 12월 3일); 바이라인네트워크, NOL World 개편(2025년 12월 2일); NOL World 판매 페이지, 2026 KO1KEYZ 1st Fan Meeting in Seoul(2026년 11월 25일 확인); NOL World, KSPO돔 공연장 안내(2026년 11월 25일 확인); NOL World 앱스토어 정보(2026년 11월 25일 확인); 코리아중앙데일리, How to buy K-pop concert tickets for Korea(2024년 9월); 더팩트, 개정 공연법 해설(2026년 9월 14일); 뉴시스, 공연법 개정안 통과(2026년 1월 29일); 코리아타임스, 2027년 K팝 공연장(2026년 9월 15일); 내 손안에 서울, 구일역 새 출구(2016년 3월), 고척스카이돔 주변 활용법(2026년 11월 25일 확인), 잼버리 콘서트 교통대책(2023년 8월); 한국경제, 인스파이어 아레나(2025년 1월 23일); 루루부, 인스파이어 아레나 가는 법(2026년 6월 26일 수정); 노컷뉴스, 인스파이어 아레나 셔틀(2023년 12월 27일); 서울시 택시요금 체계(2026년 10월 14일 수정). 2026년 11월 26일 다시 확인: <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">공연법 제4조의2·제4조의4·제41조(국가법령정보센터, 2026년 2월 27일 개정, 공포 6개월 뒤 시행)</a>; <a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">코리아타임스 2027년 공연장(2026년 9월 15일)</a>; <a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">코리아헤럴드 서울 택시 요금(2026년 10월 27일)</a>; 위키백과 <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>, <a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>(수용 1만 5천 명). 나머지 출처는 이전 판에서 확인했어요.</p>

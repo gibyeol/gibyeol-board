@@ -5,7 +5,7 @@ lede: 한국에서 다른 나라로 떠난다면, 데이터는 eSIM이 제일 �
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 한 줄 판단
 
@@ -79,4 +79,4 @@ eSIM이 편한 이유는 단순함. 유심 핀도, 작은 유심 잃어버릴 �
 - [Apple: iPhone 사용 설명서 — 셀룰러 데이터 설정 (데이터 로밍)](https://support.apple.com/ko-kr/guide/iphone/iph3dd5f213/ios) (2026-11-27 확인)
 - [삼성전자: 갤럭시 eSIM 추가 방법 (SIM 관리자 → eSIM 추가 → QR 코드 스캔)](https://www.samsung.com/sec/support/newsalert/3184/) (2026-11-27 확인)
 - [Samsung UK: 데이터 로밍 켜고 끄기](https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/), [듀얼 SIM 전환](https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/) (영어, 메뉴 이름은 저희가 옮김, 2026-11-27 확인)
-- 확인하지 못한 것: Yesim 요금제·설치 안내·환불(사이트가 자동 접속을 막음), 삼성전자서비스(samsungsvc.co.kr) 두 문서(2026-11-27 점검 중)
+- 여기서 다루지 않은 것: Yesim 요금제·설치 안내·환불 조건. 사기 전에 Yesim 페이지에서 확인하세요.

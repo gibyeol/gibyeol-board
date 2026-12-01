@@ -4,13 +4,13 @@ description: 상황별로 어울리는 메뉴, 태블릿·키오스크 주문, �
 lede: 맛집 목록보다 상황으로 고르는 게 쉬워요. 점심은 김밥이나 찌개, 고기는 여럿이, 시장은 현금, 밤에는 숙소로 배민. 못 먹는 게 있다면 필요한 건 정확한 한국어 한 문장이라, 아래에 문장 카드를 만들어 뒀어요.
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## 고깃집의 저녁
 
 한국 식당이 처음이라면 이 장면부터 보세요. 한국관광공사(KTO)의 한국 식당 안내로 짠 저녁이에요. 고깃집에서는 숯불 그릴이 테이블에 박혀 있기도 해요. 의자에 뚜껑이 있으면 열어 보세요. 겉옷에 음식 냄새가 배지 않게 만든 수납 의자예요. 수저와 냅킨은 테이블의 작은 서랍에 있고, 직원을 부르는 호출벨도 있어요. KTO는 그 소리가 생각보다 클 수 있다고 알려 줘요.
 
-직원이 고기를 구워 주는 곳도 있고, 다 됐다고 하면 쌈을 싸서 먹어요. 더 필요하면 "여기요!" 하고 부르면 돼요. 끝 장면은 KTO가 꼽은 그대로 골랐어요. 마무리 된장찌개나 볶음밥이에요.
+직원이 고기를 구워 주는 곳도 있고, 다 됐다고 하면 쌈을 싸서 먹어요. 더 필요하면 "여기요!" 하고 부르면 돼요. 마무리는 KTO가 꼽은 그대로, 된장찌개나 볶음밥이에요.
 
 {{fig:food-1|한국 식당 테이블에 있는 것}}
 
@@ -109,4 +109,4 @@ KTO는 무슬림 프렌들리로 표시된 호텔 뷔페에도 돼지고기 요�
 
 ## 출처
 
-<p class="sources">2026년 11월 26일(한국 시간)에 열어 봄: 한국관광공사(VisitKorea) <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(최종 수정 2023년 3월 24일: 호출벨, 수저 서랍, 숯불 그릴 테이블, 수납 의자, 무료 리필, 셀프·무인 주문, "여기요!", 마무리 찌개·볶음밥); 코리아헤럴드 <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">네이버 '외국인 예약 받기' 설정 명칭 변경</a>(2026년 7월 16일); 코리아타임스 <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">서울시·배민 외국인 배달 협약</a>(2026년 7월 29일). 다시 열지 않음, 2026년 11월 25일 확인: KTO 꼭 먹어 볼 한국 음식(2026년 11월 9일), 채식 안내(2023년 10월 수정), 무슬림 친화 여행; 코리아헤럴드 태블릿·키오스크 주문(2024년 1월 31일), 배민 애플페이(2026년 5월 31일); 네이버 보도자료와 코리아타임스 여권 인증(2026년 6월 9일); 아시아경제 배민 다국어(2026년 2월 4일); 디지털투데이 비회원 주문(2026년 8월 5일); 정책브리핑 알레르기 표시(2021년 7월 14일).</p>
+<p class="sources">2026년 11월 26일(한국 시간)에 열어 봄: 한국관광공사(VisitKorea) <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(최종 수정 2023년 3월 24일: 호출벨, 수저 서랍, 숯불 그릴 테이블, 수납 의자, 무료 리필, 셀프·무인 주문, "여기요!", 마무리 찌개·볶음밥); 코리아헤럴드 <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">네이버 '외국인 예약 받기' 설정 명칭 변경</a>(2026년 7월 16일); 코리아타임스 <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">서울시·배민 외국인 배달 협약</a>(2026년 7월 29일). 2026년 11월 25일 확인: KTO 꼭 먹어 볼 한국 음식(2026년 11월 9일), 채식 안내(2023년 10월 수정), 무슬림 친화 여행; 코리아헤럴드 태블릿·키오스크 주문(2024년 1월 31일), 배민 애플페이(2026년 5월 31일); 네이버 보도자료와 코리아타임스 여권 인증(2026년 6월 9일); 아시아경제 배민 다국어(2026년 2월 4일); 디지털투데이 비회원 주문(2026년 8월 5일); 정책브리핑 알레르기 표시(2021년 7월 14일).</p>

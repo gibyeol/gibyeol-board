@@ -4,7 +4,6 @@ description: 半夜哪里买感冒药、怎么找有开的药店、没有韩国�
 lede: 旅途中的小病，依序找药店、24 小时便利店、巷口诊所。大医院留给急诊，或想要有翻译协助、先预约再看病的时候。
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 这页是找地方看病的实用信息，不是医疗建议。不确定严不严重时，打 1339 或 119。适合在旅途中、或没有韩国医保时生病的人参考。
@@ -30,7 +29,7 @@ modified: 2026-12-01
 
 **隔天早上还没好。** 带护照去巷口诊所，当场全额自费，拿收据和费用明细。
 
-**最后一幕：** 理赔用的收据收进同一个信封，继续旅程。
+**这样收尾：** 理赔用的收据收进同一个信封，继续旅程。
 
 ## 先存起来的电话
 
@@ -94,4 +93,4 @@ modified: 2026-12-01
 
 ## 来源
 
-<p class="sources">疾病管理厅 1339 客服中心说明（2026 年 11 月 25 日确认）；韩国时报〈Sick in Korea after hours?〉（2026 年 3 月 14 日）；Economist Korea 便利店常备药报道（2026 年 11 月 16 日）；Money Today 商品种类扩大计划（2026 年 7 月 20 日）；Dailypharm 销售者规定（2026 年 10 月 7 日）；韩国政策简报 急诊医疗门户网站用法（2024 年 9 月 12 日）；Dailypharm 假日值班药店网站（2024 年 1 月 22 日）；内日新闻 外国人就医（2025 年 12 月 1 日等，2026 年 11 月 25 日确认）；英国外交部 韩国旅游健康信息（2026 年 11 月 12 日更新）；首尔大学医院国际诊疗 FAQ、Severance 医院国际诊疗中心预约说明（2026 年 11 月 25 日确认）；韩国政策简报 自用药品携入标准（2026 年 11 月 12 日）；韩国先驱报 管制药品携入批准（2026 年 8 月 25 日）；驻亚特兰大韩国总领事馆公告（2026 年 5 月 12 日）。 2026 年 11 月 26 日重新确认：<a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know" rel="noopener" target="_blank">韩国时报（2026 年 3 月 14 日）</a>;<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%A0%9C44%EC%A1%B0%EC%9D%982" rel="noopener" target="_blank">《药事法》第 44 条之 2（国家法令信息中心，2026 年 11 月 12 日施行）</a>;<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148975557" rel="noopener" target="_blank">韩国政策简报 自用药品携入（2026 年 11 月 12 日）</a>;<a href="https://www.koreaherald.com/article/10851424" rel="noopener" target="_blank">韩国先驱报 管制药品携入批准（2026 年 8 月 25 日）</a>。其余来源为前一版确认，这次没有重新打开。</p>
+<p class="sources">疾病管理厅 1339 客服中心说明（2026 年 11 月 25 日确认）；韩国时报〈Sick in Korea after hours?〉（2026 年 3 月 14 日）；Economist Korea 便利店常备药报道（2026 年 11 月 16 日）；Money Today 商品种类扩大计划（2026 年 7 月 20 日）；Dailypharm 销售者规定（2026 年 10 月 7 日）；韩国政策简报 急诊医疗门户网站用法（2024 年 9 月 12 日）；Dailypharm 假日值班药店网站（2024 年 1 月 22 日）；内日新闻 外国人就医（2025 年 12 月 1 日等，2026 年 11 月 25 日确认）；英国外交部 韩国旅游健康信息（2026 年 11 月 12 日更新）；首尔大学医院国际诊疗 FAQ、Severance 医院国际诊疗中心预约说明（2026 年 11 月 25 日确认）；韩国政策简报 自用药品携入标准（2026 年 11 月 12 日）；韩国先驱报 管制药品携入批准（2026 年 8 月 25 日）；驻亚特兰大韩国总领事馆公告（2026 年 5 月 12 日）。 2026 年 11 月 26 日确认：<a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260314/sick-in-korea-after-hours-heres-what-visitors-need-to-know" rel="noopener" target="_blank">韩国时报（2026 年 3 月 14 日）</a>;<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%A0%9C44%EC%A1%B0%EC%9D%982" rel="noopener" target="_blank">《药事法》第 44 条之 2（国家法令信息中心，2026 年 11 月 12 日施行）</a>;<a href="https://www.korea.kr/news/policyNewsView.do?newsId=148975557" rel="noopener" target="_blank">韩国政策简报 自用药品携入（2026 年 11 月 12 日）</a>;<a href="https://www.koreaherald.com/article/10851424" rel="noopener" target="_blank">韩国先驱报 管制药品携入批准（2026 年 8 月 25 日）</a>。其余来源为前一版确认。</p>

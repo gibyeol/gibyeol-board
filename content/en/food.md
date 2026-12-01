@@ -4,14 +4,13 @@ description: Which dishes fit which moment, tablet and kiosk ordering, booking t
 lede: Eat by situation, not by bucket list: kimbap or a stew for a quick lunch, BBQ with company, cash at the market, and Baemin to your hotel late at night. If you have a dietary limit, the one thing that matters is a clear Korean sentence, so we wrote them for you below.
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## A BBQ evening
 
 New to Korean restaurants? Start with this scene, an evening put together from the Korea Tourism Organization (KTO)'s guide to Korean restaurants. At a barbecue place the charcoal grill may be built into the table. If your chair has a lid, lift it: storage chairs are there so your coat doesn't take on the smell of the food. Spoons, chopsticks and napkins are in a small drawer on the table, and there is a call button for staff, which KTO warns may be louder than you expect.
 
-Some places grill the meat for you; when it's ready, wrap a piece in a leaf (ssam). Want more? Call out "Yeogiyo!" (Excuse me!). Our pick for the ending is the one KTO names: a soybean-paste stew (doenjang jjigae) or fried rice to finish.
+Some places grill the meat for you; when it's ready, wrap a piece in a leaf (ssam). Want more? Call out "Yeogiyo!" (Excuse me!). A good way to finish is the one KTO names: a soybean-paste stew (doenjang jjigae) or fried rice to finish.
 
 {{fig:food-1|What's at a Korean restaurant table}}
 
@@ -108,4 +107,4 @@ Before you fly, screenshot this card so it opens without data. For anything more
 
 ## Sources
 
-<p class="sources">Opened 26 November 2026 (KST): KTO (VisitKorea), <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a> (last updated 24 March 2023: call button, drawer, built-in grill, storage chairs, free refills, self-service and ordering machines, "Yeogiyo!", finishing stew or fried rice); The Korea Herald, <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">Naver renames its overseas-card booking setting</a> (16 July 2026); The Korea Times, <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">Seoul simplifies food delivery apps for international visitors</a> (29 July 2026). Not re-opened, checked 25 November 2026: KTO Must-Try Korean Food (9 November 2026), Tips for Vegetarians (updated October 2023) and Muslim-friendly Travel; Korea Herald on tablet and kiosk ordering (31 January 2024) and Baemin Apple Pay (31 May 2026); Naver press release and Korea Times on passport verification (9 June 2026); Asia Economy on Baemin languages (4 February 2026); Digital Today on ordering without sign-up (5 August 2026); Korea.kr on allergen labelling (14 July 2021).</p>
+<p class="sources">Opened 26 November 2026 (KST): KTO (VisitKorea), <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a> (last updated 24 March 2023: call button, drawer, built-in grill, storage chairs, free refills, self-service and ordering machines, "Yeogiyo!", finishing stew or fried rice); The Korea Herald, <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">Naver renames its overseas-card booking setting</a> (16 July 2026); The Korea Times, <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">Seoul simplifies food delivery apps for international visitors</a> (29 July 2026). Checked 25 November 2026: KTO Must-Try Korean Food (9 November 2026), Tips for Vegetarians (updated October 2023) and Muslim-friendly Travel; Korea Herald on tablet and kiosk ordering (31 January 2024) and Baemin Apple Pay (31 May 2026); Naver press release and Korea Times on passport verification (9 June 2026); Asia Economy on Baemin languages (4 February 2026); Digital Today on ordering without sign-up (5 August 2026); Korea.kr on allergen labelling (14 July 2021).</p>

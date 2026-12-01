@@ -5,7 +5,6 @@ lede: Nothing at Daiso costs more than ₩5,000, so it's the easy place for trav
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>Find a Daiso near you</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>Paying and tax refund</a></div>
@@ -140,7 +139,7 @@ Writing the list is half of a good Daiso trip, and it helps you keep to one rece
 1. **Write one line per person,** yourself included. Skincare for you, snacks to share, photocard accessories for the K-pop fan, travel fixes for you mid-trip (our call).
 2. **For a tax refund, carry your physical passport** and plan one receipt of ₩15,000 or more.
 
-The ending we picked is not a full bag at the door but a week later: the thing that fixed a problem on your trip (a portable luggage scale or a multi-adapter) and the snacks you handed out back home.
+The payoff is not a full bag at the door but a week later: the thing that fixed a problem on your trip (a portable luggage scale or a multi-adapter) and the snacks you handed out back home.
 
 </details>
 

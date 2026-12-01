@@ -4,7 +4,6 @@ description: 古宮選哪座、門票與整合參觀券、週一週二休館日�
 lede: 只有半天的話,早上景福宮、下午 5 點前逛北村就夠了。門票 1,000~3,000 韓元(不到 70 台幣),排行程要看休館日和冬季時間,不是看錢。
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 景福宮的一個早上
@@ -17,7 +16,7 @@ modified: 2026-12-01
 
 在[你的名字在各國](/zh-tw/name/)輸入 Sophia 這類意思是「智慧」的名字,名字的故事會一路連到景福宮。
 
-結尾我們選在傍晚,換一座宮。德壽宮和昌慶宮開到 21:00(20:00 前入場),不用預約夜間特別參觀,也能走進天黑後的古宮。
+傍晚換一座宮收尾。德壽宮和昌慶宮開到 21:00(20:00 前入場),不用預約夜間特別參觀,也能走進天黑後的古宮。
 
 ## 先說結論
 
@@ -28,7 +27,7 @@ modified: 2026-12-01
 | 想要安靜、多綠意 | 預約昌德宮後苑 | 有導覽員,每梯 100 人,一半在網路開賣 |
 | 要去三個以上 | 買 6,000 韓元(約 140 台幣)整合參觀券 | 比分開買便宜,6 個月內有效 |
 
-我們挑三個:規模看景福宮,不一樣的體驗看後苑,結尾留給晚上的古宮。**可以跳過的人:** 以前看過一座古宮的話,其他從外面看會覺得很像;真正不同的是昌德宮後苑。
+我們挑三個:規模看景福宮,不一樣的體驗看後苑,晚上的古宮收尾。**可以跳過的人:** 以前看過一座古宮的話,其他從外面看會覺得很像;真正不同的是昌德宮後苑。
 
 ## 哪天哪裡開
 
@@ -111,4 +110,4 @@ modified: 2026-12-01
 
 ## 資料來源
 
-<p class="sources">2026 年 11 月 26 日(韓國時間)開啟確認:韓國觀光公社 VisitKorea <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740" rel="noopener" target="_blank">景福宮</a>、<a href="https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399" rel="noopener" target="_blank">昌德宮</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111553" rel="noopener" target="_blank">昌慶宮</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110650" rel="noopener" target="_blank">德壽宮</a>、<a href="https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351" rel="noopener" target="_blank">宗廟</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891" rel="noopener" target="_blank">國立中央博物館</a>(開放時間、休館日、票價);首爾市「내 손안에 서울」<a href="https://mediahub.seoul.go.kr/archives/2017802" rel="noopener" target="_blank">守門將交接儀式</a>(2026 年 4 月 17 日)、<a href="https://mediahub.seoul.go.kr/archives/2011526" rel="noopener" target="_blank">整合參觀券</a>(2024 年 6 月 25 日)與<a href="https://mediahub.seoul.go.kr/archives/2015853" rel="noopener" target="_blank">同主題</a>(2025 年 10 月 16 日)、<a href="https://mediahub.seoul.go.kr/archives/2014075" rel="noopener" target="_blank">昌德宮後苑</a>(2025 年 4 月 17 日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌德宮</a>(2026 年 8 月 26 日)、<a href="https://mediahub.seoul.go.kr/archives/2019035" rel="noopener" target="_blank">宗廟</a>(2026 年 8 月 14 日);The Korea Herald <a href="https://www.koreaherald.com/article/10834208" rel="noopener" target="_blank">調漲計畫</a>(2026 年 8 月 7 日)、<a href="https://www.koreaherald.com/article/10867897" rel="noopener" target="_blank">票價公聽會與免費對象</a>(2026 年 9 月 9 日)、<a href="https://www.koreaherald.com/article/10726703" rel="noopener" target="_blank">韓服標準爭議</a>(2026 年 4 月 27 日);首爾市 <a href="https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/" rel="noopener" target="_blank">北村參觀限制公告</a>;Wikipedia <a href="https://en.wikipedia.org/wiki/Gyeongbokgung" rel="noopener" target="_blank">景福宮</a>(配置與城門歷史)。未能重新開啟(官網和部分媒體擋下查核工具):國家遺產廳 韓服免費參觀標準與宮陵參觀規定(2026 年 2 月 5 日修訂,2026 年 11 月 25 日確認)、韓聯社 調漲延後(2026 年 10 月 8 日)、世界日報 週三免費(2026 年 5 月 27 日)、Korea Times 北村例外對象(2025 年 2 月 28 日)。</p>
+<p class="sources">2026 年 11 月 26 日(韓國時間)開啟確認:韓國觀光公社 VisitKorea <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740" rel="noopener" target="_blank">景福宮</a>、<a href="https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399" rel="noopener" target="_blank">昌德宮</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111553" rel="noopener" target="_blank">昌慶宮</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110650" rel="noopener" target="_blank">德壽宮</a>、<a href="https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351" rel="noopener" target="_blank">宗廟</a>、<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891" rel="noopener" target="_blank">國立中央博物館</a>(開放時間、休館日、票價);首爾市「내 손안에 서울」<a href="https://mediahub.seoul.go.kr/archives/2017802" rel="noopener" target="_blank">守門將交接儀式</a>(2026 年 4 月 17 日)、<a href="https://mediahub.seoul.go.kr/archives/2011526" rel="noopener" target="_blank">整合參觀券</a>(2024 年 6 月 25 日)與<a href="https://mediahub.seoul.go.kr/archives/2015853" rel="noopener" target="_blank">同主題</a>(2025 年 10 月 16 日)、<a href="https://mediahub.seoul.go.kr/archives/2014075" rel="noopener" target="_blank">昌德宮後苑</a>(2025 年 4 月 17 日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌德宮</a>(2026 年 8 月 26 日)、<a href="https://mediahub.seoul.go.kr/archives/2019035" rel="noopener" target="_blank">宗廟</a>(2026 年 8 月 14 日);The Korea Herald <a href="https://www.koreaherald.com/article/10834208" rel="noopener" target="_blank">調漲計畫</a>(2026 年 8 月 7 日)、<a href="https://www.koreaherald.com/article/10867897" rel="noopener" target="_blank">票價公聽會與免費對象</a>(2026 年 9 月 9 日)、<a href="https://www.koreaherald.com/article/10726703" rel="noopener" target="_blank">韓服標準爭議</a>(2026 年 4 月 27 日);首爾市 <a href="https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/" rel="noopener" target="_blank">北村參觀限制公告</a>;Wikipedia <a href="https://en.wikipedia.org/wiki/Gyeongbokgung" rel="noopener" target="_blank">景福宮</a>(配置與城門歷史)。先前查證的:國家遺產廳 韓服免費參觀標準與宮陵參觀規定(2026 年 2 月 5 日修訂,2026 年 11 月 25 日確認)、韓聯社 調漲延後(2026 年 10 月 8 日)、世界日報 週三免費(2026 年 5 月 27 日)、Korea Times 北村例外對象(2025 年 2 月 28 日)。</p>

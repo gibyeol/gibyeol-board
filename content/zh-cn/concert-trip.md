@@ -4,7 +4,6 @@ description: 外国人怎么买韩国K-POP演唱会门票、2026年打击黄牛�
 lede: 票只在经纪公司指定的国际版网站买，用护照上的英文名，黄牛票一律不碰。酒店依场馆选，不要依街区氛围选，因为最难的是安可结束后怎么回去。
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 先说结论
@@ -30,7 +29,7 @@ modified: 2026-12-01
 
 **安可之后。** 在 KSPO DOME 的话，你早就决定好不挤奥林匹克公园站，改走约 20 分钟到汉城百济站（9 号线）。出租车晚上 11 点到凌晨 2 点最贵。
 
-**最后一幕：** 搭上开演前就决定好的回程。
+**这样收尾：** 搭上开演前就决定好的回程。
 
 ## 外国人怎么买票
 
@@ -92,4 +91,4 @@ NOL World只提到奥林匹克公园站有储物柜，没写尺寸和费用；�
 
 ## 来源
 
-<p class="sources">NOL World,interpark Global品牌更名公告（2025年11月24日）；PR Newswire,interpark Global更名为NOL World（2025年12月3日）；Byline Network,NOL World改版（2025年12月2日）；NOL World销售页，2026 KO1KEYZ 1st Fan Meeting in Seoul（2026年11月25日确认）；NOL World,KSPO DOME场馆指南（2026年11月25日确认）；NOL World App Store页面（2026年11月25日确认）；Korea JoongAng Daily,How to buy K-pop concert tickets for Korea（2024年9月）；The Fact，修正公演法解说（2026年9月14日）；Newsis，公演法修正案通过（2026年1月29日）；Korea Times,What K-pop concert venues will look like in 2027（2026年9月15日）；首尔市Media Hub，九一站新出口（2016年3月）、高尺巨蛋周边（2026年11月25日确认）、Jamboree演唱会交通措施（2023年8月）；韩国经济新闻，Inspire Arena（2025年1月23日）；Rurubu,Inspire Arena交通（2026年6月26日更新）；CBS NoCut News,Inspire Arena接驳车（2023年12月27日）；首尔市出租车费率（2026年10月14日更新）。 2026 年 11 月 26 日重新确认：<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">《公演法》第 4 条之 2、第 4 条之 4、第 41 条（国家法令信息中心，2026 年 2 月 27 日修正，公布 6 个月后施行）</a>;<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">Korea Times 2027 年场馆（2026 年 9 月 15 日）</a>;<a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">Korea Herald 首尔出租车费（2026 年 10 月 27 日）</a>;Wikipedia <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>、<a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>（容纳 15,000 人）。其余来源为前一版确认，这次没有重新打开。</p>
+<p class="sources">NOL World,interpark Global品牌更名公告（2025年11月24日）；PR Newswire,interpark Global更名为NOL World（2025年12月3日）；Byline Network,NOL World改版（2025年12月2日）；NOL World销售页，2026 KO1KEYZ 1st Fan Meeting in Seoul（2026年11月25日确认）；NOL World,KSPO DOME场馆指南（2026年11月25日确认）；NOL World App Store页面（2026年11月25日确认）；Korea JoongAng Daily,How to buy K-pop concert tickets for Korea（2024年9月）；The Fact，修正公演法解说（2026年9月14日）；Newsis，公演法修正案通过（2026年1月29日）；Korea Times,What K-pop concert venues will look like in 2027（2026年9月15日）；首尔市Media Hub，九一站新出口（2016年3月）、高尺巨蛋周边（2026年11月25日确认）、Jamboree演唱会交通措施（2023年8月）；韩国经济新闻，Inspire Arena（2025年1月23日）；Rurubu,Inspire Arena交通（2026年6月26日更新）；CBS NoCut News,Inspire Arena接驳车（2023年12月27日）；首尔市出租车费率（2026年10月14日更新）。 2026 年 11 月 26 日确认：<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EA%B3%B5%EC%97%B0%EB%B2%95" rel="noopener" target="_blank">《公演法》第 4 条之 2、第 4 条之 4、第 41 条（国家法令信息中心，2026 年 2 月 27 日修正，公布 6 个月后施行）</a>;<a href="https://www.koreatimes.co.kr/entertainment/k-pop/20260915/what-k-pop-concert-venues-will-look-like-in-2027" rel="noopener" target="_blank">Korea Times 2027 年场馆（2026 年 9 月 15 日）</a>;<a href="https://www.koreaherald.com/article/10915844" rel="noopener" target="_blank">Korea Herald 首尔出租车费（2026 年 10 月 27 日）</a>;Wikipedia <a href="https://en.wikipedia.org/wiki/KSPO_Dome" rel="noopener" target="_blank">KSPO Dome</a>、<a href="https://en.wikipedia.org/wiki/Inspire_Arena" rel="noopener" target="_blank">Inspire Arena</a>（容纳 15,000 人）。其余来源为前一版确认。</p>

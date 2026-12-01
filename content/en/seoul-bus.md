@@ -4,7 +4,7 @@ description: How to ride a Seoul city bus as a visitor, shown on real buses, rea
 lede: On at the front, off at the back, and tap your card both times. ₩1,500 a ride on blue and green buses.
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-bus" aria-hidden="true"></i>Show me the 5 steps</a><a class="tr-btn" href="#read-the-colour-first"><i class="ic ic-info" aria-hidden="true"></i>What the colours mean</a></div>
 
@@ -51,7 +51,7 @@ Take a window seat if there is one: Korea's tourism organisation counts the stre
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>Seoul says that if you don't tap off, the transfer chain breaks there, and the base fare you skipped is charged when you board the next bus or subway.</span></aside>
 
-<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>Done.</b> Our pick for the ending: you get off somewhere the subway doesn't reach, card tapped twice, and your next ride within 30 minutes costs no second base fare.</span></aside>
+<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>Done.</b> A good way to finish: you get off somewhere the subway doesn't reach, card tapped twice, and your next ride within 30 minutes costs no second base fare.</span></aside>
 
 ## Read the colour first
 
@@ -82,7 +82,7 @@ A transfer is not a new fare as long as you tapped off and board the next ride w
 
 City buses and airport limousine buses look like they belong together, but they are separate services.
 
-<ul class="tr-choose tr-compare"><li><i class="ic ic-bus" aria-hidden="true"></i><b>City bus</b><ul class="tr-kv"><li><b>Fare (adult)</b> ₩1,200–3,000</li><li><b>Ticket</b> Tap your card</li><li><b>Climate Card pass</b> Yes (not red buses)</li><li><b>Big suitcases</b> Not what it is for</li></ul></li><li><i class="ic ic-plane" aria-hidden="true"></i><b>Airport limousine bus</b><ul class="tr-kv"><li><b>Fare (adult)</b> ₩16,000–18,000 into Seoul</li><li><b>Ticket</b> Ticket from an airport kiosk or bus ticket counter; T-money accepted, but ticket holders board first</li><li><b>Climate Card pass</b> No</li><li><b>Big suitcases</b> Staff load up to 2 bags per person (28 in or smaller)</li></ul></li></ul>
+<ul class="tr-choose tr-compare"><li><i class="ic ic-bus" aria-hidden="true"></i><b>City bus</b><ul class="tr-kv"><li><b>Fare (adult)</b> ₩1,200–3,000</li><li><b>Ticket</b> Tap your card</li><li><b>Climate Card pass</b> Yes (not red buses)</li><li><b>Big suitcases</b> Not what it is for</li></ul></li><li><i class="ic ic-plane" aria-hidden="true"></i><b>Airport limousine bus</b><ul class="tr-kv"><li><b>Fare (adult)</b> ₩16,000–18,000 into Seoul</li><li><b>Ticket</b> Buy one at an airport kiosk or bus ticket counter; T-money accepted, but ticket holders board first</li><li><b>Climate Card pass</b> No</li><li><b>Big suitcases</b> Staff load up to 2 bags per person (28 in or smaller)</li></ul></li></ul>
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>Watch out for night numbers: the late-night airport buses (N6000, N6002, N6701, N6703) also start with N, but cost ₩17,000–18,000 and you buy a ticket. They are not the ₩2,500 city N buses.</span></aside>
 

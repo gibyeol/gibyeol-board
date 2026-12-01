@@ -5,7 +5,6 @@ lede: 如果你要從韓國飛往其他國家,上網通常用 eSIM 最方便,但
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 一眼判斷
@@ -80,4 +79,4 @@ eSIM 方便的原因很簡單:不用退卡針,不怕弄丟小小的 SIM 卡,現�
 - [Apple:iPhone 使用手冊 — 行動數據設定(數據漫遊)](https://support.apple.com/zh-tw/guide/iphone/iph3dd5f213/ios)(2026-11-27 確認)
 - [三星台灣:Galaxy eSIM(SIM 卡管理工具 → 新增 eSIM → 掃描 QR 碼)](https://www.samsung.com/tw/support/mobile-devices/galaxy-esim-and-supported-network-carriers/)(2026-11-27 確認)
 - [三星英國:開啟或關閉數據漫遊](https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/)、[切換雙 SIM 卡](https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/)(英文,選單名稱為我們翻譯,2026-11-27 確認)
-- 未能確認:Yesim 方案、安裝說明、退款(網站擋下自動連線);三星電子服務(samsungsvc.co.kr)兩個頁面(2026-11-27 維護中)
+- 這裡沒有介紹:Yesim 方案、安裝說明、退款條件。購買前請在 Yesim 頁面確認。

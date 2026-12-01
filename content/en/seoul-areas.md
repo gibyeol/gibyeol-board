@@ -4,14 +4,13 @@ description: Myeongdong, Hongdae, Seoul Station, Jongno, Dongdaemun, Seongsu or 
 lede: For most first trips, stay in Myeongdong, Hongdae or by Seoul Station. All three have a direct ride from the airport, so start there and only move if your trip has a clear reason.
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## Arrival day and the last morning
 
 Picture arrival day first, because that is where the area choice shows. Stay in Myeongdong and limousine bus 6001 takes you from the airport to Myeongdong Station in about 1 hour 20 minutes, onto the street where visitors do most of their shopping. Stay in Hongdae and the AREX all-stop train runs to Hongik Univ. in about an hour, no change.
 
-Our pick for the ending is the last morning by Seoul Station: you check in and drop your bags at the station's city airport terminal, then ride the AREX Express nonstop to the airport in 43 minutes with your suitcase already on its way.
+A good way to finish your trip is the last morning by Seoul Station: you check in and drop your bags at the station's city airport terminal, then ride the AREX Express nonstop to the airport in 43 minutes with your suitcase already on its way.
 
 {{fig:seoul-areas-1|Where the seven areas sit (schematic, not to scale)}}
 
@@ -92,4 +91,4 @@ We left out Itaewon, Yeouido, Jamsil and Sinchon. They're fine, but this page co
 
 ## Sources
 
-<p class="sources">Opened 26 November 2026 (KST): Visit Seoul, <a href="https://english.visitseoul.net/airport-to-seoul" rel="noopener" target="_blank">Airport to Seoul</a> (times as of June 2026, bus routes by area); Incheon Airport, <a href="https://www.airport.kr/" rel="noopener" target="_blank">city airport terminals</a> (airport.kr: ap_ko/893/subview.do) (Seoul Station B2, hours, deadlines, Express passengers only). The all-stop fare to Hongik Univ. follows AREX's <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">fare page</a> as checked for our airport guide on 26 November 2026 (Visit Seoul lists "from 4,750 won"). Not re-opened, checked 25 November 2026: Incheon Airport, <a href="https://www.airport.kr/" rel="noopener" target="_blank">late-night buses</a> (airport.kr: ap_en/1507/subview.do); Airport Limousine, <a href="https://airportlimousine.co.kr/en/sub/sub01_01_city.php" rel="noopener" target="_blank">route list</a>; Korea Herald, foreign visitors and card spending by district (13 September 2026); Korea Times, Myeong-dong flagship stores (5 June 2026), Dongdaemun (8 October 2025), Halloween crowds (31 October 2026), K-pop venues (15 September 2026); Asia Business Daily, Hipjiro (3 December 2025); Korea.net, Seongsu-dong (24 August 2023).</p>
+<p class="sources">Opened 26 November 2026 (KST): Visit Seoul, <a href="https://english.visitseoul.net/airport-to-seoul" rel="noopener" target="_blank">Airport to Seoul</a> (times as of June 2026, bus routes by area); Incheon Airport, <a href="https://www.airport.kr/" rel="noopener" target="_blank">city airport terminals</a> (airport.kr: ap_ko/893/subview.do) (Seoul Station B2, hours, deadlines, Express passengers only). The all-stop fare to Hongik Univ. follows AREX's <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">fare page</a> as checked for our airport guide on 26 November 2026 (Visit Seoul lists "from 4,750 won"). Checked 25 November 2026: Incheon Airport, <a href="https://www.airport.kr/" rel="noopener" target="_blank">late-night buses</a> (airport.kr: ap_en/1507/subview.do); Airport Limousine, <a href="https://airportlimousine.co.kr/en/sub/sub01_01_city.php" rel="noopener" target="_blank">route list</a>; Korea Herald, foreign visitors and card spending by district (13 September 2026); Korea Times, Myeong-dong flagship stores (5 June 2026), Dongdaemun (8 October 2025), Halloween crowds (31 October 2026), K-pop venues (15 September 2026); Asia Business Daily, Hipjiro (3 December 2025); Korea.net, Seongsu-dong (24 August 2023).</p>

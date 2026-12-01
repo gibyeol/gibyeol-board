@@ -2,7 +2,6 @@
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
 updated: 2026-11-30
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## What Nadri collects
@@ -25,4 +24,4 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-We will update this page before adding analytics or advertising, and say what changes. Last change: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30). Before that: removed the Skimlinks shopping affiliate script (2026-11-29).
+The visit statistics above are already in use. We will update this page before adding any other analytics tool or advertising, and say what changes. Last change: made clear that the visit statistics are already in use (2026-12-01). Before that: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).

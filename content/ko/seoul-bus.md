@@ -4,7 +4,7 @@ description: 서울 시내버스 타는 법을 실제 버스·단말기·정류�
 lede: 앞문으로 타고 뒷문으로 내리고, 카드는 두 번 찍기. 파랑·초록 버스는 1,500원.
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#따라-하기"><i class="ic ic-bus" aria-hidden="true"></i>5단계 바로 보기</a><a class="tr-btn" href="#먼저-색깔을-봐요"><i class="ic ic-info" aria-hidden="true"></i>버스 색깔의 뜻</a></div>
 
@@ -51,7 +51,7 @@ approved: 2026-12-01
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>서울시 안내로는 하차 태그를 안 하면 그 수단부터 환승이 끊기고, 다음 버스나 지하철을 탈 때 덜 낸 기본요금이 붙어요.</span></aside>
 
-<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>끝.</b> 우리가 고른 끝 장면: 지하철이 안 닿는 곳에서 두 번 태그하고 내렸고, 30분 안에 다음 걸 타면 기본요금을 또 안 낸다는 것까지 아는 거예요.</span></aside>
+<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>끝.</b> 마무리: 지하철이 안 닿는 곳에서 두 번 태그하고 내렸고, 30분 안에 다음 걸 타면 기본요금을 또 안 낸다는 것까지 아는 거예요.</span></aside>
 
 ## 먼저 색깔을 봐요
 

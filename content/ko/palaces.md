@@ -4,7 +4,6 @@ description: 궁 하나만 고른다면 어디인지, 관람료와 통합관람�
 lede: 반나절뿐이라면 아침에 경복궁, 오후 5시 전에 북촌, 거기까지만 해도 충분해요. 관람료는 1,000~3,000원이라 돈보다 쉬는 날과 겨울 관람 시간을 기준으로 계획하세요.
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 경복궁의 아침
@@ -17,7 +16,7 @@ modified: 2026-12-01
 
 [내 이름, 나라별로](/ko/name/)에 Sophia처럼 '지혜'를 뜻하는 이름을 넣으면, 그 이름의 이야기가 경복궁까지 이어져요.
 
-끝 장면은 저녁, 다른 궁으로 골랐어요. 덕수궁과 창경궁은 21시까지 열려 있어서(입장 마감 20시) 야간 관람을 예약하지 않아도 어두워진 궁을 걸을 수 있어요.
+마무리는 저녁에 다른 궁으로. 덕수궁과 창경궁은 21시까지 열려 있어서(입장 마감 20시) 야간 관람을 예약하지 않아도 어두워진 궁을 걸을 수 있어요.
 
 ## 한 줄 판단
 
@@ -28,7 +27,7 @@ modified: 2026-12-01
 | 조용하고 푸른 곳 | 창덕궁 후원 예약 | 해설사 동행, 회차당 100명, 절반은 온라인으로 나가요 |
 | 세 곳 이상 갈 계획 | 6,000원 통합관람권 | 다섯 곳을 따로 사는 것보다 싸고 6개월 동안 써요 |
 
-세 가지를 골랐어요. 규모는 경복궁, 색다른 경험은 후원, 끝 장면은 저녁의 궁. **건너뛰어도 되는 사람:** 예전에 궁을 한 곳 봤다면 다른 궁은 겉보기에 비슷하게 느껴질 수 있어요. 확실히 다른 건 창덕궁 후원이에요.
+세 가지를 골랐어요. 규모는 경복궁, 색다른 경험은 후원, 마무리는 저녁의 궁. **건너뛰어도 되는 사람:** 예전에 궁을 한 곳 봤다면 다른 궁은 겉보기에 비슷하게 느껴질 수 있어요. 확실히 다른 건 창덕궁 후원이에요.
 
 ## 요일별로 열린 곳
 
@@ -111,4 +110,4 @@ modified: 2026-12-01
 
 ## 출처
 
-<p class="sources">2026년 11월 26일(한국 시간)에 열어 봄: 한국관광공사 VisitKorea <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740" rel="noopener" target="_blank">경복궁</a>, <a href="https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399" rel="noopener" target="_blank">창덕궁</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111553" rel="noopener" target="_blank">창경궁</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110650" rel="noopener" target="_blank">덕수궁</a>, <a href="https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351" rel="noopener" target="_blank">종묘</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891" rel="noopener" target="_blank">국립중앙박물관</a>(관람 시간, 휴관일, 관람료); 내 손안에 서울 <a href="https://mediahub.seoul.go.kr/archives/2017802" rel="noopener" target="_blank">수문장 교대의식</a>(2026년 4월 17일), <a href="https://mediahub.seoul.go.kr/archives/2011526" rel="noopener" target="_blank">통합관람권</a>(2024년 6월 25일)·<a href="https://mediahub.seoul.go.kr/archives/2015853" rel="noopener" target="_blank">같은 주제</a>(2025년 10월 16일), <a href="https://mediahub.seoul.go.kr/archives/2014075" rel="noopener" target="_blank">창덕궁 후원</a>(2025년 4월 17일), <a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">창덕궁</a>(2026년 8월 26일), <a href="https://mediahub.seoul.go.kr/archives/2019035" rel="noopener" target="_blank">종묘</a>(2026년 8월 14일); 코리아헤럴드 <a href="https://www.koreaherald.com/article/10834208" rel="noopener" target="_blank">관람료 인상 계획</a>(2026년 8월 7일), <a href="https://www.koreaherald.com/article/10867897" rel="noopener" target="_blank">관람료 공청회와 무료 대상</a>(2026년 9월 9일), <a href="https://www.koreaherald.com/article/10726703" rel="noopener" target="_blank">한복 기준 논란</a>(2026년 4월 27일); 서울시 <a href="https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/" rel="noopener" target="_blank">북촌 방문 제한 안내</a>; 위키백과 <a href="https://en.wikipedia.org/wiki/Gyeongbokgung" rel="noopener" target="_blank">경복궁</a>(배치와 문의 역사). 다시 열지 못함(공식 누리집과 일부 언론사가 확인 도구를 막음): 국가유산청 한복 착용자 무료 관람 기준과 궁·능 관람 규정(2026년 2월 5일 개정, 2026년 11월 25일 확인), 연합뉴스 인상 연기(2026년 10월 8일), 세계일보 수요일 무료(2026년 5월 27일), 코리아타임스 북촌 예외 대상(2025년 2월 28일).</p>
+<p class="sources">2026년 11월 26일(한국 시간)에 열어 봄: 한국관광공사 VisitKorea <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=87740" rel="noopener" target="_blank">경복궁</a>, <a href="https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94399" rel="noopener" target="_blank">창덕궁</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111553" rel="noopener" target="_blank">창경궁</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110650" rel="noopener" target="_blank">덕수궁</a>, <a href="https://english.visitkorea.or.kr/enu/ATR/SI_EN_3_1_1_1.jsp?cid=264351" rel="noopener" target="_blank">종묘</a>, <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=83891" rel="noopener" target="_blank">국립중앙박물관</a>(관람 시간, 휴관일, 관람료); 내 손안에 서울 <a href="https://mediahub.seoul.go.kr/archives/2017802" rel="noopener" target="_blank">수문장 교대의식</a>(2026년 4월 17일), <a href="https://mediahub.seoul.go.kr/archives/2011526" rel="noopener" target="_blank">통합관람권</a>(2024년 6월 25일)·<a href="https://mediahub.seoul.go.kr/archives/2015853" rel="noopener" target="_blank">같은 주제</a>(2025년 10월 16일), <a href="https://mediahub.seoul.go.kr/archives/2014075" rel="noopener" target="_blank">창덕궁 후원</a>(2025년 4월 17일), <a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">창덕궁</a>(2026년 8월 26일), <a href="https://mediahub.seoul.go.kr/archives/2019035" rel="noopener" target="_blank">종묘</a>(2026년 8월 14일); 코리아헤럴드 <a href="https://www.koreaherald.com/article/10834208" rel="noopener" target="_blank">관람료 인상 계획</a>(2026년 8월 7일), <a href="https://www.koreaherald.com/article/10867897" rel="noopener" target="_blank">관람료 공청회와 무료 대상</a>(2026년 9월 9일), <a href="https://www.koreaherald.com/article/10726703" rel="noopener" target="_blank">한복 기준 논란</a>(2026년 4월 27일); 서울시 <a href="https://english.seoul.go.kr/notice-on-restrictions-for-tourist-visits-to-bukchon-special-management-area-effective-from-november-2024/" rel="noopener" target="_blank">북촌 방문 제한 안내</a>; 위키백과 <a href="https://en.wikipedia.org/wiki/Gyeongbokgung" rel="noopener" target="_blank">경복궁</a>(배치와 문의 역사). 앞서 확인한 것: 국가유산청 한복 착용자 무료 관람 기준과 궁·능 관람 규정(2026년 2월 5일 개정, 2026년 11월 25일 확인), 연합뉴스 인상 연기(2026년 10월 8일), 세계일보 수요일 무료(2026년 5월 27일), 코리아타임스 북촌 예외 대상(2025년 2월 28일).</p>

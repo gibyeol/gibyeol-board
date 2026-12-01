@@ -4,12 +4,11 @@ description: 首尔地铁与公交车怎么搭、票价多少、末班车后怎�
 lede: 我们的建议：出行主力是地铁，公交车只要记得下车刷卡就很好用，打车 App 是深夜的备选。第一次搭车前准备好有充值的交通卡，几乎不会出错。
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 第一次搭车
 
-城市打开的瞬间，是第一次刷卡：卡片碰上闸机，屏幕跳出余额，就进站了。跟着路线号码走到站台，不出闸机直接换乘，在地图 App 选好的号码出口刷卡出站。第一天的结尾，我们建议这样：搭公交车回酒店，下车时再刷一次；下一趟只要在换乘时间内，就不会再付一次基本票价。第一次搭的话，就照这个顺序做。
+城市打开的瞬间，是第一次刷卡：卡片碰上闸机，屏幕跳出余额，就进站了。跟着路线号码走到站台，不出闸机直接换乘，在地图 App 选好的号码出口刷卡出站。第一天建议这样收尾：搭公交车回酒店，下车时再刷一次；下一趟只要在换乘时间内，就不会再付一次基本票价。第一次搭的话，就照这个顺序做。
 
 ## 先说结论
 
@@ -104,4 +103,4 @@ modified: 2026-12-01
 
 ## 资料来源
 
-<p class="sources">2026年11月26日查阅：首尔市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票价与换乘</a>（2025年7月11日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市区公交车体系与票价</a>（2026年3月9日更新）、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">无现金公交车路线（2026年1月）</a>（2026年3月6日更新）、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜公交车</a>（2026年3月20日更新）、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">气候同行卡短期券</a>（2026年10月12日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">出租车费率</a>（2026年10月14日更新）；机场铁路 <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圈票价规则</a>；k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store 信息</a>（Kakao Mobility）；The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地铁售票机接受海外卡</a>（2026年3月16日）、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年起首尔公交车可刷海外卡</a>（2026年9月18日）。这次未能重新打开的：首尔市海外卡交通支付规划（2025年10月16日）、首尔市媒体中心深夜地铁（2022年5月30日）与气候同行通行证推出（2026年8月27日）、首尔市首末班车调整方案（2025年5月27日）、亚洲经济票价上调（2025年6月28日）与 k.ride（2025年3月27日）、首尔市媒体中心气候同行卡观光券（2024年10月）与无现金公交车（2024年2月15日）、Digital Daily 外国旅客付款不便（2026年9月15日）、Insight 2026年春节交通延长（2026年2月9日）。</p>
+<p class="sources">2026年11月26日查阅：首尔市 <a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票价与换乘</a>（2025年7月11日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1706" rel="noopener" target="_blank">市区公交车体系与票价</a>（2026年3月9日更新）、<a href="https://news.seoul.go.kr/traffic/archives/508898" rel="noopener" target="_blank">无现金公交车路线（2026年1月）</a>（2026年3月6日更新）、<a href="https://news.seoul.go.kr/traffic/archives/27974" rel="noopener" target="_blank">深夜公交车</a>（2026年3月20日更新）、<a href="https://news.seoul.go.kr/traffic/archives/category/public-news_c1/climate-accompany-card_c1/card-climate_accompany_card" rel="noopener" target="_blank">气候同行卡短期券</a>（2026年10月12日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1659" rel="noopener" target="_blank">出租车费率</a>（2026年10月14日更新）；机场铁路 <a href="https://www.airportrailroad.com/train/normal/fare" rel="noopener" target="_blank">首都圈票价规则</a>；k.ride <a href="https://apps.apple.com/us/app/id6474654222" rel="noopener" target="_blank">App Store 信息</a>（Kakao Mobility）；The Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地铁售票机接受海外卡</a>（2026年3月16日）、<a href="https://www.koreaherald.com/article/10878189" rel="noopener" target="_blank">2027年起首尔公交车可刷海外卡</a>（2026年9月18日）。先前查证的：首尔市海外卡交通支付规划（2025年10月16日）、首尔市媒体中心深夜地铁（2022年5月30日）与气候同行通行证推出（2026年8月27日）、首尔市首末班车调整方案（2025年5月27日）、亚洲经济票价上调（2025年6月28日）与 k.ride（2025年3月27日）、首尔市媒体中心气候同行卡观光券（2024年10月）与无现金公交车（2024年2月15日）、Digital Daily 外国旅客付款不便（2026年9月15日）、Insight 2026年春节交通延长（2026年2月9日）。</p>

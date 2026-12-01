@@ -4,7 +4,7 @@ description: ソウルの市内バスの乗り方を、実際のバス・読み�
 lede: 前から乗って後ろから降り、カードは2回タッチ。青と緑のバスは1,500ウォン。
 section: transport
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#手順"><i class="ic ic-bus" aria-hidden="true"></i>5ステップを見る</a><a class="tr-btn" href="#まず色を見る"><i class="ic ic-info" aria-hidden="true"></i>バスの色の意味</a></div>
 
@@ -51,7 +51,7 @@ approved: 2026-12-01
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>ソウル市の案内では、降車タッチをしないとその時点で乗り換えが切れ、次のバスや地下鉄に乗るときに払っていなかった基本運賃が加算されます。</span></aside>
 
-<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>完了。</b>私たちが選ぶ最後の場面:地下鉄では行けない場所で、2回タッチして降りること。30分以内に次に乗れば、基本運賃はもう一度かかりません。</span></aside>
+<aside class="tr-note ok"><i class="ic ic-circle-check" aria-hidden="true"></i><span><b>完了。</b>おすすめの締めくくり:地下鉄では行けない場所で、2回タッチして降りること。30分以内に次に乗れば、基本運賃はもう一度かかりません。</span></aside>
 
 ## まず色を見る
 

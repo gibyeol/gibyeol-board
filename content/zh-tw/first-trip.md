@@ -3,13 +3,12 @@ title: 第一次去韓國首爾4天3夜行程:照著走就不會累垮的排法
 description: 第一次去首爾的4天3夜行程骨架:抵達日、古宮與北村、一個商圈、回程日,附5天4夜和3天怎麼改。古宮休館日與開放時間2026年11月確認。
 lede: 4天3夜其實是2個整天加2個半天,每個整天只排一個區域。第一次去最常見的失敗是第一天塞太滿,所以我們的第一天幾乎是空的。
 section: seoul
-approved: 2026-12-01
 updated: 2026-11-26
 modified: 2026-12-01
 ---
 ## 這份行程要守住的一天
 
-Day 2,早上 9 點前一點。從安國站 3 號出口出來走約 5 分鐘就是昌德宮,9 點開門。逛完古宮,旁邊的北村巷弄從 10 點開放給觀光客。到了 17 點,紅色區域的開放時間結束,被稱為「北村守護者」的工作人員會在巷弄裡巡走,提醒遊客該離開了。這份行程的其他部分,都是為了守住這一天:前面是刻意留白的抵達日,後面是一個商圈。旅程的最後一幕,我們選的不是再多一個景點,而是 Day 4 在飯店附近慢慢吃的早餐。
+Day 2,早上 9 點前一點。從安國站 3 號出口出來走約 5 分鐘就是昌德宮,9 點開門。逛完古宮,旁邊的北村巷弄從 10 點開放給觀光客。到了 17 點,紅色區域的開放時間結束,被稱為「北村守護者」的工作人員會在巷弄裡巡走,提醒遊客該離開了。這份行程的其他部分,都是為了守住這一天:前面是刻意留白的抵達日,後面是一個商圈。旅程最後,建議不是再多一個景點,而是 Day 4 在飯店附近慢慢吃的早餐。
 
 ## 先講結論
 
@@ -88,4 +87,4 @@ Day 2,早上 9 點前一點。從安國站 3 號出口出來走約 5 分鐘就�
 
 ## 資料來源
 
-<p class="sources">首爾市 Mediahub:<a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">古宮休館日與景福宮11月開放時間</a>(2026年11月3日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌德宮開放時間、門票、後苑與安國站 3 號出口</a>(2026年8月26日)、<a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">N首爾塔開放時間與巴士</a>(2025年8月8日)。韓聯社(Daum),<a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">古宮門票與免費對象</a>(2026年8月5日)。韓國時報,<a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">門票調漲時間未定、韓服免費檢討中</a>(2026年10月8日)、<a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">北村開放時間與傍晚巡邏</a>(2026年2月15日)。以上於2026年11月26日重新查閱;韓聯社(Daum)報導本次未重新查閱。春節日期、機場與回程資訊:見各篇連結的 Nadri 指南與其資料來源。</p>
+<p class="sources">首爾市 Mediahub:<a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">古宮休館日與景福宮11月開放時間</a>(2026年11月3日)、<a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">昌德宮開放時間、門票、後苑與安國站 3 號出口</a>(2026年8月26日)、<a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">N首爾塔開放時間與巴士</a>(2025年8月8日)。韓聯社(Daum),<a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">古宮門票與免費對象</a>(2026年8月5日)。韓國時報,<a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">門票調漲時間未定、韓服免費檢討中</a>(2026年10月8日)、<a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">北村開放時間與傍晚巡邏</a>(2026年2月15日)。以上於2026年11月26日查閱;韓聯社(Daum)報導為更早查閱。春節日期、機場與回程資訊:見各篇連結的 Nadri 指南與其資料來源。</p>

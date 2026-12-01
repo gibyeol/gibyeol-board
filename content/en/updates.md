@@ -2,20 +2,23 @@
 title: Updates
 description: What changed on Nadri and when. Every rule change we catch, and every reader report we act on, is logged here.
 lede: Korean entry, tax and transit rules change often. When we re-check a guide or a reader tells us something changed, it goes here with the date.
-approved: 2026-12-01
 updated: 2026-11-30
 report: no
+modified: 2026-12-01
 ---
 ## How we keep guides current
 
 - Every guide shows the date it was last checked against official sources.
-- Each guide ends with a **Report an update** button. It opens an email with the page address already filled in. Tell us what changed and, if you can, where you saw it.
+- Each guide ends with a box that asks "Is anything on this page wrong or missing?" Tap **Tell us**, pick what it is about, and write what changed and, if you can, where you saw it. The page address is sent with it, and no name or email is needed.
 - We re-check reports against the official source before changing anything, and log the change below.
 
 ## Log
 
 | Date | Page | What changed |
 |---|---|---|
+| 2026-12-01 | Trip planner | New: answer 5 questions and compare 3 Seoul plans. Added to the main menu |
+| 2026-12-01 | Your name | Result lines that showed only in English are now in Korean, Japanese and Chinese, including Simplified Chinese |
+| 2026-12-01 | Site | Every page is now also available in Simplified Chinese |
 | 2026-11-30 | Site | Moved to nadri.net |
 | 2026-11-26 | Duty-free, Palaces, e-Arrival Card, Before you go | Corrected: Incheon duty-free pickup counters (Terminal 2 counters are on 2F; no Terminal 1 East counter), Gyeongbokgung winter last entry 16:00, K-ETA exemption extended to 31 December 2027 (notice of 23 November) |
 | 2026-11-26 | New guides | Seoul subway, Seoul buses, Daiso, Shopping streets (Myeongdong, Seongsu, Hongdae), How to choose K-beauty |

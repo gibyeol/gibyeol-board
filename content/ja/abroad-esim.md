@@ -5,7 +5,6 @@ lede: 韓国から別の国へ飛ぶなら、データはeSIMがいちばん楽�
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## ひと目で判断
@@ -80,4 +79,4 @@ eSIMが楽な理由はシンプルです。SIMピンも、小さなSIMをなく�
 - [Apple:iPhoneユーザガイド — モバイルデータ通信の設定(データローミング)](https://support.apple.com/ja-jp/guide/iphone/iph3dd5f213/ios)(2026-11-27確認)
 - [Samsung Japan:Galaxy eSIM(SIMマネージャー → eSIMを追加 → QRコードをスキャン)](https://www.samsung.com/jp/support/mobile-devices/galaxy-esim-and-supported-network-carriers/)(2026-11-27確認)
 - [Samsung UK:データローミングのオン・オフ](https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/)、[デュアルSIMの切り替え](https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/)(英語、メニュー名は私たちが訳したもの、2026-11-27確認)
-- 確認できなかったもの:Yesimのプラン・インストール案内・返金(サイトが自動アクセスを遮断)、サムスン電子サービス(samsungsvc.co.kr)の2ページ(2026-11-27はメンテナンス中)
+- ここで扱っていないもの:Yesimのプラン・インストール案内・返金条件。買う前にYesimのページで確認してください。

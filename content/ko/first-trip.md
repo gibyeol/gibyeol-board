@@ -4,12 +4,11 @@ description: 서울이 처음일 때 따라가기 좋은 날짜별 일정. 도�
 lede: 3박 4일은 온종일 이틀과 반나절 이틀로 보고, 온종일인 날엔 지역을 하나만 넣는 게 맞다고 봐요. 첫 여행에서 제일 흔한 실수는 도착일을 꽉 채우는 거라, 이 일정의 첫날은 거의 비어 있어요.
 section: seoul
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 이 일정이 지키려는 하루
 
-2일차, 아침 9시 조금 전. 안국역 3번 출구로 나와 5분쯤 걸으면 창덕궁이에요. 문은 9시에 열려요. 궁궐을 보고 나면 바로 옆 북촌 골목은 10시부터 관광객이 들어갈 수 있어요. 17시가 되면 레드존의 방문 시간이 끝나고, '북촌 지킴이'라고 불리는 직원들이 골목을 돌며 방문객에게 나갈 시간이라고 알려요. 이 일정의 나머지는 이 하루를 지키려고 있어요. 그 앞엔 비워 둔 도착일, 그 뒤엔 동네 하나. 여행의 마지막 장면으로는 구경거리 하나 더가 아니라, 4일차 숙소 근처의 느긋한 아침을 골랐어요.
+2일차, 아침 9시 조금 전. 안국역 3번 출구로 나와 5분쯤 걸으면 창덕궁이에요. 문은 9시에 열려요. 궁궐을 보고 나면 바로 옆 북촌 골목은 10시부터 관광객이 들어갈 수 있어요. 17시가 되면 레드존의 방문 시간이 끝나고, '북촌 지킴이'라고 불리는 직원들이 골목을 돌며 방문객에게 나갈 시간이라고 알려요. 이 일정의 나머지는 이 하루를 지키려고 있어요. 그 앞엔 비워 둔 도착일, 그 뒤엔 동네 하나. 여행 마무리로는 구경거리 하나 더가 아니라, 4일차 숙소 근처의 느긋한 아침을 골랐어요.
 
 ## 한 줄 판단
 
@@ -88,4 +87,4 @@ modified: 2026-12-01
 
 ## 출처
 
-<p class="sources">서울시 미디어허브: <a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">궁궐 휴궁일과 경복궁 11월 관람 시간</a>(2026-11-03), <a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">창덕궁 관람 시간·관람료·후원·안국역 3번 출구</a>(2026-08-26), <a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">N서울타워 운영 시간과 버스</a>(2025-08-08). 연합뉴스(다음), <a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">궁궐 관람료와 무료 대상</a>(2026-08-05). 코리아타임스, <a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">관람료 인상 시기 미정, 한복 무료 재검토</a>(2026-10-08), <a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">북촌 방문 시간과 저녁 순찰</a>(2026-02-15). 위 자료는 2026-11-26에 다시 열어 확인했고, 연합뉴스(다음) 기사는 이번에 다시 열지 못했어요. 설 연휴 날짜, 공항·출국일 정보: 링크한 나드리 가이드와 그 출처.</p>
+<p class="sources">서울시 미디어허브: <a href="https://mediahub.seoul.go.kr/archives/2019908" rel="noopener" target="_blank">궁궐 휴궁일과 경복궁 11월 관람 시간</a>(2026-11-03), <a href="https://mediahub.seoul.go.kr/archives/2019140" rel="noopener" target="_blank">창덕궁 관람 시간·관람료·후원·안국역 3번 출구</a>(2026-08-26), <a href="https://mediahub.seoul.go.kr/archives/2015206" rel="noopener" target="_blank">N서울타워 운영 시간과 버스</a>(2025-08-08). 연합뉴스(다음), <a href="https://v.daum.net/v/20260805160024288" rel="noopener" target="_blank">궁궐 관람료와 무료 대상</a>(2026-08-05). 코리아타임스, <a href="https://www.koreatimes.co.kr/southkorea/20261008/govt-undecided-on-plan-to-raise-admission-fees-to-royal-palaces-tombs" rel="noopener" target="_blank">관람료 인상 시기 미정, 한복 무료 재검토</a>(2026-10-08), <a href="https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20260215/why-seouls-bukchon-hanok-village-now-closes-to-tourists-after-5-pm/" rel="noopener" target="_blank">북촌 방문 시간과 저녁 순찰</a>(2026-02-15). 위 자료는 2026-11-26에 확인했고, 연합뉴스(다음) 기사는 그 전에 확인했어요. 설 연휴 날짜, 공항·출국일 정보: 링크한 나드리 가이드와 그 출처.</p>

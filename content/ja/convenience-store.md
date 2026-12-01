@@ -5,7 +5,6 @@ lede: コンビニは旅行中いちばんよく入る店です。交通カー�
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>T-moneyを買ってチャージ</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>24時間の店を探す</a></div>
@@ -22,9 +21,9 @@ modified: 2026-12-01
 
 <h2 id="find">1. 近くのコンビニを探し、24時間か確かめる</h2>
 
-大手は**CU、GS25、セブン-イレブン、emart24**の4つ(上の写真)。2026年4月の報道(CEOスコアデイリー)によると、2025年末で4社合わせて53,266店でした(この出典は今日再確認できず、2026年11月25日の確認内容です)。不採算店の整理で1年に3%近く減りましたが、都市なら少し歩けば1軒は見つかります。
+大手は**CU、GS25、セブン-イレブン、emart24**の4つ(上の写真)。2026年4月の報道(CEOスコアデイリー)によると、2025年末で4社合わせて53,266店でした(2026年11月25日確認)。不採算店の整理で1年に3%近く減りましたが、都市なら少し歩けば1軒は見つかります。
 
-ただし全部が24時間ではありません。2025年12月の報道(マネートゥデイ、今日は再確認できず)によると、2025年6月時点で24時間営業は42,791店、全体の約78%でした。今の数字は違うかもしれません。残りの5軒に1軒ほどは24時間営業ではありません。探し方はこうです。
+ただし全部が24時間ではありません。2025年12月の報道(マネートゥデイ、2026年11月25日確認)によると、2025年6月時点で24時間営業は42,791店、全体の約78%でした。今の数字は違うかもしれません。残りの5軒に1軒ほどは24時間営業ではありません。探し方はこうです。
 
 1. **検索:** 地図アプリ(例:NAVER Map・カカオマップ)で「편의점」(コンビニ)や「CU」「GS25」を検索します。地図アプリの入れ方・使い方:[地図アプリを開く](/ja/seoul-subway/#map-app)
 2. **営業時間:** 近くの店を押して営業時間を確認します。深夜なら24時間か必ず見ます。
@@ -145,7 +144,7 @@ T-moneyは地下鉄・バスに乗るチャージ式交通カード。GS25、CU�
 
 <details class="tr-more"><summary><i class="ic ic-calendar-check" aria-hidden="true"></i>初めての旅で立ち寄る3回</summary>
 
-初日:レジにT-moneyカードとウォンの現金を出して金額を言えば、地下鉄に乗る準備は完了。寒い夜:明日の古宮散歩用のカイロとカップラーメン。最後の一回として私たちが選んだのは、帰国の日の朝、忘れ物を買い、T-moneyの残高を払い戻しに寄る場面です。
+初日:レジにT-moneyカードとウォンの現金を出して金額を言えば、地下鉄に乗る準備は完了。寒い夜:明日の古宮散歩用のカイロとカップラーメン。最後の一回は、帰国の日の朝に。忘れ物を買い、T-moneyの残高を払い戻しに寄るのがおすすめです。
 
 **出発前に:** チャージ用のウォン現金を少し、ビールを買うならパスポートも。食事付きのパッケージツアーで交通カードもチャージ済みなら、お酒の年齢以外は飛ばしてかまいません。
 
@@ -165,7 +164,7 @@ T-moneyは地下鉄・バスに乗るチャージ式交通カード。GS25、CU�
 
 <p class="sources">2026年11月26日に開いて確認(cu.bgfretail.comは午後に接続が許可されてから開きました):CU<a href="https://cu.bgfretail.com/service/tax_info.do?category=service&amp;depth3=19" rel="noopener" target="_blank">Tax-Refund(即時還付)案内</a>(運営店ステッカー、最大7%、15,000〜999,999ウォン、対象外商品、パスポート原本・モバイルパスポート)・<a href="https://cu.bgfretail.com/service/traffic_info.do?category=service&amp;depth3=3" rel="noopener" target="_blank">交通カード案内</a>(全店でT-moneyチャージ)・<a href="https://cu.bgfretail.com/service/ticket_info.do?category=service&amp;depth3=2" rel="noopener" target="_blank">ATM</a>・<a href="https://cu.bgfretail.com/service/frugal_info.do?category=service&amp;depth3=9" rel="noopener" target="_blank">モバイルバッテリーレンタル</a>・<a href="https://cu.bgfretail.com/store/list.do?category=store" rel="noopener" target="_blank">店舗検索</a>(24時間・ATMの絞り込み)・<a href="https://cu.bgfretail.com/event/plus.do" rel="noopener" target="_blank">イベント商品</a>(1+1・2+1、早期売り切れ);国家法令情報センター<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%BD%EC%82%AC%EB%B2%95" rel="noopener" target="_blank">薬事法</a>第44条の2(2026年11月12日施行:20品目以内、24時間年中無休の店)・<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95" rel="noopener" target="_blank">青少年保護法</a>第2条(19歳になる年の1月1日);VISITKOREA<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663" rel="noopener" target="_blank">Transportation Cards</a>(2026年8月更新:コンビニで販売・チャージ、3,000〜5,000ウォン、券売機で最大50万ウォン、コンビニでの払い戻しと5万ウォン超はT-money Town);T-money<a href="https://www.tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev" rel="noopener" target="_blank">外国人専用カード</a>(TMONEY TRAVEL CARD 4,000ウォン、コンビニ);App Store<a href="https://apps.apple.com/us/app/-/id1470361790" rel="noopener" target="_blank">モバイルT-money</a>の開発者返信(Foreignerボタン、Mastercard・アメックス・銀聯・JCB);ソウル市<a href="https://news.seoul.go.kr/traffic/archives/515573" rel="noopener" target="_blank">2025年 外国人の交通決済改善</a>(現金での購入・チャージ、Androidのコリアツアーカードアプリ)・<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">2026年3月16日発表</a>(273駅440台、気候同行カード・1回券、3.7%);コリア・ヘラルド<a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">空港鉄道のチャージ済みT-money</a>(2026年11月24日)・<a href="https://www.koreaherald.com/article/3279412" rel="noopener" target="_blank">CU弘大サンサン店のラーメン店</a>(2023年12月11日、2024年12月23日更新:900ウォン、調理機3台、2016年から);コリアネット<a href="https://www.korea.net/NewsFocus/FoodTravel/view?articleId=249125" rel="noopener" target="_blank">ラーメン図書館</a>(2024年3月20日:約230種、容器・バーコード・スタートボタン、英中日の案内、5袋超で50%引き)。</p>
 
-<p class="sources">今回は再確認できず(確認ツールから接続がブロック)、2026年11月25日の確認内容を維持:CEOスコアデイリー(店舗数、2026年4月7日);マネートゥデイ(24時間営業店数、2025年12月21日);亜洲経済(冬の売上、2026年1月22日);アジア経済(CUのラーメン特化店、2025年4月22日;月替わりの行事、2025年1月12日);sidae.com(1+1の単価、2025年3月26日);SBS Biz(T-moneyのチャージ方法、2026年3月19日);コリア・タイムズ(T-moneyはウォンでチャージ、2025年4月23日);<a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFGカード韓国ガイド</a>(2025年12月9日更新);世界日報(決済、2026年6月26日;両替機と通訳、2026年7月1日);<a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">PayPay韓国の対応店</a>;The Fact(CUの免税600店以上とセブン-イレブンの両替機、2025年9月23日)。GS25の公式サイトは今回も開けませんでした。</p>
+<p class="sources">2026年11月25日確認:CEOスコアデイリー(店舗数、2026年4月7日);マネートゥデイ(24時間営業店数、2025年12月21日);亜洲経済(冬の売上、2026年1月22日);アジア経済(CUのラーメン特化店、2025年4月22日;月替わりの行事、2025年1月12日);sidae.com(1+1の単価、2025年3月26日);SBS Biz(T-moneyのチャージ方法、2026年3月19日);コリア・タイムズ(T-moneyはウォンでチャージ、2025年4月23日);<a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFGカード韓国ガイド</a>(2025年12月9日更新);世界日報(決済、2026年6月26日;両替機と通訳、2026年7月1日);<a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">PayPay韓国の対応店</a>;The Fact(CUの免税600店以上とセブン-イレブンの両替機、2025年9月23日)。</p>
 
 </details>
 

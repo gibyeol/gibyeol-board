@@ -5,7 +5,7 @@ lede: If you are flying out of Korea to another country, an eSIM is usually the 
 section: essentials
 disclosure: yes
 updated: 2026-11-26
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Quick call
 
@@ -79,4 +79,4 @@ Finish the install on home Wi-Fi a day or two before you fly.
 - [Apple: iPhone User Guide — cellular data settings (Data Roaming)](https://support.apple.com/guide/iphone/view-or-change-cellular-data-settings-iph3dd5f213/ios) (checked 2026-11-27)
 - [Samsung: SIM cards for your Galaxy (SIM manager → Add eSIM → Scan QR code)](https://www.samsung.com/us/support/answer/ANS10001619/) (checked 2026-11-27)
 - [Samsung UK: turning data roaming on or off](https://www.samsung.com/uk/support/mobile-devices/how-do-i-turn-international-data-roaming-on-or-off-on-my-samsung-galaxy-device/), [switching between dual SIMs](https://www.samsung.com/uk/support/mobile-devices/how-to-use-or-manage-dual-sim-cards/) (checked 2026-11-27)
-- Not checked: Yesim plans, install guide and refunds (the site blocks automated access); two Samsung Electronics Service (samsungsvc.co.kr) pages (under maintenance on 2026-11-27)
+- Not covered here: Yesim's plans, install guide and refund terms. Check them on Yesim's own page before you buy.

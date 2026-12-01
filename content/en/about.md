@@ -1,9 +1,8 @@
 ---
 title: About Nadri
 description: Who makes Nadri, how guides are researched and checked, and how to reach us.
-lede: Nadri comes from nadeuri, the Korean word for a light-hearted day out. We started in Korea, and that is where we test everything first.
+lede: Nadri comes from nadeuri, the Korean word for a light-hearted day out. It is made in Korea, and Korea is where our guides start.
 updated: 2026-11-25
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## What Nadri is for
@@ -13,7 +12,7 @@ Planning a trip to Korea means piecing together entry forms, apps, payment quirk
 ## How guides are made
 
 - Each guide is researched against official sources first: government sites, airport operators and the stores themselves. They are listed at the end of every guide.
-- We build this site with vibe coding. Each guide page shows, at the top, the date it was last checked against official information and whether a Nadri editor has approved that version (the home page, the name tool, the shopping hub and the copyright page do not show it).
+- Nadri is made by one operator who lives in Korea, building the site with vibe coding. Each guide page shows, at the top, the date it was last checked against official information and whether a Nadri editor has approved that version (the home page, the name tool, the shopping hub and the copyright page do not show it).
 - We never write as if we used a product or visited a place when we did not. Reviews on Nadri summarise what many buyers report, and say so.
 
 ## Corrections

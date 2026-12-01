@@ -4,14 +4,13 @@ description: 依情境挑韓國必吃、平板與 kiosk 點餐、NAVER 地圖訂
 lede: 照情境選,比照名店清單好用:午餐吃飯捲或鍋物,烤肉找人一起,市場帶現金,深夜在飯店叫배민外送。有飲食限制的話,最重要的是一句清楚的韓文,我們在下面寫好了。
 section: essentials
 updated: 2026-11-26
-approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 一個烤肉的晚上
 
 第一次去韓國餐廳的話,先看這個場景:這是依韓國觀光公社(KTO)的韓國餐廳介紹安排的晚上。烤肉店的炭火烤爐可能直接嵌在桌上。椅子如果有蓋子,掀開看看:這是讓外套不沾上食物味道的收納椅。湯匙、筷子和紙巾在桌子的小抽屜裡,桌上也有叫店員的服務鈴,KTO 提醒鈴聲可能比你想的大聲。
 
-有些店會由店員幫忙烤,說好了就能用生菜包著吃(包飯)。要加點就喊「여기요!(Yeogiyo,不好意思)」。結尾照 KTO 說的:最後來一碗大醬湯或炒飯。
+有些店會由店員幫忙烤,說好了就能用生菜包著吃(包飯)。要加點就喊「여기요!(Yeogiyo,不好意思)」。收尾照 KTO 說的:最後來一碗大醬湯或炒飯。
 
 {{fig:food-1|韓國餐廳桌上有什麼}}
 
@@ -111,4 +110,4 @@ KTO 提醒,標示穆斯林友善的飯店自助餐,仍可能有含豬肉的菜�
 
 ## 資料來源
 
-<p class="sources">2026 年 11 月 26 日(韓國時間)開啟確認:韓國觀光公社(VisitKorea)<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(最後更新 2023 年 3 月 24 日:服務鈴、餐具抽屜、炭烤桌、收納椅、免費續加、自助與無人點餐機、「여기요!」、最後的湯或炒飯);The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVER 海外卡訂位設定改名</a>(2026 年 7 月 16 日);The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">首爾市與 배민 的外國旅客外送合作</a>(2026 年 7 月 29 日)。未重新開啟,2026 年 11 月 25 日確認:KTO 必吃韓國美食(2026 年 11 月 9 日)、素食指南(2023 年 10 月更新)、穆斯林友善旅遊;Korea Herald 平板與 kiosk 點餐(2024 年 1 月 31 日)、배민 Apple Pay(2026 年 5 月 31 日);NAVER 新聞稿與 Korea Times 護照認證(2026 年 6 月 9 日);亞洲經濟 배민 多語(2026 年 2 月 4 日);Digital Today 免註冊點餐(2026 年 8 月 5 日);韓國政策簡報 過敏原標示(2021 年 7 月 14 日)。</p>
+<p class="sources">2026 年 11 月 26 日(韓國時間)開啟確認:韓國觀光公社(VisitKorea)<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>(最後更新 2023 年 3 月 24 日:服務鈴、餐具抽屜、炭烤桌、收納椅、免費續加、自助與無人點餐機、「여기요!」、最後的湯或炒飯);The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVER 海外卡訂位設定改名</a>(2026 年 7 月 16 日);The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">首爾市與 배민 的外國旅客外送合作</a>(2026 年 7 月 29 日)。2026 年 11 月 25 日確認:KTO 必吃韓國美食(2026 年 11 月 9 日)、素食指南(2023 年 10 月更新)、穆斯林友善旅遊;Korea Herald 平板與 kiosk 點餐(2024 年 1 月 31 日)、배민 Apple Pay(2026 年 5 月 31 日);NAVER 新聞稿與 Korea Times 護照認證(2026 年 6 月 9 日);亞洲經濟 배민 多語(2026 年 2 月 4 日);Digital Today 免註冊點餐(2026 年 8 月 5 日);韓國政策簡報 過敏原標示(2021 年 7 月 14 日)。</p>

@@ -5,7 +5,7 @@ lede: 편의점은 여행 중 가장 자주 들르는 가게예요. 교통카드
 section: shopping
 updated: 2026-11-26
 disclosure: yes
-approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>티머니 사고 충전하기</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>24시간 매장 찾기</a></div>
 
@@ -21,9 +21,9 @@ approved: 2026-12-01
 
 <h2 id="find">1. 가까운 편의점, 24시간인지 확인하기</h2>
 
-주요 편의점은 **CU, GS25, 세븐일레븐, 이마트24** 네 곳이에요(위 사진). 2026년 4월 보도(CEO스코어데일리)에 따르면 2025년 말 네 곳을 합치면 53,266개 점포였어요(이 출처는 오늘 다시 열지 못해 2026년 11월 25일 확인 내용이에요). 장사가 안되는 점포를 정리하면서 1년 새 3% 가까이 줄었지만, 도시에서는 조금만 걸으면 하나는 나와요.
+주요 편의점은 **CU, GS25, 세븐일레븐, 이마트24** 네 곳이에요(위 사진). 2026년 4월 보도(CEO스코어데일리)에 따르면 2025년 말 네 곳을 합치면 53,266개 점포였어요(2026년 11월 25일 확인). 장사가 안되는 점포를 정리하면서 1년 새 3% 가까이 줄었지만, 도시에서는 조금만 걸으면 하나는 나와요.
 
-다만 모두 24시간은 아니에요. 2025년 12월 보도(머니투데이)에 따르면 2025년 6월 기준 24시간 점포는 42,791곳, 전체의 약 78%였어요(오늘 다시 열지 못한 출처예요). 지금 숫자는 다를 수 있어요. 나머지 약 22%, 다섯 곳 중 한 곳꼴은 24시간 점포가 아니에요. 그래서 찾는 순서는 이래요.
+다만 모두 24시간은 아니에요. 2025년 12월 보도(머니투데이)에 따르면 2025년 6월 기준 24시간 점포는 42,791곳, 전체의 약 78%였어요(2026년 11월 25일 확인). 지금 숫자는 다를 수 있어요. 나머지 약 22%, 다섯 곳 중 한 곳꼴은 24시간 점포가 아니에요. 그래서 찾는 순서는 이래요.
 
 1. **검색:** 지도 앱(예: 네이버 지도·카카오맵)에서 ‘편의점’이나 ‘CU’, ‘GS25’를 검색해요. 지도 앱 설치와 쓰는 법: [지도 앱 열기](/ko/seoul-subway/#map-app)
 2. **영업시간:** 가까운 매장을 눌러 영업시간을 확인해요. 새벽이라면 24시간인지 꼭 봐요.
@@ -144,7 +144,7 @@ approved: 2026-12-01
 
 <details class="tr-more"><summary><i class="ic ic-calendar-check" aria-hidden="true"></i>첫 여행에서 들르게 되는 세 번</summary>
 
-첫날: 계산대에 티머니 카드와 원화 현금을 내밀고 얼마 충전할지 말하면, 지하철 탈 준비가 끝나요. 추운 저녁: 내일 궁궐 걸을 때 쓸 핫팩 하나와 컵라면 하나. 마지막 방문으로 저희가 고른 장면은 집에 가는 날 아침, 빠뜨린 것을 사고 티머니 잔액을 돌려받으러 들르는 거예요.
+첫날: 계산대에 티머니 카드와 원화 현금을 내밀고 얼마 충전할지 말하면, 지하철 탈 준비가 끝나요. 추운 저녁: 내일 궁궐 걸을 때 쓸 핫팩 하나와 컵라면 하나. 마지막 방문은 집에 가는 날 아침, 빠뜨린 것을 사고 티머니 잔액을 돌려받으러 들르는 걸 권해요.
 
 **떠나기 전에:** 충전용 원화 현금을 조금 챙기고, 맥주를 살 생각이면 여권을 가지고 다니세요. 식사가 포함된 패키지 여행이고 교통카드도 이미 충전해 뒀다면, 술 나이 기준 말고는 건너뛰어도 돼요.
 
@@ -164,7 +164,7 @@ approved: 2026-12-01
 
 <p class="sources">2026년 11월 26일 직접 열어 확인(cu.bgfretail.com은 오후에 접속이 허용된 뒤 열었어요): CU <a href="https://cu.bgfretail.com/service/tax_info.do?category=service&amp;depth3=19" rel="noopener" target="_blank">Tax-Refund(즉시환급) 안내</a>(운영점 스티커, 최대 7%, 15,000~999,999원, 제외 상품, 실물·모바일 여권)·<a href="https://cu.bgfretail.com/service/traffic_info.do?category=service&amp;depth3=3" rel="noopener" target="_blank">교통카드 안내</a>(전 매장 티머니 충전)·<a href="https://cu.bgfretail.com/service/ticket_info.do?category=service&amp;depth3=2" rel="noopener" target="_blank">현금지급기</a>·<a href="https://cu.bgfretail.com/service/frugal_info.do?category=service&amp;depth3=9" rel="noopener" target="_blank">공유보조배터리</a>·<a href="https://cu.bgfretail.com/store/list.do?category=store" rel="noopener" target="_blank">매장찾기</a>(24시간·현금지급기 필터)·<a href="https://cu.bgfretail.com/event/plus.do" rel="noopener" target="_blank">행사 상품</a>(1+1·2+1, 조기 소진); 국가법령정보센터 <a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%95%BD%EC%82%AC%EB%B2%95" rel="noopener" target="_blank">약사법</a> 제44조의2(2026년 11월 12일 시행: 20개 품목 이내, 24시간 연중무휴 점포)·<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95" rel="noopener" target="_blank">청소년보호법</a> 제2조(19세가 되는 해의 1월 1일); VISITKOREA <a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140663" rel="noopener" target="_blank">Transportation Cards</a>(2026년 8월 갱신: 편의점 판매·충전, 3,000~5,000원, 발매기 최대 50만 원, 편의점 환불과 5만 원 초과 티머니타운); 티머니 <a href="https://www.tmoney.co.kr/aeb/biz/bridge/foreignTravel.dev" rel="noopener" target="_blank">외국인 전용 카드</a>(TMONEY TRAVEL CARD 4,000원, 편의점); 앱스토어 <a href="https://apps.apple.com/us/app/-/id1470361790" rel="noopener" target="_blank">모바일티머니</a> 개발자 답변(Foreigner 버튼, 마스터카드·아멕스·유니온페이·JCB); 서울시 <a href="https://news.seoul.go.kr/traffic/archives/515573" rel="noopener" target="_blank">2025년 외국인 교통결제 개선</a>(현금 구입·충전, 안드로이드 코리아투어카드 앱)·<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">2026년 3월 16일 발표</a>(273개 역 440대, 기후동행카드·1회권, 3.7%); 코리아헤럴드 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">공항철도 충전식 티머니</a>(2026년 11월 24일)·<a href="https://www.koreaherald.com/article/3279412" rel="noopener" target="_blank">CU 홍대상상점 라면 매장</a>(2023년 12월 11일, 2024년 12월 23일 갱신: 900원, 조리기 3대, 2016년부터); 코리아넷 <a href="https://www.korea.net/NewsFocus/FoodTravel/view?articleId=249125" rel="noopener" target="_blank">라면 라이브러리</a>(2024년 3월 20일: 약 230종, 용기·바코드·시작 버튼, 영·중·일 안내, 다섯 봉지 넘게 50% 할인).</p>
 
-<p class="sources">이번에 다시 열지 못해(확인 도구에서 접속이 막힘) 2026년 11월 25일 확인 내용을 유지한 것: CEO스코어데일리(점포 수, 2026년 4월 7일); 머니투데이(24시간 점포 수, 2025년 12월 21일); 아주경제(겨울 매출, 2026년 1월 22일); 아시아경제(CU 라면 특화 매장, 2025년 4월 22일; 월별 행사, 2025년 1월 12일); sidae.com(1+1 개당 가격, 2025년 3월 26일); SBS Biz(티머니 충전 수단, 2026년 3월 19일); 코리아타임스(티머니 원화 충전, 2025년 4월 23일); <a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFG카드 한국 안내</a>(2025년 12월 9일 갱신); 세계일보(결제, 2026년 6월 26일; 환전기와 통역, 2026년 7월 1일); <a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">페이페이 한국 가맹점</a>; 더팩트(CU 즉시 환급 600곳과 세븐일레븐 환전기, 2025년 9월 23일). GS25 공식 사이트는 이번에도 열리지 않았어요.</p>
+<p class="sources">2026년 11월 25일 확인: CEO스코어데일리(점포 수, 2026년 4월 7일); 머니투데이(24시간 점포 수, 2025년 12월 21일); 아주경제(겨울 매출, 2026년 1월 22일); 아시아경제(CU 라면 특화 매장, 2025년 4월 22일; 월별 행사, 2025년 1월 12일); sidae.com(1+1 개당 가격, 2025년 3월 26일); SBS Biz(티머니 충전 수단, 2026년 3월 19일); 코리아타임스(티머니 원화 충전, 2025년 4월 23일); <a href="https://www.cr.mufg.jp/mycard/beginner/22103/index.html" rel="noopener" target="_blank">MUFG카드 한국 안내</a>(2025년 12월 9일 갱신); 세계일보(결제, 2026년 6월 26일; 환전기와 통역, 2026년 7월 1일); <a href="https://paypay.ne.jp/overseas/korea/" rel="noopener" target="_blank">페이페이 한국 가맹점</a>; 더팩트(CU 즉시 환급 600곳과 세븐일레븐 환전기, 2025년 9월 23일).</p>
 
 </details>
 
