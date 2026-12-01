@@ -17,7 +17,7 @@ modified: 2026-12-01
 
 ## 必要ですか?
 
-<ul class="eac-who"><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>必要:日本のパスポートで短期旅行、K-ETAなし</b>日本はK-ETA免除期間中(22の国・地域、2027年末まで)なので、入国申告はこちらで行います。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:韓国籍の方</b>二重国籍で韓国のパスポートで入国する方も不要です。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:有効なK-ETAを持っている</b>公式FAQで「有効なK-ETA保持者は提出不要」。<a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a>で入国目的と滞在先を更新します。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:韓国の外国人登録証を持っている</b>登録外国人は対象外。何もしなくてOKです。</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>家族・友人と一緒:代表者1人がまとめて</b>スマホなら1回に最大9人。14歳未満は自分で申請できません。</span></li></ul>
+<ul class="eac-who"><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>必要:日本のパスポートで短期旅行、K-ETAなし</b>日本はK-ETA免除期間中(2027年末まで)なので、入国申告はこちらで行います。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:韓国籍の方</b>二重国籍で韓国のパスポートで入国する方も不要です。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:有効なK-ETAを持っている</b>公式FAQで「有効なK-ETA保持者は提出不要」。<a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a>で入国目的と滞在先を更新します。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不要:韓国の外国人登録証を持っている</b>登録外国人は対象外。何もしなくてOKです。</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>家族・友人と一緒:代表者1人がまとめて</b>スマホなら1回に最大9人。14歳未満は自分で申請できません。</span></li></ul>
 
 <details class="more"><summary><i class="ic ic-info" aria-hidden="true"></i>くわしく:判断の流れと、このページで扱わないもの</summary>
 

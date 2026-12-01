@@ -12,9 +12,10 @@
 
   var UI_ALL = {
     en: { std: 'Korean official standard spelling', lEn: 'English', ph: 'Type your name (Sophia, 田中 花子, 김민지…)', go: 'Stamp it', sound: 'In Korean letters', reading: 'Your characters read the Korean way', roman: 'In English letters (Revised Romanization)', approx: 'Approximate: this name is not on our checked list yet, so this is a best guess from the spelling.', checked: 'From our checked list of names.', kana: 'Japanese sound written in Korean (official transcription rules).', hanja: 'Each character has its own Korean reading; the first sound follows Korean name rules (e.g. 李 is read 이).', rr: 'Official romanization, one syllable at a time as Korean names are written. Passports often use older spellings such as Lee, Park, Kim.', save: 'Save the stamp', share: 'Copy a link', copied: 'Link copied', empty: 'Type a name first.', none: 'We could not read that one. Try letters, kana, Hangul or Chinese characters.', privacy: 'Your name stays on this device: we never send it anywhere, and the share card is drawn right here. This page loads no affiliate or ad scripts. Cloudflare, our host, counts visits without cookies. A copied link contains the name.', wrong: 'Looks wrong? Tell us and we will fix the list.', secSound: 'Sound', secMeaning: 'Meaning', secChain: 'Where your name leads in Korea', lKo: 'Korean', lJa: 'Japanese', lZh: 'Chinese (Taiwan)', conf: { h: 'well documented', m: 'likely', l: 'uncertain' }, word: 'The meaning in each language', idea: 'A name with the same meaning', src: 'Source: Behind the Name', chars: 'Character by character (Korean meaning + sound, English)', kanaApprox: 'approximate', noMeaning: 'We have not checked the meaning of this name yet. Tell us and we will add it.' },
-    ko: { std: '표준 표기', lEn: '영어', ph: '이름을 입력하세요 (김민지, Sophia, 田中…)', go: '도장 찍기', sound: '한글로 쓰면', reading: '한국 한자음으로 읽으면', roman: '로마자로 쓰면 (국어의 로마자 표기법)', approx: '대략적인 소리예요. 아직 확인한 이름 목록에 없어서 철자로 추정했어요.', checked: '확인한 이름 목록에서 가져왔어요.', kana: '일본어 소리를 외래어 표기법대로 한글로 썼어요.', hanja: '글자마다 한국 한자음으로 읽고, 첫소리는 두음법칙을 따랐어요 (예: 李 → 이).', rr: '이름은 음절마다 따로 적는 공식 표기예요. 여권에는 Lee, Park, Kim처럼 관습 표기를 쓰는 경우가 많아요.', save: '도장 저장', share: '링크 복사', copied: '복사했어요', empty: '먼저 이름을 입력하세요.', none: '읽을 수 없는 글자예요. 로마자, 가나, 한글, 한자로 입력해 보세요.', privacy: '입력한 이름은 이 기기 밖으로 보내지 않고, 공유 카드도 이 기기에서 그려요. 이 페이지에는 제휴·광고 스크립트가 없어요. 사이트를 호스팅하는 Cloudflare가 쿠키 없이 방문 수를 세요. 링크를 복사하면 그 링크에는 이름이 들어가요.', wrong: '이상하게 나왔나요? 알려 주시면 목록을 고칠게요.', secSound: '소리', secMeaning: '뜻', secChain: '이 이름이 한국에서 이어지는 곳', lKo: '한국어', lJa: '일본어', lZh: '중국어(대만)', conf: { h: '확실', m: '유력', l: '불확실' }, word: '뜻을 각 언어로', idea: '같은 뜻의 이름', src: '출처: Behind the Name', chars: '글자마다 (훈과 음, 영어 뜻)', kanaApprox: '대략', btnKo: 'Behind the Name 영어 설명을 우리말로 옮겼어요. 원문', noMeaning: '아직 뜻을 확인하지 않은 이름이에요. 알려 주시면 추가할게요.' },
-    ja: { std: '韓国の標準表記', lEn: '英語', ph: '名前を入力(はなこ、田中 花子、Sophia…)', go: 'はんこを押す', sound: 'ハングルで書くと', reading: '韓国の漢字音で読むと', roman: 'ローマ字(韓国の公式表記)', approx: 'おおよその読みです。まだ確認済みリストにない名前なので、つづりから推定しました。', checked: '確認済みの名前リストから。', kana: '日本語の音を、韓国の外来語表記法どおりにハングルで書きました。', hanja: '漢字は一字ずつ韓国語の音で読み、最初の音は韓国の名前のルールに従います(例:李→이)。', rr: '韓国の名前は一音節ずつ表記するのが公式。パスポートではLee、Park、Kimなど慣用表記も多いです。', save: 'はんこを保存', share: 'リンクをコピー', copied: 'コピーしました', empty: 'まず名前を入力してください。', none: '読めない文字でした。ひらがな・カタカナ・漢字・ローマ字で試してください。', privacy: '入力した名前はこの端末の外に送らず、共有カードもこの端末で描きます。このページにはアフィリエイトや広告のスクリプトはありません。サイトをホストするCloudflareが、Cookieを使わずに訪問数を数えます。リンクをコピーすると、そのリンクには名前が入ります。', wrong: 'おかしな結果?教えてもらえればリストを直します。', secSound: '音', secMeaning: '意味', secChain: 'この名前が韓国でつながる場所', lKo: '韓国語', lJa: '日本語', lZh: '中国語(台湾)', conf: { h: '確実', m: '有力', l: '不確か' }, word: '意味を各言語で', idea: '同じ意味の名前', src: '出典:Behind the Name', chars: '一字ずつ(韓国での訓と音・英語の意味)', kanaApprox: 'おおよそ', noMeaning: 'この名前の意味はまだ確認していません。教えてもらえれば追加します。' },
-    'zh-tw': { std: '韓國標準拼法', lEn: '英文', ph: '輸入你的名字(陳怡婷、Sophia…)', go: '蓋章', sound: '用韓文字母寫', reading: '用韓國漢字音來讀', roman: '羅馬拼音(韓國官方標記)', approx: '這是大概的讀法。這個名字還不在我們確認過的清單裡,所以是照拼字推測的。', checked: '來自我們確認過的名字清單。', kana: '把日文發音照韓國外來語標記法寫成韓文。', hanja: '每個漢字照韓國的漢字音來讀,第一個音照韓國姓名規則(例:李→이)。韓國新聞寫台灣人名時,通常照華語發音另外標記。', rr: '韓國人名官方寫法是一個音節一個音節標記。護照上常見 Lee、Park、Kim 這類慣用拼法。', save: '儲存印章', share: '複製連結', copied: '已複製', empty: '請先輸入名字。', none: '看不懂這些字。請用中文、英文、假名或韓文試試。', privacy: '你輸入的名字不會傳出這台裝置,分享卡也是在這台裝置上畫出來的。這一頁沒有聯盟行銷或廣告程式。網站主機 Cloudflare 會在不使用 Cookie 的情況下計算造訪次數。複製的連結裡會包含名字。', wrong: '結果怪怪的?告訴我們,我們會修正清單。', secSound: '讀音', secMeaning: '意思', secChain: '這個名字在韓國會帶你去哪裡', lKo: '韓文', lJa: '日文', lZh: '中文(台灣)', conf: { h: '確定', m: '很可能', l: '不確定' }, word: '用各種語言說它的意思', idea: '同樣意思的名字', src: '出處:Behind the Name', chars: '逐字(韓國的訓與音、英文意思)', kanaApprox: '大約', noMeaning: '這個名字的意思我們還沒確認。告訴我們,我們會加上。' }
+    ko: { palSrc: 'Nadri 궁궐 가이드', btnSrc: 'Behind the Name (우리말 옮김)', enOrig: '영어 원문', std: '표준 표기', lEn: '영어', ph: '이름을 입력하세요 (김민지, Sophia, 田中…)', go: '도장 찍기', sound: '한글로 쓰면', reading: '한국 한자음으로 읽으면', roman: '로마자로 쓰면 (국어의 로마자 표기법)', approx: '대략적인 소리예요. 아직 확인한 이름 목록에 없어서 철자로 추정했어요.', checked: '확인한 이름 목록에서 가져왔어요.', kana: '일본어 소리를 외래어 표기법대로 한글로 썼어요.', hanja: '글자마다 한국 한자음으로 읽고, 첫소리는 두음법칙을 따랐어요 (예: 李 → 이).', rr: '이름은 음절마다 따로 적는 공식 표기예요. 여권에는 Lee, Park, Kim처럼 관습 표기를 쓰는 경우가 많아요.', save: '도장 저장', share: '링크 복사', copied: '복사했어요', empty: '먼저 이름을 입력하세요.', none: '읽을 수 없는 글자예요. 로마자, 가나, 한글, 한자로 입력해 보세요.', privacy: '입력한 이름은 이 기기 밖으로 보내지 않고, 공유 카드도 이 기기에서 그려요. 이 페이지에는 제휴·광고 스크립트가 없어요. 사이트를 호스팅하는 Cloudflare가 쿠키 없이 방문 수를 세요. 링크를 복사하면 그 링크에는 이름이 들어가요.', wrong: '이상하게 나왔나요? 알려 주시면 목록을 고칠게요.', secSound: '소리', secMeaning: '뜻', secChain: '이 이름이 한국에서 이어지는 곳', lKo: '한국어', lJa: '일본어', lZh: '중국어(대만)', conf: { h: '확실', m: '유력', l: '불확실' }, word: '뜻을 각 언어로', idea: '같은 뜻의 이름', src: '출처: Behind the Name', chars: '글자마다 (훈과 음, 영어 뜻)', kanaApprox: '대략', btnKo: 'Behind the Name 영어 설명을 우리말로 옮겼어요. 원문', noMeaning: '아직 뜻을 확인하지 않은 이름이에요. 알려 주시면 추가할게요.' },
+    ja: { palSrc: 'Nadri 王宮ガイド', btnKo: 'Behind the Name の英語の説明を日本語に訳しました。原文', btnSrc: 'Behind the Name (日本語訳)', enOrig: '英語の原文', std: '韓国の標準表記', lEn: '英語', ph: '名前を入力(はなこ、田中 花子、Sophia…)', go: 'はんこを押す', sound: 'ハングルで書くと', reading: '韓国の漢字音で読むと', roman: 'ローマ字(韓国の公式表記)', approx: 'おおよその読みです。まだ確認済みリストにない名前なので、つづりから推定しました。', checked: '確認済みの名前リストから。', kana: '日本語の音を、韓国の外来語表記法どおりにハングルで書きました。', hanja: '漢字は一字ずつ韓国語の音で読み、最初の音は韓国の名前のルールに従います(例:李→이)。', rr: '韓国の名前は一音節ずつ表記するのが公式。パスポートではLee、Park、Kimなど慣用表記も多いです。', save: 'はんこを保存', share: 'リンクをコピー', copied: 'コピーしました', empty: 'まず名前を入力してください。', none: '読めない文字でした。ひらがな・カタカナ・漢字・ローマ字で試してください。', privacy: '入力した名前はこの端末の外に送らず、共有カードもこの端末で描きます。このページにはアフィリエイトや広告のスクリプトはありません。サイトをホストするCloudflareが、Cookieを使わずに訪問数を数えます。リンクをコピーすると、そのリンクには名前が入ります。', wrong: 'おかしな結果?教えてもらえればリストを直します。', secSound: '音', secMeaning: '意味', secChain: 'この名前が韓国でつながる場所', lKo: '韓国語', lJa: '日本語', lZh: '中国語(台湾)', conf: { h: '確実', m: '有力', l: '不確か' }, word: '意味を各言語で', idea: '同じ意味の名前', src: '出典:Behind the Name', chars: '一字ずつ(韓国での訓と音・英語の意味)', kanaApprox: 'おおよそ', noMeaning: 'この名前の意味はまだ確認していません。教えてもらえれば追加します。' },
+    'zh-tw': { palSrc: 'Nadri 宮殿指南', btnKo: 'Behind the Name 的英文說明由我們譯成中文。原文', btnSrc: 'Behind the Name (中文翻譯)', enOrig: '英文原文', std: '韓國標準拼法', lEn: '英文', ph: '輸入你的名字(陳怡婷、Sophia…)', go: '蓋章', sound: '用韓文字母寫', reading: '用韓國漢字音來讀', roman: '羅馬拼音(韓國官方標記)', approx: '這是大概的讀法。這個名字還不在我們確認過的清單裡,所以是照拼字推測的。', checked: '來自我們確認過的名字清單。', kana: '把日文發音照韓國外來語標記法寫成韓文。', hanja: '每個漢字照韓國的漢字音來讀,第一個音照韓國姓名規則(例:李→이)。韓國新聞寫台灣人名時,通常照華語發音另外標記。', rr: '韓國人名官方寫法是一個音節一個音節標記。護照上常見 Lee、Park、Kim 這類慣用拼法。', save: '儲存印章', share: '複製連結', copied: '已複製', empty: '請先輸入名字。', none: '看不懂這些字。請用中文、英文、假名或韓文試試。', privacy: '你輸入的名字不會傳出這台裝置,分享卡也是在這台裝置上畫出來的。這一頁沒有聯盟行銷或廣告程式。網站主機 Cloudflare 會在不使用 Cookie 的情況下計算造訪次數。複製的連結裡會包含名字。', wrong: '結果怪怪的?告訴我們,我們會修正清單。', secSound: '讀音', secMeaning: '意思', secChain: '這個名字在韓國會帶你去哪裡', lKo: '韓文', lJa: '日文', lZh: '中文(台灣)', conf: { h: '確定', m: '很可能', l: '不確定' }, word: '用各種語言說它的意思', idea: '同樣意思的名字', src: '出處:Behind the Name', chars: '逐字(韓國的訓與音、英文意思)', kanaApprox: '大約', noMeaning: '這個名字的意思我們還沒確認。告訴我們,我們會加上。' },
+    'zh-cn': { palSrc: 'Nadri 宫殿指南', btnKo: 'Behind the Name 的英文说明由我们译成中文。原文', btnSrc: 'Behind the Name (中文翻译)', enOrig: '英文原文', std: '韩国标准拼法', lEn: '英文', ph: '输入你的名字（陈怡婷、Sophia…）', go: '盖章', sound: '用韩文字母写', reading: '用韩国汉字音来读', roman: '罗马拼音（韩国官方标记）', approx: '这是大概的读法。这个名字还不在我们确认过的清单里，所以是照拼字推测的。', checked: '来自我们确认过的名字清单。', kana: '把日文发音照韩国外来语标记法写成韩文。', hanja: '每个汉字照韩国的汉字音来读，第一个音照韩国姓名规则（例：李→이）。', rr: '韩国人名官方写法是一个音节一个音节标记。护照上常见 Lee、Park、Kim 这类惯用拼法。', save: '保存印章', share: '复制链接', copied: '已复制', empty: '请先输入名字。', none: '看不懂这些字。请用中文、英文、假名或韩文试试。', privacy: '你输入的名字不会传出这台设备，分享卡也是在这台设备上画出来的。这一页没有联盟营销或广告程序。网站主机 Cloudflare 会在不使用 Cookie 的情况下计算访问次数。复制的链接里会包含名字。', wrong: '结果怪怪的？告诉我们，我们会修正清单。', secSound: '读音', secMeaning: '意思', secChain: '这个名字在韩国会带你去哪里', lKo: '韩文', lJa: '日文', lZh: '中文（台湾）', conf: { h: '确定', m: '很可能', l: '不确定' }, word: '用各种语言说它的意思', idea: '同样意思的名字', src: '出处：Behind the Name', chars: '逐字（韩国的训与音、英文意思）', kanaApprox: '大约', noMeaning: '这个名字的意思我们还没确认。告诉我们，我们会加上。' }
   };
   var UI = UI_ALL[LANG];
 
@@ -408,7 +409,7 @@
   }
 
   /* ---------- UI (many languages) ---------- */
-  var I18N = window.NADRI_I18N || {}, SITE2UI = { en: 'en', ko: 'ko', ja: 'ja', 'zh-tw': 'zh-TW' };
+  var I18N = window.NADRI_I18N || {}, SITE2UI = { en: 'en', ko: 'ko', ja: 'ja', 'zh-tw': 'zh-TW', 'zh-cn': 'zh-CN' };
   var params = new URLSearchParams(location.search);
   var uiLang = params.get('hl');
   if (!uiLang || !I18N[uiLang]) {
@@ -422,9 +423,27 @@
     uiLang = l;
     var base = I18N.en, t = I18N[l] || base;
     T = {}; Object.keys(base).forEach(function (k) { T[k] = t[k] !== undefined ? t[k] : base[k]; });
-    var site = { ko: 'ko', ja: 'ja', 'zh-TW': 'zh-tw' }[l] || 'en';
+    var site = { ko: 'ko', ja: 'ja', 'zh-TW': 'zh-tw', 'zh-CN': 'zh-cn' }[l] || 'en';
     UI = Object.assign({}, UI_ALL[site], { lKo: T.ko, lJa: T.ja, lZh: T.zh, roman: T.roman + ' (RR)', approx: T.approx, empty: T.empty, none: T.none, privacy: T.privacy });
     root.setAttribute('dir', t._rtl ? 'rtl' : 'ltr');
+    zhSwap(l === 'zh-CN');
+  }
+  // zh-CN: explanatory Chinese text in the name data is written in traditional characters; show it in simplified
+  // (map: static/name-t2s.js, tools/build_name_t2s.py). A name's own Chinese spelling (NADRI_NAMES[*].zh/sz/zv) stays as written: it is labelled 中文（台湾）.
+  var T2S = null, ZSW = null;
+  (function () { var a = window.NADRI_T2S; if (!a) return; T2S = {}; var t = Array.from(a[0]), s = Array.from(a[1]); t.forEach(function (c, i) { T2S[c] = s[i]; }); })();
+  var T2SW = window.NADRI_T2S_W || [];
+  function t2s(v) { T2SW.forEach(function (w) { if (v.indexOf(w[0]) >= 0) v = v.split(w[0]).join(w[1]); }); return v.replace(/[\u3400-\u9fff]/g, function (c) { return T2S[c] || c; }); }
+  function zhcn(v) { return uiLang === 'zh-CN' && T2S && typeof v === 'string' ? t2s(v) : v; }
+  function zhSwap(on) {
+    if (!T2S) return;
+    if (!ZSW) {
+      ZSW = []; var SKIP = { zh: 1, sz: 1, zv: 1 };
+      var walk = function (o, z, top) { if (!o || typeof o !== 'object') return; Object.keys(o).forEach(function (k) { if (top && SKIP[k]) return; var v = o[k], zz = z || k === 'zh'; if (typeof v === 'string') { if (zz) { var c = t2s(v); if (c !== v) ZSW.push([o, k, v, c]); } } else walk(v, zz, false); }); };
+      Object.keys(window).forEach(function (g) { if (g.indexOf('NADRI_') !== 0 || g === 'NADRI_I18N' || g === 'NADRI_T2S') return; var G = window[g];
+        if (g === 'NADRI_NAMES') Object.keys(G || {}).forEach(function (n) { walk(G[n], false, true); }); else walk(G, false, false); });
+    }
+    ZSW.forEach(function (x) { x[0][x[1]] = on ? x[3] : x[2]; });
   }
   applyLang(uiLang);
   var L3 = function () { return uiLang === 'ko' ? 'ko' : uiLang === 'ja' ? 'ja' : (uiLang === 'zh-TW' || uiLang === 'zh-CN') ? 'zh' : 'en'; };
@@ -448,6 +467,14 @@
   }
   var input, out;
 
+  // ja/zh: meaning of a Korean name hanja in the reader's language (English kept for lookups)
+  function koGloss(h, en) { var m = (window.NADRI_KOHANJA_L || {})[h + '|' + en], k = L3(); return m && m[k] ? m[k] : en; }
+  // a name's meaning in brackets ('Rio (river)') in the reader's language; the data key stays English for Korean readings
+  var PGL = { river: { ko: '강', ja: '川', zh: '河' }, pearl: { ko: '진주', ja: '真珠', zh: '珍珠' }, pine: { ko: '소나무', ja: '松', zh: '松樹' } };
+  function pgl(n) { var k = L3(); return String(n).replace(/\((river|pearl|pine)\)/, function (a, w) { return PGL[w][k] ? '(' + zhcn(PGL[w][k]) + ')' : a; }); }
+  // our own page as a source: its name in the reader's language
+  function srcName(x) { return x === 'Nadri palaces guide' && UI.palSrc ? UI.palSrc : x; }
+  function originL(o) { var m = (window.NADRI_ORIGIN_L || {})[o], k = L3(); return m && m[k] ? m[k] : o; }
   function lname(en) { var m = window.NADRI_LNAMES && window.NADRI_LNAMES[en], k = L3(); return m && m[k] ? m[k] : en; }
   function rname(en) { var m = window.NADRI_RNAMES && window.NADRI_RNAMES[en], k = L3(); return m && m[k] ? m[k] : en; }
   var LANG_ORDER = ['Spanish', 'French', 'German', 'Italian', 'Portuguese', 'Russian', 'Polish', 'Dutch', 'Greek', 'Arabic', 'Hebrew', 'Turkish', 'Persian', 'Hungarian', 'Finnish', 'Czech', 'Irish', 'Catalan', 'Croatian', 'Danish', 'Norwegian', 'Swedish', 'Icelandic', 'Ukrainian', 'Bulgarian', 'Romanian', 'Georgian', 'Armenian', 'Indonesian', 'Swahili', 'Hawaiian', 'Māori'];
@@ -456,11 +483,11 @@
     var r = convert(name);
     if (!r) { out.innerHTML = '<p>' + T.empty + '</p>'; return; }
     if (r.error) { out.innerHTML = '<p>' + T.none + '</p>'; return; }
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     var key = r.meaning ? r.meaning.key : (r.firstKey || null);
     var bkey = (window.NADRI_BTN || {})[r.firstKey] ? r.firstKey : key;
     var B = (window.NADRI_BTN || {})[r.firstKey] || (key && (window.NADRI_BTN || {})[key]) || null;
-    r.btnKo = k3 === 'ko' && B ? (window.NADRI_BTN_KO || {})[bkey] || '' : '';
+    r.btnKo = !B ? '' : k3 === 'ko' ? (window.NADRI_BTN_KO || {})[bkey] || '' : ((window.NADRI_BTN_L || {})[k3] || {})[bkey] || ''; // ko/ja/zh: our translation first, Behind the Name's English under it
     var h = '';
     // 1. sound
     h += '<h3 class="namer-h">' + T.sound + '</h3>' + r.sounds.map(function (l) {
@@ -477,8 +504,9 @@
       h += '<h3 class="namer-h">' + T.meaning + root2 + ' <span class="namer-conf c-' + conf + '">' + T.conf[conf] + '</span></h3>';
       if (local) h += '<p class="namer-mean">' + esc(local) + '</p>';
       // Korean interface: our Korean translation first, Behind the Name's English sentence under it (owner: "영어를 없애라는 말이 아니야")
-      if (B && r.btnKo) h += '<p class="' + (local ? 'namer-sub' : 'namer-mean') + '">' + esc(r.btnKo) + ' <span class="namer-origin">(' + esc(B.origin) + ')</span></p><p class="namer-src">' + UI.btnKo + ': “' + esc(B.meaning) + '”</p>';
-      else if (B) h += '<p class="' + (local ? 'namer-sub' : 'namer-mean') + '">' + esc(B.meaning) + ' <span class="namer-origin">(' + esc(B.origin) + ')</span></p>';
+      if (B && r.btnKo) h += '<p class="' + (local ? 'namer-sub' : 'namer-mean') + '">' + esc(r.btnKo) + ' <span class="namer-origin">(' + esc(originL(B.origin)) + ')</span></p><p class="namer-src">' + UI.btnKo + ': “' + esc(B.meaning) + '”</p>';
+      else if (B) h += '<p class="' + (local ? 'namer-sub' : 'namer-mean') + '">' + esc(B.meaning) + ' <span class="namer-origin">(' + esc(originL(B.origin)) + ')</span></p>';
+      else if (e.m && local) { if (e.m.en && e.m.en !== local) h += '<p class="namer-src">' + UI.enOrig + ': “' + esc(e.m.en) + '”</p>'; } // translation shown above; English kept as the original
       else if (e.m) h += '<p class="namer-mean">' + esc(e.m.en) + '</p>';
       if (e.w) h += '<p class="namer-sub"><span>' + T.meaning + ' · 한국어 / 日本語 / 中文</span> ' + esc(e.w.ko) + ' / ' + esc(e.w.ja) + ' / ' + esc(e.w.zh) + '</p>';
       if (e.i) h += '<p class="namer-sub"><span>' + T.idea + '</span> <strong>' + esc(e.i.ko) + '</strong> · ' + esc(e.i.ja) + ' · ' + esc(e.i.zh) + '</p>';
@@ -545,7 +573,7 @@
     if (steps) {
       more += '<section class="namer-sec namer-chain"><h3 class="namer-h">' + T.chain + '</h3><ol>' + steps.map(function (st) {
         return '<li>' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') +
-          '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(st.s) + '</span></li>';
+          '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(srcName(st.s)) + '</span></li>';
       }).join('') + '</ol><div class="namer-oneline"><b>' + T.oneLine + '</b><p>' + mail('Nadri one line: ' + r.chain, T.oneLineEmpty) + '</p></div></section>';
     }
     var rel = (window.NADRI_RELATED || {})[key] || (window.NADRI_RELATED || {})[r.firstKey];
@@ -630,7 +658,7 @@
     var B = (window.NADRI_BORN || {})[b.id]; if (!B) return '';
     var k3 = L3(), ph = (b.first && B.first ? B.first : B.phrase);
     var rows = B.c.map(function (c) {
-      var country = c[1][k3] || c[1].en, why = c[4][k3 === 'ko' ? 'ko' : 'en'] || c[4].en;
+      var country = c[1][k3] || c[1].en, why = c[4][k3] || c[4].en;
       if (!c[2]) return '<li class="hold"><span class="namer-flag">' + c[0] + '</span><div><b>' + esc(country) + '</b> <small>' + esc(c[3]) + '</small><p>' + esc(why) + ' ' + mail('Nadri born-in: ' + b.id + ' / ' + country, T.native) + '</p></div></li>';
       return '<li><span class="namer-flag">' + c[0] + '</span><div><b>' + esc(country) + ' → ' + esc(c[2]) + kr(c[2]) + '</b>' + (c[3] ? ' <small>' + esc(c[3]) + '</small>' : '') + '<p>' + esc(why) + '</p><span class="namer-pct">' + T.sure + ' ' + c[5] + '%</span></div></li>';
     }).join('');
@@ -641,11 +669,11 @@
   /* one meaning, the names that carry it around the world, and its Korean story */
   function conceptBlock(cid, opts) {
     var C = (window.NADRI_CONCEPTS || {})[cid]; if (!C) return '';
-    var k3 = L3(), lab = C[k3] || C.en, pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), lab = C[k3] || C.en, pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     var h = '<section class="namer-sec namer-concept"><h3 class="namer-h">' + T.koAbroad + ' · ' + esc(lab) + (k3 !== 'en' ? ' (' + esc(C.en) + ')' : '') + '</h3><ul class="namer-var">' +
-      C.names.map(function (n) { return '<li><span>' + esc(langLabel(n[0])) + '</span><b>' + esc(n[1]) + (n[2] && /[\uAC00-\uD7A3]/.test(n[2]) ? '' : kr(n[1])) + (n[2] ? ' <small>' + esc(n[2]) + '</small>' : '') + '</b></li>'; }).join('') + '</ul>';
+      C.names.map(function (n) { return '<li><span>' + esc(langLabel(n[0])) + '</span><b>' + esc(pgl(n[1])) + (n[2] && /[\uAC00-\uD7A3]/.test(n[2]) ? '' : kr(n[1])) + (n[2] ? ' <small>' + esc(n[2]) + '</small>' : '') + '</b></li>'; }).join('') + '</ul>';
     var steps = C.chain && window.NADRI_CHAINS && window.NADRI_CHAINS[C.chain];
-    if (steps && !(opts && opts.noChain)) h += '<h3 class="namer-h">' + T.chain + '</h3><ol class="namer-steps">' + steps.map(function (st) { return '<li>' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') + '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(st.s) + '</span></li>'; }).join('') + '</ol>';
+    if (steps && !(opts && opts.noChain)) h += '<h3 class="namer-h">' + T.chain + '</h3><ol class="namer-steps">' + steps.map(function (st) { return '<li>' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') + '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(srcName(st.s)) + '</span></li>'; }).join('') + '</ol>';
     return h + '</section>';
   }
   function conceptsForHanja(chars) {
@@ -667,15 +695,15 @@
   }
   function chainSteps(id) {
     var steps = window.NADRI_CHAINS && window.NADRI_CHAINS[id]; if (!steps) return '';
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     // inside the world list (flex rows), keep each step a plain list item
-    return '<ol class="namer-steps">' + steps.map(function (st) { return '<li style="display:list-item;border:0;padding:4px 0">' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') + '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(st.s) + '</span></li>'; }).join('') + '</ol>';
+    return '<ol class="namer-steps">' + steps.map(function (st) { return '<li style="display:list-item;border:0;padding:4px 0">' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') + '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(srcName(st.s)) + '</span></li>'; }).join('') + '</ol>';
   }
   /* the Korea 'blossom' line is about cherry blossom: show it only for cherry names (2026-11-28, not for every flower name) */
   function keepWorld(e, typed, k) { return e.chain !== 'blossom' || k === 'blossom' || /[櫻桜]|벚|sakura|cherry/i.test(typed || ''); }
   function worldBlock(wid, krChain, typed) {
     var W = (window.NADRI_WORLD || {})[wid]; if (!W) return '';
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '', C = (window.NADRI_CONCEPTS || {})[wid];
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '', C = (window.NADRI_CONCEPTS || {})[wid];
     var list = W.filter(function (e) { return keepWorld(e, typed, krChain); });
     if (krChain && !list.some(function (e) { return e.r === 'KR'; })) list.push({ r: 'KR', chain: krChain });
     // Korea first (owner 2026-11-26 11:14: "한국부분이 가장 먼저 눈에 보이게 위로 올려")
@@ -717,7 +745,7 @@
     if (K.sur) {
       var sh = (window.KO_SURNAME_HANJA || {})[K.sur], hun = sh && (window.KO_SURNAME_HUN || {})[sh];
       h += '<section class="namer-sec"><h3 class="namer-h">' + T.koSurname + ' · ' + esc(K.sur) + (sh ? ' ' + sh : '') + '</h3>';
-      if (hun) h += '<p class="namer-mean">' + sh + ' <span class="namer-origin">' + esc(hun[0]) + ' ' + esc(K.sur) + ' · ' + esc(hun[1]) + '</span></p>';
+      if (hun) h += '<p class="namer-mean">' + sh + ' <span class="namer-origin">' + esc(hun[0]) + ' ' + esc(K.sur) + ' · ' + esc(koGloss(sh, hun[1])) + '</span></p>';
       h += '<p class="namer-sub">' + (POP[K.sur] ? T.koPop.replace('{n}', fmt(POP[K.sur])).replace('{p}', (POP[K.sur] / 510694).toFixed(1)).replace('{t}', fmt(TOT)) : T.koPopOther.replace('{t}', fmt(TOT))) + '</p></section>';
     }
     var B = window.KO_BABY_2025 || { boys: [], girls: [] }, bi = B.boys.indexOf(K.given), gi = B.girls.indexOf(K.given);
@@ -744,18 +772,18 @@
       b.onclick = function () {
         var row = b.parentNode, i = row.getAttribute('data-i');
         Array.prototype.forEach.call(row.querySelectorAll('button'), function (x) { x.classList.remove('on'); });
-        b.classList.add('on'); picked[i] = { h: b.getAttribute('data-h'), hun: b.getAttribute('data-hun'), en: b.getAttribute('data-en') };
+        b.classList.add('on'); picked[i] = { h: b.getAttribute('data-h'), hun: b.getAttribute('data-hun'), en: b.getAttribute('data-en'), gl: koGloss(b.getAttribute('data-h'), b.getAttribute('data-en')) };
         var list = Object.keys(picked).sort().map(function (k) { return picked[k]; });
         var sh = (window.KO_SURNAME_HANJA || {})[r.ko.sur] || '';
         var name = sh + list.map(function (x) { return x.h; }).join('');
         var zr = zhRead(name);
-        var o = '<p class="namer-mean">' + esc(name) + (zr ? '<span class="namer-kr">' + esc(T.zh + ' ' + zr) + '</span>' : '') + '</p><p class="namer-sub">' + list.map(function (x) { return '<b>' + x.h + '</b> ' + esc(x.hun) + ' · ' + esc(x.en); }).join(' / ') + '</p>';
+        var o = '<p class="namer-mean">' + esc(name) + (zr ? '<span class="namer-kr">' + esc(T.zh + ' ' + zr) + '</span>' : '') + '</p><p class="namer-sub">' + list.map(function (x) { return '<b>' + x.h + '</b> ' + esc(x.hun) + ' · ' + esc(x.gl || x.en); }).join(' / ') + '</p>';
         var ids = conceptsForHanja(list.map(function (x) { return x.h; })), CC = window.NADRI_CONCEPTS || {}, k3 = L3();
         r.born = bornFromHanja(list.map(function (x) { return x.h; })); r.pickedName = name; r.picked = list; r.pickedIds = ids;
         var WD = window.NADRI_WORLD || {}, wids = ids.filter(function (id) { return WD[id]; });
         r.worldId = wids[0] || null;
         var bySyl = r.ko.given.split('').map(function (c, j) { return picked[j] || null; });
-        var hun = {}; list.forEach(function (x) { hun[x.h] = k3 === 'ko' ? x.hun : x.en; });
+        var hun = {}; list.forEach(function (x) { hun[x.h] = k3 === 'ko' ? x.hun : (x.gl || x.en); });
         r.whole = wholeMeaning(bySyl.map(function (x) { return x ? x.h : '?'; }), function (c) { return hun[c] || ''; }, r.born);
         var bb = r.born ? bornBlock(r.born, r.whole) : wids.length ? worldBornBlock(wids[0], r.whole) : '';
         o += bb || '<p class="namer-gloss">' + T.yourNameIs + ' <strong>“' + esc(r.whole) + '”</strong></p>';
@@ -786,7 +814,7 @@
   function cfont(kind, size, weight) { return (weight ? weight + ' ' : '') + Math.round(size) + 'px ' + (kind === 'head' ? F_HEAD : kind === 'mono' ? F_MONO : F_TEXT); }
   function langLabel(l) {
     var k3 = L3();
-    return l.split(' / ').map(function (x) { var m = window.NADRI_LNAMES && window.NADRI_LNAMES[x]; var extra = { Latin: { ko: '라틴어', ja: 'ラテン語', zh: '拉丁文' }, Sanskrit: { ko: '산스크리트어', ja: 'サンスクリット語', zh: '梵文' }, Hindi: { ko: '힌디어', ja: 'ヒンディー語', zh: '印地文' }, Welsh: { ko: '웨일스어', ja: 'ウェールズ語', zh: '威爾斯文' }, Japanese: { ko: '일본어', ja: '日本語', zh: '日文' }, Chinese: { ko: '중국어', ja: '中国語', zh: '中文' }, Korean: { ko: '한국어', ja: '韓国語', zh: '韓文' }, Slavic: { ko: '슬라브어', ja: 'スラブ語', zh: '斯拉夫語' }, English: { ko: '영어', ja: '英語', zh: '英文' }, Germanic: { ko: '게르만어', ja: 'ゲルマン語', zh: '日耳曼語' }, Vietnamese: { ko: '베트남어', ja: 'ベトナム語', zh: '越南文' }, Thai: { ko: '태국어', ja: 'タイ語', zh: '泰文' }, Tamil: { ko: '타밀어', ja: 'タミル語', zh: '泰米爾文' } }[x]; return (m && m[k3]) || (extra && extra[k3]) || x; }).join(' · ');
+    return l.split(' / ').map(function (x) { var m = window.NADRI_LNAMES && window.NADRI_LNAMES[x]; var extra = { Latin: { ko: '라틴어', ja: 'ラテン語', zh: '拉丁文' }, Sanskrit: { ko: '산스크리트어', ja: 'サンスクリット語', zh: '梵文' }, Hindi: { ko: '힌디어', ja: 'ヒンディー語', zh: '印地文' }, Welsh: { ko: '웨일스어', ja: 'ウェールズ語', zh: '威爾斯文' }, Japanese: { ko: '일본어', ja: '日本語', zh: '日文' }, Chinese: { ko: '중국어', ja: '中国語', zh: '中文' }, Korean: { ko: '한국어', ja: '韓国語', zh: '韓文' }, Slavic: { ko: '슬라브어', ja: 'スラブ語', zh: '斯拉夫語' }, English: { ko: '영어', ja: '英語', zh: '英文' }, Germanic: { ko: '게르만어', ja: 'ゲルマン語', zh: '日耳曼語' }, Vietnamese: { ko: '베트남어', ja: 'ベトナム語', zh: '越南文' }, Thai: { ko: '태국어', ja: 'タイ語', zh: '泰文' }, Tamil: { ko: '타밀어', ja: 'タミル語', zh: '泰米爾文' } }[x]; return (m && m[k3]) || (extra && zhcn(extra[k3])) || x; }).join(' · ');
   }
 
   /* what goes on the card: every result section the page shows for this name (owner [7eb4ec94#2341]), each cut to its representative
@@ -824,16 +852,16 @@
     if (nat) ph = { word: ko ? nat[0] : nat[1], detail: T.koNative };
     if (ph) {
       if (r.kind === 'han' && r.chars) ph.detail = r.chars.filter(function (x) { return x.ko || x.en; }).map(function (x) { return x.c + ' ' + (ko && x.ko ? x.ko + ' ' + (x.read || '') : (x.en || x.ko)); }).join(' · ');
-      if (r.kind === 'hangul' && r.picked && r.picked.length) ph.detail = r.picked.map(function (x) { return x.h + ' ' + (ko ? x.hun : x.en); }).join(' · ');
+      if (r.kind === 'hangul' && r.picked && r.picked.length) ph.detail = r.picked.map(function (x) { return x.h + ' ' + (ko ? x.hun : (x.gl || x.en)); }).join(' · ');
       if (r.meaning && (r.meaning.alias || r.meaning.nick)) ph.root = cap(r.meaning.key);
-      if (r.kind === 'latin') m.src.phrase = [r.btnKo ? 'Behind the Name (우리말 옮김)' : 'Behind the Name'];
+      if (r.kind === 'latin') m.src.phrase = [r.btnKo ? UI.btnSrc : 'Behind the Name'];
       m.phrase = ph;
     }
     m.concept = r.concept || ids[0] || r.worldId || (r.born && r.born.id) || null;
     // 3. "If you were born in…": the page's list (older born-in list, or world entries that carry a name)
     var rows = [];
     if (BB) BB.c.filter(function (c) { return c[2] && !dup(c[2]); }).forEach(function (c) {
-      rows.push({ place: c[1][k3] || c[1].en, name: c[2], read: rd(c[2]), orig: c[3] || '', why: c[4][ko ? 'ko' : 'en'] || c[4].en, conf: T.sure + ' ' + c[5] + '%' });
+      rows.push({ place: c[1][k3] || c[1].en, name: c[2], read: rd(c[2]), orig: c[3] || '', why: c[4][k3] || c[4].en, conf: T.sure + ' ' + c[5] + '%' });
     });
     else if (r.worldId && WD[r.worldId]) WD[r.worldId].filter(function (x) { return x.n && !dup(x.n); }).forEach(function (x) {
       rows.push({ place: regionOf(x.r).name, name: x.n, read: ko && x.nk ? x.nk : '', orig: x.nn || '', why: x.g[k3] || x.g.en, conf: T.conf[x.c] || x.c, src: x.s && x.s[0] && x.s[0][0] });
@@ -847,7 +875,7 @@
     var cid = ids.filter(function (id) { return CC[id].names && CC[id].names.length; })[0];
     if (cid) {
       m.same = { label: T.koAbroad + ' · ' + clabel(cid), items: CC[cid].names.filter(function (n) { return !dup(n[1]); }).map(function (n) {
-        return { lang: langLabel(n[0]), name: n[1], read: n[2] && /[가-힣]/.test(n[2]) ? '' : rd(n[1]), orig: n[2] || '' };
+        return { lang: langLabel(n[0]), name: pgl(n[1]), read: n[2] && /[가-힣]/.test(n[2]) ? '' : rd(n[1]), orig: n[2] || '' };
       }) };
     } else if (nat) {
       var MN = window.KO_MEANING_TO_NAME || {}, NN = window.NADRI_NAMES || {}, seen = {}, ab = [];
@@ -859,7 +887,7 @@
     var W = r.worldId && WD[r.worldId], step = function (id) {
       var st = CHN[id]; if (!st || !st.length) return null;
       var s0 = st.filter(function (x) { return x.link; })[0] || st[0];
-      return { text: s0[k3] || s0.en, conf: T.conf[s0.c] || '', src: s0.s };
+      return { text: s0[k3] || s0.en, conf: T.conf[s0.c] || '', src: srcName(s0.s) };
     };
     var lines = [];
     if (W) {
@@ -873,7 +901,7 @@
       });
       if (lines.length) m.world = { label: T.world + (CC[r.worldId] ? ' · ' + clabel(r.worldId) : ''), lines: lines };
     } else if (r.chain && CHN[r.chain]) {   // Korea-only chain: the page lists its steps
-      CHN[r.chain].forEach(function (s0) { lines.push({ place: regionOf('KR').name, text: s0[k3] || s0.en, conf: T.conf[s0.c] || '', src: s0.s }); });
+      CHN[r.chain].forEach(function (s0) { lines.push({ place: regionOf('KR').name, text: s0[k3] || s0.en, conf: T.conf[s0.c] || '', src: srcName(s0.s) }); });
       if (lines.length) m.world = { label: T.chain, lines: lines };
     }
     // 6. Korean names: surname count and baby-name rank, as the page shows them
@@ -1265,7 +1293,7 @@
         }
         downloadCard(o);
         window.open('https://www.instagram.com/', '_blank', 'noopener');
-        var IG = { ko: '이미지를 저장했어요. 인스타그램에서 + 를 눌러 올려 주세요.', ja: '画像を保存しました。Instagramの「+」から投稿してください。', 'zh-tw': '圖片已儲存。到 Instagram 按「+」上傳。' };
+        var IG = { ko: '이미지를 저장했어요. 인스타그램에서 + 를 눌러 올려 주세요.', ja: '画像を保存しました。Instagramの「+」から投稿してください。', 'zh-tw': '圖片已儲存。到 Instagram 按「+」上傳。', 'zh-cn': '图片已保存。到 Instagram 点「+」上传。' };
         el.querySelector('.nshare-note').textContent = IG[LANG] || 'Image saved. Open Instagram and tap + to post it.';
       });
     };

@@ -4,7 +4,7 @@
     "alt": {"ko": "서울 창덕궁 인정전 사진 위에 Nadri 로고와 문구 “Less hassle, more joy.”",
             "en": "Injeongjeon Hall at Changdeokgung Palace, Seoul, with the Nadri logo and “Less hassle, more joy.”",
             "ja": "ソウル・昌徳宮の仁政殿の写真に、Nadriのロゴと「Less hassle, more joy.」の文字",
-            "zh-tw": "首爾昌德宮仁政殿的照片,上面有 Nadri 標誌和「Less hassle, more joy.」字樣"}},
+            "zh-tw": "首爾昌德宮仁政殿的照片,上面有 Nadri 標誌和「Less hassle, more joy.」字樣", "zh-cn": "首尔昌德宫仁政殿的照片，上面有 Nadri 标志和“Less hassle, more joy.”字样"}},
   "pages": {
     "airport-to-seoul": {"photo": "static/photo/arex-platform-wide.webp", "focus": 0.5},
     "convenience-store": {"photo": "static/photo/cvs-ramyeon-wall.webp", "focus": 0.62},

@@ -4,6 +4,7 @@ description: 한국에 올 때 내는 무료 전자입국신고서. 제출 시�
 lede: 무료, 휴대폰으로, 도착 3일 전부터. 미리 내 두면 입국심사대에서 심사관이 이미 내 정보를 보고 있어요.
 section: essentials
 updated: 2026-11-26
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#누가-내야-하나요"><i class="ic ic-circle-help" aria-hidden="true"></i>내야 하나요?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">작성하러 가기 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
@@ -16,7 +17,7 @@ approved: 2026-12-01
 
 ## 누가 내야 하나요?
 
-<ul class="eac-who"><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 대한민국 국민</b>복수국적자도 한국 여권으로 들어오면 안 내요.</span></li><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>내요: K-ETA 없이 오는 외국 여권</b>일본·대만·미국 등 K-ETA 면제국(22개 국가·지역, 2027년 말까지) 여권이면 대부분 여기예요. 입국심사 때 내는 입국신고서를 온라인으로 내는 거예요.</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 유효한 K-ETA가 있음</b>공식 FAQ 기준 제출 대상이 아니에요. <a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a>에서 입국 목적과 묵는 곳만 바꿔요.</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 한국에 사는 등록외국인</b>유효한 외국인등록증(영주증·거소신고증 포함)이 있으면 할 일 없어요.</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>가족·일행: 한 사람이 대표로</b>휴대폰으로 한 번에 9명까지. 만 14세 미만은 혼자 낼 수 없어요.</span></li></ul>
+<ul class="eac-who"><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 대한민국 국민</b>복수국적자도 한국 여권으로 들어오면 안 내요.</span></li><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>내요: K-ETA 없이 오는 외국 여권</b>일본·대만·미국 등 K-ETA 면제국(2027년 말까지) 여권이면 대부분 여기예요. 입국심사 때 내는 입국신고서를 온라인으로 내는 거예요.</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 유효한 K-ETA가 있음</b>공식 FAQ 기준 제출 대상이 아니에요. <a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a>에서 입국 목적과 묵는 곳만 바꿔요.</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>안 내요: 한국에 사는 등록외국인</b>유효한 외국인등록증(영주증·거소신고증 포함)이 있으면 할 일 없어요.</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>가족·일행: 한 사람이 대표로</b>휴대폰으로 한 번에 9명까지. 만 14세 미만은 혼자 낼 수 없어요.</span></li></ul>
 
 <details class="more"><summary><i class="ic ic-info" aria-hidden="true"></i>자세히: 전체 판단 흐름, 이 페이지에서 뺀 것</summary>
 
@@ -178,7 +179,7 @@ approved: 2026-12-01
 
 {{fig:e-arrival-card-5|K-ETA와 전자입국신고서 비교}}
 
-- 미국·일본·대만 등 22개 국가·지역의 단기 방문객 대부분은 K-ETA가 한시 면제돼요. 법무부가 [2026년 11월 23일 K-ETA 공지](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)로 면제를 1년 연장해, 면제 기간은 **2027년 12월 31일까지**예요. 면제 기간에는 전자입국신고서를 내요. K-ETA 신청 중 면제 대상 여권의 사진 있는 면을 스캔하면 'K-ETA 면제 대상' 안내창이 떠요.
+- 미국·일본·대만 등 K-ETA 면제국의 단기 방문객 대부분은 K-ETA가 한시 면제돼요. 법무부가 [2026년 11월 23일 K-ETA 공지](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)로 면제를 1년 연장해, 면제 기간은 **2027년 12월 31일까지**예요. 면제 기간에는 전자입국신고서를 내요. K-ETA 신청 중 면제 대상 여권의 사진 있는 면을 스캔하면 'K-ETA 면제 대상' 안내창이 떠요.
 - 면제 대상도 원하면 K-ETA를 신청할 수 있지만, 얻는 건 입국신고서 면제뿐이고 수수료가 들어요. 짧은 여행이라면 무료 신고서로 충분해요. 이미 받은 K-ETA는 유효기간까지 쓸 수 있고, 낸 수수료는 환불되지 않아요.
 
 전자입국신고서를 냈다고 자동출입국심사를 쓸 수 있게 되는 건 아니고, 세관 신고를 대신하지도 않아요.

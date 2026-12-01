@@ -423,3 +423,102 @@
 
 </details>
 
+| 2026-12-01 18:34 KST | https://www.bing.com/indexnow | 20 | HTTP 200 OK, URL submitted | /zh-cn/ /zh-cn/guides/ /zh-cn/e-arrival-card/ /zh-cn/tax-refund/ /zh-cn/olive-young/ /zh-cn/about/ /zh-cn/privacy/ /zh-cn/disclosure/ /e-arrival-card/ /tax-refund/ /olive-young/ /ko/e-arrival-card/ /ko/tax-refund/ /ko/olive-young/ /ja/e-arrival-card/ /ja/tax-refund/ /ja/olive-young/ /zh-tw/e-arrival-card/ /zh-tw/tax-refund/ /zh-tw/olive-young/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/zh-cn/
+- https://nadri.net/zh-cn/guides/
+- https://nadri.net/zh-cn/e-arrival-card/
+- https://nadri.net/zh-cn/tax-refund/
+- https://nadri.net/zh-cn/olive-young/
+- https://nadri.net/zh-cn/about/
+- https://nadri.net/zh-cn/privacy/
+- https://nadri.net/zh-cn/disclosure/
+- https://nadri.net/e-arrival-card/
+- https://nadri.net/tax-refund/
+- https://nadri.net/olive-young/
+- https://nadri.net/ko/e-arrival-card/
+- https://nadri.net/ko/tax-refund/
+- https://nadri.net/ko/olive-young/
+- https://nadri.net/ja/e-arrival-card/
+- https://nadri.net/ja/tax-refund/
+- https://nadri.net/ja/olive-young/
+- https://nadri.net/zh-tw/e-arrival-card/
+- https://nadri.net/zh-tw/tax-refund/
+- https://nadri.net/zh-tw/olive-young/
+
+</details>
+
+| 2026-12-01 18:46 KST | https://www.bing.com/indexnow | 9 | HTTP 200 OK, URL submitted | /ko/e-arrival-card/ /e-arrival-card/ /ja/e-arrival-card/ /zh-tw/e-arrival-card/ /zh-cn/e-arrival-card/ /ko/essentials/ /essentials/ /ja/essentials/ /zh-tw/essentials/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/ko/e-arrival-card/
+- https://nadri.net/e-arrival-card/
+- https://nadri.net/ja/e-arrival-card/
+- https://nadri.net/zh-tw/e-arrival-card/
+- https://nadri.net/zh-cn/e-arrival-card/
+- https://nadri.net/ko/essentials/
+- https://nadri.net/essentials/
+- https://nadri.net/ja/essentials/
+- https://nadri.net/zh-tw/essentials/
+
+</details>
+
+| 2026-12-01 19:52 KST | https://www.bing.com/indexnow | 41 | HTTP 200 OK, URL submitted | /zh-cn/about/ /zh-cn/abroad-esim/ /zh-cn/airport-to-seoul/ /zh-cn/buy-from-home/ /zh-cn/christmas/ /zh-cn/concert-trip/ /zh-cn/convenience-store/ /zh-cn/daiso/ /zh-cn/deals/ /zh-cn/departure-day/ /zh-cn/disclosure/ /zh-cn/duty-free/ /zh-cn/e-arrival-card/ /zh-cn/emergency/ /zh-cn/essentials/ /zh-cn/everyday/ /zh-cn/first-trip/ /zh-cn/food/ /zh-cn/getting-around/ /zh-cn/guides/ /zh-cn/health/ /zh-cn/ /zh-cn/jeju/ /zh-cn/kbeauty-how-to-choose/ /zh-cn/ktx-busan/ /zh-cn/money/ /zh-cn/name/ /zh-cn/olive-young/ /zh-cn/palaces/ /zh-cn/privacy/ /zh-cn/reuse/ /zh-cn/seoul-areas/ /zh-cn/seoul-bus/ /zh-cn/seoul-subway/ /zh-cn/shopping-streets/ /zh-cn/shopping/ /zh-cn/skin-clinic/ /zh-cn/tax-refund/ /zh-cn/updates/ /zh-cn/winter-light-puffer/ /zh-cn/winter/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/zh-cn/about/
+- https://nadri.net/zh-cn/abroad-esim/
+- https://nadri.net/zh-cn/airport-to-seoul/
+- https://nadri.net/zh-cn/buy-from-home/
+- https://nadri.net/zh-cn/christmas/
+- https://nadri.net/zh-cn/concert-trip/
+- https://nadri.net/zh-cn/convenience-store/
+- https://nadri.net/zh-cn/daiso/
+- https://nadri.net/zh-cn/deals/
+- https://nadri.net/zh-cn/departure-day/
+- https://nadri.net/zh-cn/disclosure/
+- https://nadri.net/zh-cn/duty-free/
+- https://nadri.net/zh-cn/e-arrival-card/
+- https://nadri.net/zh-cn/emergency/
+- https://nadri.net/zh-cn/essentials/
+- https://nadri.net/zh-cn/everyday/
+- https://nadri.net/zh-cn/first-trip/
+- https://nadri.net/zh-cn/food/
+- https://nadri.net/zh-cn/getting-around/
+- https://nadri.net/zh-cn/guides/
+- https://nadri.net/zh-cn/health/
+- https://nadri.net/zh-cn/
+- https://nadri.net/zh-cn/jeju/
+- https://nadri.net/zh-cn/kbeauty-how-to-choose/
+- https://nadri.net/zh-cn/ktx-busan/
+- https://nadri.net/zh-cn/money/
+- https://nadri.net/zh-cn/name/
+- https://nadri.net/zh-cn/olive-young/
+- https://nadri.net/zh-cn/palaces/
+- https://nadri.net/zh-cn/privacy/
+- https://nadri.net/zh-cn/reuse/
+- https://nadri.net/zh-cn/seoul-areas/
+- https://nadri.net/zh-cn/seoul-bus/
+- https://nadri.net/zh-cn/seoul-subway/
+- https://nadri.net/zh-cn/shopping-streets/
+- https://nadri.net/zh-cn/shopping/
+- https://nadri.net/zh-cn/skin-clinic/
+- https://nadri.net/zh-cn/tax-refund/
+- https://nadri.net/zh-cn/updates/
+- https://nadri.net/zh-cn/winter-light-puffer/
+- https://nadri.net/zh-cn/winter/
+
+</details>
+
+| 2026-12-01 21:14 KST | https://www.bing.com/indexnow | 5 | HTTP 200 OK, URL submitted | /name/ /ko/name/ /ja/name/ /zh-tw/name/ /zh-cn/name/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/name/
+- https://nadri.net/ko/name/
+- https://nadri.net/ja/name/
+- https://nadri.net/zh-tw/name/
+- https://nadri.net/zh-cn/name/
+
+</details>
+

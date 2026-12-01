@@ -179,7 +179,7 @@ They are separate systems. K-ETA is a travel authorisation for visa-free nationa
 
 {{fig:e-arrival-card-5|K-ETA and the e-Arrival Card side by side}}
 
-- Most short-stay visitors from 22 countries and regions, including the US, are exempt from K-ETA until **31 December 2027**: the Ministry of Justice extended the exemption by a year in a [K-ETA notice of 23 November 2026](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883). They file the e-Arrival Card instead. During a K-ETA application, scanning an exempt passport's photo page shows a "K-ETA exempt" notice.
+- Short-stay visitors from the countries and regions on the temporary exemption list, including the US, Japan and Taiwan, are exempt from K-ETA until **31 December 2027**: the Ministry of Justice extended the exemption by a year in a [K-ETA notice of 23 November 2026](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883). They file the e-Arrival Card instead. During a K-ETA application, scanning an exempt passport's photo page shows a "K-ETA exempt" notice.
 - You can still apply for a K-ETA voluntarily; the only gain is skipping the arrival card, and the fee applies. For a short trip, the free card is the better deal. A K-ETA you already hold stays valid until it expires, and its fee is not refunded.
 
 The card does not sign you up for the automated immigration gates, and it does not replace a customs declaration.
