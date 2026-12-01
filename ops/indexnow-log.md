@@ -393,3 +393,33 @@
 
 </details>
 
+| 2026-12-01 16:24 KST | https://www.bing.com/indexnow | 24 | HTTP 200 OK, URL submitted | /christmas/ /daiso/ /winter-light-puffer/ /winter/ /ja/christmas/ /ja/daiso/ /ja/winter-light-puffer/ /ja/winter/ /ko/christmas/ /ko/daiso/ /ko/winter-light-puffer/ /ko/winter/ /zh-tw/christmas/ /zh-tw/daiso/ /zh-tw/winter-light-puffer/ /zh-tw/winter/ /guides/ /ko/guides/ /ja/guides/ /zh-tw/guides/ /shopping/ /ko/shopping/ /ja/shopping/ /zh-tw/shopping/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/christmas/
+- https://nadri.net/daiso/
+- https://nadri.net/winter-light-puffer/
+- https://nadri.net/winter/
+- https://nadri.net/ja/christmas/
+- https://nadri.net/ja/daiso/
+- https://nadri.net/ja/winter-light-puffer/
+- https://nadri.net/ja/winter/
+- https://nadri.net/ko/christmas/
+- https://nadri.net/ko/daiso/
+- https://nadri.net/ko/winter-light-puffer/
+- https://nadri.net/ko/winter/
+- https://nadri.net/zh-tw/christmas/
+- https://nadri.net/zh-tw/daiso/
+- https://nadri.net/zh-tw/winter-light-puffer/
+- https://nadri.net/zh-tw/winter/
+- https://nadri.net/guides/
+- https://nadri.net/ko/guides/
+- https://nadri.net/ja/guides/
+- https://nadri.net/zh-tw/guides/
+- https://nadri.net/shopping/
+- https://nadri.net/ko/shopping/
+- https://nadri.net/ja/shopping/
+- https://nadri.net/zh-tw/shopping/
+
+</details>
+
