@@ -5,6 +5,7 @@ lede: On at the front, off at the back, and tap your card both times. ₩1,500 a
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-bus" aria-hidden="true"></i>Show me the 5 steps</a><a class="tr-btn" href="#read-the-colour-first"><i class="ic ic-info" aria-hidden="true"></i>What the colours mean</a></div>
 

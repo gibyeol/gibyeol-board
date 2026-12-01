@@ -5,6 +5,7 @@ lede: 照情境选，比照名店清单好用：午餐吃饭卷或汤锅，烤�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 一个烤肉的晚上
 

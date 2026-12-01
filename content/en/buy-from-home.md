@@ -4,6 +4,7 @@ description: What to check before you buy Korean skincare and makeup online from
 lede: You don't have to fly to Korea to get Korean skincare at home. Check three things before you buy: does the store ship to your country, from how much is shipping free, and will you pay tax when the parcel arrives.
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <aside class="tr-note"><i class="ic ic-info" aria-hidden="true"></i><span><b>Advertising notice.</b> Only one link on this page is an affiliate link (Awin): the button labelled "Stylevana (affiliate link)". Nadri may earn a commission on orders made through it; you pay the same price. Every other link, including the Stylevana addresses in the sources, is an ordinary link. We have applied to Olive Young (Rakuten). More: <a href="/disclosure/">How Nadri makes money</a>.</span></aside>
 

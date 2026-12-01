@@ -5,6 +5,7 @@ lede: 첫 서울이라면 명동, 홍대, 서울역 중 한 곳이 무난해요.
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 도착하는 날과 마지막 아침
 

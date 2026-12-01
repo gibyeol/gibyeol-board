@@ -5,6 +5,7 @@ lede: 인천공항엔 출발 3시간 전에 도착하고, 항공사가 된다면
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 마지막 아침
 

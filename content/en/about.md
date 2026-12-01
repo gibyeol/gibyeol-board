@@ -4,6 +4,7 @@ description: Who makes Nadri, how guides are researched and checked, and how to 
 lede: Nadri comes from nadeuri, the Korean word for a light-hearted day out. It is made in Korea, and Korea is where our guides start.
 updated: 2026-11-25
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## What Nadri is for
 

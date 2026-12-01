@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-12-01
 verified_note: 공식 발표·언론 보도로
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

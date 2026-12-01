@@ -5,6 +5,7 @@ lede: 先讲结论：先刷卡，现金只留一点给市场小吃。换钱不�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 一句话判断
 

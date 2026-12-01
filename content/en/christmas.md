@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-12-01
 verified_note: official announcements and news reports
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

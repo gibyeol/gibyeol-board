@@ -5,6 +5,7 @@ lede: 맛집 목록보다 상황으로 고르는 게 쉬워요. 점심은 김밥
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 고깃집의 저녁
 

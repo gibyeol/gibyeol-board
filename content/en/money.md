@@ -5,6 +5,7 @@ lede: Short version: pay by card first, carry a little cash for market food, and
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## The short answer
 

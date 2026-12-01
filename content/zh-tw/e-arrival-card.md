@@ -5,6 +5,7 @@ lede: 免費，用手機填，抵達前 3 天開放。先填好，到了入境�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#我要填嗎"><i class="ic ic-circle-help" aria-hidden="true"></i>我要填嗎？</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">去官網填 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 

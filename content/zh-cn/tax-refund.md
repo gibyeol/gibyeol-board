@@ -6,6 +6,7 @@ section: tax
 updated: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn" href="#我可以退税吗"><i class="ic ic-circle-help" aria-hidden="true"></i>我可以退税吗？</a><a class="tr-btn go" href="#在收银台退税"><i class="ic ic-receipt" aria-hidden="true"></i>怎么退</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>在机场</a></div>
 

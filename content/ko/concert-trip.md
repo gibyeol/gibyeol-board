@@ -5,6 +5,7 @@ lede: 표는 소속사가 지정한 글로벌 사이트에서 여권 이름으�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 한 줄 판단
 

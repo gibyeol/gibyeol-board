@@ -5,6 +5,7 @@ lede: 1월 서울은 아침 최저기온이 평균 −5.5°C예요. 옷을 제�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 서울의 겨울 하루
 

@@ -5,6 +5,7 @@ lede: 半日しかないなら、朝の景福宮と午後5時前の北村で十�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 景福宮の朝
 

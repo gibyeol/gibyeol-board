@@ -5,6 +5,7 @@ lede: 김포에서 날아가고, 생각보다 일찍 예매하고, 운전 안 �
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 제주에서의 첫 오후
 

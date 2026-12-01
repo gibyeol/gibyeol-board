@@ -5,6 +5,7 @@ lede: 這頁不推薦任何診所或療程。只依序整理付款前人人都�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>預約前確認4件事</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>出問題時</a></div>
 

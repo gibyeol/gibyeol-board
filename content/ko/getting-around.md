@@ -5,6 +5,7 @@ lede: 우리 판단은 이래요. 이동은 지하철이 거의 다 해 주고, 
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 첫 탑승
 

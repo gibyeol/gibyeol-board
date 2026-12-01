@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>30초 라벨 읽기</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>선크림 숫자 고르기</a></div>
 

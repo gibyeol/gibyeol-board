@@ -6,6 +6,7 @@ section: deals
 updated: 2026-11-24
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 {{deals}}
 

@@ -5,6 +5,7 @@ lede: 패딩이 가벼워졌어요. 숫자로 보고, 사이즈·색·용어까�
 section: shopping
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

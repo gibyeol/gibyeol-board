@@ -5,6 +5,7 @@ lede: 韩国对第一次去的人很友善：不用给小费，一个人吃饭�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 一个人的晚餐
 

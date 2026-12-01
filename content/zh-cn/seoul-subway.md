@@ -6,6 +6,7 @@ section: transport
 disclosure: yes
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟着做"><i class="ic ic-train-front" aria-hidden="true"></i>看7个步骤</a><a class="tr-btn" href="#用哪张卡"><i class="ic ic-credit-card" aria-hidden="true"></i>用哪张卡？</a></div>
 

@@ -6,6 +6,7 @@ section: transport
 disclosure: yes
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#手順"><i class="ic ic-train-front" aria-hidden="true"></i>7ステップを見る</a><a class="tr-btn" href="#どのカードで乗る"><i class="ic ic-credit-card" aria-hidden="true"></i>どのカード?</a></div>
 

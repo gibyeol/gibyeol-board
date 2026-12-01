@@ -5,6 +5,7 @@ lede: 起飞前 3 小时到仁川；如果航空公司可以，先在首尔站�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 最后一个早上
 

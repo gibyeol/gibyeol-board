@@ -5,6 +5,7 @@ lede: 반나절뿐이라면 아침에 경복궁, 오후 5시 전에 북촌, 거�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 경복궁의 아침
 

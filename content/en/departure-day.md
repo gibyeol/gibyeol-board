@@ -5,6 +5,7 @@ lede: Be at Incheon three hours before departure, and if your airline allows it,
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## Your last morning
 

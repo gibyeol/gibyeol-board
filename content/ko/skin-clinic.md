@@ -5,6 +5,7 @@ lede: 이 페이지는 병원이나 시술을 추천하지 않아요. 결제하�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>예약 전 확인 4가지</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>문제가 생기면</a></div>
 

@@ -5,6 +5,7 @@ lede: 我們的建議：移動主力是地鐵，公車只要記得下車刷卡�
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 第一次搭車
 

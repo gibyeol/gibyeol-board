@@ -6,6 +6,7 @@ section: transport
 disclosure: yes
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 从站台开始的釜山一日
 

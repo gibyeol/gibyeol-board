@@ -5,6 +5,7 @@ lede: 仁川空港には出発の3時間前に。航空会社が対応してい�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 最後の朝
 

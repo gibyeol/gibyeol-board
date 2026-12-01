@@ -5,6 +5,7 @@ lede: 3박 4일은 온종일 이틀과 반나절 이틀로 보고, 온종일인 
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 이 일정이 지키려는 하루
 

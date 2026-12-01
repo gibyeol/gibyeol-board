@@ -5,6 +5,7 @@ lede: 私たちのおすすめは、移動の中心は地下鉄、バスは降�
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 最初の乗車
 

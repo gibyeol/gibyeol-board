@@ -5,6 +5,7 @@ lede: 無料、スマホで、到着の3日前から。出しておけば、入�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#必要ですか"><i class="ic ic-circle-help" aria-hidden="true"></i>必要ですか?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">入力しに行く <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 

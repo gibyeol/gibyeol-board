@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>어디로 갈까</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>계산·택스프리</a></div>
 

@@ -5,6 +5,7 @@ lede: 票只在经纪公司指定的国际版网站买，用护照上的英文�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 先说结论
 

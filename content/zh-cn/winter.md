@@ -5,6 +5,7 @@ lede: 1 月的首尔早上平均最低温 −5.5°C，衣服穿对就能出门�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 首尔的一个冬日
 

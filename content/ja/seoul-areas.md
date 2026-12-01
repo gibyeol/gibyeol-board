@@ -5,6 +5,7 @@ lede: 初めてのソウルなら、明洞・弘大・ソウル駅のどれか�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 到着の日と、最後の朝
 

@@ -6,6 +6,7 @@ section: oy
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>支払い方</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>近くの店を探す</a><a class="tr-btn" href="/ja/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>次のセール</a></div>
 

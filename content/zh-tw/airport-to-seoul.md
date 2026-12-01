@@ -6,6 +6,7 @@ section: essentials
 disclosure: yes
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-hotel" aria-hidden="true"></i>我的飯店該搭什麼？</a><a class="tr-btn" href="#late"><i class="ic ic-moon" aria-hidden="true"></i>晚上9點後落地？</a></div>
 

@@ -5,6 +5,7 @@ lede: 前门上、后门下，卡要刷两次。蓝色、绿色公交车一趟1,
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟着做"><i class="ic ic-bus" aria-hidden="true"></i>看5个步骤</a><a class="tr-btn" href="#先看颜色"><i class="ic ic-info" aria-hidden="true"></i>颜色代表什么</a></div>
 

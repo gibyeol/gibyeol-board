@@ -5,6 +5,7 @@ lede: 1月のソウルの朝の最低気温は平均−5.5°C。服装をしっ�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## ソウルの冬の一日
 

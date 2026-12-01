@@ -5,6 +5,7 @@ lede: 我们的建议：从金浦飞、比你想的更早订座，不开车就�
 section: transport
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 在济州的第一个下午
 

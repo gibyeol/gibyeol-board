@@ -4,6 +4,7 @@ description: 韓国の外から、オリーブヤングなど韓国コスメを�
 lede: 韓国に行かなくても、韓国コスメは家で受け取れます。買う前に見るのは三つだけ。自分の国に送ってくれるか、いくらから送料無料か、受け取るときに税金がかかるか。
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <aside class="tr-note"><i class="ic ic-info" aria-hidden="true"></i><span><b>広告について。</b> このページのアフィリエイトリンク(Awin)は「Stylevana(アフィリエイトリンク)」のボタン1つだけです。このボタン経由の注文でNadriが紹介料を受け取ることがあり、お客様の支払う金額は変わりません。出典に載せたStylevanaのアドレスを含め、ほかのリンクはすべて通常のリンクです。オリーブヤング(Rakuten)には申請中です。詳しくは<a href="/ja/disclosure/">Nadriの収益について</a>。</span></aside>
 

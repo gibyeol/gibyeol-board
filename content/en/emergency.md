@@ -5,6 +5,7 @@ lede: Korea is an easy place to get help, if you know which number does what and
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 The phrase cards below are for when speaking Korean is hard: show the screen and ask for help.
 

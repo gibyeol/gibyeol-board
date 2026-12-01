@@ -5,6 +5,7 @@ lede: ダウンが軽くなりました。数字で見て、サイズ・色・�
 section: shopping
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

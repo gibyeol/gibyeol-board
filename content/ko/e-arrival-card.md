@@ -5,6 +5,7 @@ lede: 무료, 휴대폰으로, 도착 3일 전부터. 미리 내 두면 입국�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#누가-내야-하나요"><i class="ic ic-circle-help" aria-hidden="true"></i>내야 하나요?</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">작성하러 가기 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 

@@ -4,6 +4,7 @@ description: Nadriを作っている人、ガイドの調べ方と確認方法�
 lede: Nadri(ナドゥリ)は、気軽なお出かけを意味する韓国語「nadeuri(나들이)」から名付けました。Nadriは韓国で作っていて、韓国のガイドから始めました。
 updated: 2026-11-25
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## Nadriの目的
 

@@ -6,6 +6,7 @@ section: transport
 disclosure: yes
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#do-this"><i class="ic ic-train-front" aria-hidden="true"></i>Show me the 7 steps</a><a class="tr-btn" href="#which-card"><i class="ic ic-credit-card" aria-hidden="true"></i>Which card?</a></div>
 

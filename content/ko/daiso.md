@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>가까운 다이소 찾기</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>계산·택스리펀드</a></div>
 

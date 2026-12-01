@@ -5,6 +5,7 @@ lede: 서울-부산 왕복만 할 거면 패스 없이 일반 승차권 두 장�
 section: transport
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 플랫폼에서 시작하는 부산 하루
 

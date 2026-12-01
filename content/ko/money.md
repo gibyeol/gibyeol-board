@@ -5,6 +5,7 @@ lede: 결론부터. 카드를 먼저 내고, 시장 먹거리용 현금은 조�
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 한 줄 판단
 

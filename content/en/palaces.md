@@ -5,6 +5,7 @@ lede: If you only have half a day, do Gyeongbokgung in the morning, walk through
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## A morning at Gyeongbokgung
 

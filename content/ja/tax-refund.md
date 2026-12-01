@@ -6,6 +6,7 @@ section: tax
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn" href="#自分は対象"><i class="ic ic-circle-help" aria-hidden="true"></i>自分は対象?</a><a class="tr-btn go" href="#レジで受け取る"><i class="ic ic-receipt" aria-hidden="true"></i>受け取り方</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>空港で</a></div>
 

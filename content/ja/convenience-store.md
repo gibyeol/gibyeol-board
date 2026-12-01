@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#tmoney"><i class="ic ic-credit-card" aria-hidden="true"></i>T-moneyを買ってチャージ</a><a class="tr-btn" href="#find"><i class="ic ic-moon" aria-hidden="true"></i>24時間の店を探す</a></div>
 

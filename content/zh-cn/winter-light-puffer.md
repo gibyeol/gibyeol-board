@@ -5,6 +5,7 @@ lede: 羽绒外套变轻了。用数字看，尺寸、颜色、用语一次看�
 section: shopping
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

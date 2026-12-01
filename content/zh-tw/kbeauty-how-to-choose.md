@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#label"><i class="ic ic-scan-line" aria-hidden="true"></i>30 秒看懂標籤</a><a class="tr-btn" href="#sun"><i class="ic ic-sun" aria-hidden="true"></i>防曬數字怎麼選</a></div>
 

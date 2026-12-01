@@ -6,6 +6,7 @@ section: oy
 updated: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>怎么结账</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找最近的门店</a><a class="tr-btn" href="/zh-cn/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>下次特卖</a></div>
 

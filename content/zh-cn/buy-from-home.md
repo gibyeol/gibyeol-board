@@ -4,6 +4,7 @@ description: 在韩国以外网购 Olive Young 等韩国护肤品、彩妆前要
 lede: 不用飞到韩国，也能在家收到韩国护肤品。下单前只要看三件事：有没有寄到你住的地方、买多少包邮、收货时要不要缴税。
 updated: 2026-11-27
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <aside class="tr-note"><i class="ic ic-info" aria-hidden="true"></i><span><b>广告说明。</b> 这一页只有「Stylevana（联盟链接）」这一个按钮是联盟推广链接（Awin）。通过这个按钮下的订单，Nadri 可能拿到佣金，你支付的价格不变。包括出处里的 Stylevana 网址在内，其他链接都是普通链接。Olive Young（Rakuten）已申请。详情：<a href="/zh-cn/disclosure/">Nadri 的收入来源</a>。</span></aside>
 

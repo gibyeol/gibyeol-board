@@ -5,6 +5,7 @@ lede: 1 月的首爾早上平均最低溫 −5.5°C，衣服穿對就能出門�
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## 首爾的一個冬日
 

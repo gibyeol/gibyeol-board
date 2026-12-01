@@ -5,6 +5,7 @@ lede: Korean entry, tax and transit rules change often. When we re-check a guide
 updated: 2026-11-30
 report: no
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 ## How we keep guides current
 
