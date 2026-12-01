@@ -6,7 +6,7 @@
 var host = document.getElementById('nplan'); if (!host || !window.NPLAN || !window.NadriSim) return;
 var LANG = host.getAttribute('data-lang') || 'en';
 var D = window.NPLAN, MODS = D.mods, PHOTOS = D.photos, CLUSTERS = D.clusters, FOOD = D.food, PAGEN = D.pagen;
-var PRE = {en: '', ja: '/ja', 'zh-tw': '/zh-tw', ko: '/ko'}[LANG];
+var PRE = {en: '', ja: '/ja', 'zh-tw': '/zh-tw', 'zh-cn': '/zh-cn', ko: '/ko'}[LANG];
 NadriSim.setClusters(CLUSTERS);
 var root = host.attachShadow ? host.attachShadow({mode: 'open'}) : host;
 root.innerHTML = '<link rel="stylesheet" href="/static/plan/plan.css?v=' + (D.v || '') + '"><div class="wrap" id="app"></div>';
@@ -197,6 +197,52 @@ ja: {
  subs: {food_market: '市場・路邊小吃', food_restaurant: '人氣餐廳', beauty_shopping: '美妝購物', fashion_shopping: '買衣服'},
  extra: {x_cafe: '咖啡廳・巷弄', x_night: '夜景', x_river: '漢江'},
  src: {'guide.michelin.com': '米其林指南', 'www.lotteshopping.com': '樂天百貨', 'www.ksponco.or.kr': '奧林匹克公園', 'botanicpark.seoul.go.kr': '首爾植物園', 'seoulforest.or.kr': '首爾林', 'nfm.go.kr': '國立民俗博物館', 'starfield.co.kr': 'Starfield', 'www.koreaherald.com': '韓國先驅報', 'english.visitseoul.net': 'VISIT SEOUL', 'hangang.seoul.go.kr': '漢江公園', 'www.museum.go.kr': '國立中央博物館', 'parks.seoul.go.kr': '首爾的公園', 'english.visitkorea.or.kr': '韓國觀光公社', 'royal.khs.go.kr': '宮陵遺跡本部', 'www.seoulmetro.co.kr': '首爾交通公社', 'news.seoul.go.kr': '首爾市', 'mediahub.seoul.go.kr': '首爾媒體中心', 'www.korea.kr': '政策簡報'}
+},
+'zh-cn': {
+ intro_note: '这是试作版。行程资料目前用{n}个地点测试中。',
+ title: '自己排首尔行程', lead: '回答5个问题,就能比较3种不同的行程。不用注册。', start: '开始',
+ back: '← 上一步', next: '下一步',
+ q_days: '要待几天?', q_who: '跟谁去?', q_visit: '这是第几次去首尔?', q_tags: '选2〜5个想做的事', q_pace: '一天想跑多少地方?',
+ days: {day: '一日游', '2': '2天1夜', '3': '3天', '4': '4天', '5-6': '5〜6天', '7-9': '7〜9天', '10+': '10天以上'}, day_sub: '只有一天',
+ who: {solo: '一个人', couple: '情侣・夫妻', friends: '朋友', kids: '带小孩的家庭', seniors: '带长辈的家庭'},
+ visit: {first: '第一次', again: '第2〜3次', many: '很多次'}, visit_sub: {first: '多放经典景点和使用方法', again: '少放可能去过的地方', many: '以街区、巷弄为主'},
+ pace: {slow: '悠闲', normal: '普通', full: '排满'}, pace_sub: {slow: '一天2个地方', normal: '一天3个地方', full: '一天4个地方'},
+ q4_lead: '选项是<a href="https://know.tour.go.kr/stat/fReportsOfForeignerDis19Re.do" target="_blank" rel="noopener">2025外来观光客调查</a>(文化体育观光部・韩国观光公社)【问8】的观光活动分类(名称为Nadri翻译)。已选: {n}个(2〜5个)',
+ q4_max: ' — 最多5个。想换的话,请先取消一个。',
+ sub_h: '在{x}里,比较想要哪一种? <small>(Nadri自己分的细项 · 不选就两种都放)</small>',
+ q4_later: '⑨ 看表演目前的资料都是要先买票的地方,所以还不能选。其他{n}个({list})还在收集资料。咖啡厅・巷弄、夜景、汉江不在官方分类里,所以放在结果画面的「再调整」。',
+ r_tag: '因为你选了「{x}」', r_tag_x: '因为你在「再调整」选了「{x}」', r_first: '第一次来首尔,放经典景点', r_repeat: '来过也会觉得新鲜的地方', r_who: '适合{x}的地方',
+ r_near: '你没选,但和前一个地点在同一区,所以放一个', r_other: '你没选,但放一个不同种类的试试', r_last: '回国那天,不放新的区域',
+ r_fill: '和你的回答没有直接关系,用来填空档', r_pair: '同一区,排在同一天', r_pairnear: '很近,排在同一天', r_must: '你选了一定要去的地方',
+ r_rest_slow: '悠闲行程,所以放了休息时间', r_rest_tag: '你选了休养・休息,所以放了休息时间', r_rest_opt: '你选了「加入休息时间」,所以放了',
+ kind: {'식당': '餐厅', '카페': '咖啡厅', '디저트': '甜点', '야식': '宵夜'},
+ shop_photo: '这家店的照片', dish_photo: '料理示意照片', not_shop: '不是这家店的照片', example: '示意照片',
+ no_photo: '📷 还没找到和这家店菜色完全对得上的照片。实际照片可以在<a target="_blank" rel="noopener" href="{u}">NAVER地图</a>看。',
+ solo_ok: '可以一个人吃', naver: 'NAVER地图 →', basis: '出处: ', food_check: '营业时间、公休、价格,出发前请用地图App确认。',
+ res_h: '我的首尔行程', more: '再调整', more_sub: '— 需要的人再看', all_opts: '全部选项', fit_opts: '依你的回答挑的选项 <small>(全部在下面)</small>',
+ opts: {arriveEarly: '第一天上午就开始玩', leaveLate: '最后一天也玩到下午', rest: '加入休息时间', lessWalk: '不要走很多路的地方', crowdAvoid: '避开人多的地方', night: '晚上也出门', rain: '多一点室内', x_cafe: '加入咖啡厅・巷弄', x_night: '加入夜景', x_river: '加入汉江'},
+ soon: '(准备中)', soon_t: '资料准备中', avoid_h: '想排除的', avoid: '不要{x}', skip_h: '排除去过的地方',
+ later: '准备中: 日期(反映公休日)、住宿位置、预算、饮食限制、婴儿车・轮椅、指定必去景点的日期、加上釜山・济州。',
+ show_fit: '只看依我的回答挑的选项', show_all: '看全部选项',
+ plans: [['喜欢的最多', '放最多你选的活动'], ['少移动', '一天待在同一区附近'], ['也来点新的', '附近不同种类也放一个']],
+ summary: '{days} · {pace} · {who} · {visit} · {tags}', empty: '符合条件的地方还不够。请试着少开几个选项。',
+ short: '用目前的资料({n}个地点),{a}天里只排得出{b}天。我们正在增加资料。',
+ slot: ['上午', '下午', '晚上'], dayn: '第{n}天', arrive_day: '抵达那天', leave_day: '回国那天 — 下午去机场', lesson_h: '🧭 今天的首尔使用法 — ',
+ day_empty: '这天先空着(资料不足)。', walk: '🚶 要走很多路', go_none: '🚇 怎么去: 出发前确认(还没有确认过的资料)',
+ uv: '出发前请看官方公告确认: ', route_h: '🚇 怎么去', no_dir: '出站后往哪个方向走,我们还没确认。请用下面的「在NAVER地图找路」确认方向。',
+ see: '👀 路上会看到: ', arrive: '📍 到了之后: ', old: '🕰 部分说明根据{y}年的报导,现在可能不一样。', unchecked: '还没确认的事',
+ map_find: '在NAVER地图找「{q}」的路 →', bbq: '🥩 烤肉店候选', near: '🍽 在附近吃',
+ need_h: '这份行程需要的', need: {essentials: '入境申报・SIM卡・交通卡・钱', 'seoul-areas': '依旅行目的选区域', 'airport-to-seoul': '看你住哪里', 'getting-around': '地铁・公交・出租车', tag: '和你选的活动有关'},
+ fb_h: '照这份行程走,有遇到问题吗?', fb_p: '请在网站每一页最下面的意见表单选「其他」留言。我们会收集起来,用来修正下一个人的行程。',
+ foot: '行程里的事实(时间・费用・出口)只写Nadri指南页和官方资料(VISIT SEOUL・汉江公园等)确认过的,每一行都有出处链接。没能确认的另外写在「出发前请看官方公告确认」。照片出处在每张照片下面。地点说明原文是韩文,由Nadri翻译。',
+ nadri: 'Nadri ',
+ lessons: ['地铁: 一张卡,上车哔、下车哔。一趟1,550韩元。', '找路: 站名+出口号码。在地图App搜索店家,就会出现最近的车站和出口号码。', '餐厅: 很多店用桌上的平板或点餐机点餐。如果只有韩文,用Papago相机对着看看。', '公车: 前门上、后门下,卡要哔两次。下车后30分钟内再搭就算转乘。', '便利商店: 交通卡储值、暖暖包、宵夜,巷口便利商店都有。', '退税: 出示护照,结帐时就直接扣掉部分附加价值税。', '小规则: 一个人吃饭很常见,没有小费。容易搞混的是两人份起点、找垃圾桶这种小事。'],
+ official: {o_food: '美食观光', o_shop: '购物', o_nature: '欣赏自然景观', o_rest: '休养・休息', o_heritage: '参观古宫・历史遗址', o_tradition: '传统文化体验', o_museum: '参观博物馆・展览馆', o_kpop: '造访K-POP・韩流明星相关表演场地及戏剧・电影拍摄地', o_performance: '观赏戏剧・音乐剧・芭蕾等表演', o_festival: '参加地方庆典', o_nightlife: '夜生活', o_amuse: '娱乐', o_beautycare: '美容观光', o_medical: '治疗・健康检查', o_sportswatch: '观赏运动赛事', o_sportsdo: '参加运动・休闲活动'},
+ official_ex: {o_tradition: '韩服体验、跆拳道、做韩国料理等', o_nightlife: '夜生活及赌场等', o_amuse: '游乐园及主题乐园等', o_beautycare: '按摩、美发、美甲等', o_medical: '皮肤科、整形外科、内外科住院、手术等', o_sportswatch: '棒球、足球、篮球等', o_sportsdo: '滑雪、游泳、高尔夫、露营、登山、自行车、泛舟等'},
+ short_kpop: 'K-POP・韩流',
+ subs: {food_market: '市场・路边小吃', food_restaurant: '人气餐厅', beauty_shopping: '美妆购物', fashion_shopping: '买衣服'},
+ extra: {x_cafe: '咖啡厅・巷弄', x_night: '夜景', x_river: '汉江'},
+ src: {'guide.michelin.com': '米其林指南', 'www.lotteshopping.com': '乐天百货', 'www.ksponco.or.kr': '奥林匹克公园', 'botanicpark.seoul.go.kr': '首尔植物园', 'seoulforest.or.kr': '首尔林', 'nfm.go.kr': '国立民俗博物馆', 'starfield.co.kr': 'Starfield', 'www.koreaherald.com': '韩国先驱报', 'english.visitseoul.net': 'VISIT SEOUL', 'hangang.seoul.go.kr': '汉江公园', 'www.museum.go.kr': '国立中央博物馆', 'parks.seoul.go.kr': '首尔的公园', 'english.visitkorea.or.kr': '韩国观光公社', 'royal.khs.go.kr': '宫陵遗迹本部', 'www.seoulmetro.co.kr': '首尔交通公社', 'news.seoul.go.kr': '首尔市', 'mediahub.seoul.go.kr': '首尔媒体中心', 'www.korea.kr': '政策简报'}
 }};
 var T = U[LANG] || U.en;
 function f(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] != null ? o[k] : ''; }); }

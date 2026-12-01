@@ -6,7 +6,22 @@ import json, pathlib, hashlib, re, shutil, sys
 D = pathlib.Path(__file__).resolve().parent
 R = D.parent.parent
 OUT = R / 'static' / 'plan'
-LANGS = ['ko', 'en', 'ja', 'zh-tw']
+LANGS = ['ko', 'en', 'ja', 'zh-tw', 'zh-cn']
+# zh-cn = the zh-tw translation turned into simplified characters (OpenCC t2s) with reviewed mainland words:
+# data/name-l10n/zhcn-words.json + ZHCN_UI below (owner: languages are always added in full [7eb4ec94#7767]).
+ZHCN_UI = [['試著','试着'],['空著','空着'],['對著','对着'],['連結','链接'],['計程車','出租车'],['搜尋','搜索']]
+def zhcn(x, _c=[]):
+    if not _c:
+        import opencc; _c.append(opencc.OpenCC('t2s')); _c.append(json.loads((R / 'data' / 'name-l10n' / 'zhcn-words.json').read_text(encoding='utf-8')) + ZHCN_UI)
+    for a, b in _c[1]: x = x.replace(a, b)
+    return _c[0].convert(x)
+def add_cn(o):
+    if isinstance(o, dict):
+        for k in list(o):
+            add_cn(o[k])
+        if 'zh-tw' in o and 'zh-cn' not in o and isinstance(o['zh-tw'], str): o['zh-cn'] = zhcn(o['zh-tw'])
+    elif isinstance(o, list):
+        for v in o: add_cn(v)
 mods = json.loads((D / 'modules-merged.json').read_text(encoding='utf-8'))
 food = json.loads((D / 'food-merged.json').read_text(encoding='utf-8'))
 photos = json.loads((D / 'photos-merged.json').read_text(encoding='utf-8'))
@@ -71,13 +86,16 @@ if __name__ == '__main__':
     used = set()
     bad = {}
     for lang in LANGS:
-        tf = D / 'i18n' / (lang + '.json')
+        src_l = 'zh-tw' if lang == 'zh-cn' else lang
+        tf = D / 'i18n' / (src_l + '.json')
         tr = json.loads(tf.read_text(encoding='utf-8')) if tf.exists() else {}
         for xf in sorted((D / 'i18n').glob('extra-*.json')):  # sentences added after the main translation batch (translated by the coordinator session)
             for k, v in json.loads(xf.read_text(encoding='utf-8')).items():
-                if lang in v: tr.setdefault(k, v[lang])
+                if src_l in v: tr.setdefault(k, v[src_l])
+        if lang == 'zh-cn': tr = {k: zhcn(v) for k, v in tr.items()}
         missing = set()
         data = build(lang, tr, missing)
+        if lang == 'zh-cn': add_cn(data)
         if missing: bad[lang] = len(missing)
         body = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         data['v'] = hashlib.sha1(body.encode()).hexdigest()[:8]
