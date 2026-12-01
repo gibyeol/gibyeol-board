@@ -5910,7 +5910,15 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "더현대 서울"
+  "map_q": "더현대 서울",
+  "photo": {
+   "url": "photos/place/the-hyundai-seoul.webp",
+   "credit": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "더현대 서울 안 밝은 매장 통로(화장품·향수 층)",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Hyundai_Seoul_Yeoui-dong_3.jpg",
+   "tall": false
+  }
  },
  {
   "id": "banpo-rainbow-fountain",
@@ -7392,7 +7400,15 @@
    "no_direction": false,
    "warn_ko": null
   },
-  "map_q": "코엑스 별마당 도서관"
+  "map_q": "코엑스 별마당 도서관",
+  "photo": {
+   "url": "photos/place/starfield-library-coex.webp",
+   "credit": "Photo: Dr. Thomas Liptak, CC BY-SA 4.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "코엑스몰 별마당 도서관, 천장까지 닿는 큰 책장",
+   "page": "https://commons.wikimedia.org/wiki/File:Seoul%2C_Gangnam_District%2C_COEX_Mall%2C_Starfield_Library.jpg",
+   "tall": false
+  }
  },
  {
   "id": "bongeunsa-temple",
@@ -8041,7 +8057,15 @@
    "no_direction": true,
    "warn_ko": null
   },
-  "map_q": "전쟁기념관"
+  "map_q": "전쟁기념관",
+  "photo": {
+   "url": "photos/place/war-memorial-of-korea.webp",
+   "credit": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons",
+   "example": false,
+   "caption": "전쟁기념관 본관 입구 홀(붉은 카펫과 큰 기둥)",
+   "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_War_Memorial_of_Korea.jpg",
+   "tall": false
+  }
  },
  {
   "id": "kpop-hangang-walking-tour",

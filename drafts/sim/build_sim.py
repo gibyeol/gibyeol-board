@@ -202,6 +202,7 @@ cl_all = dict(cl); cl_all.update({m['id']: m['cluster'] for m in mods if m.get('
 (D / 'clusters-merged.json').write_text(json.dumps(cl_all, ensure_ascii=False, indent=0), encoding='utf-8')
 (D / 'modules-merged.json').write_text(json.dumps(mods, ensure_ascii=False, indent=1), encoding='utf-8')
 (D / 'food-merged.json').write_text(json.dumps(food, ensure_ascii=False, indent=1), encoding='utf-8')
+(D / 'photos-merged.json').write_text(json.dumps(photos, ensure_ascii=False, indent=1), encoding='utf-8')
 (D / 'index.html').write_text(out, encoding='utf-8')
 (PUB / 'index.html').write_text(out, encoding='utf-8')
 print('ok', len(mods), 'modules', len(photos), 'photos', len(out), 'bytes')

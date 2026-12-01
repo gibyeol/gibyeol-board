@@ -209,8 +209,7 @@
   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoul%2C_Gangnam_District%2C_COEX_Mall%2C_Starfield_Library.jpg",
   "example": false,
   "caption_ko": "코엑스몰 별마당 도서관, 천장까지 닿는 큰 책장",
-  "note": "새로 받음. 실내 현대 건축/인테리어 — 한국 파노라마의 자유 제한(판단 필요), 파일 페이지엔 표시 없음 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 서울관광아카이브 사진도 모두 도서관 실내(책장 구조물)가 주인공. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
-  "hide": true
+  "note": "새로 받음. 실내 현대 건축/인테리어 — 한국 파노라마의 자유 제한(판단 필요), 파일 페이지엔 표시 없음 | 2026-12-01: 건물이 주인공이 아닌 맞는 사진을 못 찾음(위키미디어 429, Openverse 한도, 서울관광아카이브 공공누리1유형에 없음/실내뿐). 사진 없이 둘지는 원두 결정 전이라 지금 사진 그대로 둠."
  },
  "bongeunsa-temple": {
   "file": "data/sim/photos/place/bongeunsa-temple.jpg",
@@ -226,8 +225,7 @@
   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_War_Memorial_of_Korea.jpg",
   "example": false,
   "caption_ko": "전쟁기념관 본관 입구 홀(붉은 카펫과 큰 기둥)",
-  "note": "새로 받음. 실내 입구 사진 — 바깥 전경(광장·기념탑)이 더 알아보기 쉬울 수 있음 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 지금 사진은 본관 입구 홀, 아카이브에 전쟁기념관 사진 없음. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
-  "hide": true
+  "note": "새로 받음. 실내 입구 사진 — 바깥 전경(광장·기념탑)이 더 알아보기 쉬울 수 있음 | 2026-12-01: 건물이 주인공이 아닌 맞는 사진을 못 찾음(위키미디어 429, Openverse 한도, 서울관광아카이브 공공누리1유형에 없음/실내뿐). 사진 없이 둘지는 원두 결정 전이라 지금 사진 그대로 둠."
  },
  "changdeokgung-secret-garden": {
   "file": "data/sim/photos/place/changdeokgung-secret-garden.jpg",
@@ -283,8 +281,7 @@
   "commons_page_url": "https://commons.wikimedia.org/wiki/File:The_Hyundai_Seoul_Yeoui-dong_3.jpg",
   "example": false,
   "caption_ko": "더현대 서울 안 밝은 매장 통로(화장품·향수 층)",
-  "note": "새로 받음. 건물 대표 장면(실내 정원·천장 유리)은 아님. 실내 인테리어 — 파노라마의 자유 제한 판단 필요 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 지금 사진은 백화점 실내 통로, 아카이브에 더현대 사진 없음. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
-  "hide": true
+  "note": "새로 받음. 건물 대표 장면(실내 정원·천장 유리)은 아님. 실내 인테리어 — 파노라마의 자유 제한 판단 필요 | 2026-12-01: 건물이 주인공이 아닌 맞는 사진을 못 찾음(위키미디어 429, Openverse 한도, 서울관광아카이브 공공누리1유형에 없음/실내뿐). 사진 없이 둘지는 원두 결정 전이라 지금 사진 그대로 둠."
  },
  "mangwon-hangang-park": {
   "file": "data/sim/photos/place/mangwon-hangang-park.jpg",
