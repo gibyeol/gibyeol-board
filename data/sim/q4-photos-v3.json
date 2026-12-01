@@ -1,0 +1,56 @@
+{
+ "_meta": {
+  "note": "질문 4 v3: 고르는 항목은 모두 사진 (원두 \"고르는 항목에는 사진이 없으면 안돼 무조건 넣어\" [7eb4ec94#6261]). same_as = 같은 사진을 다른 칸에 씀. local_file = 저장소 안 파일. 라이선스는 data/photos.json(사이트 사진) 또는 q4-photos-draft.json, 새 사진은 아래 기록.",
+  "made": "2026-11-29"
+ },
+ "photos": [
+  {
+   "tag": "o_food",
+   "local_file": "static/photo/market-2.webp",
+   "credit_line": "Photo: Dr. Thomas Liptak, CC BY-SA 4.0, via Wikimedia Commons",
+   "basis": "data/photos.json market-2.webp"
+  },
+  {
+   "tag": "o_shop",
+   "local_file": "static/photo/myeongdong-1.webp",
+   "credit_line": "Photo: Christian Bolz, CC BY-SA 4.0, via Wikimedia Commons",
+   "basis": "data/photos.json myeongdong-1.webp"
+  },
+  {
+   "tag": "o_nature",
+   "same_as": "nature_walk"
+  },
+  {
+   "tag": "o_rest",
+   "same_as": "rest"
+  },
+  {
+   "tag": "o_heritage",
+   "same_as": "palace_history"
+  },
+  {
+   "tag": "o_tradition",
+   "local_file": "data/sim/photos/o_tradition.jpg",
+   "credit_line": "Photo: Ethan Doyle White, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Muslim_Women_in_Hanbok_visiting_the_Gyeongbokgung_Palace.jpg",
+   "basis": "Commons 검색 API 2026-11-29: LicenseShortName CC BY-SA 4.0, Artist Ethan Doyle White. 뒷모습이라 얼굴이 보이지 않음"
+  },
+  {
+   "tag": "o_museum",
+   "same_as": "museum_exhibit"
+  },
+  {
+   "tag": "o_kpop",
+   "local_file": "data/sim/photos/o_kpop.jpg",
+   "credit_line": "Photo: Moonhayun, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EC%98%AC%EB%A6%BC%ED%94%BD%EC%B2%B4%EC%A1%B0.jpg",
+   "basis": "Commons 파일 페이지 2026-11-29: 설명 '올림픽체조경기장과 샤이니', Source Own work, Author Moonhayun, CC BY-SA 4.0. 무대·관객을 멀리서 찍어 얼굴이 알아볼 수 없음"
+  },
+  {
+   "tag": "beauty_shopping",
+   "local_file": "static/photo/olive-young-1.webp",
+   "credit_line": "Photo: Pkccccj, CC BY-SA 4.0, via Wikimedia Commons",
+   "basis": "data/photos.json olive-young-1.webp (예전 칸 사진은 ② 쇼핑 큰 보기와 겹쳐 바꿈)"
+  }
+ ]
+}

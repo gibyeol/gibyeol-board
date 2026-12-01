@@ -1,0 +1,474 @@
+{
+ "gyeongbokgung-morning": {
+  "file": "static/photo/palace-1.webp",
+  "credit_line": "Photo: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gwanghwamun_Plaza_-_Gwanghwamun_gate_-_Gyeongbokgung_Palace_2016_-_hschrijver.jpg",
+  "example": false,
+  "caption_ko": "경복궁 정문 광화문, 맑은 날",
+  "note": "재사용(data/photos.json)"
+ },
+ "hanbok-palace": {
+  "file": "data/sim/photos/o_tradition.jpg",
+  "credit_line": "Photo: Ethan Doyle White, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Muslim_Women_in_Hanbok_visiting_the_Gyeongbokgung_Palace.jpg",
+  "example": false,
+  "caption_ko": "한복 입고 경복궁을 둘러보는 관람객(뒷모습)",
+  "note": "재사용(q4-photos-v3.json o_tradition)"
+ },
+ "national-museum-of-korea": {
+  "file": "data/sim/photos/place/national-museum-of-korea-sto.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (Seoul Tourism Archive), KOGL Type 1",
+  "source_url": "https://archive.visitseoul.net/ko/contents/ARP0087j1",
+  "license": "공공누리 제1유형(출처표시), 서울관광아카이브 상세 페이지 표시 확인 2026-12-01. 저작권 정책 https://archive.visitseoul.net/ko/page/copyright?mnuNo=200100",
+  "caption_ko": "국립중앙박물관 전시실의 유물",
+  "example": false,
+  "note": "2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 사진으로 교체. 위키미디어 429·Openverse 한도로 서울관광아카이브(공공누리 1유형)에서 찾음. 화면 크기 미리보기 이미지(852px) 사용.",
+  "prev": {
+   "file": "data/sim/photos/museum_exhibit.jpg",
+   "credit_line": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Museum_of_Korea.jpg",
+   "example": false,
+   "caption_ko": "국립중앙박물관 안 큰 복도와 석탑",
+   "note": "재사용(q4-photos-draft.json museum_exhibit)"
+  }
+ },
+ "kspo-dome-concert": {
+  "file": "data/sim/photos/o_kpop.jpg",
+  "credit_line": "Photo: Moonhayun, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EC%98%AC%EB%A6%BC%ED%94%BD%EC%B2%B4%EC%A1%B0.jpg",
+  "example": false,
+  "caption_ko": "KSPO돔(옛 올림픽체조경기장) 안 콘서트 무대와 객석",
+  "note": "재사용(q4-photos-v3.json o_kpop). 파일 설명 '올림픽체조경기장과 샤이니'"
+ },
+ "seoul-forest-walk": {
+  "file": "data/sim/photos/nature_walk.jpg",
+  "credit_line": "Photo: Enigma7seven, CC BY-SA 3.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoulforest_path01.jpg",
+  "example": false,
+  "caption_ko": "서울숲 산책길과 벤치, 늦가을",
+  "note": "재사용(q4-photos-draft.json nature_walk). 2009년 늦가을 사진, 낙엽 색이라 약간 칙칙"
+ },
+ "cheonggyecheon-walk": {
+  "file": "data/sim/photos/rest.jpg",
+  "credit_line": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+  "example": false,
+  "caption_ko": "도심 빌딩 사이를 흐르는 청계천과 물가 산책로",
+  "note": "재사용(q4-photos-draft.json rest)"
+ },
+ "yeouido-hangang-park": {
+  "file": "data/sim/photos/han_river.jpg",
+  "credit_line": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Yeouido_Hangang_Park_from_Mapo_Bridge_1.jpg",
+  "example": false,
+  "caption_ko": "마포대교에서 본 여의도한강공원과 63빌딩(겨울)",
+  "note": "재사용(q4-photos-draft.json han_river). 겨울이라 잔디가 누렇다"
+ },
+ "myeongdong-duty-free": {
+  "file": "data/sim/photos/place/myeongdong-duty-free-sto.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (Seoul Tourism Archive), KOGL Type 1",
+  "source_url": "https://archive.visitseoul.net/ko/contents/ARP007kk1",
+  "license": "공공누리 제1유형(출처표시), 서울관광아카이브 상세 페이지 표시 확인 2026-12-01. 저작권 정책 https://archive.visitseoul.net/ko/page/copyright?mnuNo=200100",
+  "caption_ko": "명동 거리의 겨울 저녁(면세점 건물 사진은 아니에요)",
+  "example": true,
+  "note": "2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 사진으로 교체. 위키미디어 429·Openverse 한도로 서울관광아카이브(공공누리 1유형)에서 찾음. 화면 크기 미리보기 이미지(852px) 사용.",
+  "prev": {
+   "file": "static/photo/lotte-dfs-myeongdong-night.webp",
+   "credit_line": "Photo: Leeinm, CC BY 4.0, via Wikimedia Commons (modified: resized, auto-contrast)",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Night_view_of_Lotte_Duty_Free_Shop.jpg",
+   "example": false,
+   "caption_ko": "밤의 롯데면세점 본점(롯데백화점 본점) 건물",
+   "note": "재사용(data/photos.json)"
+  }
+ },
+ "seongsu-yeonmujang-popups": {
+  "file": "static/photo/seongsu-yeonmujang-gil.webp",
+  "credit_line": "Photo: Dr. Thomas Liptak, CC BY-SA 4.0, via Wikimedia Commons (modified)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoul,_Seongdong_District,_Seongsu_(Yeonmujang-gil).jpg",
+  "example": false,
+  "caption_ko": "성수동 연무장길 거리와 가게들",
+  "note": "재사용(data/photos.json)"
+ },
+ "gwangjang-market-food": {
+  "file": "static/photo/market-1.webp",
+  "credit_line": "Photo: Bgag, CC0 1.0 (Public Domain Dedication), via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_02.jpg",
+  "example": false,
+  "caption_ko": "광장시장 먹거리 골목과 가게 간판",
+  "note": "재사용(data/photos.json)"
+ },
+ "hongdae-r3-fashion": {
+  "file": "static/photo/hongdae-1.webp",
+  "credit_line": "Photo: U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Street_hongdae_Seoul.jpg",
+  "example": false,
+  "caption_ko": "홍대 쇼핑 거리(낮)",
+  "note": "재사용(data/photos.json). R3 패션 거리 그 골목인지는 파일에 없음 — 홍대 거리로만 표기. 흐린 날"
+ },
+ "korean-bbq-evening": {
+  "file": "data/sim/photos/food/pork_bbq.jpg",
+  "credit_line": "Photo: eommina, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Korean_BBQ.jpg",
+  "example": true,
+  "caption_ko": "숯불 위에서 익는 돼지고기(예시)",
+  "note": "재사용(food-photos-2026-11-30.json pork_bbq). 특정 식당 없음 → 예시"
+ },
+ "cu-ramyun-library-hongdae": {
+  "file": "static/photo/cvs-ramyeon-wall.webp",
+  "credit_line": "Photo: lazy fri13th, CC BY 2.0, via Wikimedia Commons (modified: resized to 780x585, auto-contrast, converted to WebP q80)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:24_hours_Ramyeon_Ramen_convenience_store_(South_Korea).jpg",
+  "example": true,
+  "caption_ko": "봉지라면이 벽 가득한 라면 특화 편의점(예시, 어느 매장인지 파일에 없음)",
+  "note": "재사용(data/photos.json). CU 홍대상상점인지 확인 안 됨 → example true"
+ },
+ "myeongdong-beauty": {
+  "file": "static/photo/myeongdong-night-market-2024.webp",
+  "credit_line": "Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons (modified)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg",
+  "example": false,
+  "caption_ko": "저녁 명동 큰길, 양쪽에 화장품 가게(홀리카홀리카·올리브영 간판)",
+  "note": "재사용(data/photos.json). 앞쪽 사람 얼굴이 중간 크기로 몇 명 보임 — 약한 점"
+ },
+ "n-seoul-tower-evening": {
+  "file": "data/sim/photos/place/n-seoul-tower-evening.jpg",
+  "credit_line": "Photo: Jimmy McIntyre, CC BY-SA 2.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Locks_on_Seoul_Tower_(6907571281).jpg",
+  "example": false,
+  "caption_ko": "N서울타워 사랑의 자물쇠와 해 질 녘 내려다본 서울(2012년 사진)",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2012-02-18 17:54 사진(Flickr 원본 https://www.flickr.com/photos/73064996@N08/6907571281/ 라이선스 CC BY-SA 2.0 직접 확인). 원본 1000×659(HDR 보정이 강함). 밤이 아니라 해 질 녘. Commons 분류 'Love padlocks on the N Seoul Tower', NoFoP 분류 없음. 작가가 설명란에 블로그 링크 표시를 부탁함(라이선스 조건은 아님)"
+ },
+ "ddp-design-plaza": {
+  "file": "data/sim/photos/place/ddp-design-plaza-sto.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (Seoul Tourism Archive), KOGL Type 1",
+  "source_url": "https://archive.visitseoul.net/ko/contents/ARP007du1",
+  "license": "공공누리 제1유형(출처표시), 서울관광아카이브 상세 페이지 표시 확인 2026-12-01. 저작권 정책 https://archive.visitseoul.net/ko/page/copyright?mnuNo=200100",
+  "caption_ko": "밤의 DDP 아래 공간에 놓인 빛 조형물(행사 때 사진이라 지금도 있는지는 몰라요)",
+  "example": true,
+  "note": "2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 사진으로 교체. 위키미디어 429·Openverse 한도로 서울관광아카이브(공공누리 1유형)에서 찾음. 화면 크기 미리보기 이미지(852px) 사용.",
+  "prev": {
+   "file": "data/sim/photos/place/ddp-design-plaza.jpg",
+   "credit_line": "Photo: lumoplank, CC0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_-_DDP2369.jpg",
+   "example": false,
+   "caption_ko": "밤에 불이 켜진 동대문디자인플라자(DDP)의 곡선 외벽",
+   "note": "새로 받음. 현대 건축물(2014) — 한국은 건축물 파노라마의 자유가 제한적(Commons NoFoP-South Korea 관행), 파일 페이지엔 표시 없음"
+  }
+ },
+ "insadong-ikseon-lunch": {
+  "file": "data/sim/photos/place/insadong-ikseon-lunch.jpg",
+  "credit_line": "Photo: S h y numis, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Ikseon-dong_%EC%9D%B5%EC%84%A0%EB%8F%99_October_1_2020_1.jpg",
+  "example": false,
+  "caption_ko": "익선동 한옥 골목길(낮)",
+  "note": "새로 받음. 인사동 사진은 아님 — 익선동만"
+ },
+ "euljiro-hipjiro-evening": {
+  "file": "data/sim/photos/place/euljiro-hipjiro-evening.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (서울관광아카이브), KOGL Type 1, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Night_of_Euljiro_Alley.jpg",
+  "example": false,
+  "caption_ko": "밤의 을지로 골목, 길에 놓인 빨간 플라스틱 의자와 술집 손님들",
+  "note": "새로 받음. 라이선스가 공공누리 제1유형(출처표시) — 요청 목록(CC0·CC BY·CC BY-SA·PD) 밖이지만 출처표시만 요구하는 자유 이용 조건, 사이트 photos.json에도 같은 유형 사용 예(busan-1). 세로 사진"
+ },
+ "namdaemun-market": {
+  "file": "data/sim/photos/place/namdaemun-market.jpg",
+  "credit_line": "Photo: CaliforniaAliBaba, CC BY-SA 3.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Gate_5.jpg",
+  "example": false,
+  "caption_ko": "남대문시장 5번 게이트 간판과 시장 입구 거리",
+  "note": "새로 받음. 2010년 사진. 가운데 행인 얼굴이 작게~중간 크기로 보임"
+ },
+ "national-folk-museum": {
+  "file": "data/sim/photos/place/national-folk-museum-sto.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (Seoul Tourism Archive), KOGL Type 1",
+  "source_url": "https://archive.visitseoul.net/ko/contents/ARP006221",
+  "license": "공공누리 제1유형(출처표시), 서울관광아카이브 상세 페이지 표시 확인 2026-12-01. 저작권 정책 https://archive.visitseoul.net/ko/page/copyright?mnuNo=200100",
+  "caption_ko": "국립민속박물관 야외에 꾸며 놓은 옛 가게 거리",
+  "example": false,
+  "note": "2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 사진으로 교체. 위키미디어 429·Openverse 한도로 서울관광아카이브(공공누리 1유형)에서 찾음. 화면 크기 미리보기 이미지(852px) 사용.",
+  "prev": {
+   "file": "data/sim/photos/place/national-folk-museum.jpg",
+   "credit_line": "Photo: Ethan Doyle White, CC BY-SA 4.0, via Wikimedia Commons",
+   "commons_page_url": "https://commons.wikimedia.org/wiki/File:External_View_of_the_National_Folk_Museum_of_Korea%2C_Seoul.jpg",
+   "example": false,
+   "caption_ko": "경복궁 안 국립민속박물관 건물(탑 모양 지붕), 맑은 날",
+   "note": "새로 받음."
+  }
+ },
+ "yeonnam-gyeongui-forest": {
+  "file": "data/sim/photos/place/yeonnam-gyeongui-forest.jpg",
+  "credit_line": "Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Yeonnam-dong_Gyeongui_Line_Forest_Park_%281%29.jpg",
+  "example": false,
+  "caption_ko": "연남동 경의선숲길, 물길과 어린 나무가 있는 산책로(봄)",
+  "note": "새로 받음. 라이선스 공공누리 제1유형(출처표시) — 요청 목록 밖, 판단 필요"
+ },
+ "starfield-library-coex": {
+  "file": "data/sim/photos/place/starfield-library-coex.jpg",
+  "credit_line": "Photo: Dr. Thomas Liptak, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seoul%2C_Gangnam_District%2C_COEX_Mall%2C_Starfield_Library.jpg",
+  "example": false,
+  "caption_ko": "코엑스몰 별마당 도서관, 천장까지 닿는 큰 책장",
+  "note": "새로 받음. 실내 현대 건축/인테리어 — 한국 파노라마의 자유 제한(판단 필요), 파일 페이지엔 표시 없음 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 서울관광아카이브 사진도 모두 도서관 실내(책장 구조물)가 주인공. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
+  "hide": true
+ },
+ "bongeunsa-temple": {
+  "file": "data/sim/photos/place/bongeunsa-temple.jpg",
+  "credit_line": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bongeunsa_Seoul_10.jpg",
+  "example": false,
+  "caption_ko": "봉은사 전각 지붕 너머로 보이는 강남(삼성동) 빌딩숲",
+  "note": "새로 받음. 12월 사진, 앞쪽 나무 그림자로 조금 어두운 편"
+ },
+ "war-memorial-of-korea": {
+  "file": "data/sim/photos/place/war-memorial-of-korea.jpg",
+  "credit_line": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_the_War_Memorial_of_Korea.jpg",
+  "example": false,
+  "caption_ko": "전쟁기념관 본관 입구 홀(붉은 카펫과 큰 기둥)",
+  "note": "새로 받음. 실내 입구 사진 — 바깥 전경(광장·기념탑)이 더 알아보기 쉬울 수 있음 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 지금 사진은 본관 입구 홀, 아카이브에 전쟁기념관 사진 없음. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
+  "hide": true
+ },
+ "changdeokgung-secret-garden": {
+  "file": "data/sim/photos/place/changdeokgung-secret-garden.jpg",
+  "credit_line": "Photo: lumoplank, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Changdeokgung%2C_Seoul_-_Changdeokgung3136.jpg",
+  "example": false,
+  "caption_ko": "창덕궁 후원 부용지 연못과 부용정, 둘레의 소나무 숲",
+  "note": "새로 받음."
+ },
+ "evening-palace": {
+  "file": "data/sim/photos/place/evening-palace.jpg",
+  "credit_line": "Photo: 문화재청(Cultural Heritage Administration), KOGL Type 1, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EA%B8%88%EC%B2%9C%EA%B5%90_%EC%95%BC%EA%B2%BD_%282013%29.jpg",
+  "example": false,
+  "caption_ko": "해 질 녘 불이 켜진 덕수궁 금천교 길과 봄 나무",
+  "note": "새로 받음. 덕수궁만(창경궁 사진 없음). 라이선스 공공누리 제1유형(출처표시) — 요청 목록 밖, 판단 필요. 2013년 사진"
+ },
+ "jongmyo-shrine": {
+  "file": "data/sim/photos/place/jongmyo-shrine.jpg",
+  "credit_line": "Photo: 문화재청(Cultural Heritage Administration), KOGL Type 1, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jeongjeon%2C_Jongmyo_%28Autumn%2C_2012%29.jpg",
+  "example": false,
+  "caption_ko": "종묘 정전, 길게 이어진 붉은 기둥과 가을 단풍",
+  "note": "새로 받음. 라이선스 공공누리 제1유형(출처표시) — 요청 목록 밖, 판단 필요"
+ },
+ "banpo-rainbow-fountain": {
+  "file": "data/sim/photos/place/banpo-rainbow-fountain.jpg",
+  "credit_line": "Photo: Wvdp, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg",
+  "example": false,
+  "caption_ko": "밤에 무지개색 조명으로 물을 뿜는 반포대교 달빛무지개분수",
+  "note": "새로 받음."
+ },
+ "garosu-gil": {
+  "file": "data/sim/photos/place/garosu-gil.jpg",
+  "credit_line": "Photo: IR Studio, KOGL Type 1, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Sinsadong_Garosu-gil_Road.jpg",
+  "example": false,
+  "caption_ko": "은행나무가 늘어선 신사동 가로수길(가을 초입)",
+  "note": "새로 받음. 라이선스 공공누리 제1유형(출처표시) — 요청 목록 밖, 판단 필요. 2017년 사진"
+ },
+ "naksan-city-wall-night": {
+  "file": "data/sim/photos/place/naksan-city-wall-night.jpg",
+  "credit_line": "Photo: 서울특별시 소방재난본부(Seoul Metropolitan Fire & Disaster Headquarters), CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%95%9C%EC%96%91%EB%8F%84%EC%84%B1%28%EC%84%9C%EC%9A%B8_%E6%BC%A2%E9%99%BD%E9%83%BD%E5%9F%8E%2C_Fortress_Wall_of_Seoul%29_2011%EB%85%84_11%EC%9B%94_%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C_%EB%AA%85%EC%86%8C_%28Seoul_best_attractions%29_%EC%82%AC%EB%B3%B8_-%EB%82%99%EC%82%B0%EC%95%BC%EA%B2%BD1-1.jpg",
+  "example": false,
+  "caption_ko": "밤에 조명이 켜진 낙산 구간 한양도성 성곽과 그 너머 도심 야경",
+  "note": "새로 받음. 2026-11-30 교체: 이전 낮·회색 하늘 사진 → 밤 사진. 파일 날짜 2008-01-23(파일 이름엔 2011년 11월). 분류 Naksan·Seoul_City_Wall"
+ },
+ "the-hyundai-seoul": {
+  "file": "data/sim/photos/place/the-hyundai-seoul.jpg",
+  "credit_line": "Photo: kallerna, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:The_Hyundai_Seoul_Yeoui-dong_3.jpg",
+  "example": false,
+  "caption_ko": "더현대 서울 안 밝은 매장 통로(화장품·향수 층)",
+  "note": "새로 받음. 건물 대표 장면(실내 정원·천장 유리)은 아님. 실내 인테리어 — 파노라마의 자유 제한 판단 필요 | 2026-12-01 건물이 주인공인 사진 처리(원두 \"1. 추천대로진행\" [7eb4ec94#6648]): 건물이 주인공이 아닌 맞는 사진을 못 찾아 사진 없이 지도 안내(hide). 지금 사진은 백화점 실내 통로, 아카이브에 더현대 사진 없음. 위키미디어 429(12/01 재시도 2회)·Openverse 한도.",
+  "hide": true
+ },
+ "mangwon-hangang-park": {
+  "file": "data/sim/photos/place/mangwon-hangang-park.jpg",
+  "credit_line": "Photo: Brit in Seoul, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mangwon_Hangang_Park.png",
+  "example": false,
+  "caption_ko": "망원한강공원 언덕 산책로와 소나무, 뒤로 한강과 성산대교",
+  "note": "새로 받음. 원본 PNG를 JPG로 저장"
+ },
+ "bukchon-hanok-village": {
+  "file": "static/photo/bukchon-1.webp",
+  "credit_line": "Photo: Basile Morin, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg",
+  "example": false,
+  "caption_ko": "북촌로11길, 양쪽에 한옥이 늘어선 골목(해 질 녘)",
+  "note": "재사용(data/photos.json)"
+ },
+ "namsan-park-walk": {
+  "file": "data/sim/photos/place/namsan-park-walk.jpg",
+  "credit_line": "Photo: FLASHPACKER TRAVELGUIDE, CC BY-SA 2.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:N-Seoul-Tower_and_Namsan_Park_%2826876783888%29.jpg",
+  "example": false,
+  "caption_ko": "남산공원 산책로와 잔디밭, 뒤로 N서울타워(겨울 맑은 날)",
+  "note": "새로 받음. 11월 말 사진이라 잔디가 누렇다. 파일 페이지에 NoFoP(파노라마의 자유) 관련 표시 있음"
+ },
+ "myeongdong-night-food-stalls": {
+  "file": "data/sim/photos/place/myeongdong-night-food-stalls.jpg",
+  "credit_line": "Photo: Sgroey, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_3.jpg",
+  "example": false,
+  "caption_ko": "밤의 명동 거리 가운데 불 켜진 먹거리 노점",
+  "note": "새로 받음. 사람은 대부분 뒷모습·옆모습"
+ },
+ "namsangol-hanok-village": {
+  "file": "data/sim/photos/place/namsangol-hanok-village.jpg",
+  "credit_line": "Photo: Mobius6, CC BY 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Namsangol_Hanok_Village_20240409_010.jpg",
+  "example": false,
+  "caption_ko": "남산골 한옥마을, 나무 대문 너머로 보이는 한옥 마당과 봄 나무",
+  "note": "새로 받음."
+ },
+ "ttukseom-hangang-park": {
+  "file": "data/sim/photos/place/ttukseom-hangang-park.jpg",
+  "credit_line": "Photo: Motoko C. K., CC BY 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Ttukseom_Hangang_Park_20260416_5.jpg",
+  "example": false,
+  "caption_ko": "뚝섬한강공원 선착장의 오리배와 한강(봄 맑은 날)",
+  "note": "새로 받음."
+ },
+ "seokchon-lake-walk": {
+  "file": "data/sim/photos/place/seokchon-lake-walk.jpg",
+  "credit_line": "Photo: Christophe95, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Seokchon_Lake.jpg",
+  "example": false,
+  "caption_ko": "석촌호수 물가 산책로와 푸른 하늘에 비친 빌딩",
+  "note": "새로 받음. 벚꽃철 사진은 하늘이 흐리고 공사 가림막이 보여 뺌"
+ },
+ "leeum-museum-of-art": {
+  "file": "data/sim/photos/place/leeum-museum-of-art.jpg",
+  "credit_line": "Photo: Marie-Lan Taÿ Pamart, CC BY 4.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bronze_candlestick_Leeum_Museum_of_Art.jpg",
+  "example": true,
+  "caption_ko": "리움미술관 소장품인 촛대(2026년 파리 기메 박물관 '신라' 전시 때 찍은 사진, 지금 리움에 나와 있는지는 몰라요)",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 사진 날짜 2026-07-20. 파일 페이지: gallery 'Leeum, Samsung Museum of Art', 전시 이력 'Silla : l’Or et le Sacré'(파리 기메 박물관 2026-05-20~08-31). 그래서 리움 안에서 찍은 사진이 아니고, 지금 리움에 전시 중인지도 모름 → example true. 유물은 PD-old(8~10세기), 사진은 CC BY 4.0. 세로 사진(960×1440)"
+ },
+ "tongin-market-dosirak": {
+  "file": "data/sim/photos/place/tongin-market-dosirak.jpg",
+  "credit_line": "Photo: ChoiSojeong, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Tongin_Market_2018-06-17-18-28-59.jpg",
+  "example": false,
+  "caption_ko": "통인시장 입구 간판",
+  "note": "새로 받음. 도시락·반찬 사진이 아니라 입구 간판. 전선이 얽혀 있어 약한 사진"
+ },
+ "seoul-sky-observatory": {
+  "file": "data/sim/photos/place/seoul-sky-observatory.jpg",
+  "credit_line": "Photo: Tristan Surtel, CC BY-SA 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Lotte_World_seen_from_Lotte_World_Tower.jpg",
+  "example": false,
+  "caption_ko": "롯데월드타워 전망대에서 내려다본 석촌호수와 롯데월드",
+  "note": "새로 받음. 전망대에서 본 풍경(타워 건물 자체는 Commons에서 파노라마의 자유 문제로 삭제 요청이 잦아 피함)"
+ },
+ "seongsu-olive-young-n": {
+  "file": "static/photo/olive-young-1.webp",
+  "credit_line": "Photo: Pkccccj, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:OliveYoung_store.png",
+  "example": true,
+  "caption_ko": "올리브영 매장 입구 간판(예시 — 올리브영 N 성수가 아님, 어느 지점인지 파일에 없음)",
+  "note": "재사용(data/photos.json olive-young-1). 성수 N 매장 사진은 Commons에서 못 찾음 → 예시"
+ },
+ "mangwon-market": {
+  "file": "data/sim/photos/place/mangwon-market.jpg",
+  "credit_line": "Photo: Enamoradadecorea, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mercado_Mangwon_en_Se%C3%BAl.jpg",
+  "example": false,
+  "caption_ko": "망원시장 해산물 가게, 얼음 위 대게·조개·생선과 손글씨 가격표",
+  "note": "새로 받음. 파일 설명 '망원시장을 돌아본 날'(스페인어), 2023-04-11. 가로로 긴 사진(960×432)"
+ },
+ "dongdaemun-night-fashion": {
+  "file": "data/sim/photos/place/dongdaemun-night-fashion.jpg",
+  "credit_line": "Photo: Mumbo jiggy, CC BY-SA 3.0, via Wikimedia Commons (modified: cropped, auto-contrast)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Pyounghwa_Clothing_Market.jpg",
+  "example": false,
+  "caption_ko": "밤의 동대문 평화시장 앞: 불 켜진 가게와 걷는 사람들",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2011-08-07 사진. 오른쪽에 얼굴이 보이는 사람을 빼려고 잘라 냄. 위쪽 1/3이 시장 건물 앞면의 네온 장식(조명 디자인)이라 이것도 저작물로 볼 여지가 남음. 어둡고 입자가 거침. NoFoP 분류 없음 | 2026-11-30 독립 검토 불합격(어둡고 카드의 두타몰과 다른 건물) → 원두 '일단 (다)로 두고 다시 한도풀리거나 하면 수집해보자' : 사진 없이 둠(hide). 한도 풀리면 다시 찾기 | 2026-12-01 다시 찾음: 위키미디어 429·Openverse 한도, 서울관광아카이브 \"동대문 야경\"은 DDP·흥인지문뿐(두타몰 쇼핑 장면 없음) → 계속 사진 없이.",
+  "hide": true
+ },
+ "seoul-botanic-park": {
+  "file": "data/sim/photos/place/seoul-botanic-park.jpg",
+  "credit_line": "Photo: 슐라, CC BY-SA 4.0, via Wikimedia Commons (modified: resized)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:20261023_Seoul_Botanic_Park_5.jpg",
+  "example": false,
+  "caption_ko": "서울식물원 온실 안 선인장·용설란 화단",
+  "note": "새로 받음. 2026-11-30 건축물 교체(원두 '1. 추천대로진행' [7eb4ec94#6648]): 이전 사진은 현대 건축물이 주인공이라 바꿈. 2026-10-23 사진. 파일 설명은 'Seoul Botanic Park'뿐이고, '온실'은 사진 위쪽 유리 지붕과 같은 날 올린 온실 사진들로 본 판단. 가운데 뒤쪽에 녹슨 금속 선인장 모양 장식물이 작게 보임(주인공 아님). NoFoP 분류 없음"
+ },
+ "mangridan-gil": {
+  "file": "data/sim/photos/place/mangridan-gil.jpg",
+  "credit_line": "Photo: Korea Tourism Organization, Lee Bumsu, KOGL Type 1, via Wikimedia Commons (modified: cropped)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Mangnidan-gil.jpg",
+  "example": false,
+  "caption_ko": "망리단길 골목 모퉁이의 카페·버거 가게와 좁은 길",
+  "note": "새로 받음. 2018-03 사진(한국관광공사 포토코리아). 흐린 하늘이라 위쪽을 잘라 하늘을 줄임(960×491) — 그래도 하늘이 희뿌연 약한 사진. 가게 간판(060 Burger & Beer, coffee)이 보임"
+ },
+ "slow-last-morning": {
+  "file": "data/sim/photos/food/bakery_bread.jpg",
+  "credit_line": "Photo: Raysonho @ Open Grid Scheduler / Grid Engine, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:APileOfCroissants.jpg",
+  "example": true,
+  "caption_ko": "아침 식사 예시: 갓 구운 크루아상(어느 가게·숙소인지 파일에 없음)",
+  "note": "재사용(food-photos-2026-11-30.json bakery_bread). 특정 장소 없는 카드 → 예시"
+ },
+ "hangang-ramyeon": {
+  "file": "data/sim/photos/place/hangang-ramyeon.jpg",
+  "credit_line": "Photo: Jordi Sanchez, CC BY-SA 2.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Rameyon.jpg",
+  "example": true,
+  "caption_ko": "냄비째 끓인 한국 라면(예시 — 한강 매장의 라면 조리기 사진이 아님, 어디서 찍었는지 파일에 없음)",
+  "note": "새로 받음. 2011-05 Flickr 사진. 한강 편의점 라면 조리기·종이 용기 사진은 Commons에서 못 찾음 → 예시"
+ },
+ "midday-hotel-break": {
+  "file": "data/sim/photos/place/midday-hotel-break.jpg",
+  "credit_line": "Photo: Kurt Kaiser, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bed_in_hotel_room_2.jpg",
+  "example": true,
+  "caption_ko": "호텔 객실의 정돈된 침대와 스탠드 조명(예시 — 어느 호텔·나라인지 파일에 없음)",
+  "note": "새로 받음. 2017 사진, 파일 설명 'queen bed'. 특정 숙소 없는 카드 → 예시"
+ },
+ "ansan-jarakgil-trail": {
+  "file": "data/sim/photos/place/ansan-jarakgil-trail.jpg",
+  "credit_line": "Photo: Korea.net / Korean Culture and Information Service (Jeon Han), CC BY-SA 2.0, via Wikimedia Commons (modified: cropped)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:KOCIS_Korea_First_Snowfall_in_Seoul_05_%2810922179396%29.jpg",
+  "example": false,
+  "caption_ko": "서대문구 안산의 나무 데크 숲길, 난간과 가을 나무",
+  "note": "새로 받음. 2013-11-18 Korea.net 공식 사진. 파일 설명은 '안산, 서대문구'까지 — '자락길'이라는 이름은 파일에 없음(안산의 데크길이라 자락길 구간으로 보지만 확인 못 함). 오른쪽 아래 Korea.net 로고를 잘라 냄(960×528)"
+ },
+ "hongdae-kpop-square": {
+  "file": "data/sim/photos/place/hongdae-kpop-square.jpg",
+  "credit_line": "Photo: lumoplank, CC0, via Wikimedia Commons (modified: cropped)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hongdae%2C_Seoul-_Part_II_-_Hongdae2237.jpg",
+  "example": true,
+  "caption_ko": "저녁 홍대 골목의 네온 간판들(예시 — K-Pop Square 매장 사진이 아님)",
+  "note": "새로 받음. 2024 사진. K-Pop Square(옛 라인프렌즈 플래그십) 매장·K팝 굿즈 가게 사진은 Commons에서 못 찾음 → 홍대 분위기 예시. 아래쪽 행인을 빼려고 위쪽만 자름(960×450). 1번 출구 쪽인지는 파일에 없음"
+ },
+ "gwanghwamun-square-night": {
+  "file": "data/sim/photos/place/gwanghwamun-square-night.jpg",
+  "credit_line": "Photo: Seoul Tourism Organization (서울관광아카이브), KOGL Type 1, via Wikimedia Commons (modified: cropped)",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:Nightview_of_the_Gwanghwamun_Square_2024.jpg",
+  "example": false,
+  "caption_ko": "해 질 녘 높은 곳에서 본 광화문광장: 이순신 동상·세종대왕 동상, 그 뒤 광화문과 북악산",
+  "note": "새로 받음. 2024-12-11 서울관광재단 사진. 세로 사진(960×1200으로 자름). 공공누리 제1유형"
+ },
+ "kpop-hangang-walking-tour": {
+  "file": "data/sim/photos/place/kpop-hangang-walking-tour.jpg",
+  "credit_line": "Photo: The Seoul Research Data Service, CC BY 4.0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:%EB%85%B8%EB%93%A4%EC%84%AC%2C_%ED%95%9C%EA%B0%95%EB%8C%80%EA%B5%90%2C_%ED%95%9C%EA%B0%95%EC%B2%A0%EA%B5%90_06U01202Ba42000.jpg",
+  "example": false,
+  "caption_ko": "하늘에서 본 노들섬과 한강대교, 앞쪽 한강철교(맑은 겨울 낮)",
+  "note": "새로 받음. 코스 중 노들섬만 보여 줌(하이브 사옥·여의도는 없음). 2020-02-27 서울연구데이터서비스 사진. 라이선스 CC BY 4.0과 공공누리 제1유형 둘 다 표시. 해 쪽이라 하늘이 밝게 날아간 편"
+ },
+ "supsok-hanbang-land": {
+  "file": "data/sim/photos/place/supsok-hanbang-land.jpg",
+  "credit_line": "Photo: Choikwangmo9, CC0, via Wikimedia Commons",
+  "commons_page_url": "https://commons.wikimedia.org/wiki/File:2020-03-11_20.39.31_%EC%B0%9C%EC%A7%88%EB%B0%A9_%EB%B6%88%EA%B0%80%EB%A7%88.jpg",
+  "example": true,
+  "caption_ko": "찜질방 불가마 방 입구들과 벽화가 있는 복도(예시 — 숲속한방랜드가 아님, 어느 찜질방인지 파일에 없음)",
+  "note": "새로 받음. 2020-03-11 사진. 숯가마 자체(바깥 가마)나 숲속한방랜드 사진은 Commons에서 못 찾음 → 실내 불가마 찜질방 예시. 벽에 노란 안내판 글자가 보임"
+ }
+}

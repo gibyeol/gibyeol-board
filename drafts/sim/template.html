@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nadri 서울 일정 만들기 — 프로토타입</title>
+<style>
+:root{--ink:#1d2433;--sub:#5b6476;--line:#e3e6ee;--faint:#5f6778;--bg:#f7f8fb;--acc:#1f6fd1;--acc2:#e8f0fc;--warn:#9a5b00;--warnbg:#fff6e5}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+.proto{background:var(--warnbg);color:var(--warn);font-size:13px;padding:8px 12px;border-radius:8px;margin-bottom:12px}
+h1{font-size:24px;margin:8px 0 4px}h2{font-size:20px;margin:0 0 6px}.lead{color:var(--sub);margin:0 0 16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.btn{display:block;width:100%;text-align:left;font-size:17px;padding:14px 16px;margin:8px 0;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+.btn small{display:block;color:var(--sub);font-size:13px}
+.btn.on{border-color:var(--acc);background:var(--acc2)}
+.main{background:var(--acc);color:#fff;border-color:var(--acc);text-align:center;font-weight:700}
+.main[disabled]{opacity:.45}
+.row{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.back{background:none;border:0;color:var(--acc);font-size:15px;padding:6px 0;cursor:pointer}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:640px){.grid{grid-template-columns:repeat(3,1fr)}}
+.ph{position:relative;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:pointer;padding:0;text-align:left;font:inherit;color:inherit}
+.ph.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph .nt{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:#eef1f7;font-size:15px;color:var(--sub);padding:8px;text-align:center}
+.ph b{display:block;padding:8px 10px 2px;font-size:15px}.ph .cr{display:block;padding:0 10px 8px;font-size:12px;color:var(--faint)}
+.ph .ck{position:absolute;top:8px;right:8px;width:26px;height:26px;border-radius:50%;background:var(--acc);color:#fff;display:none;align-items:center;justify-content:center;font-weight:700}
+.ph.on .ck{display:flex}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chip{font-size:13px;background:var(--acc2);color:var(--acc);border-radius:999px;padding:4px 10px;border:0;cursor:pointer}
+details.more{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0}
+details.more summary{font-weight:700;cursor:pointer}
+.opt{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.opt button{font-size:14px;padding:7px 12px;border:1.5px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;color:var(--ink)}
+.opt button.on{border-color:var(--acc);background:var(--acc2);color:var(--acc)}.opt button[disabled]{opacity:.45;cursor:not-allowed}
+.optl{font-size:14px;font-weight:700;margin-top:8px}.optl small{font-weight:400;color:var(--sub)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}
+.tab{border:1.5px solid var(--line);border-radius:12px;background:#fff;padding:10px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tab.on{border-color:var(--acc);background:var(--acc2)}.tab b{display:block;font-size:15px}.tab span{font-size:12px;color:var(--sub)}
+.day{background:#fff;border:1px solid var(--line);border-radius:14px;margin:12px 0;overflow:hidden}
+.dayh{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.lesson{margin:0;padding:10px 16px;background:#f2f7ef;font-size:14px}.lesson a{color:var(--acc)}
+.blk{border-top:1px solid var(--line)}.blk:first-of-type{border-top:0}
+.blk summary{list-style:none;padding:12px 16px;cursor:pointer}.blk summary::-webkit-details-marker{display:none}
+.blk .when{font-size:12px;color:var(--sub)}.blk .nm{font-size:17px;font-weight:700}.blk .why{font-size:14px;color:var(--acc)}
+.blk .go{font-size:14px;color:var(--sub)}
+.blk .body{padding:0 16px 14px;font-size:14px}.blk ul{margin:6px 0;padding-left:18px}.src{font-size:12px;color:var(--faint)}.badge{display:inline-block;font-size:12px;background:#fff1d6;color:#7a4a00;border-radius:6px;padding:1px 7px;margin:3px 4px 0 0}.warn{font-size:13px;color:#7a4a00}.pp{margin:0 0 6px}.pp img{width:100%;aspect-ratio:16/9;max-height:360px;object-fit:cover;border-radius:10px;display:block}.pp.tall img{aspect-ratio:auto;height:360px;object-fit:contain;background:#eef0f3}.pp figcaption{font-size:11px;color:#8a8f9c;margin-top:2px}.food{background:#fff7ec;border-radius:8px;padding:8px 10px;margin:8px 0}.food .fi{border-top:1px solid #f1dfc6;padding:6px 0}.food .fp{margin:4px 0}.food .fp img{width:100%;max-width:440px;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}.food .fp figcaption{font-size:11px;color:#8a7760}.fnp{font-size:12px;color:#8a7760;background:#f6f1ea;border-radius:8px;padding:8px 10px;margin:4px 0}.food .fl{font-size:11px;background:#ffe7c2;border-radius:5px;padding:0 5px}.food .fm{font-size:12px;color:#6b5a45}.route{background:#eef5ff;border-radius:8px;padding:8px 10px;margin:8px 0}.route ol{margin:4px 0 4px 18px;padding:0}.route .rx{font-weight:600}.route .rg{margin-top:6px}.route .nd{color:#7a4a00;margin:4px 0}.route ul{margin:4px 0 0 18px;padding:0}.walk{display:inline-block;margin-top:6px;font-size:14px;font-weight:700;color:#7a2e00;background:#ffe3c7;border:1.5px solid #e8893a;border-radius:8px;padding:3px 10px}.ph b small.ex{display:block;font-weight:400;font-size:11px;opacity:.85}
+.uv{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:6px 10px;margin:6px 0}
+.links a{display:inline-block;margin:4px 8px 0 0;color:var(--acc)}
+.conn a{display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}.conn a:first-child{border-top:0}
+.conn a b{color:var(--acc)}.conn small{display:block;color:var(--sub)}
+.empty{color:var(--sub);font-size:14px}
+footer{font-size:13px;color:var(--faint);margin:24px 0}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>/*ENGINE*/</script>
+<script>
+var MODS = /*MODULES*/;
+var PHOTOS = /*PHOTOS*/;
+var CLUSTERS = /*CLUSTERS*/;
+var FOOD = /*FOOD*/;
+var BASE = 'https://nadri-guide.pages.dev/ko';
+NadriSim.setClusters(CLUSTERS);
+
+// 질문 4 보기 = 2025 외래관광객조사 【문 8】 '방한 중 참여 활동' 관광 활동 ①~⑯ 원문 이름 (data/sim/q4-categories-source.md)
+// owner: "1. 나" [7eb4ec94#6197] — 공식 분류를 큰 보기로, 식도락·쇼핑만 고른 사람에게 세부를 한 번 더
+// [key, 원문 이름, 괄호 예시(원문), 사진 태그, 세부]
+var OFFICIAL = [
+ ['o_food','식도락(음식/미식) 관광','','food_market',[['food_market','시장·길거리 음식'],['food_restaurant','맛집·식당']]],
+ ['o_shop','쇼핑','','fashion_shopping',[['beauty_shopping','뷰티 쇼핑'],['fashion_shopping','옷 쇼핑']]],
+ ['o_nature','자연경관 감상','','nature_walk'],
+ ['o_rest','휴양/휴식','','rest'],
+ ['o_heritage','고궁/역사 유적지 방문','','palace_history'],
+ ['o_tradition','전통문화체험','한복체험, 태권도, 한국음식 만들기 등','experience'],
+ ['o_museum','박물관, 전시관 관람','','museum_exhibit'],
+ ['o_kpop','K-POP/한류스타 관련 공연장 및 드라마/영화 촬영지 방문','','kpop'],
+ ['o_performance','연극, 뮤지컬, 발레 등 공연 관람','','performance'],
+ ['o_festival','지역 축제 참여'],['o_nightlife','유흥','나이트라이프 활동 및 카지노 등'],['o_amuse','오락','놀이공원 및 테마파크 방문 등'],
+ ['o_beautycare','뷰티/미용 관광','마사지샵, 헤어샵, 네일케어 등 방문'],['o_medical','치료/건강검진','피부과, 성형외과, 내외과 등 입원, 수술 등'],
+ ['o_sportswatch','스포츠/레포츠 관람','야구, 축구, 농구 등'],['o_sportsdo','스포츠/레포츠 참가','스키, 수영, 골프, 캠핑, 등반, 자전거, 래프팅 등']];
+var NUM = '①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯';
+// 공식 분류에 없는 우리 보기 3개는 '더 맞추기'로 [7eb4ec94#6197]
+var EXTRA = {x_cafe:['cafe_alley','카페·골목'], x_night:['night_view','야경'], x_river:['han_river','한강']};
+// 칩·이유 문구용 이름: 원문 표 이름 그대로, ⑧만 너무 길어 'K-POP/한류'로 줄임(Nadri가 줄임)
+var SHORT = {o_food:'식도락(음식/미식) 관광',o_shop:'쇼핑',o_nature:'자연경관 감상',o_rest:'휴양/휴식',o_heritage:'고궁/역사 유적지 방문',o_tradition:'전통문화체험',o_museum:'박물관, 전시관 관람',o_kpop:'K-POP/한류',o_performance:'연극, 뮤지컬, 발레 등 공연 관람'};
+function josa(w){ var c=String(w).charCodeAt(String(w).length-1); if(c>=0xAC00&&c<=0xD7A3) return (c-0xAC00)%28?'을':'를'; return '을(를)'; }
+var TAGS = [];
+OFFICIAL.forEach(function(o){ TAGS.push([o[0], SHORT[o[0]]||o[1]]); (o[4]||[]).forEach(function(x){TAGS.push(x);}); });
+Object.keys(EXTRA).forEach(function(k){ TAGS.push(EXTRA[k]); });
+var TAGNAME = {}; TAGS.forEach(function(t){TAGNAME[t[0]]=t[1];});
+var TAGPARENT = {}; OFFICIAL.forEach(function(o){(o[4]||[]).forEach(function(x){TAGPARENT[x[0]]=o[0];});});
+var Q = [
+ {k:'days', q:'며칠 있어요?', o:[['day','당일','하루 동안'],['2','1박 2일'],['3','3일'],['4','4일'],['5-6','5~6일'],['7-9','7~9일'],['10+','10일 이상']]},
+ {k:'who', q:'누구랑 가요?', o:[['solo','혼자'],['couple','연인·부부'],['friends','친구'],['kids','아이와 가족'],['seniors','어르신과 가족']]},
+ {k:'visit', q:'서울 여행은 몇 번째예요?', o:[['first','처음','대표적인 곳과 쓰는 법을 많이 넣어요'],['again','2~3번째','가 본 곳은 덜 넣어요'],['many','여러 번','동네·골목 위주로 짜요']]},
+ {k:'tags', q:'끌리는 여행 활동을 2~5개 골라 주세요', photo:true},
+ {k:'pace', q:'하루에 얼마나 돌아다닐래요?', o:[['slow','느긋하게','하루 2곳'],['normal','보통','하루 3곳'],['full','꽉 채워서','하루 4곳']]}
+];
+var SRCN = {'guide.michelin.com':'미쉐린 가이드','www.lotteshopping.com':'롯데백화점','www.ksponco.or.kr':'올림픽공원','botanicpark.seoul.go.kr':'서울식물원','seoulforest.or.kr':'서울숲','nfm.go.kr':'국립민속박물관','starfield.co.kr':'스타필드','www.koreaherald.com':'코리아헤럴드','english.visitseoul.net':'비짓서울','hangang.seoul.go.kr':'한강공원','www.museum.go.kr':'국립중앙박물관','parks.seoul.go.kr':'서울의 공원','english.visitkorea.or.kr':'한국관광공사','royal.khs.go.kr':'궁능유적본부','www.seoulmetro.co.kr':'서울교통공사','news.seoul.go.kr':'서울시','mediahub.seoul.go.kr':'서울 미디어허브','www.korea.kr':'정책브리핑'};
+var WHO = {solo:'혼자',couple:'연인·부부',friends:'친구',kids:'아이와 가족',seniors:'어르신과 가족'};
+var DAYN = {day:'당일','2':'1박 2일','3':'3일','4':'4일','5-6':'5~6일','7-9':'7~9일','10+':'10일 이상'};
+var VIS = {first:'처음',again:'2~3번째',many:'여러 번'}, PACE = {slow:'느긋하게',normal:'보통',full:'꽉 채워서'};
+
+// 서울 사용법: one per day (owner: "근본적인 사용법을 이해시켜야" [7eb4ec94#1188]); text only from our pages
+var LESSONS = [
+ ['지하철: 카드 한 장, 탈 때 찍고 내릴 때 찍기. 한 번에 1,550원.','seoul-subway','서울 지하철 7단계'],
+ ['길 찾기: 역 이름 + 출구 번호. 지도 앱에서 가게를 찾으면 가까운 역과 출구 번호가 나와요.','shopping-streets','출구 번호로 찾아가기'],
+ ['식당: 테이블 태블릿이나 키오스크로 주문하는 곳이 많아요. 한국어만 나오면 파파고 카메라를 대 보세요.','food','주문은 어떻게'],
+ ['버스: 앞문으로 타고 뒷문으로 내리고, 카드는 두 번 찍기. 내린 뒤 30분 안에 타면 환승.','seoul-bus','서울 시내버스 5단계'],
+ ['편의점: 교통카드 충전, 핫팩, 야식이 다 골목 편의점에 있어요.','convenience-store','한국 편의점 쓰는 법'],
+ ['택스리펀드: 여권을 보여 주면 계산대에서 부가세 일부가 바로 빠져요.','tax-refund','한국 택스리펀드'],
+ ['작은 규칙: 혼밥은 흔하고 팁은 없어요. 헷갈리는 건 2인분 주문, 쓰레기통 찾기 같은 작은 것들.','everyday','한국 생활 매너 한 장']
+];
+var OPTS = {
+ arriveEarly:['첫날 오전부터 다녀요','도착이 이른 경우'], leaveLate:['마지막 날도 오후까지','출발이 늦은 경우'],
+ rest:['쉬는 시간 넣기','하루에 한 곳 줄여요'], lessWalk:['많이 걷는 곳 빼기',''],
+ crowdAvoid:['사람 많은 곳 피하기',''], night:['밤에도 나가기','저녁 일정을 앞으로'], rain:['실내를 조금 더',''],
+ x_cafe:['카페·골목 넣기',''], x_night:['야경 넣기',''], x_river:['한강 넣기','']
+};
+var TAILOR = {kids:['rest','lessWalk','rain'], seniors:['lessWalk','rest','arriveEarly'], solo:['night','x_cafe','rest'], couple:['night','x_night','crowdAvoid'], friends:['night','x_cafe','crowdAvoid'],
+ first:['arriveEarly','leaveLate'], again:['x_cafe','crowdAvoid'], many:['x_cafe','crowdAvoid'], full:['night'], slow:['rest','crowdAvoid'],
+ o_food:['x_cafe'], o_nature:['x_river','x_night'], o_heritage:['x_night']};
+var NODATA = ['crowdAvoid']; // options with no data behind them yet: shown, but switched off
+
+var PAGEN = /*PAGEN*/;
+var S = {editing:false, step:-1, a:{days:null,who:null,visit:null,tags:[],pace:null}, opt:{avoid:[],skip:[],must:[]}, plan:0, all:false};
+// v2 저장 링크(옛 사진 태그)를 v3 공식 분류로 옮김 — 독립 검토 D
+var OLD = {palace_history:['o_heritage'],experience:['o_tradition'],museum_exhibit:['o_museum'],kpop:['o_kpop'],nature_walk:['o_nature'],rest:['o_rest'],performance:['o_performance'],food_market:['o_food','food_market'],food_restaurant:['o_food','food_restaurant'],beauty_shopping:['o_shop','beauty_shopping'],fashion_shopping:['o_shop','fashion_shopping']};
+var OLDX = {cafe_alley:'x_cafe',night_view:'x_night',han_river:'x_river'};
+function migrate(a,opt){ if(!a||!a.tags||a.tags.some(function(t){return t.indexOf('o_')===0;})) return; var nt=[]; a.tags.forEach(function(t){ (OLD[t]||[]).forEach(function(x){ if(nt.indexOf(x)<0) nt.push(x); }); if(OLDX[t]) opt[OLDX[t]]=true; }); var big=nt.filter(function(t){return t.indexOf('o_')===0;}); if(big.length>5){ var drop=big.slice(5); nt=nt.filter(function(t){return drop.indexOf(t)<0 && drop.indexOf(TAGPARENT[t])<0;}); } a.tags=nt; }
+function load(){ try{ var h=decodeURIComponent(location.hash.slice(1)); if(h){ var o=JSON.parse(h); if(o.a){S.a=o.a;S.opt=o.opt||S.opt;S.opt.avoid=S.opt.avoid||[];S.opt.skip=S.opt.skip||[];S.opt.must=S.opt.must||[];migrate(S.a,S.opt);S.step=9;} } }catch(e){} }
+function save(){ try{ history.replaceState(null,'','#'+encodeURIComponent(JSON.stringify({a:S.a,opt:S.opt}))); }catch(e){} }
+function el(t,c,h){var e=document.createElement(t); if(c)e.className=c; if(h!=null)e.innerHTML=h; return e;}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function photoFor(tag){ return (PHOTOS||[]).find(function(p){return p.tag===tag && !p.missing;}); }
+
+function cred(p){ var t=esc(p.credit||''); return p.page?'<a href="'+esc(p.page)+'" target="_blank" rel="noopener" onclick="event.stopPropagation()">'+t+'</a>':t; }
+function render(){
+ var app=document.getElementById('app'); app.innerHTML='';
+ app.appendChild(el('div','proto','프로토타입이에요. 사이트에는 아직 없고, 일정 재료는 '+MODS.length+'곳으로 시험 중이에요.'));
+ if(S.step<0){
+  app.appendChild(el('h1',null,'나만의 서울 일정 만들기'));
+  app.appendChild(el('p','lead','질문 5개에 고르기만 하면 일정 3개를 비교해 보여 드려요. 가입은 필요 없어요.'));
+  var b=el('button','btn main','시작하기'); b.onclick=function(){S.step=0;render();}; app.appendChild(b); return;
+ }
+ if(S.step<Q.length){ return renderQ(app); }
+ renderResult(app);
+}
+function renderQ(app){
+ var q=Q[S.step], top=el('div','row');
+ var bk=el('button','back','← 이전'); bk.onclick=function(){S.step--;render();}; top.appendChild(bk);
+ var d=el('div','dots'); Q.forEach(function(_,i){d.appendChild(el('i',i<=S.step?'on':''));}); top.appendChild(d);
+ app.appendChild(top); app.appendChild(el('h2',null,q.q));
+ if(q.photo){
+  var big=S.a.tags.filter(function(t){return t.indexOf('o_')===0;});
+  app.appendChild(el('p','lead','보기는 <a href="https://know.tour.go.kr/stat/fReportsOfForeignerDis19Re.do" target="_blank">2025 외래관광객조사</a>(문화체육관광부·한국관광공사) 【문 8】 참여 활동의 관광 활동 분류예요. 고른 것: '+big.length+'개 (2~5개)'+(big.length>=5?' — 5개까지예요. 바꾸려면 하나를 먼저 빼 주세요.':'')));
+  var g=el('div','grid'), later=[];
+  OFFICIAL.forEach(function(o,i){
+   var usable=MODS.some(function(m){return !m.requires && (m.tags||[]).indexOf(o[0])>=0;});
+   if(!usable){ if(o[0]!=='o_performance') later.push(NUM[i]+' '+o[1]); return; }
+   var on=S.a.tags.indexOf(o[0])>=0, p=photoFor(o[0]);
+   var c=el('button','ph'+(on?' on':''));
+   c.innerHTML=(p?'<img src="'+esc(p.image_url)+'" alt="'+esc(o[1])+'" loading="lazy">':'<span class="nt">'+esc(SHORT[o[0]]||o[1])+'</span>')+'<span class="ck">✓</span><b>'+NUM[i]+' '+esc(o[1])+(o[2]?'<small class="ex">'+esc(o[2])+'</small>':'')+'</b>'+(p?'<span class="cr">'+esc(p.credit_line||'')+'</span>':'');
+   c.onclick=function(){ var k=S.a.tags.indexOf(o[0]); if(k>=0){ S.a.tags.splice(k,1); (o[4]||[]).forEach(function(x){var j=S.a.tags.indexOf(x[0]); if(j>=0)S.a.tags.splice(j,1);}); } else if(big.length<5) S.a.tags.push(o[0]); render(); };
+   g.appendChild(c);
+  });
+  app.appendChild(g);
+  // 식도락·쇼핑을 고른 사람에게만 세부 한 번 더 (안 고르면 둘 다)
+  OFFICIAL.forEach(function(o,i){
+   if(!o[4] || S.a.tags.indexOf(o[0])<0) return;
+   app.appendChild(el('div','optl',esc(NUM[i]+' '+SHORT[o[0]])+'에서 더 끌리는 쪽 <small>(Nadri가 나눈 세부 · 안 고르면 둘 다 넣어요)</small>'));
+   var sb=el('div','grid sub');
+   o[4].forEach(function(x){ var p=photoFor(x[0]), b=el('button','ph'+(S.a.tags.indexOf(x[0])>=0?' on':''));
+    b.innerHTML=(p?'<img src="'+esc(p.image_url)+'" alt="'+esc(x[1])+'" loading="lazy">':'')+'<span class="ck">✓</span><b>'+esc(x[1])+'</b>'+(p?'<span class="cr">'+esc(p.credit_line||'')+'</span>':'');
+    b.onclick=function(){var j=S.a.tags.indexOf(x[0]); if(j>=0)S.a.tags.splice(j,1); else S.a.tags.push(x[0]); render();}; sb.appendChild(b); });
+   app.appendChild(sb);
+  });
+  app.appendChild(el('p','empty','⑨ 공연 관람은 지금 재료가 표를 미리 사야 하는 곳뿐이라 아직 고를 수 없어요. 나머지 '+later.length+'개('+esc(later.join(', '))+')는 일정 재료를 모으는 중이에요. 카페·골목, 야경, 한강은 공식 분류에 없어서 결과 화면의 \'더 맞추기\'에 있어요.'));
+  var nx=el('button','btn main','다음'); nx.disabled=big.length<2; nx.onclick=function(){ if(S.editing){S.step=9;S.editing=false;save();} else S.step++; render();}; app.appendChild(nx); return;
+ }
+ q.o.forEach(function(o){
+  var b=el('button','btn'+(S.a[q.k]===o[0]?' on':''),esc(o[1])+(o[2]?'<small>'+esc(o[2])+'</small>':''));
+  b.onclick=function(){S.a[q.k]=o[0]; if(S.editing){S.step=9;S.editing=false;} else S.step++; if(S.step>=Q.length) save(); render();};
+  app.appendChild(b);
+ });
+}
+function reasonText(why){
+ return why.map(function(w){
+  if(w.k==='tag'){ var ex=w.v.every(function(t){return Object.keys(EXTRA).some(function(k){return EXTRA[k][0]===t;});}); var nmz=w.v.filter(function(t){return !(t.indexOf('o_')===0 && w.v.some(function(u){return u.indexOf('o_')!==0 && TAGPARENT[u]===t;}));}).map(function(t){return TAGNAME[t];}); var jn=nmz.join('·'); return '\''+jn+'\''+josa(jn)+(ex?' 더 맞추기에서 고르셔서':' 고르셔서'); }
+  if(w.k==='first') return '서울이 처음이라 대표적인 곳';
+  if(w.k==='repeat') return '다시 오신 분께도 새로운 곳';
+  if(w.k==='who') return WHO[S.a.who]+'에게 맞는 곳';
+  if(w.k==='near') return '고르진 않았지만 바로 앞 장소와 같은 동네라 하나 섞었어요';
+  if(w.k==='other') return '고르진 않았지만 다른 종류도 하나 넣어 봤어요';
+  if(w.k==='last') return '떠나는 날이라 새 동네는 넣지 않았어요';
+  if(w.k==='fill') return '고르신 답과 직접 관련은 없지만 빈 시간을 채웠어요';
+  if(w.k==='pair') return '같은 동네라 같은 날 묶었어요';
+  if(w.k==='pairnear') return '가까워서 같은 날 묶었어요';
+  if(w.k==='must') return '꼭 가겠다고 고르신 곳';
+  if(w.k==='rest') return S.a.pace==='slow'?'느긋한 일정이라 쉬는 시간을 넣었어요':(S.a.tags.indexOf('o_rest')>=0?'휴양/휴식을 고르셔서 쉬는 시간을 넣었어요':'쉬는 시간 넣기를 고르셔서 넣었어요');
+  return '';
+ }).filter(Boolean).slice(0,2).join(' · ');
+}
+function cl(m){ return m.cluster||CLUSTERS[m.id]||CLUSTERS[m.area]||m.area; }
+function foodHTML(items,title){ if(!items||!items.length) return ''; var K={'식당':'🍚','카페':'☕','디저트':'🍰','야식':'🌙'};
+ return '<div class="food"><b>'+esc(title)+'</b>'+items.map(function(f){ var u=(f.sources&&f.sources[0]&&f.sources[0].url)||''; var sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'';
+  return '<div class="fi">'+(f.photo?'<figure class="fp"><img src="'+esc(f.photo.url)+'" alt="'+esc(f.photo.dish_ko||'')+'" loading="lazy"><figcaption>'+(f.photo.shop?'이 가게 사진'+(f.photo.dish_ko?'('+esc(f.photo.dish_ko)+')':''):'음식 예시 사진'+(f.photo.dish_ko?'('+esc(f.photo.dish_ko)+')':'')+' · 이 가게 사진은 아니에요')+' · '+cred(f.photo)+'</figcaption></figure>':'<div class="fnp">📷 이 가게 메뉴와 꼭 맞는 사진을 아직 못 구했어요. 실제 사진은 <a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도</a>에서 볼 수 있어요.</div>')+'<div class="fn">'+(K[f.kind]||'🍽')+' <b>'+esc(f.name_show||f.name_en)+'</b>'+(f.list_ko?' <span class="fl">'+esc(f.list_ko)+'</span>':'')+'</div>'+(f.what_ko?'<div>'+esc(f.what_ko)+'</div>':'')
+   +'<div class="fm">'+[f.area_ko,f.getting_there_ko,f.price_ko,f.solo_ok?'혼밥 가능':''].filter(Boolean).map(esc).join(' · ')+'</div>'
+   +'<div class="fm"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(f.map_q||f.address_ko||f.name_show||f.name_en)+'">네이버 지도 →</a>'+(u?' · <a target="_blank" href="'+esc(u)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':'')+'</div></div>'; }).join('')+'<div class="fm">영업시간·휴무·가격은 가기 전에 지도 앱에서 확인하세요.</div></div>'; }
+function nm(m){ return (m.name&&(m.name.ko||m.name.en))||m.id; }
+function renderResult(app){
+ var a=S.a;
+ app.appendChild(el('h1',null,'내 서울 일정'));
+ var ch=el('div','chips');
+ [[DAYN[a.days],0],[WHO[a.who],1],[VIS[a.visit],2],[a.tags.map(function(t){return TAGNAME[t];}).join('·'),3],[PACE[a.pace],4]].forEach(function(x){
+  var c=el('button','chip',esc(x[0])+' ✎'); c.onclick=function(){S.step=x[1];S.editing=true;render();}; ch.appendChild(c);
+ });
+ app.appendChild(ch);
+ // 더 맞추기
+ var more=el('details','more'); more.appendChild(el('summary',null,'더 맞추기 <small style="font-weight:400;color:#5b6476">— 필요한 분만</small>'));
+ var first=[]; [a.who,a.visit,a.pace].concat(a.tags).forEach(function(k){(TAILOR[k]||[]).forEach(function(o){if(first.indexOf(o)<0)first.push(o);});});
+ var keys=S.all?Object.keys(OPTS):first.slice(0,4);
+ more.appendChild(el('div','optl',S.all?'전체 옵션':'답에 맞춘 옵션 <small>(전체는 아래)</small>'));
+ var ob=el('div','opt');
+ keys.forEach(function(k){
+  var b=el('button',S.opt[k]?'on':'',esc(OPTS[k][0])); if(NODATA.indexOf(k)>=0){b.disabled=true;b.title='자료 준비 중';b.innerHTML+=' (준비 중)';}
+  b.onclick=function(){S.opt[k]=!S.opt[k];save();render();document.querySelector('details.more').open=true;}; ob.appendChild(b);
+ });
+ more.appendChild(ob);
+ if(S.all){
+  more.appendChild(el('div','optl','빼고 싶은 것'));
+  var av=el('div','opt'); TAGS.filter(function(t){return MODS.some(function(m){return (m.tags||[]).indexOf(t[0])>=0;});}).forEach(function(t){ var b=el('button',S.opt.avoid.indexOf(t[0])>=0?'on':'',esc(t[1])+' 빼기');
+   b.onclick=function(){var i=S.opt.avoid.indexOf(t[0]); if(i>=0)S.opt.avoid.splice(i,1); else S.opt.avoid.push(t[0]); save();render();document.querySelector('details.more').open=true;}; av.appendChild(b);}); more.appendChild(av);
+  more.appendChild(el('div','optl','이미 가 본 곳 빼기'));
+  var sk=el('div','opt'); MODS.forEach(function(m){ var b=el('button',S.opt.skip.indexOf(m.id)>=0?'on':'',esc(nm(m)));
+   b.onclick=function(){var i=S.opt.skip.indexOf(m.id); if(i>=0)S.opt.skip.splice(i,1); else S.opt.skip.push(m.id); save();render();document.querySelector('details.more').open=true;}; sk.appendChild(b);}); more.appendChild(sk);
+  more.appendChild(el('p','empty','준비 중: 날짜(휴무일 반영), 숙소 위치, 예산, 음식 제한, 유모차·휠체어, 꼭 갈 곳의 날짜 고정, 부산·제주 더하기.'));
+ }
+ var al=el('button','back',S.all?'답에 맞춘 옵션만 보기':'전체 옵션 보기'); al.onclick=function(){S.all=!S.all;render();document.querySelector('details.more').open=true;}; more.appendChild(al);
+ app.appendChild(more);
+
+ var a2=JSON.parse(JSON.stringify(a)); Object.keys(EXTRA).forEach(function(k){ if(S.opt[k]) a2.tags.push(EXTRA[k][0]); });
+ var ps=NadriSim.plans(MODS,a2,S.opt);
+ var LAB=[['관심 가득','고른 활동을 가장 많이'],['이동 짧게','하루를 한 동네 근처로'],['새로운 것도','근처의 다른 종류도 하나']];
+ var tb=el('div','tabs');
+ ps.forEach(function(p,i){ var t=el('button','tab'+(S.plan===i?' on':''),'<b>'+LAB[i][0]+'</b><span>'+LAB[i][1]+'</span>'); t.onclick=function(){S.plan=i;render();}; tb.appendChild(t); });
+ app.appendChild(tb);
+ var p=ps[S.plan];
+ app.appendChild(el('p','lead',esc(PACE[a.pace]+' · '+WHO[a.who]+' · '+VIS[a.visit]+' · '+a.tags.map(function(t){return TAGNAME[t];}).join('·')+' 중심 '+DAYN[a.days])));
+ if(!p.days.length||!p.days.some(function(d){return d.blocks.length;})) app.appendChild(el('p','empty','조건에 맞는 곳이 아직 부족해요. 옵션을 줄여 보세요.'));
+ else if(p.built<p.asked) app.appendChild(el('p','uv','지금 재료('+MODS.length+'곳)로는 '+p.asked+'일 중 '+p.built+'일만 짤 수 있었어요. 재료를 늘리는 중이에요.'));
+ var SLOTN=['오전','오후','저녁'];
+ p.days.forEach(function(d,di){
+  var box=el('div','day'), last=di===p.days.length-1 && p.days.length>1;
+  box.appendChild(el('div','dayh','<b>'+d.day+'일차</b><span class="when">'+(di===0&&p.days.length>1&&!S.opt.arriveEarly?'도착하는 날':(last&&!S.opt.leaveLate?'떠나는 날 — 오후엔 공항으로':''))+'</span>'));
+  var L=LESSONS[di%LESSONS.length]; box.appendChild(el('p','lesson','🧭 오늘의 서울 사용법 — '+esc(L[0])+' <a href="'+BASE+'/'+L[1]+'/" target="_blank">'+esc(L[2])+' →</a>'));
+  if(!d.blocks.length) box.appendChild(el('p','empty',' 　이 날은 비워 뒀어요(재료 부족).'));
+  var shownFood={};
+  d.blocks.forEach(function(b){
+   var m=b.m, det=el('details','blk');
+   var go=m.getting_there?{text_ko:m.getting_there}:null;
+   det.appendChild(el('summary',null,(m.photo?'<figure class="pp'+(m.photo.tall?' tall':'')+'"><img src="'+esc(m.photo.url)+'" alt="'+esc(m.photo.caption||nm(m))+'" loading="lazy"><figcaption>'+(m.photo.caption?esc(m.photo.caption)+' · ':'')+(m.photo.example?'예시 사진 · ':'')+cred(m.photo)+'</figcaption></figure>':'')+'<div class="when">'+esc(SLOTN[Math.floor(b.order)]||'')+' · '+esc(m.area_display||'')+'</div><div class="nm">'+esc(nm(m))+'</div><div class="why">'+esc(reasonText(b.why))+'</div>'+(m.walk===3?'<div class="walk">🚶 많이 걸어요'+(m.walk_note?' — '+esc(m.walk_note):'')+'</div>':'')+(m.badge?'<div><span class="badge">'+esc(m.badge)+'</span></div>':'')+(m.conflict_ko?'<div class="warn">⚠️ '+esc(m.conflict_ko)+'</div>':'')+(go?'<div class="go">🚇 '+esc(go.text_ko)+'</div>':(m.rest?'':'<div class="go">🚇 가는 법: 출발 전 확인(아직 확인한 자료 없음)</div>'))));
+   var body=el('div','body'), h='';
+   if(m.story_ko) h+='<p>'+esc(m.story_ko)+'</p>';
+   if((m.facts||[]).length){ h+='<ul>'+m.facts.map(function(f){var pg=(String(f.source_page||'').match(/content\/\w+(?:-\w+)?\/([\w-]+)\.md/)||[])[1]; var su=f.source_url||'', sh=(su.match(/^https?:\/\/([^\/]+)/)||[])[1]||''; var sl=pg?' <a class="src" target="_blank" href="'+BASE+'/'+pg+'/">근거: '+esc(PAGEN[pg]||pg)+'</a>':(su?' <a class="src" target="_blank" href="'+esc(su)+'">근거: '+esc(SRCN[sh]||sh)+'</a>':''); return '<li>'+esc(f.text_ko)+sl+'</li>';}).join('')+'</ul>'; }
+   var uv=m.unverified_display||m.unverified||[]; if(uv.length) h+='<div class="uv">출발 전에 공식 안내에서 확인하세요: '+esc(uv.join(', '))+'</div>';
+   if(m.route){ var r=m.route;
+    var li=function(arr){return '<ol>'+arr.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>';};
+    var st=r.steps_ko||[], plain=st.filter(function(x){return typeof x==='string';}), groups=st.filter(function(x){return x&&typeof x==='object';});
+    var srcs=[], seen={}; (r.sources||[]).forEach(function(x){ var u=String(x.url||''), sh=(u.match(/^https?:\/\/([^\/]+)/)||[])[1]||'', pg=(u.match(/content\/ko\/([\w-]+)\.md/)||[])[1], nmx=pg?('Nadri '+(PAGEN[pg]||pg)):(SRCN[sh]||sh), href=pg?(BASE+'/'+pg+'/'):u; if(!nmx) return; var key=href.split('#')[0]; if(seen[key]) return; seen[key]=1; var cnt=srcs.filter(function(x){return x.n===nmx;}).length; srcs.push({n:nmx,h:'<a target="_blank" href="'+esc(href)+'">'+esc(nmx)+(cnt?' '+'①②③④⑤⑥⑦⑧⑨'[cnt]:'')+'</a>'}); }); srcs=srcs.map(function(x){return x.h;});
+    h+='<div class="route"><b>🚇 찾아가기</b>'+(r.warn_ko?'<div class="warn">⚠️ '+esc(r.warn_ko)+'</div>':'')+(r.exit?'<div class="rx">'+esc(r.exit)+'</div>':'')
+     +(plain.length?li(plain):'')+(r.no_direction?'<div class="nd">출구에서 어느 쪽으로 가는지는 아직 확인하지 못했어요. 아래 \'네이버 지도에서 길 찾기\'로 방향을 확인하세요.</div>':'')
+     +groups.map(function(g){return '<div class="rg"><b>'+esc(g.title||'')+'</b>'+li(g.steps||[])+'</div>';}).join('')
+     +((r.landmark_ko||[]).length?'<div>👀 가는 길에 보이는 것: '+esc(r.landmark_ko.join(' · '))+'</div>':'')+(r.arrive_ko?'<div>📍 도착하면: '+esc(r.arrive_ko)+'</div>':'')
+     +((r.old_years||[]).length?'<div class="uv">🕰 일부 안내는 '+esc(r.old_years.join('·'))+'년 기사 기준이에요. 지금과 다를 수 있어요.</div>':'')
+     +((r.unverified_ko||[]).length?'<div class="uv"><b>아직 확인하지 못한 것</b><ul>'+r.unverified_ko.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul></div>':'')
+     +(srcs.length?'<div class="src">근거: '+srcs.join(' · ')+'</div>':'')+'</div>'; }
+   if(m.map_q) h+='<div class="links"><a target="_blank" href="https://map.naver.com/p/search/'+encodeURIComponent(m.map_q)+'">네이버 지도에서 \''+esc(m.map_q)+'\' 길 찾기 →</a></div>';
+   if(m.caution_ko) h+='<p>⚠️ '+esc(m.caution_ko)+'</p>';
+   if((m.links||[]).length) h+='<div class="links">'+m.links.map(function(l){var k=l.replace(/^\//,''); return '<a target="_blank" href="'+BASE+'/'+esc(k)+'/">'+esc(PAGEN[k]||k)+' →</a>';}).join('')+'</div>';
+   var fc=cl(m), pick=function(list,n){ var r=(list||[]).filter(function(f){return !shownFood[f.name_en];}).slice(0,n); r.forEach(function(f){shownFood[f.name_en]=1;}); return r; };
+   if(m.id==='korean-bbq-evening') h+=foodHTML(pick(FOOD['any'],3),'🥩 고깃집 후보');
+   else if(!m.rest&&FOOD[fc]) h+=foodHTML(pick(FOOD[fc].filter(function(f){return (f.near_ids||[]).indexOf(m.id)>=0;}),3),'🍽 이 근처에서 먹기');
+   body.innerHTML=h; det.appendChild(body); box.appendChild(det);
+  });
+  app.appendChild(box);
+ });
+ // 연결 블록: 답에 따라 순서가 바뀜
+ var C=[['essentials','필수 준비','입국신고서·유심·교통카드·돈',a.visit==='first'?0:3],['seoul-areas','숙소 동네 고르기','여행 목적별 동네',1],['airport-to-seoul','공항에서 서울로','자는 곳 기준으로',a.visit==='first'?2:4],['getting-around','서울 이동','지하철·버스·택시',5]];
+ var tagPage={o_heritage:['palaces','고궁 가이드'],o_food:['food','한국에서 밥 먹기'],o_shop:['shopping-streets','쇼핑 거리'],o_kpop:['concert-trip','콘서트 여행'],beauty_shopping:['olive-young','올리브영 처음 가기'],fashion_shopping:['shopping-streets','쇼핑 거리'],palace_history:['palaces','고궁 가이드'],food_market:['food','한국에서 밥 먹기'],food_restaurant:['food','한국에서 밥 먹기'],kpop:['concert-trip','콘서트 여행']};
+ a.tags.forEach(function(t,i){ if(tagPage[t] && !C.some(function(c){return c[0]===tagPage[t][0];})) C.push([tagPage[t][0],tagPage[t][1],'고른 활동과 관련',0.5+i*0.1]); });
+ C.sort(function(x,y){return x[3]-y[3];});
+ var cn=el('div','card conn'); cn.appendChild(el('h2',null,'이 일정에 필요한 것'));
+ C.forEach(function(c){ cn.appendChild(el('a',null,'<b>'+esc(c[1])+' →</b><small>'+esc(c[2])+'</small>')).href=BASE+'/'+c[0]+'/'; });
+ cn.querySelectorAll('a').forEach(function(x){x.target='_blank';});
+ app.appendChild(cn);
+ app.appendChild(el('div','card','<b>이 일정에서 겪은 실수가 있나요?</b><p class="empty">사이트 각 페이지 맨 아래 의견 창에 \'기타\'로 남겨 주시면 모아서 다음 사람의 일정을 고칠 때 써요. (프로토타입에서는 아직 연결 전)</p>'));
+ app.appendChild(el('footer',null,'일정의 사실(시간·요금·출구)은 Nadri 가이드 페이지와 공식 안내(비짓서울·한강공원 등)에서 확인한 것만 썼고, 줄마다 근거 링크가 그 출처예요. 확인하지 못한 것은 "출발 전에 공식 안내에서 확인하세요"로 따로 적었어요. 사진 출처는 각 사진 아래에 있어요.'));
+}
+load(); render();
+window.addEventListener('hashchange',function(){load();render();});
+</script>
+</body>
+</html>
