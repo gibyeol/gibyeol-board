@@ -16,6 +16,12 @@
       "hreflang": "zh-Hant-TW",
       "prefix": "/zh-tw"
     },
+    "zh-cn": {
+      "name": "简体中文",
+      "hreflang": "zh-Hans",
+      "prefix": "/zh-cn",
+      "partial": true
+    },
     "ko": {
       "name": "한국어",
       "hreflang": "ko",
@@ -295,6 +301,73 @@
       "fb_fail": "沒有送出成功。請稍後再試一次。",
       "fb_check": "請先完成「送出」按鈕上方的驗證。",
       "fb_mail": "改用電子郵件寄送"
+    },
+    "zh-cn": {
+      "tagline": "让韩国旅行更好规划。旅游、购物与文化信息，确认过才写给你。",
+      "nav": [
+        [
+          "/guides/",
+          "指南"
+        ]
+      ],
+      "nav_label": "主菜单",
+      "lang_label": "语言",
+      "skip": "跳到正文",
+      "byline": "以 Vibe Coding 制作，{date} 依官方资料确认，Nadri 编辑部核准。",
+      "byline_pending": "以 Vibe Coding 制作，{date} 依官方资料确认。尚未经 Nadri 编辑部审核。",
+      "disclosure_inline": "本页含有联盟营销（广告）链接。通过链接预订或购买时，Nadri 可能获得佣金，你支付的价格不会因此改变。",
+      "aff_link": "广告链接",
+      "deals_empty": "目前没有上架的优惠信息。",
+      "deals_checked": "最后确认：{date}（韩国时间）。标示「预计」的日期按往年惯例推估，官方公布后会更新。",
+      "deal_confirmed": "已确认",
+      "deal_expected": "预计",
+      "deal_go": "查看优惠",
+      "foot": [
+        [
+          "/about/",
+          "关于 Nadri"
+        ],
+        [
+          "/disclosure/",
+          "收入来源"
+        ],
+        [
+          "/privacy/",
+          "隐私政策"
+        ]
+      ],
+      "foot_note": "Nadri 是独立的旅游指南。入境与退税规定可能变动，请以各篇指南附上的官方链接为准。 © 2026 Nadri。欢迎引用一两句并附上链接，请勿整篇转载。",
+      "report_title": "发现信息过时了吗？",
+      "report_body": "韩国的入境、退税和交通规定经常变化。这篇指南最后确认日期是 {date}。如果和你实际看到的不一样，请告诉我们，我们会再按官方资料确认。",
+      "report_cta": "反馈需要更新",
+      "report_subject": "Nadri 更新反馈",
+      "report_mail": "页面：{url}\n\n哪里不一样了：\n\n在哪里看到的（链接或地点，方便的话）：\n",
+      "updates": "更新记录",
+      "catch": "少点麻烦，多点快乐。",
+      "crumb_country": "韩国旅游指南",
+      "crumb_guides": "指南",
+      "consent_text": "我们使用联盟 Cookie（Travelpayouts）记录经由链接的预订与购买，只有在你同意后才会加载。",
+      "consent_accept": "同意",
+      "consent_reject": "拒绝",
+      "consent_more": "详细",
+      "fb_title": "这一页有错误或缺少的信息吗？",
+      "fb_date": "最后确认日期是 {date}。告诉我们，我们会再按官方资料确认。",
+      "fb_open": "告诉我们",
+      "fb_kind": "是哪一类问题？",
+      "fb_kinds": [
+        "信息有误",
+        "缺少信息",
+        "其他"
+      ],
+      "fb_body": "内容",
+      "fb_ph": "例如：不是 2 号出口，是 3 号出口",
+      "fb_send": "提交",
+      "fb_note": "系统会自动附上你所在的页面。不需要姓名或电子邮箱。",
+      "fb_sending": "提交中…",
+      "fb_ok": "已收到，谢谢你！我们会确认。",
+      "fb_fail": "没有提交成功。请稍后再试一次。",
+      "fb_check": "请先完成「提交」按钮上方的验证。",
+      "fb_mail": "改用电子邮件发送"
     },
     "ko": {
       "tagline": "한국 여행을 더 쉽게. 확인한 정보로 여행·쇼핑·문화를 안내해요.",

@@ -171,6 +171,9 @@ DEAL_UI = {
     "zh-tw": {"all": "全部", "live": "進行中", "soon": "即將開始", "ends": "剩 {n} 天", "today": "今天截止",
               "starts": "{n} 天後開始", "copy": "複製", "copied": "已複製", "source": "來源", "until": "截止",
               "code": "代碼", "filter": "分類"},
+    "zh-cn": {"all": "全部", "live": "进行中", "soon": "即将开始", "ends": "剩 {n} 天", "today": "今天截止",
+              "starts": "{n} 天后开始", "copy": "复制", "copied": "已复制", "source": "来源", "until": "截止",
+              "code": "代码", "filter": "分类"},
 }
 
 
@@ -219,9 +222,9 @@ def deals_board(lang, limit=None):
         if d.get("aff") and AFF.get(d["aff"], {}).get("url"):
             link = f'<a class="deal-go" href="{AFF[d["aff"]]["url"]}" rel="sponsored noopener" target="_blank">{ui["deal_go"]}</a>'
         # official event page / official site (owner [7eb4ec94#4073]); 'checked' = we opened it on that date
-        GO_L = {"event": {"ko": "행사 페이지", "en": "Event page", "ja": "イベントページ", "zh-tw": "活動頁面"},
-                "site": {"ko": "공식 사이트", "en": "Official site", "ja": "公式サイト", "zh-tw": "官方網站"},
-                "list": {"ko": "이벤트 목록", "en": "Events list", "ja": "イベント一覧", "zh-tw": "活動列表"}}
+        GO_L = {"event": {"ko": "행사 페이지", "en": "Event page", "ja": "イベントページ", "zh-tw": "活動頁面", "zh-cn": "活动页面"},
+                "site": {"ko": "공식 사이트", "en": "Official site", "ja": "公式サイト", "zh-tw": "官方網站", "zh-cn": "官方网站"},
+                "list": {"ko": "이벤트 목록", "en": "Events list", "ja": "イベント一覧", "zh-tw": "活動列表", "zh-cn": "活动列表"}}
         for g in d.get("go", []):
             lab = GO_L.get(g.get("kind"), GO_L["site"]).get(lang, "")
             if g.get("name"): lab = g["name"].get(lang, g["name"].get("en", "")) + " " + lab
@@ -291,19 +294,19 @@ def autolink(body):
 # Same groups in every language: no split by who the reader is, only by what they need right now.
 GUIDE_GROUPS = [
     (["essentials", "e-arrival-card", "money", "first-trip", "health"],
-     {"en": "Before you go", "ko": "출발 전 준비", "ja": "出発前の準備", "zh-tw": "出發前準備"}),
+     {"en": "Before you go", "ko": "출발 전 준비", "ja": "出発前の準備", "zh-tw": "出發前準備", "zh-cn": "出发前准备"}),
     (["airport-to-seoul"],
-     {"en": "Arriving", "ko": "도착했을 때", "ja": "到着したら", "zh-tw": "抵達時"}),
+     {"en": "Arriving", "ko": "도착했을 때", "ja": "到着したら", "zh-tw": "抵達時", "zh-cn": "抵达时"}),
     (["getting-around", "seoul-subway", "seoul-bus", "ktx-busan", "jeju"],
-     {"en": "Getting around", "ko": "이동하기", "ja": "移動する", "zh-tw": "交通移動"}),
+     {"en": "Getting around", "ko": "이동하기", "ja": "移動する", "zh-tw": "交通移動", "zh-cn": "交通出行"}),
     (["deals", "olive-young", "kbeauty-how-to-choose", "daiso", "christmas", "shopping-streets", "convenience-store", "tax-refund", "duty-free", "skin-clinic"],
-     {"en": "Shopping and deals", "ko": "쇼핑과 할인", "ja": "買い物とセール", "zh-tw": "購物與特賣"}),
+     {"en": "Shopping and deals", "ko": "쇼핑과 할인", "ja": "買い物とセール", "zh-tw": "購物與特賣", "zh-cn": "购物与特卖"}),
     (["seoul-areas", "palaces", "food", "winter", "concert-trip", "everyday"],
-     {"en": "Travelling in Korea", "ko": "한국 안에서 여행하기", "ja": "韓国を旅する", "zh-tw": "在韓國旅行"}),
+     {"en": "Travelling in Korea", "ko": "한국 안에서 여행하기", "ja": "韓国を旅する", "zh-tw": "在韓國旅行", "zh-cn": "在韩国旅行"}),
     (["departure-day", "abroad-esim"],
-     {"en": "Flying out of Korea", "ko": "한국에서 출국할 때", "ja": "韓国から出国するとき", "zh-tw": "從韓國出境時"}),
+     {"en": "Flying out of Korea", "ko": "한국에서 출국할 때", "ja": "韓国から出国するとき", "zh-tw": "從韓國出境時", "zh-cn": "从韩国出境时"}),
     (["emergency"],
-     {"en": "Emergencies", "ko": "응급 상황", "ja": "緊急時", "zh-tw": "緊急狀況"}),
+     {"en": "Emergencies", "ko": "응급 상황", "ja": "緊急時", "zh-tw": "緊急狀況", "zh-cn": "紧急情况"}),
 ]
 PAGES = {}
 
@@ -341,6 +344,11 @@ HOME_UI = {
               "board": "即將截止", "all": "全部", "left": "剩餘", "sale": "特賣", "today": "今天", "starts": "{n} 天後",
               "checked": "已確認", "codes_h": "公開的折扣代碼", "codes_p": "只收品牌或媒體公開的代碼,條件照原文",
               "cols": ["代碼", "哪裡用", "條件", "截止", "確認"], "cards": "這週值得看的特賣",
+              "pct": "% 最高折扣", "wd": "一二三四五六日"},
+    "zh-cn": {"seoul": "首尔现在", "phases": ["清晨", "白天", "傍晚", "夜晚"], "count": "简体中文指南 {g} 篇",  # no zh-cn deals yet: count guides only
+              "board": "即将截止", "all": "全部", "left": "剩余", "sale": "特卖", "today": "今天", "starts": "{n} 天后",
+              "checked": "已确认", "codes_h": "公开的折扣代码", "codes_p": "只收品牌或媒体公开的代码，条件照原文",
+              "cols": ["代码", "在哪里用", "条件", "截止", "确认"], "cards": "这周值得看的特卖",
               "pct": "% 最高折扣", "wd": "一二三四五六日"},
 }
 COUNTS = {}
@@ -392,7 +400,7 @@ def hero_html(d, lang):
         return f'{h["value"]}<small>{HOME_UI[lang]["pct"]}</small>'
     v = h["value"]  # krw
     big = {"ko": (f"{v // 10000}", "만 원"), "en": (f"₩{v // 1000}k", " off, max"),
-           "ja": (f"{v // 10000}", "万ウォン"), "zh-tw": (f"{v // 10000}", "萬韓元")}[lang]
+           "ja": (f"{v // 10000}", "万ウォン"), "zh-tw": (f"{v // 10000}", "萬韓元"), "zh-cn": (f"{v // 10000}", "万韩元")}[lang]
     return f'{big[0]}<small>{big[1]}</small>'
 
 
@@ -451,6 +459,8 @@ LEAD_UI = {
            "fb_h": "開催中のセールは、セール情報で締切が近い順に", "fb_p": "どの項目にも期間と出典をつけています。"},
     "zh-tw": {"k": "最快結束的特賣・活動", "all": "看全部特賣", "fb_k": "優惠看板",
               "fb_h": "進行中的特賣,在優惠看板依截止日排好了", "fb_p": "每一項都附上期間和來源。"},
+    "zh-cn": {"k": "最快结束的特卖・活动", "all": "看全部特卖", "fb_k": "优惠看板",
+              "fb_h": "进行中的特卖，在优惠看板按截止日排好了", "fb_p": "每一项都附上期间和来源。"},
 }
 
 
@@ -514,13 +524,14 @@ def dateline(lang):
     hu, t = HOME_UI[lang], seoul_today()
     wd = hu["wd"][t.weekday()]
     ds = {"ko": f"{t.year}. {t.month}. {t.day}. {wd}", "en": f"{wd} {t.day} {t.strftime('%b')} {t.year}",
-          "ja": f"{t.year}年{t.month}月{t.day}日({wd})", "zh-tw": f"{t.year}年{t.month}月{t.day}日 週{wd}"}[lang]
+          "ja": f"{t.year}年{t.month}月{t.day}日({wd})", "zh-tw": f"{t.year}年{t.month}月{t.day}日 週{wd}",
+          "zh-cn": f"{t.year}年{t.month}月{t.day}日 周{wd}"}[lang]
     c = COUNTS.get(lang, {})
     count = hu["count"].format(d=c.get("deals", 0), c=c.get("codes", 0), g=c.get("guides", 0))
     # site.js recounts by the Seoul date, so a sale that ended after the last build drops out of the count
     ends = ",".join(f'{d["end"]}:{len(d.get("code", []))}' for d in live_items(lang))
     wd_all = "|".join(hu["wd"])
-    fmt = {"ko": "{Y}. {M}. {D}. {W}", "en": "{W} {D} {Mon} {Y}", "ja": "{Y}年{M}月{D}日({W})", "zh-tw": "{Y}年{M}月{D}日 週{W}"}[lang]
+    fmt = {"ko": "{Y}. {M}. {D}. {W}", "en": "{W} {D} {Mon} {Y}", "ja": "{Y}年{M}月{D}日({W})", "zh-tw": "{Y}年{M}月{D}日 週{W}", "zh-cn": "{Y}年{M}月{D}日 周{W}"}[lang]
     ds = f'<span class="dl-date" data-fmt="{fmt}" data-wd="{wd_all}">{ds}</span>'
     return (f'<div class="dateline"><span>{ds} · <span id="seoul-now" data-label="{hu["seoul"]}" '
             f'data-phases="{"|".join(hu["phases"])}">{hu["seoul"]}</span></span>'
@@ -539,7 +550,7 @@ SKY = """<svg class="sky" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax s
 
 
 # ---------- desktop layout (2026-11-26): table of contents + image/text pairs. Mobile CSS hides/ignores both ----------
-TOC_LABEL = {"ko": "이 페이지", "en": "On this page", "ja": "このページ", "zh-tw": "本頁內容"}
+TOC_LABEL = {"ko": "이 페이지", "en": "On this page", "ja": "このページ", "zh-tw": "本頁內容", "zh-cn": "本页内容"}
 # Tempered tokens: one picture only. A plain `.*?` let a match run from an earlier picture across whole sections
 # (2026-11-27: 40 wrappers held several h2/h3 sections and squeezed them into the left column on wide screens).
 _FIG = r'(?:<figure class="(?:fig|tr-photo)[^"]*"[^>]*>(?:(?!</figure>).)*</figure>|<div class="tr-pair[^"]*">(?:(?!</div>).)*</div>)'
@@ -624,7 +635,7 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 # Byline words that `verified_note:` replaces (must match data/site.json ui.byline and ui.byline_pending exactly once).
-VERIFIED_DEFAULT = {"ko": "공식 정보로", "en": "official sources", "ja": "公式情報で", "zh-tw": "依官方資料"}
+VERIFIED_DEFAULT = {"ko": "공식 정보로", "en": "official sources", "ja": "公式情報で", "zh-tw": "依官方資料", "zh-cn": "依官方资料"}
 
 
 def page(lang, meta, body_html, path, alternates):
@@ -677,7 +688,7 @@ def page(lang, meta, body_html, path, alternates):
     crumbs = []
     if not meta.get("section"):
         crumb = ""
-    elif slug in shop_slugs:
+    elif slug in shop_slugs and (lang, "shopping") in PAGES:  # a language still being built (zh-cn) has no /shopping/ yet
         crumb = f'<p class="crumb"><a href="{L["prefix"]}/shopping/">{dict(ui["nav"])["/shopping/"]}</a></p>'
         crumbs = [(dict(ui["nav"])["/shopping/"], f'{BASE}{L["prefix"]}/shopping/')]
     else:
@@ -742,7 +753,14 @@ def page(lang, meta, body_html, path, alternates):
 # Turnstile site key: public value from the Cloudflare dashboard (data/site.json turnstile_sitekey).
 # NADRI_TS_SITEKEY overrides it for local tests only (Cloudflare's always-pass test key 1x00000000000000000000AA).
 TS_KEY = os.environ.get("NADRI_TS_SITEKEY") or SITE.get("turnstile_sitekey", "")
-TS_LANG = {"en": "en", "ko": "ko", "ja": "ja", "zh-tw": "zh-TW"}
+TS_LANG = {"en": "en", "ko": "ko", "ja": "ja", "zh-tw": "zh-TW", "zh-cn": "zh-CN"}
+
+
+def updates_link(lang):
+    """The updates log link, only where that language has an updates page (a language still being built may not)."""
+    if (lang, "updates") not in PAGES:
+        return ""
+    return f'<a class="report-log" href="{SITE["languages"][lang]["prefix"]}/updates/">{SITE["ui"][lang]["updates"]}</a>'
 
 
 def report_box(lang, meta, path):
@@ -761,7 +779,7 @@ def report_box(lang, meta, path):
     if not TS_KEY:  # form not connected yet (no Turnstile site key): keep the email button so no report is lost
         return (f'<aside class="report" aria-labelledby="report-h"><h2 id="report-h">{ui["fb_title"]}</h2>{date}'
                 f'<p><a class="report-btn" href="{html.escape(mail + "&body=" + quote(ui["report_mail"].format(url=SITE["base_url"] + path)))}">{ui["report_cta"]}</a> '
-                f'<a class="report-log" href="{SITE["languages"][lang]["prefix"]}/updates/">{ui["updates"]}</a></p></aside>')
+                f'{updates_link(lang)}</p></aside>')
     kinds = "".join(f'<label class="fb-kind"><input type="radio" name="kind" value="{k}" required> {ui["fb_kinds"][n]}</label>'
                     for n, k in enumerate(("wrong", "missing", "other")))
     return (f'<aside class="report" aria-labelledby="report-h"><h2 id="report-h">{ui["fb_title"]}</h2>{date}'
@@ -775,7 +793,7 @@ def report_box(lang, meta, path):
             f'placeholder="{html.escape(ui["fb_ph"])}"></textarea></label>'
             f'<p class="fb-note">{ui["fb_note"]}</p><div class="fb-ts"></div><button type="submit" class="report-btn">{ui["fb_send"]}</button>'
             f'<p class="fb-status" role="status" aria-live="polite"></p></form></details>'
-            f'<p><a class="report-log" href="{SITE["languages"][lang]["prefix"]}/updates/">{ui["updates"]}</a></p></aside>')
+            f'<p>{updates_link(lang)}</p></aside>')
 
 
 def url_for(lang, slug):
@@ -800,7 +818,10 @@ def build():
     if bad:
         raise SystemExit("Page marked `only:` for another language:\n  " + "\n  ".join(bad))
     slugs = {s for _, s in pages if s not in only}
-    missing = sorted(f"content/{l}/{s}.md" for l in SITE["languages"] for s in slugs if (l, s) not in pages)
+    # A language marked "partial": true in data/site.json (zh-cn, 2026-12-01) is still being built: it publishes only the
+    # pages it has, and the language menu / hreflang of other pages list it only where that page exists.
+    full = [l for l in SITE["languages"] if not SITE["languages"][l].get("partial")]
+    missing = sorted(f"content/{l}/{s}.md" for l in full for s in slugs if (l, s) not in pages)
     if missing:
         raise SystemExit("Missing translations (every shared page must exist in every language):\n  " + "\n  ".join(missing))
     # The trending slot quotes its trend page word for word: fail the build if a fact is not on that page.

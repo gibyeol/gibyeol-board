@@ -8,7 +8,7 @@
    Nothing about the visitor is stored except what they typed, the page and its language. No IP address is sent or kept. */
 const REPO = "gibyeol/nadri-feedback";
 const KINDS = ["wrong", "missing", "other"];
-const LANGS = ["en", "ko", "ja", "zh-tw"];
+const LANGS = ["en", "ko", "ja", "zh-tw", "zh-cn"];
 const MAX = 2000;
 
 function reply(status, data) {
