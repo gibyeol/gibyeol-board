@@ -9,12 +9,16 @@ OUT = R / 'static' / 'plan'
 LANGS = ['ko', 'en', 'ja', 'zh-tw', 'zh-cn']
 # zh-cn = the zh-tw translation turned into simplified characters (OpenCC t2s) with reviewed mainland words:
 # data/name-l10n/zhcn-words.json + ZHCN_UI below (owner: languages are always added in full [7eb4ec94#7767]).
-ZHCN_UI = [['試著','试着'],['空著','空着'],['對著','对着'],['連結','链接'],['計程車','出租车'],['搜尋','搜索']]
+ZHCN_UI = [['試著','试着'],['空著','空着'],['對著','对着'],['連結','链接'],['計程車','出租车'],['搜尋','搜索'],
+    # independent review 2026-12-01 (scratchpad/review-sim.md): Taiwan words left in zh-cn
+    ['北韓','朝鲜'],['報導','报道'],['結帳','结账'],['國定假日','法定节假日'],['藝廊','画廊'],['資訊','信息'],['線道','车道'],['地瓜','红薯'],
+    ['腳踏車','自行车'],['儲值','充值'],['起司','芝士'],['高麗菜','卷心菜'],['影本','复印件'],['暖暖包','暖宝宝'],['義式','意式'],['便利商店','便利店'],['公車','公交车']]
 def zhcn(x, _c=[]):
     if not _c:
         import opencc; _c.append(opencc.OpenCC('t2s')); _c.append(json.loads((R / 'data' / 'name-l10n' / 'zhcn-words.json').read_text(encoding='utf-8')) + ZHCN_UI)
     for a, b in _c[1]: x = x.replace(a, b)
-    return _c[0].convert(x)
+    # particle 著 -> 着 (keeps 著名·著作·显著)
+    return re.sub(r'(?<![显卓])著(?![名作称])', '着', _c[0].convert(x))
 def add_cn(o):
     if isinstance(o, dict):
         for k in list(o):
