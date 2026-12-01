@@ -522,3 +522,19 @@
 
 </details>
 
+| 2026-12-01 21:52 KST | https://www.bing.com/indexnow | 10 | HTTP 200 OK, URL submitted | /plan/ /ko/plan/ /ja/plan/ /zh-tw/plan/ /zh-cn/plan/ / /ko/ /ja/ /zh-tw/ /zh-cn/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/plan/
+- https://nadri.net/ko/plan/
+- https://nadri.net/ja/plan/
+- https://nadri.net/zh-tw/plan/
+- https://nadri.net/zh-cn/plan/
+- https://nadri.net/
+- https://nadri.net/ko/
+- https://nadri.net/ja/
+- https://nadri.net/zh-tw/
+- https://nadri.net/zh-cn/
+
+</details>
+
