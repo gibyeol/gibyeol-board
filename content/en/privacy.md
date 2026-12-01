@@ -21,8 +21,17 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 - **Your choice.** This affiliate script loads only after you tap "Accept" in the cookie notice. If you reject, or your browser sends a Global Privacy Control signal, it stays off. [Change your cookie choice](#consent-reset).
 - **Affiliate partners.** When you click an affiliate link, the affiliate network (for example Awin or Travelpayouts) and the partner site (for example Klook, Yesim or Stylevana) may record the click and set cookies to credit the referral. Their own privacy policies apply once you are on their site. Which partners Nadri works with is listed in [how Nadri makes money](/disclosure/).
 
+## Ads (in preparation)
+
+Nadri shows no ads right now. We are preparing to add Google AdSense ads. Once we add them, this is how it works.
+
+- **How ads appear.** No pop-up ads and no ads that cover the whole screen. Only ads that don't cover the text, at most 2 per page, and no ads on crisis or emergency pages.
+- **Ad cookies.** Third-party vendors, including Google, use cookies to show ads based on your earlier visits to this site or other sites. Google's use of advertising cookies lets Google and its partners show you ads based on your visits to Nadri and/or other sites on the internet.
+- **Other ad companies.** Cookies from other ad companies (ad networks) may also be used to show ads on Nadri.
+- **Turn off personalized ads.** If you don't want ads based on your visits (personalized ads), you can turn them off in [Google Ads Settings](https://www.google.com/settings/ads). To turn off other ad companies' cookies for personalized ads, visit [www.aboutads.info](http://www.aboutads.info/choices/).
+
 ## Contact
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-We will update this page before adding analytics or advertising, and say what changes. Last change: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30). Before that: removed the Skimlinks shopping affiliate script (2026-11-29).
+We will update this page before adding analytics or advertising, and say what changes. Last change: added a note on planned ads (Google AdSense) (2026-12-01). Before that: corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30), and removed the Skimlinks shopping affiliate script (2026-11-29).
