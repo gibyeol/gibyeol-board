@@ -231,7 +231,7 @@ def deals_board(lang, limit=None):
             link += f'<a class="deal-go deal-official" href="{html.escape(g["url"])}" rel="noopener" target="_blank">{html.escape(lab)}</a>'
         src = d.get("source", {})
         src_html = (f'<a class="deal-src" href="{html.escape(src["url"])}" rel="noopener" target="_blank">{du["source"]}'
-                    f'{" (" + src["date"] + ")" if src.get("date") else ""}</a>') if src.get("url") else ""
+                    f'{("（" + src["date"] + "）" if lang.startswith("zh") else " (" + src["date"] + ")") if src.get("date") else ""}</a>') if src.get("url") else ""
         rows.append(
             f'<li class="deal {"ok" if ok else "tbc"}" data-cat="{d.get("category","")}" data-start="{d["start"]}" data-end="{d["end"]}">'
             f'<div class="deal-when">{deal_dates(d, lang)}<span class="deal-dday">{dd}</span>'

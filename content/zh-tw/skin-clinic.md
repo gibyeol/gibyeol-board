@@ -62,7 +62,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">3</span><i class="ic ic-pencil" aria-hidden="true"></i>諮詢時拿到書面說明</h3>
 
-<figure class="tr-photo"><img src="/static/photo/law-foreign-patient-art8-ko.webp" alt="第8條全文(韓文)。1 張貼登錄證與權益保護,2〜4 另外告知的事項" loading="lazy" width="724" height="1036"><figcaption><b>第8條全文</b>（韓文）。<b>1</b> 登錄證張貼在人人看得到的地方，第2項 用外語公告患者權利，<b>2〜4</b> 另外書寫告知的事項。<span class="tr-credit">畫面：國家法令資訊中心<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%98%EB%A3%8C%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%EB%B0%8F%EC%99%B8%EA%B5%AD%EC%9D%B8%ED%99%98%EC%9E%90%EC%9C%A0%EC%B9%98%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0" rel="noopener" target="_blank">第8條</a>,2026年11月26日擷取（裁切，加上框與編號）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/law-foreign-patient-art8-ko.webp" alt="第8條全文(韓文)。1 張貼登錄證與權益保護,2〜4 另外告知的事項" loading="lazy" width="724" height="1036"><figcaption><b>第8條全文</b>（韓文）。<b>1</b> 登錄證張貼在人人看得到的地方，第2項 用外語公告患者權利，<b>2〜4</b> 另外書寫告知的事項。<span class="tr-credit">畫面：國家法令資訊中心<a href="https://www.law.go.kr/%EB%B2%95%EB%A0%B9/%EC%9D%98%EB%A3%8C%ED%95%B4%EC%99%B8%EC%A7%84%EC%B6%9C%EB%B0%8F%EC%99%B8%EA%B5%AD%EC%9D%B8%ED%99%98%EC%9E%90%EC%9C%A0%EC%B9%98%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0" rel="noopener" target="_blank">第8條</a>，2026年11月26日擷取（裁切，加上框與編號）</span></figcaption></figure>
 
 登錄醫療機構必須另外書寫並告知外國患者：診斷名、治療方法與可能的副作用、診療契約書與預估診療費、醫療事故時的糾紛解決程序。患者權利也要用外語公告並備有印刷本（第8條）。簽名前，要求**用你看得懂的語言**提供。
 

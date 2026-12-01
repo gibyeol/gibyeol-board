@@ -8,7 +8,7 @@ modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟著做"><i class="ic ic-bus" aria-hidden="true"></i>看5個步驟</a><a class="tr-btn" href="#先看顏色"><i class="ic ic-info" aria-hidden="true"></i>顏色代表什麼</a></div>
 
-<figure class="tr-hero"><img src="/static/photo/bus-1.webp" alt="停在站牌的首爾藍色幹線公車105號" width="780" height="520" fetchpriority="high"><figcaption>藍色幹線公車。路線號碼在車頭和車身側面。 <span class="tr-credit">照片：Ki hoon,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Seoul_105_Blue_City_Front_side.png" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、司機與車牌模糊）</span></figcaption></figure>
+<figure class="tr-hero"><img src="/static/photo/bus-1.webp" alt="停在站牌的首爾藍色幹線公車105號" width="780" height="520" fetchpriority="high"><figcaption>藍色幹線公車。路線號碼在車頭和車身側面。 <span class="tr-credit">照片：Ki hoon,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Seoul_105_Blue_City_Front_side.png" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、司機與車牌模糊）</span></figcaption></figure>
 
 <ul class="tr-facts"><li><i class="ic ic-coins" aria-hidden="true"></i><span>1,500韓元<small>藍色、綠色，交通卡</small></span></li><li><i class="ic ic-credit-card" aria-hidden="true"></i><span>刷兩次<small>上車、下車</small></span></li><li><i class="ic ic-timer" aria-hidden="true"></i><span>30分鐘<small>轉乘（夜間60分鐘）</small></span></li><li><i class="ic ic-banknote" aria-hidden="true"></i><span>不收現金<small>183條路線</small></span></li></ul>
 
@@ -22,18 +22,18 @@ modified: 2026-12-01
 
 在**NAVER 地圖**打開路線（可切換成中文介面），存好路線號碼和站名。很多站牌有即時顯示公車資訊的螢幕：
 
-{{fig:seoul-bus-stop-display|首爾公車站牌的資訊螢幕。照片：Wikiwater2020,[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Bus_Info_in_the_Bus_Stop.jpg)（裁切、加上編號）}}
+{{fig:seoul-bus-stop-display|首爾公車站牌的資訊螢幕。照片：Wikiwater2020,[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Bus_Info_in_the_Bus_Stop.jpg)（裁切、加上編號）}}
 
 1. **7025**號**3分鐘**後到（분=分鐘）。
 
-{{fig:seoul-bus-front|對照號碼。照片：Ki hoon,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_105_Blue_City_Front_side.png)（自動對比校正、司機與車牌模糊、加上編號）}}
+{{fig:seoul-bus-front|對照號碼。照片：Ki hoon,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_105_Blue_City_Front_side.png)（自動對比校正、司機與車牌模糊、加上編號）}}
 
 1. 車頭的路線號碼，和地圖App對照。
 2. 前門，從這裡上車。
 
 <h3 class="tr-step"><span class="n">3</span><i class="ic ic-log-in" aria-hidden="true"></i>前門上車刷卡</h3>
 
-{{fig:seoul-bus-reader-front|前門刷卡機：2012年cashbee刷卡機照片，未註明拍攝城市，很可能不是首爾。首爾的刷卡機外觀不同，但刷法一樣。照片：Wnstlr93,[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:%EC%8A%B9%EC%B0%A8%EC%9A%A9_%EB%8B%A8%EB%A7%90%EA%B8%B0.jpg)（裁切、調亮、加上編號）}}
+{{fig:seoul-bus-reader-front|前門刷卡機：2012年cashbee刷卡機照片，未註明拍攝城市，很可能不是首爾。首爾的刷卡機外觀不同，但刷法一樣。照片：Wnstlr93,[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:%EC%8A%B9%EC%B0%A8%EC%9A%A9_%EB%8B%A8%EB%A7%90%EA%B8%B0.jpg)（裁切、調亮、加上編號）}}
 
 1. 上車時把卡靠在這裡。
 
@@ -43,7 +43,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">5</span><i class="ic ic-log-out" aria-hidden="true"></i>在後門旁再刷一次，再下車</h3>
 
-{{fig:seoul-bus-reader-rear|後門刷卡機：2012年cashbee刷卡機照片，未註明拍攝城市，很可能不是首爾。首爾的刷卡機外觀不同，但刷法一樣。照片：Wnstlr93,[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:%ED%99%98%EC%8A%B9_%EB%8B%A8%EB%A7%90%EA%B8%B0.jpg)（裁切、加上編號）}}
+{{fig:seoul-bus-reader-rear|後門刷卡機：2012年cashbee刷卡機照片，未註明拍攝城市，很可能不是首爾。首爾的刷卡機外觀不同，但刷法一樣。照片：Wnstlr93,[CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:%ED%99%98%EC%8A%B9_%EB%8B%A8%EB%A7%90%EA%B8%B0.jpg)（裁切、加上編號）}}
 
 1. 貼紙寫著：「下車時請務必刷卡」。
 2. 卡靠在這裡。
@@ -78,7 +78,7 @@ modified: 2026-12-01
 
 ## 機場巴士是另一回事
 
-<figure class="tr-photo"><img src="/static/photo/bus-airport-1.webp" alt="車頭寫著Airport Limousine的機場利木津巴士6000號" loading="lazy" decoding="async"><figcaption>機場利木津：要另外買票的不同服務。 <span class="tr-credit">6000號，2009年照片。照片：Baek Seung Woon,<a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" rel="noopener" target="_blank">CC BY-SA 2.0 KR</a>,<a href="https://commons.wikimedia.org/wiki/File:Seoul_Airport_Bus_6000.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、人物與車牌模糊）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/bus-airport-1.webp" alt="車頭寫著Airport Limousine的機場利木津巴士6000號" loading="lazy" decoding="async"><figcaption>機場利木津：要另外買票的不同服務。 <span class="tr-credit">6000號，2009年照片。照片：Baek Seung Woon,<a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" rel="noopener" target="_blank">CC BY-SA 2.0 KR</a>，<a href="https://commons.wikimedia.org/wiki/File:Seoul_Airport_Bus_6000.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、人物與車牌模糊）</span></figcaption></figure>
 
 市區公車和機場利木津巴士都叫「巴士」，但其實是不同的服務。
 

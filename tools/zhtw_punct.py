@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Traditional Chinese (zh-tw) punctuation: half-width , : ; ? ! ( ) next to Chinese characters -> full-width ，：；？！（）.
+"""Chinese (zh-tw, or zh-cn with --lang) punctuation: half-width , : ; ? ! ( ) next to Chinese characters -> full-width ，：；？！（）.
 
 Why (site audit 2026-12-01): zh-tw pages used half-width marks ("首爾到釜山:外國旅客怎麼訂KTX,加上…") while the
 zh-cn pages already use full-width ones, so the zh-tw text read like machine output.
@@ -21,15 +21,24 @@ Usage
   python3 tools/zhtw_punct.py            dry run: counts per file and sample changes, writes nothing
   python3 tools/zhtw_punct.py --write    apply
   python3 tools/zhtw_punct.py --diff N   show N sample changes per file (default 3)
+  python3 tools/zhtw_punct.py --lang zh-cn [--write]   the same rules for Simplified Chinese (zh-cn)
 Run python3 build.py afterwards: data/trending.json facts must still match their pages word for word.
 """
 import json, re, sys
+
+LANG = "zh-tw"
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HAN = (r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u3000-\u303f\uff00-\uffef\u2e80-\u2eff\u31c0-\u31ef\u3040-\u30ff"  # Chinese, kana, CJK marks
-       r"\uac00-\ud7af\u1100-\u11ff\u3130-\u318f")  # Hangul (Korean words quoted in zh-tw text)
+# Characters that make a neighbouring half-width mark Chinese: Chinese characters, kana, 、。 and the full-width marks
+# this tool writes. NOT Hangul and NOT quote/title brackets 「」『』〈〉《》【】 themselves (only a mark after a closing one or before an opening one) or the wave dash: a Korean
+# sentence or an English title quoted in Chinese text keeps its own marks ("「1인분 돼요?」", "112(경찰)에 신고해 주시겠어요?",
+# "〈Sick in Korea after hours?〉"). Fixed 2026-12-01 after the first run turned Korean phrases full-width.
+HAN = (r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u2e80-\u2eff\u31c0-\u31ef\u3040-\u30ff"
+       r"\u3001\u3002\uff0c\uff1a\uff1b\uff1f\uff01\uff08\uff09")
 IS_HAN = re.compile(f"[{HAN}]")
+INLINE = re.compile(r"</?(a|b|strong|em)(\s|>)|\]\(")  # link/bold tags and markdown link targets inside a sentence (not </p><p>, </td><td>, <small>)
+CLOSE, OPEN = "」』〉》】", "「『〈《【"  # a mark right after a closing bracket / right before an opening one is in Chinese text
 FULL = {",": "，", ":": "：", ";": "；", "?": "？", "!": "！", "(": "（", ")": "）"}
 
 # Protected spans, replaced by placeholders before converting.
@@ -72,10 +81,32 @@ def _convert_once(text):
     n = len(chars)
     changed = 0
 
-    def near(i, step):
+    def tag_at(j, step):
+        """If an HTML-tag placeholder ends (step -1) or starts (step +1) at j, return the index just past it."""
+        if step < 0 and chars[j] == "\x01":
+            k = j - 1
+            while k >= 0 and chars[k] != "\x00":
+                k -= 1
+            if k >= 0 and INLINE.match(keep[int("".join(chars[k + 1:j]))]):
+                return k - 1
+        if step > 0 and chars[j] == "\x00":
+            k = j + 1
+            while k < n and chars[k] != "\x01":
+                k += 1
+            if k < n and INLINE.match(keep[int("".join(chars[j + 1:k]))]):
+                return k + 1
+        return None
+
+    def near(i, step, tags=False):
         j = i + step
-        while 0 <= j < n and chars[j] in " \t*":  # spaces and **bold** marks do not count as neighbours
-            j += step
+        while 0 <= j < n:
+            if chars[j] in " \t*" or (tags and chars[j] in "[]"):  # spaces, **bold** marks (and for , ; : markdown link brackets) do not count
+                j += step
+                continue
+            k = tag_at(j, step) if tags else None  # for , ; : only, inline tags do not count either: "</a>;<a href=…>韓國…"
+            if k is None:
+                break
+            j = k
         return chars[j] if 0 <= j < n else ""
 
     # pairs of round brackets first
@@ -88,16 +119,16 @@ def _convert_once(text):
     for a, b in pairs:
         inside = "".join(chars[a + 1:b])
         inside = re.sub(r"\x00\d+\x01", "", inside)
-        if _han(near(a, -1)) or _han(near(b, +1)) or IS_HAN.search(inside):
+        if _han(near(a, -1)) or near(a, -1) in CLOSE or _han(near(b, +1)) or near(b, +1) in OPEN or IS_HAN.search(inside):
             chars[a], chars[b] = "（", "）"
             changed += 2
     for i, c in enumerate(chars):
         if c not in ",:;?!":
             continue
-        before, after = near(i, -1), near(i, +1)
+        before, after = near(i, -1, c in ",;:"), near(i, +1, c in ",;:")
         if c in ",:" and before.isdigit() and after.isdigit() and not (_han(before) or _han(after)):
             continue  # 1,550  11:30
-        if _han(before) or _han(after):
+        if _han(before) or (before and before in CLOSE) or _han(after) or (after and after in OPEN):
             chars[i] = FULL[c]
             changed += 1
     t = "".join(chars)
@@ -133,17 +164,17 @@ def convert_md(src):
 
 
 def walk(o, under_zhtw, edits, path=""):
-    """Collect (path, old, new) for strings under a "zh-tw" key."""
+    """Collect (path, old, new) for strings under a LANG key ("zh-tw" by default, --lang zh-cn)."""
     if isinstance(o, dict):
         for k, v in o.items():
             p = f"{path}.{k}"
-            if isinstance(v, str) and (under_zhtw or k == "zh-tw"):
+            if isinstance(v, str) and (under_zhtw or k == LANG):
                 new, c = convert(v)
                 if c:
                     o[k] = new
                     edits.append((p, v, new, c))
             else:
-                walk(v, under_zhtw or k == "zh-tw", edits, p)
+                walk(v, under_zhtw or k == LANG, edits, p)
     elif isinstance(o, list):
         for i, v in enumerate(o):
             p = f"{path}[{i}]"
@@ -168,10 +199,13 @@ def dump_like(d, src):
 
 
 def main():
+    global LANG
+    if "--lang" in sys.argv:
+        LANG = sys.argv[sys.argv.index("--lang") + 1]
     write = "--write" in sys.argv
     show = int(sys.argv[sys.argv.index("--diff") + 1]) if "--diff" in sys.argv else 3
     grand, files = 0, 0
-    for f in sorted((ROOT / "content" / "zh-tw").glob("*.md")):
+    for f in sorted((ROOT / "content" / LANG).glob("*.md")):
         src = f.read_text(encoding="utf-8")
         new, c = convert_md(src)
         if not c:

@@ -13,7 +13,7 @@ modified: 2026-12-01
 
 - **Confirmed** means the brand or the press has published this year's dates. Every entry links to its source.
 - **Expected** follows previous years. We change it the day the official date is out.
-- Codes are only ones the brand or the press published. Check the conditions before you use one.
+- If we list a discount code, it is one the brand or the press published. Check the conditions before you use it.
 - Ended sales drop off automatically.
 
 Spotted a sale we missed? Email gibyeol.official@gmail.com.

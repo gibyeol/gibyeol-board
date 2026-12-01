@@ -149,4 +149,4 @@ modified: 2026-12-01
 
 ## 下一步
 
-<ul class="tr-next"><li><a href="/zh-cn/olive-young/"><i class="ic ic-shopping-basket" aria-hidden="true"></i>Olive Young: 特卖时期和基本款<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/tax-refund/"><i class="ic ic-receipt" aria-hidden="true"></i>退税：谁适用、大额购物<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/seoul-subway/"><i class="ic ic-train-front" aria-hidden="true"></i>怎么搭首尔地铁<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>
+<ul class="tr-next"><li><a href="/zh-cn/olive-young/"><i class="ic ic-shopping-basket" aria-hidden="true"></i>Olive Young：特卖时期和基本款<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/tax-refund/"><i class="ic ic-receipt" aria-hidden="true"></i>退税：谁适用、大额购物<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/seoul-subway/"><i class="ic ic-train-front" aria-hidden="true"></i>怎么搭首尔地铁<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>

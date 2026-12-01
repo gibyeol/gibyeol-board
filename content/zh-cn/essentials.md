@@ -147,7 +147,7 @@ iPhone 可用海外 Mastercard、Amex、银联为 Mobile T-money App 充值（Vi
 |---|---|---|
 | Naver Map | 步行、地铁、公交车路线 | 韩国最常用，支持中文 |
 | Kakao Map | 路线查找 | 和 NAVER 地图交叉比对 |
-| Kakao T | 叫出租车 | 有韩国手机号和韩国信用卡时用。外国卡请用旅客版 k.ride([首尔交通](/zh-cn/getting-around/)) |
+| Kakao T | 叫出租车 | 有韩国手机号和韩国信用卡时用。外国卡请用旅客版 k.ride（[首尔交通](/zh-cn/getting-around/)）|
 | Papago | 翻译 | 用相机翻译菜单与招牌 |
 | Subway Korea | 地铁路线与换乘 | 看路线图用。路线导航用上面的 NAVER 地图也可以 |
 | Korail+（原 KorailTalk） | KTX 与长途火车 | 出发前两个月开放订票（[首尔到釜山](/zh-cn/ktx-busan/)） |

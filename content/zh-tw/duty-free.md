@@ -9,7 +9,7 @@ modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>走到提貨處</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>免稅額多少？</a></div>
 
-<figure class="tr-hero acc-hero"><img src="/static/photo/icn-t1-departure-hall-4.webp" alt="仁川機場第1航廈出境大廳4號入口,上方有出境大廳編號(1)和登機門地圖(2)" width="780" height="463"><figcaption><b>免稅品在這道門的裡面領取。</b> 仁川機場第1航廈出境大廳入口。<b>1</b> 出境大廳編號，<b>2</b> 登機門地圖。通過安檢和出境審查就是免稅區，提貨處也在裡面。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Incheon_airport_departure_gate_access.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮、加上框與編號）</span></figcaption></figure>
+<figure class="tr-hero acc-hero"><img src="/static/photo/icn-t1-departure-hall-4.webp" alt="仁川機場第1航廈出境大廳4號入口,上方有出境大廳編號(1)和登機門地圖(2)" width="780" height="463"><figcaption><b>免稅品在這道門的裡面領取。</b> 仁川機場第1航廈出境大廳入口。<b>1</b> 出境大廳編號，<b>2</b> 登機門地圖。通過安檢和出境審查就是免稅區，提貨處也在裡面。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Incheon_airport_departure_gate_access.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮、加上框與編號）</span></figcaption></figure>
 
 <ul class="tr-facts"><li><i class="ic ic-id-card" aria-hidden="true"></i><span>護照正本+航班<small>影本、照片不能買</small></span></li><li><i class="ic ic-clock" aria-hidden="true"></i><span>線上：多半前一天19:30截止<small>依起飛時間、提貨處而不同</small></span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><span>提貨：出境審查之後<small>入境時不能領</small></span></li><li><i class="ic ic-luggage" aria-hidden="true"></i><span>入境韓國每人800美元<small>酒2公升・400美元另計</small></span></li></ul>
 
@@ -81,7 +81,7 @@ modified: 2026-12-01
 
 <h2 id="downtown">在市區免稅店買</h2>
 
-<figure class="tr-photo"><img src="/static/photo/lotte-dfs-myeongdong-night.webp" alt="夜晚明洞的樂天免稅店總店建築" loading="lazy" width="780" height="520"><figcaption><b>樂天免稅店總店（明洞）</b>，在樂天百貨9〜12樓。<span class="tr-credit">照片：Leeinm(2023),<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Night_view_of_Lotte_Duty_Free_Shop.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/lotte-dfs-myeongdong-night.webp" alt="夜晚明洞的樂天免稅店總店建築" loading="lazy" width="780" height="520"><figcaption><b>樂天免稅店總店（明洞）</b>，在樂天百貨9〜12樓。<span class="tr-credit">照片：Leeinm(2023),<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Night_view_of_Lotte_Duty_Free_Shop.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-id-card" aria-hidden="true"></i>帶護照正本和機票</h3>
 

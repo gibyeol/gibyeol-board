@@ -15,7 +15,7 @@ modified: 2026-12-01
 
 **結帳時已經扣稅了？那在機場什麼都不用做。** 拿的是退稅單的話，在仁川機場照這個順序走4步（[附地圖的完整步驟](#airport)）：
 
-<ol class="steps"><li><b>報到</b>：退稅商品和退稅單不要托運，拿在手上。</li><li><b>自助機（海關驗證）</b>：進出境口之前的3樓一般區。第1航廈在報到櫃台B・E・J・L附近，第2航廈在F・G附近。</li><li><b>安檢・出境審查。</b></li><li><b>領錢</b>:3樓免稅區。第1航廈在28號登機門附近，第2航廈在退稅櫃台（無人退稅機24小時）。</li></ol>
+<ol class="steps"><li><b>報到</b>：退稅商品和退稅單不要托運，拿在手上。</li><li><b>自助機（海關驗證）</b>：進出境口之前的3樓一般區。第1航廈在報到櫃台B・E・J・L附近，第2航廈在F・G附近。</li><li><b>安檢・出境審查。</b></li><li><b>領錢</b>：3樓免稅區。第1航廈在28號登機門附近，第2航廈在退稅櫃台（無人退稅機24小時）。</li></ol>
 
 ## 我可以退稅嗎？
 
@@ -31,7 +31,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-store" aria-hidden="true"></i>找「Tax Free」或「Tax Refund」標示</h3>
 
-<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示特寫:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台標示的例子（明洞一家 Olive Young）。仁川機場也提醒購買前先確認是否為加盟店。沒看到標示，就在收銀台問「Tax refund？」。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>，來自<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調整亮度）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示特寫:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台標示的例子（明洞一家 Olive Young）。仁川機場也提醒購買前先確認是否為加盟店。沒看到標示，就在收銀台問「Tax refund?」。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>，來自<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調整亮度）</span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-id-card" aria-hidden="true"></i>結帳時遞上護照</h3>
 

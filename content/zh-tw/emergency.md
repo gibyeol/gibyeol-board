@@ -103,15 +103,15 @@ modified: 2026-12-01
 
 {{fig:emergency-4|最需要的三句話，存成一張圖}}
 
-<div class="say"><p class="say-ko">도와주세요. 112（경찰）에 신고해 주시겠어요？</p><p class="say-tr">請幫幫我。可以幫我打 112 報警嗎？</p></div>
+<div class="say"><p class="say-ko">도와주세요. 112(경찰)에 신고해 주시겠어요?</p><p class="say-tr">請幫幫我。可以幫我打 112 報警嗎？</p></div>
 <div class="say"><p class="say-ko">구급차를 불러 주세요. 119에 전화해 주세요.</p><p class="say-tr">請幫我叫救護車。請打 119。</p></div>
-<div class="say"><p class="say-ko">한국어를 못 해요. 1330（관광통역안내）에 전화해 주실 수 있나요？</p><p class="say-tr">我不會說韓文。可以幫我打 1330（觀光口譯諮詢）嗎？</p></div>
-<div class="say"><p class="say-ko">여권을 잃어버렸어요. 가장 가까운 경찰서（지구대）가 어디예요？</p><p class="say-tr">我的護照不見了。最近的警察局在哪裡？</p></div>
-<div class="say"><p class="say-ko">택시에 휴대폰（가방）을 두고 내렸어요. 찾는 것 좀 도와주세요.</p><p class="say-tr">我把手機（包包）忘在計程車上了。請幫我找。</p></div>
+<div class="say"><p class="say-ko">한국어를 못 해요. 1330(관광통역안내)에 전화해 주실 수 있나요?</p><p class="say-tr">我不會說韓文。可以幫我打 1330（觀光口譯諮詢）嗎？</p></div>
+<div class="say"><p class="say-ko">여권을 잃어버렸어요. 가장 가까운 경찰서(지구대)가 어디예요?</p><p class="say-tr">我的護照不見了。最近的警察局在哪裡？</p></div>
+<div class="say"><p class="say-ko">택시에 휴대폰(가방)을 두고 내렸어요. 찾는 것 좀 도와주세요.</p><p class="say-tr">我把手機（包包）忘在計程車上了。請幫我找。</p></div>
 <div class="say"><p class="say-ko">길을 잃었어요. 이 주소로 가고 싶어요.</p><p class="say-tr">我迷路了。我想去這個地址。（給他看韓文地址）</p></div>
-<div class="say"><p class="say-ko">전화 한 통만 빌려 쓸 수 있을까요？</p><p class="say-tr">可以借我打一通電話嗎？</p></div>
+<div class="say"><p class="say-ko">전화 한 통만 빌려 쓸 수 있을까요?</p><p class="say-tr">可以借我打一通電話嗎？</p></div>
 <div class="say"><p class="say-ko">영수증 주세요.</p><p class="say-tr">請給我收據。</p></div>
-<div class="say"><p class="say-ko">근처에 문 연 약국이나 병원이 있나요？</p><p class="say-tr">附近有開著的藥局或醫院嗎？</p></div>
+<div class="say"><p class="say-ko">근처에 문 연 약국이나 병원이 있나요?</p><p class="say-tr">附近有開著的藥局或醫院嗎？</p></div>
 <div class="say"><p class="say-ko">저는 ___ 알레르기가 있어요.</p><p class="say-tr">我對___過敏。（可以的話，把食物或藥名寫成韓文）</p></div>
 
 上面的準備，是為了萬一用到這頁時不必多想。

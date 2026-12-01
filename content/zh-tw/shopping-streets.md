@@ -9,7 +9,7 @@ modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>去哪一區</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>付款・退稅</a></div>
 
-<figure class="tr-hero acc-hero"><img src="/static/photo/myeongdong-night-market-2024.webp" alt="夜晚的明洞,兩側是美妝店,中間是小吃攤" width="780" height="585"><figcaption><b>明洞的夜晚。</b> 大街兩側是美妝店，中間排著小吃攤。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
+<figure class="tr-hero acc-hero"><img src="/static/photo/myeongdong-night-market-2024.webp" alt="夜晚的明洞,兩側是美妝店,中間是小吃攤" width="780" height="585"><figcaption><b>明洞的夜晚。</b> 大街兩側是美妝店，中間排著小吃攤。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Myeongdong_night_market_seoul_1.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
 
 <ul class="tr-facts"><li><i class="ic ic-train-front" aria-hidden="true"></i><span>三區都在2號線<small>乙支路入口、聖水、弘大入口站</small></span></li><li><i class="ic ic-signpost" aria-hidden="true"></i><span>出口號碼帶路<small>明洞5號、聖水4號、弘大9號</small></span></li><li><i class="ic ic-id-card" aria-hidden="true"></i><span>護照正本<small>結帳時扣稅（退稅商店）</small></span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><span>單張收據1.5萬〜100萬韓元<small>當場即時退稅</small></span></li></ul>
 
@@ -25,7 +25,7 @@ modified: 2026-12-01
 
 在首爾找逛街區域只要一個技巧：**站名+出口號碼**。學會一次，哪一區都一樣。
 
-<figure class="tr-photo"><img src="/static/photo/hongik-exit-9.webp" alt="弘大入口站9號出口。1 寫著站名和站號239的地鐵柱子,2 9號出入口標示" loading="lazy" width="760" height="370"><figcaption><b>1</b> 地鐵標示：站名（弘大入口）和站號（239）。<b>2</b> 出口號碼（9號出入口）。到了地面，用這個標示確認出口對不對。<span class="tr-credit">照片：Jonathan Kramer（弘大入口站9號出口），<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 3.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Hongik_University_Station_exit_9.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮、加上框與編號）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/hongik-exit-9.webp" alt="弘大入口站9號出口。1 寫著站名和站號239的地鐵柱子,2 9號出入口標示" loading="lazy" width="760" height="370"><figcaption><b>1</b> 地鐵標示：站名（弘大入口）和站號（239）。<b>2</b> 出口號碼（9號出入口）。到了地面，用這個標示確認出口對不對。<span class="tr-credit">照片：Jonathan Kramer（弘大入口站9號出口），<a href="https://creativecommons.org/licenses/by-sa/3.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Hongik_University_Station_exit_9.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮、加上框與編號）</span></figcaption></figure>
 
 1. **在地圖App找店。** 在NAVER 地圖或 Kakao Map 輸入店名，會出現最近的車站和出口號碼。也可以直接用這頁寫的出口號碼。
 2. **刷卡出站後，跟著出口號碼指標走。** 圓圈裡的數字是出口號碼，箭頭是方向（[首爾地鐵第6步](/zh-tw/seoul-subway/)有實際指標照片）。
@@ -48,7 +48,7 @@ modified: 2026-12-01
 - **有什麼：** 兩家大型百貨公司、購物中心、品牌店、攤販，大街兩側有小吃攤。明洞地下購物中心有K-pop商品和紀念品。Visit Seoul寫道，最近特別多外國遊客。
 - **地標：** 明洞正中央的**明洞藝術劇場十字路口**，順著小巷走就會到。明洞聖堂在UNESCO路的盡頭（Visit Seoul）。
 
-<figure class="tr-photo"><img src="/static/photo/myeongdong-theater.webp" alt="夜晚的明洞藝術劇場,正面寫著「명동예술극장 MYEONGDONG THEATER」" loading="lazy" width="780" height="520"><figcaption><b>明洞藝術劇場。</b> 看到這棟建築就是明洞正中央的十字路口。<span class="tr-credit">照片：lumoplank,<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh_TW" rel="noopener" target="_blank">CC0</a>,<a href="https://commons.wikimedia.org/wiki/File:Myeongdong,_Seoul_-_Myeongdong3165.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/myeongdong-theater.webp" alt="夜晚的明洞藝術劇場,正面寫著「명동예술극장 MYEONGDONG THEATER」" loading="lazy" width="780" height="520"><figcaption><b>明洞藝術劇場。</b> 看到這棟建築就是明洞正中央的十字路口。<span class="tr-credit">照片：lumoplank,<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh_TW" rel="noopener" target="_blank">CC0</a>，<a href="https://commons.wikimedia.org/wiki/File:Myeongdong,_Seoul_-_Myeongdong3165.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
 
 - **Olive Young明洞全球旗艦店：** 明洞街53。每天10:00〜22:30（依店家狀況可能變動）。1〜2樓，結帳即時退稅，微信支付、支付寶等行動支付，禮品包裝，外語服務。店裡沒有廁所，請你使用附近地鐵站的廁所。
 - **附近：** 明洞站旁12層樓的[DAISO](/zh-tw/daiso/)。免稅店有樂天免稅店總店（乙支路入口站7・8號出口）、新世界免稅店（會賢站5號出口）（[免稅店](/zh-tw/duty-free/)）。
@@ -56,7 +56,7 @@ modified: 2026-12-01
 
 <h2 id="seongsu">聖水：新品牌和快閃店</h2>
 
-<figure class="tr-photo"><img src="/static/photo/seongsu-yeonmujang-gil.webp" alt="聖水洞練武場街的街道和招牌" loading="lazy" width="780" height="585"><figcaption><b>練武場街</b>，從聖水站4號出口開始。<span class="tr-credit">照片：Dr. Thomas Liptak,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Seoul,_Seongdong_District,_Seongsu_(Yeonmujang-gil).jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/seongsu-yeonmujang-gil.webp" alt="聖水洞練武場街的街道和招牌" loading="lazy" width="780" height="585"><figcaption><b>練武場街</b>，從聖水站4號出口開始。<span class="tr-credit">照片：Dr. Thomas Liptak,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Seoul,_Seongdong_District,_Seongsu_(Yeonmujang-gil).jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮）</span></figcaption></figure>
 
 {{fig:shopping-streets-5|聖水站：4號出口或3號出口}}
 
@@ -70,7 +70,7 @@ modified: 2026-12-01
 
 <h2 id="hongdae">弘大：年輕服飾和K-pop周邊</h2>
 
-<figure class="tr-photo"><img src="/static/photo/hongdae-street-2026.webp" alt="弘大入口站附近的大馬路和建築" loading="lazy" width="780" height="585"><figcaption><b>弘大街頭</b>（2026年）。<span class="tr-credit">照片：Qhairy,<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Hongdae_Street_02.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/hongdae-street-2026.webp" alt="弘大入口站附近的大馬路和建築" loading="lazy" width="780" height="585"><figcaption><b>弘大街頭</b>（2026年）。<span class="tr-credit">照片：Qhairy,<a href="https://creativecommons.org/licenses/by/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Hongdae_Street_02.jpg" rel="noopener" target="_blank">維基共享資源</a>（縮小、自動調亮）</span></figcaption></figure>
 
 {{fig:shopping-streets-6|弘大入口站：9號出口或1號出口}}
 
@@ -89,7 +89,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-id-card" aria-hidden="true"></i>帶護照正本</h3>
 
-<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台上方有這類標示（「Tax Free」「Tax Refund」、準備護照的告示）的店就可以。沒有的話結帳前先問。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台上方有這類標示（「Tax Free」「Tax Refund」、準備護照的告示）的店就可以。沒有的話結帳前先問。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh_TW" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調亮）</span></figcaption></figure>
 
 結帳即時退稅要有護照正本，照片不行。適用於訪韓旅客（[誰適用](/zh-tw/tax-refund/#我可以退稅嗎)）。
 

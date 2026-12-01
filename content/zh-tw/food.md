@@ -19,7 +19,7 @@ modified: 2026-12-01
 | 情境 | 怎麼做 | 原因 |
 |---|---|---|
 | 快速午餐、一個人也行 | 飯捲店、鍋物配飯、麵或湯飯店 | 一人份為主，一個人吃很正常 |
-| 烤肉之夜 | 兩人以上去，或進門先問「1인분 돼요？」 | 有些店桌邊烤肉兩人份起跳 |
+| 烤肉之夜 | 兩人以上去，或進門先問「1인분 돼요?」 | 有些店桌邊烤肉兩人份起跳 |
 | 晚上待在飯店 | 用 배민（外送 App）| 台灣信用卡可用，也不用韓國門號 |
 | 吃素、清真、過敏 | 點餐前先給店員看韓文句子 | 高湯、魚露、蝦醬常藏在看起來安全的菜裡 |
 
@@ -97,17 +97,17 @@ KTO 提醒，標示穆斯林友善的飯店自助餐，仍可能有含豬肉的�
 | 中文 | 韓文 |
 |---|---|
 | 我對___過敏。 | 저는 ___ 알레르기가 있어요. |
-| 這道有___嗎？| 이 음식에 ___ 들어가요？|
+| 這道有___嗎？| 이 음식에 ___ 들어가요? |
 | 請不要加___。 | ___ 빼 주세요. |
 | 我吃素。/ 我吃全素（純素）。 | 저는 채식주의자예요. / 저는 비건이에요. |
-| 我不吃肉、魚、蛋、牛奶。 | 고기，생선，달걀，우유를 안 먹어요. |
-| 請不要加蒜、蔥、洋蔥、韭菜。 | 마늘，파，양파，부추 빼 주세요. |
-| 湯頭有用肉或小魚乾嗎？| 국물에 고기나 멸치가 들어가요？|
-| 有豬肉嗎？| 돼지고기 들어가요？|
+| 我不吃肉、魚、蛋、牛奶。 | 고기, 생선, 달걀, 우유를 안 먹어요. |
+| 請不要加蒜、蔥、洋蔥、韭菜。 | 마늘, 파, 양파, 부추 빼 주세요. |
+| 湯頭有用肉或小魚乾嗎？| 국물에 고기나 멸치가 들어가요? |
+| 有豬肉嗎？| 돼지고기 들어가요? |
 | 花生 / 堅果 / 蝦 / 蟹 / 貝類 / 蛋 / 牛奶 / 小麥 / 蕎麥 / 大豆 | 땅콩 / 견과류 / 새우 / 게 / 조개류 / 달걀 / 우유 / 밀 / 메밀 / 콩 |
 
 出發前先把這張字卡截圖，沒有網路也打得開。更複雜的狀況，1330 觀光翻譯熱線可以電話口譯（有中文），詳見[韓國生活禮儀](/zh-tw/everyday/)。
 
 ## 資料來源
 
-<p class="sources">2026 年 11 月 26 日（韓國時間）開啟確認：韓國觀光公社（VisitKorea）<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>（最後更新 2023 年 3 月 24 日：服務鈴、餐具抽屜、炭烤桌、收納椅、免費續加、自助與無人點餐機、「여기요！」、最後的湯或炒飯）；The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVER 海外卡訂位設定改名</a>（2026 年 7 月 16 日）；The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">首爾市與 배민 的外國旅客外送合作</a>（2026 年 7 月 29 日）。2026 年 11 月 25 日確認：KTO 必吃韓國美食（2026 年 11 月 9 日）、素食指南（2023 年 10 月更新）、穆斯林友善旅遊；Korea Herald 平板與 kiosk 點餐（2024 年 1 月 31 日）、배민 Apple Pay（2026 年 5 月 31 日）；NAVER 新聞稿與 Korea Times 護照認證（2026 年 6 月 9 日）；亞洲經濟 배민 多語（2026 年 2 月 4 日）；Digital Today 免註冊點餐（2026 年 8 月 5 日）；韓國政策簡報 過敏原標示（2021 年 7 月 14 日）。</p>
+<p class="sources">2026 年 11 月 26 日（韓國時間）開啟確認：韓國觀光公社（VisitKorea）<a href="https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=229195" rel="noopener" target="_blank">About Korean Food</a>（最後更新 2023 年 3 月 24 日：服務鈴、餐具抽屜、炭烤桌、收納椅、免費續加、自助與無人點餐機、「여기요!」、最後的湯或炒飯）；The Korea Herald <a href="https://www.koreaherald.com/article/10810786" rel="noopener" target="_blank">NAVER 海外卡訂位設定改名</a>（2026 年 7 月 16 日）；The Korea Times <a href="https://www.koreatimes.co.kr/lifestyle/travel-food/20260729/seoul-simplifies-food-delivery-apps-for-international-visitors" rel="noopener" target="_blank">首爾市與 배민 的外國旅客外送合作</a>（2026 年 7 月 29 日）。2026 年 11 月 25 日確認：KTO 必吃韓國美食（2026 年 11 月 9 日）、素食指南（2023 年 10 月更新）、穆斯林友善旅遊；Korea Herald 平板與 kiosk 點餐（2024 年 1 月 31 日）、배민 Apple Pay（2026 年 5 月 31 日）；NAVER 新聞稿與 Korea Times 護照認證（2026 年 6 月 9 日）；亞洲經濟 배민 多語（2026 年 2 月 4 日）；Digital Today 免註冊點餐（2026 年 8 月 5 日）；韓國政策簡報 過敏原標示（2021 年 7 月 14 日）。</p>

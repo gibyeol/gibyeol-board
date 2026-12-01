@@ -25,7 +25,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-smartphone" aria-hidden="true"></i>在地圖 App 搜尋「올리브영」</h3>
 
-<ol class="steps"><li>打開 NAVER 地圖或 KakaoMap。NAVER 地圖有英文、日文、中文，KakaoMap 有英文。第一次用的話先看<a href="/zh-tw/seoul-subway/#map-app">首爾地鐵 第1步：地圖 App 怎麼用</a>。</li><li>在搜尋欄輸入<b>올리브영</b>（或 Olive Young）。你附近的門市會以圖釘顯示在地圖上。</li><li>看店名最後面。名字有 <b>Town（타운）</b>的（例如明洞 Town、弘大 Town）就是大型店。</li></ol>
+<ol class="steps"><li>打開 NAVER 地圖或 KakaoMap。NAVER 地圖有英文、日文、中文，KakaoMap 有英文。第一次用的話先看<a href="/zh-tw/seoul-subway/#map-app">首爾地鐵 第1步：地圖 App 怎麼用</a>。</li><li>在搜尋欄輸入<b>올리브영</b>（或 Olive Young）。你附近的門市會以圖釘顯示在地圖上。</li><li>看店名最後面。名字有 <b>Town(타운)</b>的（例如明洞 Town、弘大 Town）就是大型店。</li></ol>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-clock" aria-hidden="true"></i>確認營業時間</h3>
 
@@ -73,7 +73,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-id-card" aria-hidden="true"></i>在收銀台先遞上護照正本</h3>
 
-把購物籃放上收銀台，連同付款方式一起遞上**護照正本**（符合資格的話）。照片或影本不行。是否符合資格是用護照確認的。主要門市可以在收銀台現場退稅，問一句「Tax refund？」就可以。
+把購物籃放上收銀台，連同付款方式一起遞上**護照正本**（符合資格的話）。照片或影本不行。是否符合資格是用護照確認的。主要門市可以在收銀台現場退稅，問一句「Tax refund?」就可以。
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-receipt" aria-hidden="true"></i>付扣掉稅金的金額</h3>
 

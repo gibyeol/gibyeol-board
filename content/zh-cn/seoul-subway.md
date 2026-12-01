@@ -106,7 +106,7 @@ modified: 2026-12-01
 **第一次买卡：** 在市区，便利店柜台或车站机器就买得到（[在便利店怎么买](/zh-cn/convenience-store/#tmoney)）。充值像上面第2步一样，在售票机用现金。没有现金的话，仁川机场第1、第2航站楼机场铁路站的T-money自动售卖机，可以用海外信用卡买已内含交通费的T-money（15,000韩元）。
 
 不是必要：机场也买得到交通卡，不一定要先订。想一落地就拿到：
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>，机场取卡。充值还是在车站用现金。 <span class="tr-credit">照片：<a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, 公有领域（作者放弃权利），维基共享资源</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>，机场取卡。充值还是在车站用现金。 <span class="tr-credit">照片：<a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>，公有领域（作者放弃权利），维基共享资源</span></p></div>
 
 {{aff:klook_tmoney|预订T-money卡，机场取卡}}
 

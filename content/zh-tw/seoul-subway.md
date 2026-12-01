@@ -9,7 +9,7 @@ modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#跟著做"><i class="ic ic-train-front" aria-hidden="true"></i>看7個步驟</a><a class="tr-btn" href="#用哪張卡"><i class="ic ic-credit-card" aria-hidden="true"></i>用哪張卡？</a></div>
 
-<figure class="tr-hero"><img src="/static/fig/seoul-subway-hero.webp" alt="明洞站閘門與黃色出口指標" width="780" height="439" fetchpriority="high"><figcaption>進站會看到的樣子：有感應器的閘門，和黃色的<b>나가는 곳（出口）</b>指標。 <span class="tr-credit">明洞站。照片：LERK,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、人物模糊）</span></figcaption></figure>
+<figure class="tr-hero"><img src="/static/fig/seoul-subway-hero.webp" alt="明洞站閘門與黃色出口指標" width="780" height="439" fetchpriority="high"><figcaption>進站會看到的樣子：有感應器的閘門，和黃色的<b>나가는 곳（出口）</b>指標。 <span class="tr-credit">明洞站。照片：LERK,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正、人物模糊）</span></figcaption></figure>
 
 <ul class="tr-facts"><li><i class="ic ic-coins" aria-hidden="true"></i><span>1,550韓元<small>交通卡一趟（10公里內）</small></span></li><li><i class="ic ic-banknote" aria-hidden="true"></i><span>現金<small>T-money儲值</small></span></li><li><i class="ic ic-arrow-right-left" aria-hidden="true"></i><span>站內轉乘<small>不用再出閘門</small></span></li><li><i class="ic ic-moon" aria-hidden="true"></i><span>末班車<small>晚餐前先查</small></span></li></ul>
 
@@ -23,12 +23,12 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-credit-card" aria-hidden="true"></i>在機器上儲值</h3>
 
-{{fig:seoul-subway-machine-yongsan|首爾龍山站（1號線，KORAIL）的售票・儲值機。各站機台不同。照片：YKJJ,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Ticket_vending_machines.jpg)（裁切、加上編號）}}
+{{fig:seoul-subway-machine-yongsan|首爾龍山站（1號線，KORAIL）的售票・儲值機。各站機台不同。照片：YKJJ,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Ticket_vending_machines.jpg)（裁切、加上編號）}}
 
 1. 找這個藍色指標（Tickets / 自动售票机）。
 2. 在機台螢幕上選儲值和金額。
 
-{{fig:seoul-subway-machine-closeup|同類機台的近照：仁川蘇萊浦口站（KORAIL）。首爾交通公社的機台外觀不同。照片：LandAndTree,[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Ticket_Vending_and_Card_Reload_Machine_-_Seoul_Metropolitan_Subway_20240713.jpg)（裁切、加上編號）}}
+{{fig:seoul-subway-machine-closeup|同類機台的近照：仁川蘇萊浦口站（KORAIL）。首爾交通公社的機台外觀不同。照片：LandAndTree,[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Ticket_Vending_and_Card_Reload_Machine_-_Seoul_Metropolitan_Subway_20240713.jpg)（裁切、加上編號）}}
 
 1. 「Transit card here」：卡放在這裡。
 2. 「Insert bills here」：投紙鈔。**T-money儲值只收現金。**
@@ -38,7 +38,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">3</span><i class="ic ic-log-in" aria-hidden="true"></i>閘門嗶卡進站</h3>
 
-{{fig:seoul-subway-gate|建大入口站的閘門。照片：revi,[CC BY 2.0 KR](https://creativecommons.org/licenses/by/2.0/kr/),[維基共享資源](https://commons.wikimedia.org/wiki/File:%EA%B1%B4%EB%8C%80%EC%9E%85%EA%B5%AC_%EA%B0%9C%EC%B0%B0%EA%B5%AC.jpeg)（裁切、人物模糊、加上編號）}}
+{{fig:seoul-subway-gate|建大入口站的閘門。照片：revi,[CC BY 2.0 KR](https://creativecommons.org/licenses/by/2.0/kr/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:%EA%B1%B4%EB%8C%80%EC%9E%85%EA%B5%AC_%EA%B0%9C%EC%B0%B0%EA%B5%AC.jpeg)（裁切、人物模糊、加上編號）}}
 
 1. 卡靠上方的感應器，會顯示餘額。
 2. 綠色箭頭：從箭頭指的通道進去。紅色✕表示這一側不能進（依照片判讀）。
@@ -47,7 +47,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">4</span><i class="ic ic-signpost" aria-hidden="true"></i>用路線號碼找月台</h3>
 
-{{fig:seoul-subway-platform-sign|蠶室站2號線月台站名牌。照片：阿貴，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_Subway_Jamsil_Station_Line_2_Platform_Direction_Info.jpg)（裁切、加上編號）}}
+{{fig:seoul-subway-platform-sign|蠶室站2號線月台站名牌。照片：阿貴，[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_Subway_Jamsil_Station_Line_2_Platform_Direction_Info.jpg)（裁切、加上編號）}}
 
 1. 你所在的車站。路線顏色圓圈裡是車站編號。
 2. 下一站。如果是你要去的方向，就是這個月台。2號線是環狀線，所以站牌標的是下一站；其他路線也會標出終點站（依照片判讀）。
@@ -62,13 +62,13 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">6</span><i class="ic ic-log-out" aria-hidden="true"></i>出站嗶卡，走存好的出口</h3>
 
-{{fig:seoul-subway-exit-sign|明洞站閘門前的指標。照片：LERK,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg)（裁切、加上編號）}}
+{{fig:seoul-subway-exit-sign|明洞站閘門前的指標。照片：LERK,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg)（裁切、加上編號）}}
 
 1. 跟著黃色的**나가는 곳 / Way Out / 出口**指標走。
 2. 圓圈裡的數字是出口號碼，箭頭是方向。走你存好的那個。
 3. 這個箭頭指向單程票・儲值機。
 
-{{fig:seoul-subway-exit-zoom|放大：⑨號出口明洞聖堂、⑩號出口中部警察署，往這邊←。照片：LERK,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg)（裁切、放大）}}
+{{fig:seoul-subway-exit-zoom|放大：⑨號出口明洞聖堂、⑩號出口中部警察署，往這邊←。照片：LERK,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul-metro-424-Myeongdong-station-gate-20181124-081950.jpg)（裁切、放大）}}
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span><b>出站一定要嗶卡。</b>票價按距離計算，沒嗶卡出站，轉乘會斷掉、還會被多收錢。</span></aside>
 
@@ -76,7 +76,7 @@ modified: 2026-12-01
 
 <h3 class="tr-step"><span class="n">7</span><i class="ic ic-ticket" aria-hidden="true"></i>用單程票？拿回500韓元</h3>
 
-{{fig:seoul-subway-refund|押金退還機。照片：Sgroey,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/),[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_subway_single_use_card_deposit_refund_machine.jpg)（裁切、加上編號）}}
+{{fig:seoul-subway-refund|押金退還機。照片：Sgroey,[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，[維基共享資源](https://commons.wikimedia.org/wiki/File:Seoul_subway_single_use_card_deposit_refund_machine.jpg)（裁切、加上編號）}}
 
 1. 閘門附近的**押金退還機**（機身上有中文）。
 2. 把單程票放進這裡。
@@ -124,7 +124,7 @@ modified: 2026-12-01
 
 ## 機場鐵路：普通車與直達車
 
-<figure class="tr-photo"><img src="/static/photo/airport-2.webp" alt="仁川機場第1航廈站的機場鐵路直達車區" loading="lazy" decoding="async"><figcaption>仁川機場第1航廈站橘色的<b>直達車（Express Train）</b>區，是要另外買票的直達車用的。 <span class="tr-credit">照片：MNXANL,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>,<a href="https://commons.wikimedia.org/wiki/File:202403_AREX_Express_Train_Concourse_at_Incheon_International_Airport_Terminal_1_Station.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/airport-2.webp" alt="仁川機場第1航廈站的機場鐵路直達車區" loading="lazy" decoding="async"><figcaption>仁川機場第1航廈站橘色的<b>直達車（Express Train）</b>區，是要另外買票的直達車用的。 <span class="tr-credit">照片：MNXANL,<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:202403_AREX_Express_Train_Concourse_at_Incheon_International_Airport_Terminal_1_Station.jpg" rel="noopener" target="_blank">維基共享資源</a>（自動對比校正）</span></figcaption></figure>
 
 我們的判斷：機場鐵路**普通車**就當作一條用交通卡搭的地鐵線；**直達車**要另外買票。
 
@@ -200,9 +200,9 @@ modified: 2026-12-01
 
 我們的判斷：帶行李箱的話，避開平日早上7~9點。
 
-<figure class="tr-photo"><img src="/static/fig/seoul-subway-priority-seat.webp" alt="車廂一端的博愛座與圖示" loading="lazy" decoding="async"><figcaption><b>1</b> 圖示，<b>2</b> 車廂一端的博愛座。 <span class="tr-credit">照片：hyolee2,<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>,<a href="https://commons.wikimedia.org/wiki/File:Priority_seats_Seoul_Metro_3000.JPG" rel="noopener" target="_blank">維基共享資源</a>（裁切、廣告模糊、加上編號）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/fig/seoul-subway-priority-seat.webp" alt="車廂一端的博愛座與圖示" loading="lazy" decoding="async"><figcaption><b>1</b> 圖示，<b>2</b> 車廂一端的博愛座。 <span class="tr-credit">照片：hyolee2,<a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="noopener" target="_blank">CC BY-SA 3.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Priority_seats_Seoul_Metro_3000.JPG" rel="noopener" target="_blank">維基共享資源</a>（裁切、廣告模糊、加上編號）</span></figcaption></figure>
 
-<figure class="tr-photo"><img src="/static/fig/seoul-subway-pink-seat.webp" alt="粉紅色孕婦優先座與地面標示" loading="lazy" decoding="async"><figcaption><b>1</b> 粉紅色座位，<b>2</b> 地面的粉紅標示。 <span class="tr-credit">首爾地鐵，2018年。照片：Garam。Attribution licence: “allows anyone to use it for any purpose, provided that the copyright holder is properly attributed”,<a href="https://commons.wikimedia.org/wiki/File:Designated_seats_for_pregnant_women_of_Seoul_Metro_Line_1_in_2018.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、加上編號）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/fig/seoul-subway-pink-seat.webp" alt="粉紅色孕婦優先座與地面標示" loading="lazy" decoding="async"><figcaption><b>1</b> 粉紅色座位，<b>2</b> 地面的粉紅標示。 <span class="tr-credit">首爾地鐵，2018年。照片：Garam。Attribution licence: “allows anyone to use it for any purpose, provided that the copyright holder is properly attributed”，<a href="https://commons.wikimedia.org/wiki/File:Designated_seats_for_pregnant_women_of_Seoul_Metro_Line_1_in_2018.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、加上編號）</span></figcaption></figure>
 
 - **博愛座**（車廂兩端）留給長者、身障者、受傷的人和孕婦。我們的建議：不要坐。
 - **粉紅色座位**（每節2個）是孕婦優先座，請空著。懷孕初期看不出來，有些孕婦會別粉紅色徽章。
@@ -225,7 +225,7 @@ modified: 2026-12-01
 
 <details class="tr-more"><summary><i class="ic ic-info" aria-hidden="true"></i>資料來源與照片</summary>
 
-<p class="sources">2026年11月26日（韓國時間）實際開啟確認。首爾市交通網站：<a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票價</a>（2025年6月28日調整）、<a href="https://news.seoul.go.kr/traffic/transfer_discount" rel="noopener" target="_blank">整合轉乘優惠</a>（2026年2月2日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1763" rel="noopener" target="_blank">單程交通卡</a>、<a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">氣候同行卡短期券介紹</a>（2026年10月12日更新）與<a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener" target="_blank">FAQ</a>、<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">海外信用卡購買新聞稿</a>（2026年3月16日）、<a href="https://news.seoul.go.kr/traffic/archives/27958" rel="noopener" target="_blank">孕婦優先座說明</a>。首爾市 Media Hub:<a href="https://mediahub.seoul.go.kr/archives/2015499" rel="noopener" target="_blank">新型售票機與預付卡現金儲值</a>（2025年9月2日）、<a href="https://mediahub.seoul.go.kr/archives/2016718" rel="noopener" target="_blank">海外卡事實說明</a>（2026年1月7日）、<a href="https://mediahub.seoul.go.kr/archives/2004711" rel="noopener" target="_blank">深夜營運恢復</a>（2022年5月30日）、<a href="https://mediahub.seoul.go.kr/archives/864021" rel="noopener" target="_blank">2014年交通卡分析</a>（2015年4月29日）、<a href="https://mediahub.seoul.go.kr/archives/2019693" rel="noopener" target="_blank">9號線急行擴大</a>（2026年10月14日）。首爾市英文網站：<a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener" target="_blank">海外卡</a>（2026年3月17日）、<a href="https://english.seoul.go.kr/autonomous-bus-and-earlier-subway-service-for-early-morning-commuters/" rel="noopener" target="_blank">首末班車提前30分鐘計畫</a>（2025年5月27日）。<a href="https://www.metro9.co.kr/kor/sub01_03.do" rel="noopener" target="_blank">首爾市地鐵9號線早晨列車搭乘說明</a>。機場鐵路<a href="https://www.airportrailroad.com/train/normal/introduce" rel="noopener" target="_blank">普通車</a>、<a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener" target="_blank">直達車</a>說明。<a href="https://wowpass.io/en/guide" rel="noopener" target="_blank">WOWPASS官方說明</a>。Korea Herald:<a href="https://www.koreaherald.com/article/10493311" rel="noopener" target="_blank">首末班車提前</a>（2025年5月22日）、<a href="https://www.koreaherald.com/article/3154442" rel="noopener" target="_blank">孕婦座與徽章</a>（2023年6月27日）。Korea Times:<a href="https://www.koreatimes.co.kr/southkorea/health/20171206/priority-seats-for-pregnant-women-complaint-rich-territory-on-subway" rel="noopener" target="_blank">孕婦優先座</a>（2017年12月6日）。 2026年11月26日另外查閱：Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地鐵售票機接受海外發行卡</a>（2026年3月16日）、<a href="https://www.koreaherald.com/article/10608612" rel="noopener" target="_blank">大眾運輸使用訣竅</a>（2025年11月6日，地圖App）。</p>
+<p class="sources">2026年11月26日（韓國時間）實際開啟確認。首爾市交通網站：<a href="https://news.seoul.go.kr/traffic/traffic_price" rel="noopener" target="_blank">交通票價</a>（2025年6月28日調整）、<a href="https://news.seoul.go.kr/traffic/transfer_discount" rel="noopener" target="_blank">整合轉乘優惠</a>（2026年2月2日更新）、<a href="https://news.seoul.go.kr/traffic/archives/1763" rel="noopener" target="_blank">單程交通卡</a>、<a href="https://news.seoul.go.kr/traffic/archives/510651" rel="noopener" target="_blank">氣候同行卡短期券介紹</a>（2026年10月12日更新）與<a href="https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short" rel="noopener" target="_blank">FAQ</a>、<a href="https://news.seoul.go.kr/traffic/archives/516544" rel="noopener" target="_blank">海外信用卡購買新聞稿</a>（2026年3月16日）、<a href="https://news.seoul.go.kr/traffic/archives/27958" rel="noopener" target="_blank">孕婦優先座說明</a>。首爾市 Media Hub：<a href="https://mediahub.seoul.go.kr/archives/2015499" rel="noopener" target="_blank">新型售票機與預付卡現金儲值</a>（2025年9月2日）、<a href="https://mediahub.seoul.go.kr/archives/2016718" rel="noopener" target="_blank">海外卡事實說明</a>（2026年1月7日）、<a href="https://mediahub.seoul.go.kr/archives/2004711" rel="noopener" target="_blank">深夜營運恢復</a>（2022年5月30日）、<a href="https://mediahub.seoul.go.kr/archives/864021" rel="noopener" target="_blank">2014年交通卡分析</a>（2015年4月29日）、<a href="https://mediahub.seoul.go.kr/archives/2019693" rel="noopener" target="_blank">9號線急行擴大</a>（2026年10月14日）。首爾市英文網站：<a href="https://english.seoul.go.kr/climate-cards-and-single-journey-transit-tickets-now-accepting-international-credit-cards-no-cash-needed/" rel="noopener" target="_blank">海外卡</a>（2026年3月17日）、<a href="https://english.seoul.go.kr/autonomous-bus-and-earlier-subway-service-for-early-morning-commuters/" rel="noopener" target="_blank">首末班車提前30分鐘計畫</a>（2025年5月27日）。<a href="https://www.metro9.co.kr/kor/sub01_03.do" rel="noopener" target="_blank">首爾市地鐵9號線早晨列車搭乘說明</a>。機場鐵路<a href="https://www.airportrailroad.com/train/normal/introduce" rel="noopener" target="_blank">普通車</a>、<a href="https://www.airportrailroad.com/train/express/introduce" rel="noopener" target="_blank">直達車</a>說明。<a href="https://wowpass.io/en/guide" rel="noopener" target="_blank">WOWPASS官方說明</a>。Korea Herald：<a href="https://www.koreaherald.com/article/10493311" rel="noopener" target="_blank">首末班車提前</a>（2025年5月22日）、<a href="https://www.koreaherald.com/article/3154442" rel="noopener" target="_blank">孕婦座與徽章</a>（2023年6月27日）。Korea Times：<a href="https://www.koreatimes.co.kr/southkorea/health/20171206/priority-seats-for-pregnant-women-complaint-rich-territory-on-subway" rel="noopener" target="_blank">孕婦優先座</a>（2017年12月6日）。 2026年11月26日另外查閱：Korea Herald <a href="https://www.koreaherald.com/article/10694586" rel="noopener" target="_blank">地鐵售票機接受海外發行卡</a>（2026年3月16日）、<a href="https://www.koreaherald.com/article/10608612" rel="noopener" target="_blank">大眾運輸使用訣竅</a>（2025年11月6日，地圖App）。</p>
 
 <p class="sources">2026年11月27日確認：機場鐵路 <a href="https://www.airportrailroad.com/train/express/guide" rel="noopener" target="_blank">直達車使用說明</a>（QR閘門）；WOWPASS <a href="https://www.wowpass.io/zh-TW/guide" rel="noopener" target="_blank">使用說明</a>（T-money餘額用車站、便利商店現金或App的NFC另外儲值）；韓國先驅報 <a href="https://www.koreaherald.com/article/10947683" rel="noopener" target="_blank">機場鐵路T-money卡</a>（內含交通費，15,000韓元、海外信用卡）。Klook商品頁的細節這裡沒有介紹，請依預訂確認單。</p>
 
