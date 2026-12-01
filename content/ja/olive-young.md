@@ -131,7 +131,7 @@ modified: 2026-12-01
 <li><img src="/static/photo/oy-pick-sheet-mask.webp" alt="薄い袋に入ったシートマスク1枚" loading="lazy" width="780" height="585"><b><i class="ic ic-package" aria-hidden="true"></i>シートマスク</b><span class="t">手頃で薄く、1回1枚。このような薄い袋に1枚ずつ入っています。例であり、おすすめではありません。</span><span class="tr-credit">写真:김인겸(Kim In-gyeom)、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>、<a href="https://commons.wikimedia.org/wiki/File:PX%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9.jpg" rel="noopener" target="_blank">ウィキメディア・コモンズ</a>(明るさ自動補正)</span></li>
 </ul>
 
-<ul class="tr-choose"><li><i class="ic ic-sparkles" aria-hidden="true"></i><b>12月に行くなら</b><span>昨年(2025年)の12月のセールは、その年によく売れた商品を選ぶ「オリーブヤングアワード」と一緒に開かれ、受賞品が大容量・1+1・おまけ付きの限定品で出たので、同じ金額で多く入っていることが多くありました(<a href="https://cjnews.cj.net/모두가-사랑한-제품을-모두가-사랑할-혜택으로-cj/" rel="noopener" target="_blank">CJニュースルーム 2025-11-28</a>)。今年も同じと予想しますが、公式発表前です。</span></li><li><i class="ic ic-user-x" aria-hidden="true"></i><b>このリストが要らない人</b><span>使い慣れたものがあるなら、セールで詰め替え・買い足しを。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-sparkles" aria-hidden="true"></i><b>12月に行くなら</b><span>昨年(2025年)の12月のセールは、その年によく売れた商品を選ぶ「オリーブヤングアワード」と一緒に開かれ、受賞品が大容量・1+1・おまけ付きの限定品で出たので、同じ金額で多く入っていることが多くありました(<a href="https://cjnews.cj.net/모두가-사랑한-제품을-모두가-사랑할-혜택으로-cj/" rel="noopener" target="_blank">CJニュースルーム 2025-11-28</a>)。今年(2026年)の12月セールもアワード限定企画と一緒に開かれるとオリーブヤングが発表しました(<a href="https://corp.oliveyoung.com/ko/newsroom/press/386" rel="noopener" target="_blank">オリーブヤング報道資料 2026-11-29</a>)。</span></li><li><i class="ic ic-user-x" aria-hidden="true"></i><b>このリストが要らない人</b><span>使い慣れたものがあるなら、セールで詰め替え・買い足しを。</span></li></ul>
 
 省いたもの:話題の商品とランキング。ランキングは売れているものを教えてくれても、自分に合うものは教えてくれません。
 

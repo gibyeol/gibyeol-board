@@ -131,7 +131,7 @@ Olive Young 的折扣分兩種,真正值得配合行程的只有一種。
 <li><img src="/static/photo/oy-pick-sheet-mask.webp" alt="裝在扁平包裝袋裡的一片面膜" loading="lazy" width="780" height="585"><b><i class="ic ic-package" aria-hidden="true"></i>面膜</b><span class="t">便宜、扁平、一次一片。一片裝在一個像這樣的扁平袋裡。範例,不是推薦。</span><span class="tr-credit">照片:김인겸(Kim In-gyeom),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>,來自<a href="https://commons.wikimedia.org/wiki/File:PX%EB%A7%88%EC%8A%A4%ED%81%AC%ED%8C%A9.jpg" rel="noopener" target="_blank">維基共享資源</a>(自動調整亮度)</span></li>
 </ul>
 
-<ul class="tr-choose"><li><i class="ic ic-sparkles" aria-hidden="true"></i><b>12 月去的話</b><span>去年(2025 年)12 月特賣和選出年度熱銷商品的「Olive Young Awards」一起舉行,得獎商品以大容量、1+1、加贈小禮的限定版推出,同樣的錢常能買到更多(<a href="https://cjnews.cj.net/모두가-사랑한-제품을-모두가-사랑할-혜택으로-cj/" rel="noopener" target="_blank">CJ 新聞室 2025-11-28</a>)。預估今年也一樣,但尚未正式公布。</span></li><li><i class="ic ic-user-x" aria-hidden="true"></i><b>不需要這份清單的人</b><span>已經有固定保養品的話,趁特賣補貨就好。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-sparkles" aria-hidden="true"></i><b>12 月去的話</b><span>去年(2025 年)12 月特賣和選出年度熱銷商品的「Olive Young Awards」一起舉行,得獎商品以大容量、1+1、加贈小禮的限定版推出,同樣的錢常能買到更多(<a href="https://cjnews.cj.net/모두가-사랑한-제품을-모두가-사랑할-혜택으로-cj/" rel="noopener" target="_blank">CJ 新聞室 2025-11-28</a>)。Olive Young 已公布今年(2026 年)12 月特賣同樣搭配 Awards 限定企劃(<a href="https://corp.oliveyoung.com/ko/newsroom/press/386" rel="noopener" target="_blank">Olive Young 新聞稿 2026-11-29</a>)。</span></li><li><i class="ic ic-user-x" aria-hidden="true"></i><b>不需要這份清單的人</b><span>已經有固定保養品的話,趁特賣補貨就好。</span></li></ul>
 
 我們沒列的:正在流行的商品和排行榜。排行榜告訴你什麼賣得好,不會告訴你什麼適合你。
 
