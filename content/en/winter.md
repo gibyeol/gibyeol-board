@@ -34,7 +34,7 @@ The averages hide the cold snaps, and the cold snaps are what you dress for. On 
 
 January is the coldest month. When the wind blows, the wind chill can be far below the temperature (26 December 2025 above: −11.8°C, feeling like −18.6°C).
 
-If you would rather have a milder winter, Jeju is the mild corner of Korea in winter, a flight from Seoul's Gimpo Airport. How to get there and get around without a car: [adding Jeju to a Korea trip](/jeju/).
+Want a less cold winter? Consider Jeju, the island in the south, a flight from Seoul's Gimpo Airport. Its winter weather, how to get there and how to get around without a car are in [adding Jeju to a Korea trip](/jeju/).
 
 ## Does it snow in Seoul?
 

@@ -675,9 +675,14 @@ def page(lang, meta, body_html, path, alternates):
     side = "" if meta.get("home") else toc(lang, body_html)
     if not meta.get("home"):
         body_html = desktop_pairs(body_html)
-    # The first picture in the body is usually on screen at load: load it at once, not lazily
-    # (largest-content paint; search-visitor goal [7eb4ec94#7115]). Later pictures stay lazy.
-    body_html = re.sub(r'(<img\b[^>]*?) loading="lazy"', r'\1 fetchpriority="high"', body_html, count=1)
+    # Load the body's first picture at once when it is likely on screen at load (largest-content paint;
+    # search-visitor goal [7eb4ec94#7115]): only the very first <img>, only if it is lazy, the page has no
+    # fetchpriority picture yet, it is not inside a folded <details>, and at most one h2 comes before it.
+    m = re.search(r"<img\b[^>]*>", body_html)
+    if m and 'loading="lazy"' in m.group(0) and "fetchpriority" not in body_html:
+        before = body_html[:m.start()]
+        if before.count("<details") == before.count("</details>") and before.count("<h2") <= 1:
+            body_html = body_html[:m.start()] + m.group(0).replace(' loading="lazy"', ' fetchpriority="high"', 1) + body_html[m.end():]
     return f"""<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
