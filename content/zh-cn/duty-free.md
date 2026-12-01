@@ -1,6 +1,6 @@
 ---
 title: 韩国免税店：从怎么买到在机场提货处领取
-description: 在线、市区、机场免税店的购买步骤，护照与航班信息，订购截止时间，走到仁川机场提货处的路（楼层、登机门、地标），以及入境时的免税额（韩国 800 美元・酒 2 升）。2026年11月26日确认。
+description: 在线、市区、机场免税店的购买步骤，护照与航班信息，订购截止时间，走到仁川机场提货处的路（楼层、登机口、地标），以及入境时的免税额（韩国 800 美元・酒 2 升）。2026年11月26日确认。
 lede: 免税品在搭机当天、过了出境审查后的提货处领取。只要护照和航班信息正确，在哪里买流程都一样。
 section: shopping
 updated: 2026-11-26
@@ -9,7 +9,7 @@ modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>走到提货处</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>免税额多少？</a></div>
 
-<figure class="tr-hero acc-hero"><img src="/static/photo/icn-t1-departure-hall-4.webp" alt="仁川机场第1航站楼出境大厅4号入口，上方有出境大厅编号（1）和登机门地图（2）" width="780" height="463"><figcaption><b>免税品在这道门的里面领取。</b> 仁川机场第1航站楼出境大厅入口。<b>1</b> 出境大厅编号，<b>2</b> 登机门地图。通过安检和出境审查就是免税区，提货处也在里面。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Incheon_airport_departure_gate_access.jpg" rel="noopener" target="_blank">维基共享资源</a>（裁切、自动调亮、加上框与编号）</span></figcaption></figure>
+<figure class="tr-hero acc-hero"><img src="/static/photo/icn-t1-departure-hall-4.webp" alt="仁川机场第1航站楼出境大厅4号入口，上方有出境大厅编号（1）和登机口地图（2）" width="780" height="463"><figcaption><b>免税品在这道门的里面领取。</b> 仁川机场第1航站楼出境大厅入口。<b>1</b> 出境大厅编号，<b>2</b> 登机口地图。通过安检和出境审查就是免税区，提货处也在里面。<span class="tr-credit">照片：Sgroey(2024),<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">CC BY-SA 4.0</a>，<a href="https://commons.wikimedia.org/wiki/File:Incheon_airport_departure_gate_access.jpg" rel="noopener" target="_blank">维基共享资源</a>（裁切、自动调亮、加上框与编号）</span></figcaption></figure>
 
 <ul class="tr-facts"><li><i class="ic ic-id-card" aria-hidden="true"></i><span>护照正本+航班<small>复印件、照片不能买</small></span></li><li><i class="ic ic-clock" aria-hidden="true"></i><span>在线：多半前一天19:30截止<small>依起飞时间、提货处而不同</small></span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><span>提货：出境审查之后<small>入境时不能领</small></span></li><li><i class="ic ic-luggage" aria-hidden="true"></i><span>入境韩国每人800美元<small>酒2升・400美元另计</small></span></li></ul>
 
@@ -110,11 +110,11 @@ modified: 2026-12-01
 
 在航空公司柜台报到、托运行李后，像上面照片一样，从写着「出境大厅 Departure Hall」和编号的入口进去，接受安检和出境审查。机场的步骤在[出境当天](/zh-cn/departure-day/)。
 
-<h3 class="tr-step"><span class="n">3</span><i class="ic ic-signpost" aria-hidden="true"></i>跟着登机门号码指示牌走到提货处</h3>
+<h3 class="tr-step"><span class="n">3</span><i class="ic ic-signpost" aria-hidden="true"></i>跟着登机口号码指示牌走到提货处</h3>
 
-{{fig:duty-free-t1map|第1航站楼：从出境审查后的3楼免税区到4楼提货处（43号登机门对面）。依现代・新罗免税店提货说明与仁川国际机场设施信息（2026年11月26日确认）的位置，由Nadri重新绘制}}
+{{fig:duty-free-t1map|第1航站楼：从出境审查后的3楼免税区到4楼提货处（43号登机口对面）。依现代・新罗免税店提货说明与仁川国际机场设施信息（2026年11月26日确认）的位置，由Nadri重新绘制}}
 
-<ul class="tr-choose"><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第1航站楼西侧（4楼）</b><span>过了出境审查是3楼免税区。看最近的登机门号码指示牌就知道自己在哪里：3楼中央是28号登机门，附近有药店（Hello Pharmacy）；25号登机门附近有24小时服务台和国民银行外币兑换处。往登机门号码变大的方向（西侧）走。途中29号登机门附近有<strong>24小时服务台</strong>和韩国传统文化中心西馆。走到43号登机门，<strong>对面的楼上（4楼）</strong>就是提货处。4楼43号登机门附近有Matina贵宾休息室（西侧）。04:00到最后一班飞机，☎ +82-32-743-2711。</span></li><li><i class="ic ic-train-front" aria-hidden="true"></i><b>第1航站楼登机楼（Concourse）（4楼）</b><span>登机门是101〜132号的话，搭摆渡列车到登机楼。下车后搭<strong>119号登机门旁的自动扶梯</strong>上4楼就是提货处。03:00起，☎ +82-32-743-2715。</span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第2航站楼西侧（2楼）</b><span>225号登机门附近，韩国传统文化中心（西馆）对面的自动扶梯下到2楼。05:00起，☎ +82-32-743-6503。</span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第2航站楼东侧（2楼）</b><span>往274号登机门方向，韩国传统文化中心（东馆）对面的自动扶梯下到楼下（2楼）。05:00起。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第1航站楼西侧（4楼）</b><span>过了出境审查是3楼免税区。看最近的登机口号码指示牌就知道自己在哪里：3楼中央是28号登机口，附近有药店（Hello Pharmacy）；25号登机口附近有24小时服务台和国民银行外币兑换处。往登机口号码变大的方向（西侧）走。途中29号登机口附近有<strong>24小时服务台</strong>和韩国传统文化中心西馆。走到43号登机口，<strong>对面的楼上（4楼）</strong>就是提货处。4楼43号登机口附近有Matina贵宾休息室（西侧）。04:00到最后一班飞机，☎ +82-32-743-2711。</span></li><li><i class="ic ic-train-front" aria-hidden="true"></i><b>第1航站楼登机楼（Concourse）（4楼）</b><span>登机口是101〜132号的话，搭摆渡列车到登机楼。下车后搭<strong>119号登机口旁的自动扶梯</strong>上4楼就是提货处。03:00起，☎ +82-32-743-2715。</span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第2航站楼西侧（2楼）</b><span>225号登机口附近，韩国传统文化中心（西馆）对面的自动扶梯下到2楼。05:00起，☎ +82-32-743-6503。</span></li><li><i class="ic ic-map-pin" aria-hidden="true"></i><b>第2航站楼东侧（2楼）</b><span>往274号登机口方向，韩国传统文化中心（东馆）对面的自动扶梯下到楼下（2楼）。05:00起。</span></li></ul>
 
 <details class="tr-more"><summary><i class="ic ic-map" aria-hidden="true"></i>第2航站楼的图</summary>
 
@@ -128,15 +128,15 @@ modified: 2026-12-01
 
 顺序一样：过了出境审查就有提货处。位置看兑换券上的提货处名称（现代・新罗说明）。
 
-- **金浦：** 34号登机门对面的自动扶梯或电梯上4楼。☎ +82-2-2666-2730
-- **金海：** 2楼出境审查后，13号登机门对面。☎ +82-51-941-9356
-- **济州：** 过3楼出境审查后左边，19、20号登机门对面。☎ +82-64-747-0163
+- **金浦：** 34号登机口对面的自动扶梯或电梯上4楼。☎ +82-2-2666-2730
+- **金海：** 2楼出境审查后，13号登机口对面。☎ +82-51-941-9356
+- **济州：** 过3楼出境审查后左边，19、20号登机口对面。☎ +82-64-747-0163
 - **清州：** 过出境审查台后正前方（2楼）。☎ +82-43-212-8270
 - **大邱：** 2楼出境审查台左边。☎ +82-53-981-8277
 
 </details>
 
-<aside class="tr-note tip"><i class="ic ic-circle-help" aria-hidden="true"></i><span>迷路的话，到免税区服务台（第1航站楼3楼25号、29号登机门附近，24小时）出示兑换券。</span></aside>
+<aside class="tr-note tip"><i class="ic ic-circle-help" aria-hidden="true"></i><span>迷路的话，到免税区服务台（第1航站楼3楼25号、29号登机口附近，24小时）出示兑换券。</span></aside>
 
 <h3 class="tr-step"><span class="n">4</span><i class="ic ic-scan-line" aria-hidden="true"></i>交出兑换券、护照、登机证，确认后签名</h3>
 
@@ -196,7 +196,7 @@ modified: 2026-12-01
 
 - **直飞：** 装在免税店共用的透明密封袋（贴有收据）里，不论容量、数量都可以带上机。市区、在线买的酒也是过了安检才领，所以在韩国登机时不受液体限制。
 - **到最终目的地前不要打开。** 在那之前打开或破损就不能带上机。
-- **要转机：** 可能依转机国家的安检规定被没收。经美国转机时，不透明或金属容器的液体受限制；转机后的目的地是美国属地、澳洲属地、加拿大、维京群岛的话，不能买液体类。请先问航空公司。详见[出境当天](/zh-cn/departure-day/)。
+- **要转机：** 可能依转机国家的安检规定被没收。经美国转机时，不透明或金属容器的液体受限制；转机后的目的地是美国属地、澳大利亚属地、加拿大、维京群岛的话，不能买液体类。请先问航空公司。详见[出境当天](/zh-cn/departure-day/)。
 
 ## 常见错误
 
@@ -224,7 +224,7 @@ modified: 2026-12-01
 
 <details class="tr-more"><summary><i class="ic ic-info" aria-hidden="true"></i>出处</summary>
 
-<p class="sources">2026年11月26日确认：现代免税店<a href="https://www.hddfs.com/shop/om/consmGuide/useNotice.do" rel="noopener" target="_blank">使用说明</a>（各提货处的订购截止、出境时购买无上限、90天前可下单、护照正本・e-ticket）、<a href="https://www.hddfs.com/shop/om/consmCont/bcaInfo.do" rel="noopener" target="_blank">提货处与领取说明</a>（位置、要带的东西、至少1小时前、领不到的情况、180天变更、客服）、<a href="https://www.hddfs.com/shop/om/consmCont/shopProc.do" rel="noopener" target="_blank">购物步骤</a>（会员・非会员、付款方式、兑换券）、<a href="https://www.hddfs.com/shop/om/consmCont/cariProhInfo.do" rel="noopener" target="_blank">登机携带限制</a>（密封袋、转机限制）、<a href="https://www.hddfs.com/store/en/dm/stShop/shoppingGuide.do" rel="noopener" target="_blank">英文购物指南</a>（贸易中心店营业时间、外国人60天前起店内领取韩国商品、英语咨询电话）；新罗免税店<a href="https://www.shilladfs.com/estore/kr/en/shilladfscustomercenter/deliverypointinfo" rel="noopener" target="_blank">提货说明</a>（各提货处营业时间・电话、金浦・金海・济州・清州・大邱提货处、仁川4个提货处、119号登机门旁自动扶梯、护照号码修改需3天前、入境时不能领）；仁川国际机场<a href="https://www.airport.kr/ap_ko/1008/subview.do" rel="noopener" target="_blank">设施信息</a>（韩文。第1航站楼3楼免税区25、29号登机门附近24小时服务台、中央28号登机门、韩国传统文化中心西馆、4楼43号登机门附近Matina贵宾休息室（西侧）、<a href="https://www.airport.kr/ap_en/1536/subview.do" rel="noopener" target="_blank">英文设施信息</a>（3楼28号登机门附近Hello Pharmacy）、3楼25号登机门附近国民银行外币兑换处）；Visit Seoul<a href="https://english.visitseoul.net/shopping/Lotte-Duty-Free-Shop-Main-Store/ENP009641" rel="noopener" target="_blank">乐天免税店总店</a>（2026年11月23日更新）、<a href="https://english.visitseoul.net/area/Shinsegae-Duty-Free-en/ENP024463" rel="noopener" target="_blank">新世界免税店</a>（11月25日更新）、<a href="https://english.visitseoul.net/area/Shilla-Duty-Free-Shop/ENP000521" rel="noopener" target="_blank">新罗免税店</a>（8月6日更新）；韩国关税厅<a href="https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=2837&amp;cntntsId=829" rel="noopener" target="_blank">旅客携带品通关</a>（免税范围、申报流程、自行申报减免与加算税）；日本海关<a href="https://www.customs.go.jp/kaigairyoko/menzei.htm" rel="noopener" target="_blank">海外旅客免税范围</a>；韩国时报・韩联社<a href="https://www.koreatimes.co.kr/business/companies/20260226/lotte-hyundai-win-approval-to-operate-new-duty-free-zones-at-incheon-airport" rel="noopener" target="_blank">乐天、现代获准经营仁川机场免税区</a>、韩国先驱报<a href="https://www.koreaherald.com/article/10683421" rel="noopener" target="_blank">同一报道</a>（2026年2月26日）。今天无法打开：乐天、新世界免税店网站（连接被挡）、美国CBP（拒绝核查工具；11月25日确认：Customs Duty Information 2024年5月14日修订、19 CFR 148.33）、财政部关务署《入境旅客携带行李物品报验税放办法》第11条（2026年1月30日修正、2月1日施行；连接被挡，11月25日确认）。媒体（11月25日确认）：纽西斯（开幕日，2026年4月8日）；The Fact（2026年6月10日）；BizWatch（2026年11月18日）；世界日报（在线免税品市区店领取、回国后换货，2026年7月1日）；TaxWatch（旅客免税范围，2026年9月1日）。</p>
+<p class="sources">2026年11月26日确认：现代免税店<a href="https://www.hddfs.com/shop/om/consmGuide/useNotice.do" rel="noopener" target="_blank">使用说明</a>（各提货处的订购截止、出境时购买无上限、90天前可下单、护照正本・e-ticket）、<a href="https://www.hddfs.com/shop/om/consmCont/bcaInfo.do" rel="noopener" target="_blank">提货处与领取说明</a>（位置、要带的东西、至少1小时前、领不到的情况、180天变更、客服）、<a href="https://www.hddfs.com/shop/om/consmCont/shopProc.do" rel="noopener" target="_blank">购物步骤</a>（会员・非会员、付款方式、兑换券）、<a href="https://www.hddfs.com/shop/om/consmCont/cariProhInfo.do" rel="noopener" target="_blank">登机携带限制</a>（密封袋、转机限制）、<a href="https://www.hddfs.com/store/en/dm/stShop/shoppingGuide.do" rel="noopener" target="_blank">英文购物指南</a>（贸易中心店营业时间、外国人60天前起店内领取韩国商品、英语咨询电话）；新罗免税店<a href="https://www.shilladfs.com/estore/kr/en/shilladfscustomercenter/deliverypointinfo" rel="noopener" target="_blank">提货说明</a>（各提货处营业时间・电话、金浦・金海・济州・清州・大邱提货处、仁川4个提货处、119号登机口旁自动扶梯、护照号码修改需3天前、入境时不能领）；仁川国际机场<a href="https://www.airport.kr/ap_ko/1008/subview.do" rel="noopener" target="_blank">设施信息</a>（韩文。第1航站楼3楼免税区25、29号登机口附近24小时服务台、中央28号登机口、韩国传统文化中心西馆、4楼43号登机口附近Matina贵宾休息室（西侧）、<a href="https://www.airport.kr/ap_en/1536/subview.do" rel="noopener" target="_blank">英文设施信息</a>（3楼28号登机口附近Hello Pharmacy）、3楼25号登机口附近国民银行外币兑换处）；Visit Seoul<a href="https://english.visitseoul.net/shopping/Lotte-Duty-Free-Shop-Main-Store/ENP009641" rel="noopener" target="_blank">乐天免税店总店</a>（2026年11月23日更新）、<a href="https://english.visitseoul.net/area/Shinsegae-Duty-Free-en/ENP024463" rel="noopener" target="_blank">新世界免税店</a>（11月25日更新）、<a href="https://english.visitseoul.net/area/Shilla-Duty-Free-Shop/ENP000521" rel="noopener" target="_blank">新罗免税店</a>（8月6日更新）；韩国关税厅<a href="https://www.customs.go.kr/kcs/cm/cntnts/cntntsView.do?mi=2837&amp;cntntsId=829" rel="noopener" target="_blank">旅客携带品通关</a>（免税范围、申报流程、自行申报减免与加算税）；日本海关<a href="https://www.customs.go.jp/kaigairyoko/menzei.htm" rel="noopener" target="_blank">海外旅客免税范围</a>；韩国时报・韩联社<a href="https://www.koreatimes.co.kr/business/companies/20260226/lotte-hyundai-win-approval-to-operate-new-duty-free-zones-at-incheon-airport" rel="noopener" target="_blank">乐天、现代获准经营仁川机场免税区</a>、韩国先驱报<a href="https://www.koreaherald.com/article/10683421" rel="noopener" target="_blank">同一报道</a>（2026年2月26日）。今天无法打开：乐天、新世界免税店网站（连接被挡）、美国CBP（拒绝核查工具；11月25日确认：Customs Duty Information 2024年5月14日修订、19 CFR 148.33）、财政部关务署《入境旅客携带行李物品报验税放办法》第11条（2026年1月30日修正、2月1日施行；连接被挡，11月25日确认）。媒体（11月25日确认）：纽西斯（开幕日，2026年4月8日）；The Fact（2026年6月10日）；BizWatch（2026年11月18日）；世界日报（在线免税品市区店领取、回国后换货，2026年7月1日）；TaxWatch（旅客免税范围，2026年9月1日）。</p>
 
 </details>
 
