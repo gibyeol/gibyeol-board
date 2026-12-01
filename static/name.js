@@ -426,6 +426,22 @@
     var site = { ko: 'ko', ja: 'ja', 'zh-TW': 'zh-tw', 'zh-CN': 'zh-cn' }[l] || 'en';
     UI = Object.assign({}, UI_ALL[site], { lKo: T.ko, lJa: T.ja, lZh: T.zh, roman: T.roman + ' (RR)', approx: T.approx, empty: T.empty, none: T.none, privacy: T.privacy });
     root.setAttribute('dir', t._rtl ? 'rtl' : 'ltr');
+    zhSwap(l === 'zh-CN');
+  }
+  // zh-CN: explanatory Chinese text in the name data is written in traditional characters; show it in simplified
+  // (map: static/name-t2s.js, tools/build_name_t2s.py). A name's own Chinese spelling (NADRI_NAMES[*].zh/sz/zv) stays as written: it is labelled 中文（台湾）.
+  var T2S = null, ZSW = null;
+  (function () { var a = window.NADRI_T2S; if (!a) return; T2S = {}; var t = Array.from(a[0]), s = Array.from(a[1]); t.forEach(function (c, i) { T2S[c] = s[i]; }); })();
+  function zhcn(v) { return uiLang === 'zh-CN' && T2S && typeof v === 'string' ? v.replace(/[\u3400-\u9fff]/g, function (c) { return T2S[c] || c; }) : v; }
+  function zhSwap(on) {
+    if (!T2S) return;
+    if (!ZSW) {
+      ZSW = []; var SKIP = { zh: 1, sz: 1, zv: 1 };
+      var walk = function (o, z, top) { if (!o || typeof o !== 'object') return; Object.keys(o).forEach(function (k) { if (top && SKIP[k]) return; var v = o[k], zz = z || k === 'zh'; if (typeof v === 'string') { if (zz) { var c = v.replace(/[\u3400-\u9fff]/g, function (ch) { return T2S[ch] || ch; }); if (c !== v) ZSW.push([o, k, v, c]); } } else walk(v, zz, false); }); };
+      Object.keys(window).forEach(function (g) { if (g.indexOf('NADRI_') !== 0 || g === 'NADRI_I18N' || g === 'NADRI_T2S') return; var G = window[g];
+        if (g === 'NADRI_NAMES') Object.keys(G || {}).forEach(function (n) { walk(G[n], false, true); }); else walk(G, false, false); });
+    }
+    ZSW.forEach(function (x) { x[0][x[1]] = on ? x[3] : x[2]; });
   }
   applyLang(uiLang);
   var L3 = function () { return uiLang === 'ko' ? 'ko' : uiLang === 'ja' ? 'ja' : (uiLang === 'zh-TW' || uiLang === 'zh-CN') ? 'zh' : 'en'; };
@@ -457,7 +473,7 @@
     var r = convert(name);
     if (!r) { out.innerHTML = '<p>' + T.empty + '</p>'; return; }
     if (r.error) { out.innerHTML = '<p>' + T.none + '</p>'; return; }
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     var key = r.meaning ? r.meaning.key : (r.firstKey || null);
     var bkey = (window.NADRI_BTN || {})[r.firstKey] ? r.firstKey : key;
     var B = (window.NADRI_BTN || {})[r.firstKey] || (key && (window.NADRI_BTN || {})[key]) || null;
@@ -642,7 +658,7 @@
   /* one meaning, the names that carry it around the world, and its Korean story */
   function conceptBlock(cid, opts) {
     var C = (window.NADRI_CONCEPTS || {})[cid]; if (!C) return '';
-    var k3 = L3(), lab = C[k3] || C.en, pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), lab = C[k3] || C.en, pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     var h = '<section class="namer-sec namer-concept"><h3 class="namer-h">' + T.koAbroad + ' · ' + esc(lab) + (k3 !== 'en' ? ' (' + esc(C.en) + ')' : '') + '</h3><ul class="namer-var">' +
       C.names.map(function (n) { return '<li><span>' + esc(langLabel(n[0])) + '</span><b>' + esc(n[1]) + (n[2] && /[\uAC00-\uD7A3]/.test(n[2]) ? '' : kr(n[1])) + (n[2] ? ' <small>' + esc(n[2]) + '</small>' : '') + '</b></li>'; }).join('') + '</ul>';
     var steps = C.chain && window.NADRI_CHAINS && window.NADRI_CHAINS[C.chain];
@@ -668,7 +684,7 @@
   }
   function chainSteps(id) {
     var steps = window.NADRI_CHAINS && window.NADRI_CHAINS[id]; if (!steps) return '';
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '';
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '';
     // inside the world list (flex rows), keep each step a plain list item
     return '<ol class="namer-steps">' + steps.map(function (st) { return '<li style="display:list-item;border:0;padding:4px 0">' + esc(st[k3] || st.en) + (st.link ? ' <a href="' + pre + st.link + '">→</a>' : '') + '<span class="namer-step"><span class="namer-conf c-' + st.c + '">' + T.conf[st.c] + '</span> ' + T.src + ': ' + esc(st.s) + '</span></li>'; }).join('') + '</ol>';
   }
@@ -676,7 +692,7 @@
   function keepWorld(e, typed, k) { return e.chain !== 'blossom' || k === 'blossom' || /[櫻桜]|벚|sakura|cherry/i.test(typed || ''); }
   function worldBlock(wid, krChain, typed) {
     var W = (window.NADRI_WORLD || {})[wid]; if (!W) return '';
-    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: '/zh-tw' }[k3] || '', C = (window.NADRI_CONCEPTS || {})[wid];
+    var k3 = L3(), pre = { ko: '/ko', ja: '/ja', zh: uiLang === 'zh-CN' ? '/zh-cn' : '/zh-tw' }[k3] || '', C = (window.NADRI_CONCEPTS || {})[wid];
     var list = W.filter(function (e) { return keepWorld(e, typed, krChain); });
     if (krChain && !list.some(function (e) { return e.r === 'KR'; })) list.push({ r: 'KR', chain: krChain });
     // Korea first (owner 2026-11-26 11:14: "한국부분이 가장 먼저 눈에 보이게 위로 올려")
@@ -787,7 +803,7 @@
   function cfont(kind, size, weight) { return (weight ? weight + ' ' : '') + Math.round(size) + 'px ' + (kind === 'head' ? F_HEAD : kind === 'mono' ? F_MONO : F_TEXT); }
   function langLabel(l) {
     var k3 = L3();
-    return l.split(' / ').map(function (x) { var m = window.NADRI_LNAMES && window.NADRI_LNAMES[x]; var extra = { Latin: { ko: '라틴어', ja: 'ラテン語', zh: '拉丁文' }, Sanskrit: { ko: '산스크리트어', ja: 'サンスクリット語', zh: '梵文' }, Hindi: { ko: '힌디어', ja: 'ヒンディー語', zh: '印地文' }, Welsh: { ko: '웨일스어', ja: 'ウェールズ語', zh: '威爾斯文' }, Japanese: { ko: '일본어', ja: '日本語', zh: '日文' }, Chinese: { ko: '중국어', ja: '中国語', zh: '中文' }, Korean: { ko: '한국어', ja: '韓国語', zh: '韓文' }, Slavic: { ko: '슬라브어', ja: 'スラブ語', zh: '斯拉夫語' }, English: { ko: '영어', ja: '英語', zh: '英文' }, Germanic: { ko: '게르만어', ja: 'ゲルマン語', zh: '日耳曼語' }, Vietnamese: { ko: '베트남어', ja: 'ベトナム語', zh: '越南文' }, Thai: { ko: '태국어', ja: 'タイ語', zh: '泰文' }, Tamil: { ko: '타밀어', ja: 'タミル語', zh: '泰米爾文' } }[x]; return (m && m[k3]) || (extra && extra[k3]) || x; }).join(' · ');
+    return l.split(' / ').map(function (x) { var m = window.NADRI_LNAMES && window.NADRI_LNAMES[x]; var extra = { Latin: { ko: '라틴어', ja: 'ラテン語', zh: '拉丁文' }, Sanskrit: { ko: '산스크리트어', ja: 'サンスクリット語', zh: '梵文' }, Hindi: { ko: '힌디어', ja: 'ヒンディー語', zh: '印地文' }, Welsh: { ko: '웨일스어', ja: 'ウェールズ語', zh: '威爾斯文' }, Japanese: { ko: '일본어', ja: '日本語', zh: '日文' }, Chinese: { ko: '중국어', ja: '中国語', zh: '中文' }, Korean: { ko: '한국어', ja: '韓国語', zh: '韓文' }, Slavic: { ko: '슬라브어', ja: 'スラブ語', zh: '斯拉夫語' }, English: { ko: '영어', ja: '英語', zh: '英文' }, Germanic: { ko: '게르만어', ja: 'ゲルマン語', zh: '日耳曼語' }, Vietnamese: { ko: '베트남어', ja: 'ベトナム語', zh: '越南文' }, Thai: { ko: '태국어', ja: 'タイ語', zh: '泰文' }, Tamil: { ko: '타밀어', ja: 'タミル語', zh: '泰米爾文' } }[x]; return (m && m[k3]) || (extra && zhcn(extra[k3])) || x; }).join(' · ');
   }
 
   /* what goes on the card: every result section the page shows for this name (owner [7eb4ec94#2341]), each cut to its representative
