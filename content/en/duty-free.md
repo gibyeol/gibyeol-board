@@ -221,7 +221,7 @@ Left out: brand price comparisons and membership-tier tips, because prices chang
 
 - **Incheon Airport:** Shilla and Shinsegae gave back the core zones (DF1, DF2: cosmetics, perfume, liquor, tobacco) amid weak sales, and Lotte (DF1) and Hyundai (DF2) took over in 2026, with contracts to June 2033. Shinsegae still runs zone DF4, and Shilla and Shinsegae keep their fashion and boutique zones.
 - **Downtown:** all four have stores in Seoul. A June 2026 report said Hyundai is shrinking its Dongdaemun and Trade Center stores while Shilla and Shinsegae focus on downtown and online. Check hours before you go.
-- **Sales:** Shilla Duty Free's Black Friday is on the [deals board](/deals/) with its end date and source.
+- **Sales:** When a duty-free sale is on, we put it on the [deals board](/deals/) with its end date and source.
 
 </details>
 

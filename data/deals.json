@@ -146,48 +146,6 @@
    ]
   },
   {
-   "id": "klook-bf-2026",
-   "start": "2026-11-26",
-   "end": "2026-11-30",
-   "status": "expected",
-   "category": "travel",
-   "source": {
-    "url": "https://www.vietnamtourism.com/en/klook-black-friday",
-    "date": "2026-11"
-   },
-   "text": {
-    "ko": {
-     "title": "Klook 블랙프라이데이",
-     "note": "투어·액티비티 일부를 코드 없이 할인한다는 외부 소개만 있고 Klook 공식 발표는 아직 못 찾음. 일본 여행 입장권 살 계획이면 이 기간 가격을 한 번 비교해 볼 만함."
-    },
-    "en": {
-     "title": "Klook Black Friday",
-     "note": "Third-party reports say selected tours and activities get discounts with no code. No official Klook announcement found yet, so treat it as expected."
-    },
-    "ja": {
-     "title": "Klook ブラックフライデー",
-     "note": "一部のツアー・アクティビティがコード不要で割引という外部情報のみ。Klookの公式発表はまだ見つかっていません。"
-    },
-    "zh-tw": {
-     "title": "Klook 黑色星期五",
-     "note": "只有第三方報導說部分行程與活動免代碼折扣,尚未找到 Klook 官方公告,先標示為預計。"
-    }
-   },
-   "board_hide": [
-    "ko",
-    "en",
-    "ja",
-    "zh-tw"
-   ],
-   "board_hide_why": "Klook 공식 발표 없음, 출처는 제3자 사이트 1곳(지금 열리지 않음, 사본 없음). 예상 근거도 아님 → 불확실한 정보는 올리지 않음 [7eb4ec94#2931] 6, [7eb4ec94#2954] 1.",
-   "go": [
-    {
-     "url": "https://www.klook.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "korea-grand-sale-2027",
    "start": "2026-12-23",
    "end": "2027-02-13",
@@ -300,72 +258,6 @@
    ]
   },
   {
-   "id": "shilla-dfs-bf",
-   "start": "2026-11-15",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "overseas",
-   "source": {
-    "url": "https://www.news2day.co.kr/article/20261115500055",
-    "date": "2026-11-15"
-   },
-   "text": {
-    "ko": {
-     "title": "신라면세점 블랙프라이데이",
-     "note": "온·오프라인 매장에서 최대 90%, 11/30까지. 인터넷면세점은 키엘·랑콤 등 뷰티 특가, 신규 가입 고객은 구매 금액의 최대 20% 페이백."
-    },
-    "en": {
-     "title": "Shilla Duty Free Black Friday",
-     "note": "Up to 90% off in Shilla's duty-free stores and online, until 30 November."
-    },
-    "ja": {
-     "title": "新羅免税店ブラックフライデー",
-     "note": "新羅免税店の店舗とオンラインで最大90%オフ、11月30日まで。"
-    },
-    "zh-tw": {
-     "title": "新羅免稅店黑色星期五",
-     "note": "新羅免稅店門市與線上最高 1 折(最多 90% off),到 11/30。"
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 90
-   },
-   "go": [
-    {
-     "url": "https://www.shilladfs.com/estore/kr/ko/event",
-     "kind": "list",
-     "checked": "2026-11-28"
-    }
-   ],
-   "open_start": true,
-   "start_note": "시작일 출처 없음: 출처 기사(2026-11-15) 날짜를 넣음, 화면은 open_start로 끝나는 날만"
-  },
-  {
-   "id": "samsung-week",
-   "start": "2026-11-01",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "mall",
-   "source": {
-    "url": "https://sateconomy.co.kr/news/view/1065596718803384",
-    "date": "2026-10-21"
-   },
-   "text": {
-    "ko": {
-     "title": "삼성위크 (삼성닷컴)",
-     "note": "카드 할인·무이자 할부·다품목 추가 할인 중심. 할인율 숫자보다 카드 혜택 합친 최종가로 비교하는 게 맞음."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.samsung.com/sec/event/samsung-week/",
-     "kind": "event",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": "ably-bf",
    "start": "2026-11-16",
    "end": "2026-12-03",
@@ -417,84 +309,6 @@
      "url": "https://zigzag.kr/",
      "kind": "site",
      "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "trinity-nov",
-   "start": "2026-11-16",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "travel",
-   "source": {
-    "url": "https://kbmaeil.com/article/20261116500211",
-    "date": "2026-11-16"
-   },
-   "text": {
-    "ko": {
-     "title": "트리니티항공 국제선 블랙프라이데이",
-     "note": "예매 11/30까지(공식 홈페이지·앱), 탑승 2027.2.1~10.30. 예매 때 코드 NOV26 입력하면 국제선 할인, 결제 금액에 따라 최대 4만 원 할인 쿠폰. 동남아·호주·미주·유럽 주요 노선은 선착순 특가."
-    }
-   },
-   "code": [
-    {
-     "value": "NOV26"
-    }
-   ],
-   "hero": {
-    "kind": "krw",
-    "value": 40000
-   },
-   "go": [
-    {
-     "url": "https://www.trinityairways.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "topten-bf",
-   "start": "2026-11-18",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.esquirekorea.co.kr/article/1913174",
-    "date": "2026-11-18"
-   },
-   "text": {
-    "ko": {
-     "title": "탑텐 블랙프라이데이",
-     "note": "할인율은 공개 안 됨. 겨울 기본템 위주면 유니클로·스파오랑 같은 품목 가격 비교 추천."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.topten10mall.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "amazon-bf",
-   "start": "2026-11-19",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "overseas",
-   "source": {
-    "url": "https://www.aboutamazon.com/md/news/retail/when-is-amazon-black-friday-faq",
-    "date": "2026-11-10"
-   },
-   "text": {
-    "ko": {
-     "title": "아마존 블랙프라이데이 · 사이버먼데이 (미국)",
-     "note": "블랙프라이데이 위크·사이버먼데이 행사 11/19~11/30 (미국 태평양시 기준, 한국 시각은 17시간 빠름). 직구는 관세 면세 한도부터 확인."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.amazon.com/",
-     "kind": "site"
     }
    ]
   },
@@ -564,49 +378,6 @@
     {
      "url": "https://www.zara.com/kr/ko/",
      "kind": "site"
-    }
-   ]
-  },
-  {
-   "id": "cathay-bf",
-   "start": "2026-11-20",
-   "end": "2026-11-30",
-   "status": "confirmed",
-   "category": "travel",
-   "source": {
-    "url": "https://flights.cathaypacific.com/ko_KR/offers/black-friday-2026.html",
-    "date": "2026-11"
-   },
-   "text": {
-    "ko": {
-     "title": "캐세이퍼시픽 블랙프라이데이",
-     "note": "예매 11/30까지. 홍콩·동남아·남아시아·중앙아시아 일반석 최대 10%(2027.1.7~7.15 출발). 캐세이 회원은 로그인하고 코드를 넣으면 전 노선 최대 7% 추가(12/1~2027.7.15 출발). 노선별 블랙아웃 기간 제외."
-    }
-   },
-   "code": [
-    {
-     "value": "KRBFEY",
-     "note": {
-      "ko": "일반석"
-     }
-    },
-    {
-     "value": "KRBFFE",
-     "note": {
-      "ko": "프리미엄 일반석·비즈니스석"
-     }
-    }
-   ],
-   "open_start": true,
-   "hero": {
-    "kind": "pct",
-    "value": 10
-   },
-   "go": [
-    {
-     "url": "https://flights.cathaypacific.com/ko_KR/offers/black-friday-2026.html",
-     "kind": "event",
-     "checked": "2026-11-28"
     }
    ]
   },

@@ -84,7 +84,7 @@ You get one full day and two half-days. Keep the palace morning and Bukchon on t
 
 ## 5 days?
 
-Don't add more sights. Add a slower version of day 3 in a second neighborhood, or a day with nothing booked. If you are thinking about Busan, it deserves its own nights: see [KTX to Busan](/ktx-busan/).
+Don't add more sights. Add a slower version of day 3 in a second neighborhood, or a day with nothing booked. If you are thinking about Busan, it deserves its own nights: see [KTX to Busan](/ktx-busan/). For Jeju, fly from Gimpo and book the flight the day you book your Seoul hotel: see [adding Jeju to a Korea trip](/jeju/).
 
 ## Sources
 

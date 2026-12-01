@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pickup"><i class="ic ic-map-pin" aria-hidden="true"></i>인도장 가는 길</a><a class="tr-btn" href="#limit"><i class="ic ic-luggage" aria-hidden="true"></i>얼마까지 면세?</a></div>
 
@@ -220,7 +221,7 @@ approved: 2026-12-01
 
 - **인천공항:** 신라·신세계가 매출 부진 속에 화장품·향수·주류·담배 위주의 핵심 구역(DF1·DF2)을 반납했고, 2026년 롯데(DF1)와 현대(DF2)가 이어받았어요. 계약은 2033년 6월까지. 신세계는 DF4 구역을 계속 운영하고, 신라·신세계는 패션·부티크 구역도 계속 운영해요.
 - **시내:** 네 곳 모두 서울에 매장이 있어요. 2026년 6월 보도로는 현대가 동대문점·무역센터점을 줄이고, 신라·신세계는 시내점과 온라인에 힘을 싣고 있어요. 가기 전에 영업시간을 확인하세요.
-- **세일:** 신라면세점 블랙프라이데이는 종료일과 출처를 붙여 [할인 상황판](/ko/deals/)에 올려 뒀어요.
+- **세일:** 면세점 세일은 진행 중일 때 종료일과 출처를 붙여 [할인 상황판](/ko/deals/)에 올려요.
 
 </details>
 

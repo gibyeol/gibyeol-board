@@ -675,6 +675,14 @@ def page(lang, meta, body_html, path, alternates):
     side = "" if meta.get("home") else toc(lang, body_html)
     if not meta.get("home"):
         body_html = desktop_pairs(body_html)
+    # Load the body's first picture at once when it is likely on screen at load (largest-content paint;
+    # search-visitor goal [7eb4ec94#7115]): only the very first <img>, only if it is lazy, the page has no
+    # fetchpriority picture yet, it is not inside a folded <details>, and at most one h2 comes before it.
+    m = re.search(r"<img\b[^>]*>", body_html)
+    if m and 'loading="lazy"' in m.group(0) and "fetchpriority" not in body_html:
+        before = body_html[:m.start()]
+        if before.count("<details") == before.count("</details>") and before.count("<h2") <= 1:
+            body_html = body_html[:m.start()] + m.group(0).replace(' loading="lazy"', ' fetchpriority="high"', 1) + body_html[m.end():]
     return f"""<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
@@ -812,7 +820,8 @@ def build():
     # AI training crawlers are asked to stay out; search and AI-search crawlers stay allowed (ops/content-protection.md, 2026-11-25)
     train = ["GPTBot", "CCBot", "Google-Extended", "anthropic-ai", "ClaudeBot", "Bytespider", "Applebot-Extended", "meta-externalagent", "cohere-training-data-crawler", "Diffbot", "omgili"]
     blocked = "".join(f"User-agent: {b}\nDisallow: /\n\n" for b in train)
-    (DIST / "robots.txt").write_text(f"{blocked}User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    extra = "".join(f"\n{x}\n" for x in SITE.get("robots_extra", []))  # search-console ownership lines that must sit at the end of robots.txt (Daum webmaster tool PIN, 2026-12-01)
+    (DIST / "robots.txt").write_text(f"{blocked}User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n{extra}", encoding="utf-8")
     if SITE.get("indexnow_key"):  # IndexNow ownership file at the site root (indexnow.org/documentation, Option 1; tools/indexnow.py)
         k = SITE["indexnow_key"]
         (DIST / f"{k}.txt").write_text(k, encoding="utf-8")

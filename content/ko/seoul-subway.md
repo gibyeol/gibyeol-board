@@ -107,7 +107,7 @@ approved: 2026-12-01
 
 필수는 아니에요. 공항 상점에서도 교통카드를 팔아서 미리 예약할 필요는 없어요. 도착하자마자 받고 싶다면:
 
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="" width="499" height="316" loading="lazy" decoding="async"><p><b>티머니 카드</b>를 공항에서 받기. 충전은 역에서 현금으로 해요. <span class="tr-credit">사진: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), 위키미디어 공용</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="티머니 교통카드" width="499" height="316" loading="lazy" decoding="async"><p><b>티머니 카드</b>를 공항에서 받기. 충전은 역에서 현금으로 해요. <span class="tr-credit">사진: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), 위키미디어 공용</span></p></div>
 
 {{aff:klook_tmoney|티머니 카드 예약하고 공항에서 받기}}
 

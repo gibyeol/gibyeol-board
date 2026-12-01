@@ -34,6 +34,8 @@ The averages hide the cold snaps, and the cold snaps are what you dress for. On 
 
 January is the coldest month. When the wind blows, the wind chill can be far below the temperature (26 December 2025 above: −11.8°C, feeling like −18.6°C).
 
+Want a less cold winter? Consider Jeju, the island in the south, a flight from Seoul's Gimpo Airport. Its winter weather, how to get there and how to get around without a car are in [adding Jeju to a Korea trip](/jeju/).
+
 ## Does it snow in Seoul?
 
 Yes, but less than many people picture. The weather agency counts about 16 days with snow per winter on average across its 13 main observation stations, Seoul included. Over winter 2025–26 Seoul got 21.6 cm of snow in total, close to normal, and the city's first snow came on 4 December, 14 days later than usual.

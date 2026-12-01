@@ -15,6 +15,8 @@ Then walk north along the palace's axis, through one gate after another: Gwanghw
 
 {{fig:palaces-1|Gyeongbokgung's gates, from the street to the throne hall}}
 
+Type a name that means wisdom, like Sophia, into [our name tool](/name/) and its story leads all the way to Gyeongbokgung.
+
 For the ending we picked an evening at another palace: Deoksugung and Changgyeonggung stay open until 21:00 (last entry 20:00), so you can walk a palace after dark without booking a night tour.
 
 ## The short answer
@@ -89,7 +91,7 @@ Bukchon Hanok Village is a neighbourhood where people live; Seoul's own sign cal
 
 {{fig:palaces-7|Bukchon's red zone, hour by hour}}
 
-Bukchon sits between Gyeongbokgung and Changdeokgung: one palace in the morning, Bukchon at midday, the other palace after.
+Bukchon sits between Gyeongbokgung and Changdeokgung: one palace in the morning, Bukchon at midday, the other palace after. A first-time four-day Seoul plan built around one palace-and-Bukchon day is in [your first Seoul trip in 4 days](/first-trip/).
 
 ## Rainy day: the National Museum of Korea
 

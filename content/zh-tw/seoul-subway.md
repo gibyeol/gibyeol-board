@@ -108,7 +108,7 @@ modified: 2026-12-01
 
 不是必要:機場也買得到交通卡,不一定要先訂。想一落地就拿到:
 
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>,機場取卡。儲值還是在車站用現金。 <span class="tr-credit">照片: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), 維基共享資源</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money 交通卡" width="499" height="316" loading="lazy" decoding="async"><p><b>T-money卡</b>,機場取卡。儲值還是在車站用現金。 <span class="tr-credit">照片: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), 維基共享資源</span></p></div>
 
 {{aff:klook_tmoney|預訂T-money卡,機場取卡}}
 
