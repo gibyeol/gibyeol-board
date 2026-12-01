@@ -44,6 +44,7 @@ modified: 2026-12-01
 - **First stock sold out (Oct 20 article):** Musinsa Standard City Leisure Hooded Light Down (Cloudy Blue, all sizes; No. 1 in sales, but the article does not say which ranking) · New Balance Flying 77 (within a day of launch) · The North Face Ventus On (about 40 minutes in 2025; Real Black and Black, all sizes, in 2026) · MLB Curve Air Shell in lavender (some restocked).
 - **Musinsa Black Friday tally (Nov 26 16:25, screen checked by our operator; it is live, so it changes):** ₩181,108,251,218 in total, 4,781 brands, about 798,610 items. #1 Musinsa Standard ₩10,467,458,440 · #5 adidas ₩4,007,885,740 · #6 The North Face ₩3,801,693,790 · #7 디미트리블랙 (Dimitri Black) · #8 아웃스탠딩 (Outstanding) · #9 드로우핏 (Draw Fit) · #10 수아레 (SUARE). Ranks 2 to 4 were not on the screen we got. Tops Day and Bottoms Day: "only 3 days, up to ₩10,000 off on the spot" (our translation; no dates on the screen).
 - **If you already have a lightweight puffer,** we think color and shape are about the only reasons to buy a new one.
+- **Same winter, Christmas:** decorations, gifts and markets: [Seoul Christmas markets, decorations and gifts 2026](/christmas/).
 
 </details>
 <details class="tr-more"><summary><i class="ic ic-scan-line" aria-hidden="true"></i>More on size</summary>

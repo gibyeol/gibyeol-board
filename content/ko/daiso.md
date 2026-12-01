@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>가까운 다이소 찾기</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>계산·택스리펀드</a></div>
 
@@ -47,6 +48,8 @@ approved: 2026-12-01
 <figure class="tr-photo"><img src="/static/photo/daiso-floor-sign.webp" alt="다이소 매장 천장 안내판: 1번 3F, 2번 욕실·청소·세탁·수납·식품·홈데코, 3번 엘리베이터 타는 곳 화살표" loading="lazy" width="780" height="585"><figcaption>층마다 천장에 이런 안내판이 걸려 있어요(원주단구점). <b>1</b> 지금 층, <b>2</b> 이 층에서 파는 것, <b>3</b> 엘리베이터 타는 곳 방향.<span class="tr-credit">사진: MatthieuRicard(다이소 원주단구점, 2020), <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.ko" rel="noopener" target="_blank">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:2020-03-17_21.39.49_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg" rel="noopener" target="_blank">위키미디어 공용</a> (밝기 자동 보정, 상자·번호 추가)</span></figcaption></figure>
 
 **안내판에서 찾을 단어:** 미용(화장품) · 식품(과자) · 문구 · 완구 · 주방 · 욕실 · 시즌상품.
+
+크리스마스 시즌 상품의 품번·값: [서울 크리스마스 마켓·장식·선물 2026](/ko/christmas/).
 
 <details class="tr-more"><summary><i class="ic ic-layers" aria-hidden="true"></i>명동역점 층 구성(2023년 재개장 때)</summary>
 

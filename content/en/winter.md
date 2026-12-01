@@ -92,6 +92,8 @@ Our call: if you want a day trip by KTX, do it before 5 February or after 10 Feb
 
 Seoul's New Year's Eve bell ringing at Bosingak, Jongno, goes ahead on 31 December 2026. The event has run since 1953. The city took nominations for the citizens who will ring it from 6 to 30 November and plans to announce them around mid-December. The programme, road closures and late-night transport for this year have not been announced yet. 1 January is a public holiday, and the National Museum of Korea is closed that day.
 
+Christmas markets, decorations and gifts: [Seoul Christmas markets, decorations and gifts 2026](/christmas/).
+
 ## Before you go
 
 1. Pack the three: a long coat, a thermal base layer, and hat, gloves and a scarf.

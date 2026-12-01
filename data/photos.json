@@ -1755,5 +1755,25 @@
       "convenience-store (ko,en,ja,zh-tw)"
     ],
     "og_card": "static/og/convenience-store.jpg: 1200x630 link-preview (og:image) crop of this file, scaled up about 1.5x and lightly sharpened (tools/og_cards.py, 2026-11-27); attribution written into the JPEG EXIF; the visible credit is on /convenience-store/ in all 4 languages, which the card links to."
+  },
+  {
+    "file": "static/photo/xmas-ornaments.webp",
+    "subject": "Christmas decoration shop in Seoul, ornaments hanging to the ceiling (example photo, not a product)",
+    "source_site": "Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Christmas_ornaments_in_Seoul,_South_Korea_-_DSC00723.JPG",
+    "author": "Daderot",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "license_check": "Commons API extmetadata LicenseShortName=CC0, Credit=Own work, checked 2026-11-27 KST",
+    "original_date": "2011-12-03",
+    "modifications": [
+      "cropped to the upper decorations (760x440 from the 960px thumbnail, faces of passers-by left out)",
+      "resized to 780x452",
+      "converted to WebP q80"
+    ],
+    "attribution": "Photo: Daderot, CC0, via Wikimedia Commons (cropped)",
+    "share_alike": false,
+    "retrieved": "2026-11-27",
+    "used_on": "/christmas/ in all 4 languages (credit shown under the photo)"
   }
 ]

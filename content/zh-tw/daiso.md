@@ -6,6 +6,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找附近的大創</a><a class="tr-btn" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>結帳・退稅</a></div>
 
@@ -47,6 +48,8 @@ approved: 2026-12-01
 <figure class="tr-photo"><img src="/static/photo/daiso-floor-sign.webp" alt="大創天花板指示牌:1 號 3F,2 號 浴室・清潔・洗衣・收納・食品・家飾,3 號 往電梯的箭頭" loading="lazy" width="780" height="585"><figcaption>每層天花板都有這樣的指示牌(原州丹邱店)。<b>1</b> 現在的樓層,<b>2</b> 這層賣的東西,<b>3</b> 往電梯(엘리베이터 타는 곳)的方向。<span class="tr-credit">照片:MatthieuRicard(大創原州丹邱店,2020 年),<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh_TW" rel="noopener" target="_blank">CC0</a>,<a href="https://commons.wikimedia.org/wiki/File:2020-03-17_21.39.49_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg" rel="noopener" target="_blank">維基共享資源</a>(自動調整亮度,加上框與編號)</span></figcaption></figure>
 
 **指示牌上要找的字:** 미용 美容(保養品)・식품 食品(零食)・문구 文具・완구 玩具・주방 廚房・욕실 浴室・시즌상품 季節商品。
+
+聖誕季節商品的商品編號・價格:[首爾聖誕市集・裝飾・禮物 2026](/zh-tw/christmas/)。
 
 <details class="tr-more"><summary><i class="ic ic-layers" aria-hidden="true"></i>明洞站店樓層配置(2023 年重新開幕時)</summary>
 

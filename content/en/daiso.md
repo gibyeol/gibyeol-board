@@ -49,6 +49,8 @@ In a big store each floor sells different things. As you walk in, check the **fl
 
 **Words to find on the signs:** 미용 beauty · 식품 food and snacks · 문구 stationery · 완구 toys · 주방 kitchen · 욕실 bathroom · 시즌상품 seasonal.
 
+Christmas seasonal items with item numbers and prices: [Seoul Christmas markets, decorations and gifts 2026](/christmas/).
+
 <details class="tr-more"><summary><i class="ic ic-layers" aria-hidden="true"></i>Myeongdong Station store floors (at the 2023 reopening)</summary>
 
 This is the layout Daiso announced when it reopened in 2023. It may have changed, so check the floor guide by the entrance.

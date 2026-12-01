@@ -44,6 +44,7 @@ modified: 2026-12-01
 - **第一批貨賣光(10/20 報導):** MUSINSA STANDARD City Leisure Hooded Light Down(Cloudy Blue 全尺寸,銷售第 1;報導沒說是哪個排名)・New Balance Flying 77(上市一天內)・The North Face Ventus On(2025 年約 40 分鐘,2026 年 Real Black・Black 全尺寸)・MLB Curve Air Shell 薰衣草色(部分補貨)。
 - **MUSINSA 黑五統計(11/26 16:25,營運者確認的畫面,即時統計會變):** 累計 181,108,251,218 韓元、4,781 個品牌、約 79 萬 8,610 件商品。第 1 MUSINSA STANDARD 10,467,458,440 韓元・第 5 adidas 4,007,885,740 韓元・第 6 The North Face 3,801,693,790 韓元・第 7 디미트리블랙(Dimitri Black)・第 8 아웃스탠딩(Outstanding)・第 9 드로우핏(Draw Fit)・第 10 수아레(SUARE)。第 2〜4 名不在我們拿到的畫面上。上衣日・下身日「只有 3 天,最高現折 1 萬韓元」(譯;畫面上沒有日期)。
 - **如果你已經有輕羽絨,**我們認為再買的理由大概只有顏色和款式。
+- **同一個冬天的聖誕節:** 裝飾・禮物・市集請看[首爾聖誕市集・裝飾・禮物 2026](/zh-tw/christmas/)。
 
 </details>
 <details class="tr-more"><summary><i class="ic ic-scan-line" aria-hidden="true"></i>尺寸看更多</summary>

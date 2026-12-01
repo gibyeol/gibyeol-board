@@ -17,3 +17,21 @@
 ## 끝난 상태 (01:5x KST)
 - 커밋: 01581f5(데이터·생성기), cad54cd(페이지), 45353f9(sources), 이 커밋(review·progress). 보관소: 253fee7(원문), 스크린숏 커밋.
 - 남은 빈칸·원두 결정은 review.md 끝 두 절.
+
+## 2026-12-01 사실 갱신 (하위 작업, 15:14~15:24 KST)
+지시: 원두 "18. 가"(크리스마스 초안: 지금 검토 후 공개) [7eb4ec94#7307] — 한국어 초안 사실만 오늘 기준으로(번역·공개·사이트 통합 안 함). 브랜치 content/christmas-2026-12-01(초안 파일은 claude/determined-euler-xsz86i의 drafts/christmas/를 가져옴).
+- [x] 1. 끝난 항목 정리: 11번가 띠·트레이더스 상품 줄·트레이더스 할인 팁 뺌, 풀만 예약 혜택 '끝남'. 뺀 줄은 데이터 `ended`에 기록
+- [x] 2. 남은 행사 다시 확인(VISIT SEOUL·서울문화포털·한강공원·신세계그룹 뉴스룸·헤럴드경제·코리아헤럴드), 빈칸 일부 채움, 새 행사 2개(서울광장 트리·강남 미디어 윈터 페스타) — sources.md A3(S39~S52)
+- [x] 3. 생성기 실행(오류 없음), review.md '2026-12-01 사실 갱신' 절
+- 원문 텍스트: 작업 공간 scratchpad/xmas-raw-1201/ (세션 끝나면 사라짐, wondu-archive 보관은 아직 안 함)
+- 남은 일: 12/2 이마트 할인 끝난 뒤 손으로 쓴 곳 고치기(review.md 해당 절), 독립 재검토
+
+## 2026-12-01 공개 준비 (하위 작업, 4개 언어·사이트 통합, 공개 안 함)
+지시: 원두 "1 가, 2가, 3가, 4. 판매순위 안나와" [7eb4ec94#7351], "PC 웹페이지 기준 한화면에 내용이 다끝나야된다고 생각해봐." [7eb4ec94#1722], 이마트 할인 12/2 끝 → 이마트 관련 손으로 쓴 4곳·상품 줄 뺌.
+- [x] 데이터: 이마트 띠·상품 2줄·어드벤트 '첫 칸' 띠 → `ended`, 딸무크 상품 줄 → `moved_to_more`(케이크 표에만), 링크 2개 정리(`removed_links`), 읽기 문구
+- [x] ko: content/ko/christmas.md(머리말 verified_note), draft <style> → static/proto.css, 사진 → static/photo + data/photos.json
+- [x] build.py: verified_note(바이라인 문구 바꿈), GUIDE_GROUPS 쇼핑 묶음에 christmas
+- [x] en·ja·zh-tw 번역(scratchpad/xshot/tr.py로 한국어판 조각 치환 — 링크·숫자 칸 그대로)
+- [x] 빌드·링크·스크린숏·PC 한 화면 측정·다른 페이지 dist 비교 → 보고 scratchpad/rev5/X2-christmas.md
+- 남은 일: 독립 검토, 원두 공개 승인(approved 줄은 승인 뒤)
+- [x] 2차 수정(부모 지시): 2(가)는 '일부' → 딸무크 상품 줄을 첫 화면에 되돌림(moved_to_more 해제), 4개 언어 반영, 넘친 en·ja는 번역 문구만 줄여 1280×800 안(ko 724·en 793·ja 789·zh 734px)

@@ -8,7 +8,9 @@ It does not read or write build.py, content/ or data/*.json (live files). When t
 function can be pointed at content/<lang>/<slug>.md, or build.py can get a {{trend:christmas}} shortcode (not applied).
 
 D-day is written with today's date in Seoul. On the built site, site.js recounts it in the browser and hides
-rows whose end date has passed (`.codes tr[data-end]`). Rows that already ended are left out here too.
+rows whose end date has passed (`.codes tr[data-end]`). Rows that already ended are left out here too,
+and so are product picks with an "end" date in the past (the script warns, because the reading line and price cards are hand-written).
+Ended rows are kept for the record under "ended" in the data file (not shown).
 
 usage: python3 drafts/christmas/gen_christmas_block.py [--check]
   --check  print the block and do not write the page
@@ -62,6 +64,10 @@ def block(d):
     pk = d["picks"]
     lis = ""
     for it in pk["items"]:
+        if it.get("end") and date.fromisoformat(it["end"]) < TODAY:  # sale price no longer valid
+            print(f"gen_christmas_block: ended pick left out: {it['name']} (end {it['end']}) - check 'reading', price cards and tips by hand",
+                  file=sys.stderr)
+            continue
         bits = ([f"출처: '{it['src_word']}'"] if it.get("src_word") else []) + ([it["cond"]] if it.get("cond") else [])
         cond = f' <small>{e(" · ".join(bits))}</small>' if bits else ""
         lis += (f'<li><span class="nm">{a(it["url"], e(it["name"]))}{cond}</span>'
