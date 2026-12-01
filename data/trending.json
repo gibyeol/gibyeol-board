@@ -1,5 +1,5 @@
 {
-  "_note": "'Trending now' slot on the home page and /shopping/. To show the next trend page, change `page` and the text below; nothing else. Empty `page` = slot hidden. Each fact must be copied exactly from that page (build.py checks it). Owner decision [7eb4ec94#2256]. `more`: extra trend pages shown above the main one (2026-12-01).",
+  "_note": "'Trending now' slot on the home page and /shopping/. To show the next trend page, change `page` and the text below; nothing else. Empty `page` = slot hidden. Each fact must be copied exactly from that page (build.py checks it). Optional `when` = the period the number covers, shown under the number (audit 2026-12-01: an August figure under 'Trending now' must say August at a glance); also copied from the page. Owner decision [7eb4ec94#2256]. `more`: extra trend pages shown above the main one (2026-12-01).",
   "page": "winter-light-puffer",
   "source_url": "https://www.koreaherald.com/article/10908829",
   "source_date": "2026-10-20",
@@ -7,30 +7,35 @@
     "ko": {
       "label": "지금 뜨는 것",
       "num": "+718%",
+      "when": "2026년 8월",
       "fact": "무신사 8월 경량 패딩 매출(전년 대비)",
       "source": "코리아헤럴드 10/20"
     },
     "en": {
       "label": "Trending now",
       "num": "+718%",
+      "when": "August 2026",
       "fact": "Musinsa lightweight puffer sales in August (vs a year before)",
       "source": "Korea Herald Oct 20"
     },
     "ja": {
       "label": "いま話題",
       "num": "+718%",
+      "when": "2026年8月",
       "fact": "ムシンサの8月の軽量ダウン売上(前年比)",
       "source": "コリアヘラルド 10/20"
     },
     "zh-tw": {
       "label": "正夯",
       "num": "+718%",
+      "when": "2026 年 8 月",
       "fact": "MUSINSA 8 月輕羽絨銷售額(和去年比)",
       "source": "韓國先驅報 10/20"
     },
     "zh-cn": {
       "label": "正在流行",
       "num": "+718%",
+      "when": "2026 年 8 月",
       "fact": "MUSINSA 8 月轻羽绒销售额（和去年比）",
       "source": "韩国先驱报 10/20"
     }

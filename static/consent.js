@@ -1,4 +1,5 @@
 /* Nadri cookie consent (2026-11-26). Affiliate scripts listed in window.NADRI_DEFER load only after "Accept".
+   Since 2026-12-01 the build puts this script only on pages with an affiliate script, plus the privacy page (reset link).
    "Reject", or a Global Privacy Control signal, keeps them off. Choice is stored in localStorage only. */
 (function () {
   var KEY = 'nadri-consent', box = null;
@@ -29,8 +30,10 @@
     document.body.appendChild(box);
   }
   var v = null; try { v = localStorage.getItem(KEY); } catch (e) {}
+  // Nothing to load on this page (privacy page, kept for the reset link): no box until the reader asks for it.
+  var need = (window.NADRI_DEFER || []).length > 0;
   if (v === 'yes') load();
-  else if (v !== 'no') { if (navigator.globalPrivacyControl) { try { localStorage.setItem(KEY, 'no'); } catch (e) {} } else show(); }
+  else if (v !== 'no') { if (navigator.globalPrivacyControl) { try { localStorage.setItem(KEY, 'no'); } catch (e) {} } else if (need) show(); }
   document.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('a[href="#consent-reset"]');
     if (!t) return; e.preventDefault(); try { localStorage.removeItem(KEY); } catch (e2) {} show();

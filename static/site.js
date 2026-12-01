@@ -1,7 +1,7 @@
 // Nadri site frame: Seoul-time sky, live D-day, copy buttons. The page works without it.
 (function () {
   var r = (function (seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }; })(7);
-  var stars = document.getElementById('stars');
+  var stars = document.getElementById('sky-stars');
   if (stars) {
     var s = '';
     for (var i = 0; i < 170; i++) s += '<circle cx="' + (r() * 1200).toFixed(1) + '" cy="' + (r() * 320).toFixed(1) + '" r="' + (r() * 1.1 + .3).toFixed(2) +
@@ -19,11 +19,37 @@
     if (head) head.dataset.phase = ['dawn', 'day', 'dusk', 'night'][phase];
     var now = document.getElementById('seoul-now');
     if (now) now.innerHTML = now.dataset.label + ' <b>' + String(hh).padStart(2, '0') + ':' + String(mm).padStart(2, '0') + '</b> · ' + now.dataset.phases.split('|')[phase];
-    var arc = function (f) { return 'translate(' + (80 + f * 1040) + ' ' + (345 - Math.sin(f * Math.PI) * 112) + ')'; };
+    // 2026-12-01 audit: the sun and moon used to cross the whole sky and sat on the logo or the words at some hours.
+    // They now travel only through the empty part of the header: below the date line, above the menu, right of the
+    // logo and tagline. If that space is too small, they are not drawn.
     var fs = (t - 6) / 13, fm = ((t + 24 - 18) % 24) / 12;
-    var sun = document.getElementById('sun'), moon = document.getElementById('moon');
-    if (sun && fs > 0 && fs < 1) { sun.setAttribute('transform', arc(fs)); sun.style.display = ''; }
-    if (moon && fm > 0 && fm < 1) { moon.setAttribute('transform', arc(fm)); moon.style.display = ''; }
+    var sun = document.getElementById('sky-sun'), moon = document.getElementById('sky-moon'), sky = sun && sun.ownerSVGElement;
+    var place = function () {
+      if (!sky || !head || !sky.getScreenCTM()) return;
+      var box = function (sel) { var e = head.querySelector(sel); return e ? e.getBoundingClientRect() : null; };
+      var hb = head.getBoundingClientRect(), dl = box('.dateline'), nav = box('.nav-row'), ctm = sky.getScreenCTM();
+      var top = (dl ? dl.bottom : hb.top) , bottom = nav ? nav.top : hb.bottom, left = hb.left, right = hb.right;
+      head.querySelectorAll('.brand img, .wordmark, .catch').forEach(function (e) {
+        var rg = document.createRange(); rg.selectNodeContents(e);  // the words themselves, not the (full-width) box
+        [].forEach.call(e.tagName === 'IMG' ? [e.getBoundingClientRect()] : rg.getClientRects(), function (r) {
+          if (r.width && r.bottom > top && r.top < bottom) left = Math.max(left, r.right);
+        });
+      });
+      var rad = 20 * ctm.a + 6;  // core circle radius on screen + a gap
+      top += rad; bottom -= rad; left += rad + 8; right -= rad + 8;
+      var put = function (g, f) {
+        if (!g) return;
+        if (!(f > 0 && f < 1) || right - left < 4 || bottom - top < 4) { g.style.display = 'none'; return; }
+        var pt = sky.createSVGPoint();
+        pt.x = left + f * (right - left); pt.y = bottom - Math.sin(f * Math.PI) * (bottom - top);
+        pt = pt.matrixTransform(ctm.inverse());
+        g.setAttribute('transform', 'translate(' + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1) + ')'); g.style.display = '';
+      };
+      put(sun, fs); put(moon, fm);
+    };
+    place();
+    window.addEventListener('resize', place);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
   } catch (e) {}
 
   // D-day on home cards and tables, counted in Seoul; ended rows disappear
@@ -71,7 +97,7 @@
       var p = x.split(':');
       if (day(p[0]) >= seoulToday) { nd++; nc += +p[1]; }
     });
-    cnt.textContent = cnt.dataset.tpl.replace('{d}', nd).replace('{c}', nc).replace('{g}', cnt.dataset.g);
+    cnt.textContent = (nc || !cnt.dataset.tpl0 ? cnt.dataset.tpl : cnt.dataset.tpl0).replace('{d}', nd).replace('{c}', nc).replace('{g}', cnt.dataset.g);
   }
 
   // official links: send phones to the right app store
@@ -88,15 +114,22 @@
     });
   });
 })();
-/* 2026-11-28: wide wayfinding maps on phones start centred (the route and the target sit in the middle) */
+/* 2026-11-28: wide wayfinding maps on phones start centred (the route and the target sit in the middle).
+   2026-12-01 audit: words cut at the edges looked broken, so a plain "swipe to see it all" line sits above the picture. */
 (function () {
+  var HINT = { ko: '◀ 옆으로 밀면 그림 전체가 보여요 ▶', en: '◀ Swipe sideways to see the whole picture ▶', ja: '◀ 横にスワイプすると全体が見えます ▶',
+    'zh-Hant-TW': '◀ 左右滑動可以看到整張圖 ▶', 'zh-Hans': '◀ 左右滑动可以看到整张图 ▶' };
   function centre() {
     document.querySelectorAll('.fig').forEach(function (f) {
+      var hint = f.querySelector('.swipe-hint');
       if (f.scrollWidth > f.clientWidth + 4) {
         var cap = f.querySelector('figcaption'), cs = getComputedStyle(f);
-        if (cap) cap.style.width = (f.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) + 'px';
+        var inner = (f.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)) + 'px';
+        if (cap) cap.style.width = inner;
+        if (!hint) { hint = document.createElement('p'); hint.className = 'swipe-hint'; hint.textContent = HINT[document.documentElement.lang] || HINT.en; f.insertBefore(hint, f.firstChild); }
+        hint.style.width = inner; hint.hidden = false;
         if (!f.dataset.centred && f.clientWidth > 0) { f.scrollLeft = (f.scrollWidth - f.clientWidth) / 2; f.dataset.centred = '1'; }
-      }
+      } else if (hint) hint.hidden = true;
     });
   }
   window.addEventListener('load', centre);
