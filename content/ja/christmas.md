@@ -4,6 +4,7 @@ description: ソウルのクリスマスマーケット6か所(光化門・ロ�
 lede: クリスマスマーケット・ツリーの小物・ギフト・ケーキ、どこでいくら。数字で見て、買う前に知ることまでまとめてどうぞ。
 section: shopping
 updated: 2026-12-01
+approved: 2026-12-01
 verified_note: 公式発表・報道で
 ---
 <link rel="stylesheet" href="/static/proto.css">

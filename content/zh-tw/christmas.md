@@ -4,6 +4,7 @@ description: 首爾聖誕市集 6 處(光化門・樂天蠶室・世宗文化會
 lede: 聖誕市集・聖誕樹小物・禮物・蛋糕,在哪裡、多少錢。用數字看,買之前要知道的也一次看懂。
 section: shopping
 updated: 2026-12-01
+approved: 2026-12-01
 verified_note: 依官方公告與新聞報導
 ---
 <link rel="stylesheet" href="/static/proto.css">

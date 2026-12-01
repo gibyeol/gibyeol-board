@@ -4,6 +4,7 @@ description: 6 Christmas markets in Seoul (Gwanghwamun, Lotte Jamsil, Sejong Cen
 lede: Christmas markets, tree decorations, gifts and cakes: where and how much. See it in numbers, plus what to know before you buy, all in one place.
 section: shopping
 updated: 2026-12-01
+approved: 2026-12-01
 verified_note: official announcements and news reports
 ---
 <link rel="stylesheet" href="/static/proto.css">

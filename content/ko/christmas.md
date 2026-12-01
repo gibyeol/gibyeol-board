@@ -4,6 +4,7 @@ description: 서울 크리스마스 마켓 6곳(광화문·롯데 잠실·세종
 lede: 크리스마스 마켓·트리 소품·선물·케이크, 어디서 얼마에. 숫자로 보고, 사기 전에 알 것까지 한 번에.
 section: shopping
 updated: 2026-12-01
+approved: 2026-12-01
 verified_note: 공식 발표·언론 보도로
 ---
 <link rel="stylesheet" href="/static/proto.css">
