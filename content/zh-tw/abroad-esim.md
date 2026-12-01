@@ -71,7 +71,7 @@ eSIM 方便的原因很簡單：不用退卡針，不怕弄丟小小的 SIM 卡�
 - [Apple：僅支援 eSIM 的 iPhone 機型與販售國家](https://support.apple.com/en-us/118569)（2026-11-05 確認，英文）
 - [三星電子服務：eSIM 開通說明（韓國自 2022 年 9 月 1 日開始）](https://www.samsungsvc.co.kr/solution/1071978)（韓文）
 - [三星電子服務：Galaxy EID 確認方法](https://www.samsungsvc.co.kr/solution/1106071)（韓文，選單名稱為我們翻譯）
-- [世界日報：韓國第一款 eSIM 機型 Galaxy Z Fold4、Flip4(2022-08-18)](https://www.segye.com/newsView/20220818521133)（韓文）
+- [世界日報：韓國第一款 eSIM 機型 Galaxy Z Fold4、Flip4（2022-08-18）](https://www.segye.com/newsView/20220818521133)（韓文）
 - [Apple：在 iPhone 上設定 eSIM（QR 碼、連結安裝）](https://support.apple.com/zh-tw/118669)（2026-11-27 確認）
 - [Apple：出國旅行時在 iPhone 上使用 eSIM（中國大陸與香港澳門的例外、開啟旅遊 eSIM、行動數據號碼、回國）](https://support.apple.com/zh-tw/118227)（2026-11-27 確認）
 - [Apple：使用雙 SIM 卡（一次只有一個號碼使用行動數據）](https://support.apple.com/zh-tw/109317)（2026-11-27 確認）

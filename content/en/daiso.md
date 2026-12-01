@@ -104,7 +104,7 @@ We could not confirm whether the self-checkouts handle tax refunds, so use a sta
 
 Stock differs by store, so not every store has every item.
 
-1. Search the item on Daiso's [stock check by store](https://prdm.daisomall.co.kr/ms/msb/SCR_MSB_0011?tab=tab2) (Korean).
+1. The '재고 조회' (stock check) menu on Daiso's official site leads to [this page](https://prdm.daisomall.co.kr/ms/msb/SCR_MSB_0011?tab=tab2) (Korean). We have not checked the steps inside it.
 2. Or call Daiso customer service on **1522-4400** (weekdays 09:00–18:00) with the item number and name, and they'll tell you a nearby store that has it. We could not confirm which languages they speak.
 3. If Korean is a problem, ask the **1330** Korea Travel Helpline (+82-2-1330; English, Japanese, Chinese and more) for help.
 

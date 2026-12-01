@@ -38,6 +38,7 @@ HAN = (r"\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\u2e80-\u2eff\u31c0-\u31ef\u3040
        r"\u3001\u3002\uff0c\uff1a\uff1b\uff1f\uff01\uff08\uff09")
 IS_HAN = re.compile(f"[{HAN}]")
 INLINE = re.compile(r"</?(a|b|strong|em)(\s|>)|\]\(")  # link/bold tags and markdown link targets inside a sentence (not </p><p>, </td><td>, <small>)
+HANGUL = re.compile(r"[\uac00-\ud7af\u1100-\u11ff\u3130-\u318f]")
 CLOSE, OPEN = "」』〉》】", "「『〈《【"  # a mark right after a closing bracket / right before an opening one is in Chinese text
 FULL = {",": "，", ":": "：", ";": "；", "?": "？", "!": "！", "(": "（", ")": "）"}
 
@@ -128,6 +129,8 @@ def _convert_once(text):
         before, after = near(i, -1, c in ",;:"), near(i, +1, c in ",;:")
         if c in ",:" and before.isdigit() and after.isdigit() and not (_han(before) or _han(after)):
             continue  # 1,550  11:30
+        if c in "?!" and HANGUL.match(chars[i - 1] if i else ""):
+            continue  # ends a Korean phrase: 「여기요!（Yeogiyo）」
         if _han(before) or (before and before in CLOSE) or _han(after) or (after and after in OPEN):
             chars[i] = FULL[c]
             changed += 1
