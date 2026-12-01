@@ -123,3 +123,4 @@ main:has(.story) .byline::before{width:20px;height:20px}
 .story.top>section{gap:4px}.story.top .rv li{padding:1px 0}  /* a little tighter so the trend box ends within 1280x800 in all 4 languages */
 .story.top .bars li{grid-template-columns:6.5em 0 1fr 4em}  /* search words: the word sits in <b>, no rank column */
 @media (max-width:899px){.story.top .strip a{white-space:normal}}  /* long sale names (ja) wrap on phones instead of running out of the box */
+@media (max-width:899px){.story.top .stats{grid-template-columns:1fr 1fr}.story.top .stats .hero{grid-column:1/-1}}  /* phones: big number on its own row, then 2 columns */

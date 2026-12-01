@@ -50,19 +50,19 @@ R = [
   '漢江クリスマスマーケット <span class="dday" data-today="今日まで">12/24から</span> ↗</a>',
   '漢江聖誕市集 <span class="dday" data-today="今天截止">12/24 開始</span> ↗</a>'),
  ('<strong>3.7배</strong><span>까사미아 온라인몰 크리스마스 상품 매출(11/1~20, 10월 같은 기간보다)</span><span class="src">신세계까사 발표 11/23</span>',
-  '<strong>3.7×</strong><span>Casamia online Christmas item sales, Nov 1–20 vs the same days in Oct</span><span class="src">Shinsegae Casa Nov 23</span>',
+  '<strong>3.7×</strong><span>Casamia online Christmas item sales, Nov 1–20 vs the same days in Oct</span><span class="src">Shinsegae Casa 11/23</span>',
   '<strong>3.7倍</strong><span>カサミア通販のクリスマス商品売上(11/1〜20、10月同期比)</span><span class="src">新世界カサ発表 11/23</span>',
   '<strong>3.7 倍</strong><span>Casamia 線上商城聖誕商品銷售額(11/1〜20,和 10 月同期比)</span><span class="src">新世界 Casa 公布 11/23</span>'),
  ("<span>11번가 '크리스마스 소품' 검색(11/13~22, 직전 열흘보다)</span><span class=\"src\">11번가 발표, 브릿지경제 11/25</span>",
-  "<span>11st searches for '크리스마스 소품' (Christmas decor), Nov 13–22 vs the 10 days before</span><span class=\"src\">11st·Bridge Econ 11/25</span>",
+  "<span>11st searches for '크리스마스 소품' (Christmas decor), Nov 13–22 vs the 10 days before</span><span class=\"src\">11st announced · Bridge Econ 11/25</span>",
   "<span>11番街「크리스마스 소품」(クリスマス小物)の検索(11/13〜22、直前10日間比)</span><span class=\"src\">11番街・ブリッジ経済 11/25</span>",
   "<span>11街「크리스마스 소품」(聖誕小物)搜尋量(11/13〜22,和前 10 天比)</span><span class=\"src\">11街公布,Bridge經濟 11/25</span>"),
  ('<strong>1만6천+</strong><span>롯데 잠실 마켓 예약이 열린 11/9 동시 접속자. 11월 주말 빠른 입장권은 30분 만에 매진</span><span class="src">롯데백화점 발표, 헤럴드경제 11/19</span>',
-  '<strong>16,000+</strong><span>Online at once as Lotte Jamsil booking opened (11/9). Nov weekend fast-entry sold out in 30 min</span><span class="src">Lotte·Herald Biz 11/19</span>',
+  '<strong>16,000+</strong><span>People online at once when Lotte Jamsil booking opened (11/9). Nov weekend fast-entry sold out in 30 min</span><span class="src">Lotte·Herald Biz 11/19</span>',
   '<strong>1万6千+</strong><span>ロッテ蚕室マーケット予約開始11/9の同時接続者。11月週末の優先入場券は30分で完売</span><span class="src">ロッテ・ヘラルド経済 11/19</span>',
   '<strong>1萬6千+</strong><span>樂天蠶室市集 11/9 開放預約時的同時上線人數。11 月週末快速入場券 30 分鐘就賣完</span><span class="src">樂天百貨公布,Herald經濟 11/19</span>'),
  ("가게가 앞세운 상품과 값<span class=\"src\">가게 발표 · '출처:' 뒤는 출처가 그 상품을 부른 말 · 판매 순위 아님</span>",
-  "Store picks and prices<span class=\"src\">store news · 'Source:' = the source's word · not a ranking</span>",
+  "Store picks, prices<span class=\"src\">store news · 'Source:' = what the source called it · not a ranking</span>",
   "お店が前面に出した商品と値段<span class=\"src\">お店の発表・「出典:」の後は出典での呼び名・売上順位ではない</span>",
   "店家主打的商品與價格<span class=\"src\">店家公布・「出處:」後面是出處對該商品的稱呼・不是銷售排名</span>"),
  ("집모양 어드벤트 캘린더(24칸)</a> <small>출처: '대표 상품' · 품번 있음 · 매장 재고 조회 화면 단계는 확인 못 함</small></span><span class=\"r\">다이소 1081347</span><span class=\"p\">5,000원</span>",
@@ -109,9 +109,9 @@ R = [
   '世宗文化会館 冬のマーケット →</a><br><small lang="ko">세종문화회관 겨울 마켓</small></td><td class="n">〜1/3</td><td>毎日 11:00〜21:00</td><td>週ごとに10〜20組: 飾り・編み物・陶器・アクセサリー。1万ウォン以上買うと抽選</td><td>5号線 光化門駅 1・8番出口 270m(世宗文化会館)</td>',
   '世宗文化會館冬季市集 →</a><br><small lang="ko">세종문화회관 겨울 마켓</small></td><td class="n">〜1/3</td><td>每天 11:00〜21:00</td><td>每週 10〜20 組:裝飾・編織・陶瓷・飾品。消費滿 1 萬韓元可抽獎</td><td>5 號線光化門站 1・8 號出口 270 公尺(世宗文化會館)</td>'),
  ("롯데 잠실 크리스마스 마켓 →</a></td><td class=\"n\">11/19~1/3</td><td>매일 11:30~22:00<br>2층 회전목마 ~21:30</td><td>상점 40여 곳(절반이 먹거리), 17m 시계탑. 빠른 입장권은 예약: 11월 주말분은 30분 만에 매진, 12월분 예약 일정은 연 출처에 없음. 예약 받은 곳: 롯데백화점몰 등, 해외 방문객은 클룩 등(기사 기준, 예약 화면은 확인 못 함)</td><td>잠실 롯데월드타워 '월드파크' 야외 잔디광장. 2·8호선 잠실역 11번 출구 84m는 롯데월드몰 기준(VISIT SEOUL) — 잔디광장 쪽 출구는 출처에 없음</td>",
-  "Lotte Jamsil Christmas Market →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">Nov 19 – Jan 3</td><td>Daily 11:30–22:00<br>Carousel (article: '2층 회전목마') to 21:30</td><td>About 40 shops (half are food), a 17 m clock tower. Fast-entry tickets need booking: November weekend tickets sold out in 30 minutes; December booking dates are not in the sources we opened. Bookings were taken on the Lotte Department Store online mall and others, and for visitors from abroad on Klook and others (per the articles; we did not check the booking screens)</td><td>Outdoor lawn of 'World Park' at Lotte World Tower, Jamsil. Jamsil Station (Lines 2 and 8), Exit 11, 84 m is measured to Lotte World Mall (VISIT SEOUL) — the exit on the lawn side is not in the sources</td>",
-  "ロッテ蚕室クリスマスマーケット →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">11/19〜1/3</td><td>毎日 11:30〜22:00<br>回転木馬(記事の表記「2층 회전목마」)〜21:30</td><td>店舗40か所ほど(半分が食べ物)、高さ17mの時計塔。優先入場券は予約制: 11月の週末分は30分で売り切れ、12月分の予約日程は確認できた出典にありません。予約の受付先: ロッテ百貨店モールなど、海外からの訪問者はKlookなど(記事による。予約画面は未確認)</td><td>蚕室 ロッテワールドタワー「ワールドパーク」の屋外芝生広場。2・8号線 蚕室駅 11番出口 84mはロッテワールドモール基準(VISIT SEOUL) — 芝生広場側の出口は出典にありません</td>",
-  "樂天蠶室聖誕市集 →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">11/19〜1/3</td><td>每天 11:30〜22:00<br>旋轉木馬(報導寫「2층 회전목마」)〜21:30</td><td>約 40 家店(一半是美食)、17 公尺鐘塔。快速入場券要預約:11 月週末場 30 分鐘賣完,12 月場的預約時間在我們查到的出處中沒有。受理預約的地方:樂天百貨商城等,海外旅客是 Klook 等(依報導,預約畫面未確認)</td><td>蠶室樂天世界塔「World Park」戶外草坪廣場。2・8 號線蠶室站 11 號出口 84 公尺是以樂天世界購物城為準(VISIT SEOUL)——靠草坪廣場那側的出口出處中沒有</td>"),
+  "Lotte Jamsil Christmas Market →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">Nov 19 – Jan 3</td><td>Daily 11:30–22:00<br>Carousel to 21:30 (article: '2층 회전목마' — on the 2nd floor or two-tier, not clear)</td><td>About 40 shops (half are food), a 17 m clock tower. Fast-entry tickets need booking: November weekend tickets sold out in 30 minutes; December booking dates are not in the sources we opened. Bookings were taken on the Lotte Department Store online mall and others, and for visitors from abroad on Klook and others (per the articles; we did not check the booking screens)</td><td>Outdoor lawn of 'World Park' at Lotte World Tower, Jamsil. Jamsil Station (Lines 2 and 8), Exit 11, 84 m is measured to Lotte World Mall (VISIT SEOUL) — the exit on the lawn side is not in the sources</td>",
+  "ロッテ蚕室クリスマスマーケット →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">11/19〜1/3</td><td>毎日 11:30〜22:00<br>回転木馬〜21:30(記事の表記「2층 회전목마」:2階か2段式かは不明)</td><td>店舗40か所ほど(半分が食べ物)、高さ17mの時計塔。優先入場券は予約制: 11月の週末分は30分で売り切れ、12月分の予約日程は確認できた出典にありません。予約の受付先: ロッテ百貨店モールなど、海外からの訪問者はKlookなど(記事による。予約画面は未確認)</td><td>蚕室 ロッテワールドタワー「ワールドパーク」の屋外芝生広場。2・8号線 蚕室駅 11番出口 84mはロッテワールドモール基準(VISIT SEOUL) — 芝生広場側の出口は出典にありません</td>",
+  "樂天蠶室聖誕市集 →</a><br><small lang=\"ko\">롯데 잠실 크리스마스 마켓</small></td><td class=\"n\">11/19〜1/3</td><td>每天 11:30〜22:00<br>旋轉木馬〜21:30(報導寫「2층 회전목마」:在 2 樓還是雙層不明)</td><td>約 40 家店(一半是美食)、17 公尺鐘塔。快速入場券要預約:11 月週末場 30 分鐘賣完,12 月場的預約時間在我們查到的出處中沒有。受理預約的地方:樂天百貨商城等,海外旅客是 Klook 等(依報導,預約畫面未確認)</td><td>蠶室樂天世界塔「World Park」戶外草坪廣場。2・8 號線蠶室站 11 號出口 84 公尺是以樂天世界購物城為準(VISIT SEOUL)——靠草坪廣場那側的出口出處中沒有</td>"),
  ('신세계 홀리데이 마켓 →</a></td><td class="n">본점 11/24~12/31<br>강남점 10/30~12/28</td><td>출처에 없음</td><td>크리스마스 소품·선물, 타로·캐리커처 체험</td><td>신세계백화점 본점(명동)·강남점 안. 층은 출처에 없음</td>',
   'Shinsegae Holiday Market →</a><br><small lang="ko">신세계 홀리데이 마켓</small></td><td class="n">Main store Nov 24 – Dec 31<br>Gangnam store Oct 30 – Dec 28</td><td>Not in the sources</td><td>Christmas decor and gifts, tarot and caricature drawing</td><td>Inside Shinsegae Department Store, main store (Myeongdong) and Gangnam store. The floor is not in the sources</td>',
   '新世界ホリデーマーケット →</a><br><small lang="ko">신세계 홀리데이 마켓</small></td><td class="n">本店 11/24〜12/31<br>江南店 10/30〜12/28</td><td>出典にありません</td><td>クリスマス小物・ギフト、タロット・似顔絵の体験</td><td>新世界百貨店 本店(明洞)・江南店の中。階は出典にありません</td>',
@@ -120,10 +120,10 @@ R = [
   'Namdaemun Market, artificial flower shops →</a><br><small lang="ko">남대문시장 조화 상가</small></td><td class="n">Mon–Sat<br>closed Sunday</td><td>Differs by shop</td><td>Tree ornaments, dolls, twinkling lights</td><td>Hoehyeon Station (Line 4), Exit 7, 17 m (market entrance). The artificial flower shops are a few blocks from the flower market (Building E, 3F) — the exact building and floor are not in the sources</td>',
   '南大門市場 造花の商店街 →</a><br><small lang="ko">남대문시장 조화 상가</small></td><td class="n">月〜土<br>日曜休み</td><td>店ごとに違う</td><td>ツリーの飾り・人形・きらきらのライト</td><td>4号線 会賢駅 7番出口 17m(市場の入口)。造花の商店街は花市場(E棟3階)から数ブロック — 正確な棟・階は出典にありません</td>',
   '南大門市場人造花商街 →</a><br><small lang="ko">남대문시장 조화 상가</small></td><td class="n">週一〜週六<br>週日公休</td><td>每家店不同</td><td>聖誕樹裝飾・玩偶・閃爍燈串</td><td>4 號線會賢站 7 號出口 17 公尺(市場入口)。人造花商街離花市(E 棟 3 樓)幾個街區——確切的棟・樓層出處中沒有</td>'),
- ("로맨틱 한강 크리스마스마켓 →</a></td><td class=\"n\">12/24~12/27</td><td>발표 전(12/1 확인)</td><td>먹거리·체험. 같은 곳에서 12/24~31 '한강 나이트 사우나'</td><td>뚝섬한강공원 청담대교 아래·'한강플플' 1층(서울문화포털). 공원까지 7호선 자양역 2번 출구 438m(VISIT SEOUL, 공원 기준)</td>",
-  "Romantic Hangang Christmas Market →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">Dec 24 – Dec 27</td><td>Not announced yet (checked Dec 1)</td><td>Food and activities. 'Hangang Night Sauna' at the same place Dec 24–31</td><td>Ttukseom Hangang Park, under Cheongdam Bridge and 1F of '한강플플' (Seoul Culture Portal). To the park: Jayang Station (Line 7), Exit 2, 438 m (VISIT SEOUL, measured to the park)</td>",
-  "ロマンチック漢江クリスマスマーケット →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">12/24〜12/27</td><td>発表前(12/1確認)</td><td>食べ物・体験。同じ場所で12/24〜31「漢江ナイトサウナ」</td><td>トゥクソム漢江公園 清潭大橋の下・「한강플플」1階(ソウル文化ポータル)。公園まで7号線 紫陽駅 2番出口 438m(VISIT SEOUL、公園基準)</td>",
-  "浪漫漢江聖誕市集 →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">12/24〜12/27</td><td>尚未公布(12/1 確認)</td><td>美食・體驗。同一地點 12/24〜31 有「漢江夜間三溫暖」</td><td>纛島漢江公園清潭大橋下方・「한강플플」1 樓(首爾文化入口網)。到公園:7 號線紫陽站 2 號出口 438 公尺(VISIT SEOUL,以公園為準)</td>"),
+ ("로맨틱 한강 크리스마스마켓 →</a></td><td class=\"n\">12/24~12/27</td><td>발표 전(12/1 확인)</td><td>출처에 없음. 같은 곳 12/24~31 '한강 나이트 사우나'는 이 마켓과 연계해 먹거리·체험을 운영할 계획(서울시 11/25)</td><td>뚝섬한강공원 청담대교 아래·'한강플플' 1층(서울문화포털). 공원까지 7호선 자양역 2번 출구 438m(VISIT SEOUL, 공원 기준)</td>",
+  "Romantic Hangang Christmas Market →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">Dec 24 – Dec 27</td><td>Not announced yet (checked Dec 1)</td><td>Not in the sources. Seoul city plans food and activities for the 'Hangang Night Sauna' (same place, Dec 24–31) linked with this market (Seoul city Nov 25)</td><td>Ttukseom Hangang Park, under Cheongdam Bridge and 1F of '한강플플' (Seoul Culture Portal). To the park: Jayang Station (Line 7), Exit 2, 438 m (VISIT SEOUL, measured to the park)</td>",
+  "ロマンチック漢江クリスマスマーケット →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">12/24〜12/27</td><td>発表前(12/1確認)</td><td>出典にありません。同じ場所の12/24〜31「漢江ナイトサウナ」は、このマーケットと連携して食べ物・体験を行う計画(ソウル市 11/25)</td><td>トゥクソム漢江公園 清潭大橋の下・「한강플플」1階(ソウル文化ポータル)。公園まで7号線 紫陽駅 2番出口 438m(VISIT SEOUL、公園基準)</td>",
+  "浪漫漢江聖誕市集 →</a><br><small lang=\"ko\">로맨틱 한강 크리스마스마켓</small></td><td class=\"n\">12/24〜12/27</td><td>尚未公布(12/1 確認)</td><td>出處中沒有。同一地點 12/24〜31 的「漢江夜間三溫暖」計畫和這個市集合作,提供美食・體驗(首爾市 11/25)</td><td>纛島漢江公園清潭大橋下方・「한강플플」1 樓(首爾文化入口網)。到公園:7 號線紫陽站 2 號出口 438 公尺(VISIT SEOUL,以公園為準)</td>"),
  # core block
  ('aria-label="사기 전에 볼 기본 정보"', 'aria-label="Basics to check before you buy"', 'aria-label="買う前に見る基本情報"', 'aria-label="買之前要看的基本資訊"'),
  ('사기 전에 · 기본 정보</p>', 'Before you buy · the basics</p>', '買う前に · 基本情報</p>', '買之前 · 基本資訊</p>'),
@@ -188,22 +188,22 @@ R = [
   "'재고 조회' (stock check)</a> button. We could not open it, so we have not checked the steps on that screen, such as whether you type the 7-digit item number",
   "「재고 조회」(在庫照会)</a>ボタンがあります。品番(7桁)を入れるのかなど画面の手順は、Nadriが開けなかったので確認できていません",
   "「재고 조회」(庫存查詢)</a>按鈕。要不要輸入商品編號(7 位數)等畫面步驟,Nadri 打不開,所以沒有確認"),
- ('비행기 탈 거면 워터볼은 부치는 짐에. 기내 액체는 용기 하나 100ml까지, 부치는 짐은 제한 없음(인천공항, 워터볼이 따로 적혀 있진 않음)',
-  'Flying? Put water globes in your checked bag. Liquids in the cabin: up to 100 ml per container; no limit in checked bags (Incheon Airport; water globes are not listed by name)',
-  '飛行機に乗るならウォーターボールは預け荷物に。機内の液体は容器1つ100mlまで、預け荷物は制限なし(仁川空港。ウォーターボールは個別に書かれていません)',
-  '要搭飛機的話,水晶球放託運行李。機內液體每個容器 100ml 以內,託運行李沒有限制(仁川機場,沒有特別寫到水晶球)'),
- ('남대문시장은 일요일 쉼. 꽃시장 손님 조언: 현금이나 계좌이체 준비, 오후 3~4시부터 문 닫기 시작',
-  'Namdaemun Market is closed on Sundays. Tips from flower-market shoppers: have cash or a bank transfer ready; shops start closing from 3–4 p.m.',
-  '南大門市場は日曜休み。花市場の客のアドバイス: 現金か口座振込の用意を、午後3〜4時から閉まり始める',
-  '南大門市場週日公休。花市顧客的建議:準備現金或銀行轉帳,下午 3〜4 點開始關店'),
+ ('비행기 탈 거면 워터볼은 부치는 짐에. 기내 액체는 용기 하나 100ml까지, 부치는 짐은 가능(인천공항, 워터볼이 따로 적혀 있진 않음)',
+  'Flying? Put water globes in your checked bag. Liquids in the cabin: up to 100 ml per container; allowed in checked bags (Incheon Airport; water globes are not listed by name)',
+  '飛行機に乗るならウォーターボールは預け荷物に。機内の液体は容器1つ100mlまで、預け荷物は可(仁川空港。ウォーターボールは個別に書かれていません)',
+  '要搭飛機的話,水晶球放託運行李。機內液體每個容器 100ml 以內,託運行李可以(仁川機場,沒有特別寫到水晶球)'),
+ ('남대문시장은 일요일 쉼. 꽃시장 손님 조언: 현금이나 계좌이체 준비. 꽃시장 가게들은 오후 3~4시부터 문을 닫기 시작해요',
+  'Namdaemun Market is closed on Sundays. A flower-market shopper\'s tip: have cash or a bank transfer ready. Flower-market shops start closing around 3–4 p.m.',
+  '南大門市場は日曜休み。花市場の客のアドバイス: 現金か口座振込の用意を。花市場の店は午後3〜4時ごろから閉まり始めます',
+  '南大門市場週日公休。花市顧客的建議:準備現金或銀行轉帳。花市的店家下午 3〜4 點左右開始關門'),
  ("할인에는 조건이 있어요: 뚜레쥬르 최대 30%는 뚜레쥬르 앱 사전예약(~12/22), 까사미아 최대 50%는 온라인 기획전(~12/24). 크리스마스 할인 '코드'는 공식 발표에서 못 찾았어요",
   "Discounts have conditions: Tous les Jours up to 30% is for pre-orders in the Tous les Jours app (to Dec 22); Casamia up to 50% is in its online sale (to Dec 24). We found no Christmas discount 'codes' in official announcements",
   "割引には条件があります: トゥレジュールの最大30%はトゥレジュールアプリでの事前予約(〜12/22)、カサミアの最大50%はオンライン企画展(〜12/24)。クリスマスの割引「コード」は公式発表で見つかりませんでした",
   "折扣有條件:多樂之日最高 30% 限多樂之日 App 預購(〜12/22),Casamia 最高 50% 限線上企劃展(〜12/24)。官方公告中沒找到聖誕折扣「代碼」"),
- ('한 영수증 1만 5천 원이 넘으면 <a href="/ko/tax-refund/">택스리펀드 대상인지 보기</a>',
-  'Over ₩15,000 on one receipt? <a href="/tax-refund/">See if you can get a tax refund</a>',
-  '1枚のレシートで1万5千ウォンを超えたら<a href="/ja/tax-refund/">免税(タックスリファンド)の対象か確認</a>',
-  '單張收據超過 1 萬 5 千韓元,<a href="/zh-tw/tax-refund/">看看能不能退稅</a>'),
+ ('한 영수증 1만 5천 원 이상이면 <a href="/ko/tax-refund/">택스리펀드 대상인지 보기</a>',
+  '₩15,000 or more on one receipt? <a href="/tax-refund/">See if you can get a tax refund</a>',
+  '1枚のレシートで1万5千ウォン以上なら<a href="/ja/tax-refund/">免税(タックスリファンド)の対象か確認</a>',
+  '單張收據 1 萬 5 千韓元以上,<a href="/zh-tw/tax-refund/">看看能不能退稅</a>'),
  # more
  ('왜 뜨나요? 더 보기</summary>', 'Why is it big? More</summary>', 'なぜ人気? もっと見る</summary>', '為什麼紅?看更多</summary>'),
  ("- **약 50일 전부터:** 서울 백화점들이 크리스마스 약 50일 전부터 입구를 장식했어요(코리아헤럴드 2026-11-08). 롯데백화점 본점(명동)은 외벽에 전구 2만 개, 2호선 을지로입구역 근처 100m는 '빛의 거리'.",
@@ -289,7 +289,7 @@ R = [
 | 뚜레쥬르(앱 사전예약) | 홀리데이 제품 35종 최대 30% 할인 | ~12/22 예약, 12/18~25 매장에서 찾기 |
 | 이마트 안 베이커리(신세계푸드) '딸무크' | 27,980원 | 11/26부터 매장 판매 |
 | 콘래드 서울 | 25,000~135,000원 | 기사에 없음 |
-| 포시즌스 서울 | 78,000·99,000·150,000원 | 기사에 없음 |
+| 포시즌스 서울 | 78,000 · 99,000 · 150,000원 | 기사에 없음 |
 | 반얀트리 클럽 앤 스파 서울 | 80,000~85,000원 | 12/1부터 예약 |
 | 풀만 앰배서더 서울 이스트폴 | 89,000~120,000원 | 11/30까지였던 예약 혜택은 끝남. 판매 기간은 기사에 없음 |
 | 안다즈 서울 강남 | 200,000원 | 12/27까지 |
@@ -323,7 +323,7 @@ R = [
 | E-mart 內的烘焙坊(新世界 Food)「딸무크」 | 27,980 韓元 | 11/26 起門市販售 |
 | 首爾康萊德 | 25,000〜135,000 韓元 | 報導中沒有 |
 | 首爾四季 | 78,000・99,000・150,000 韓元 | 報導中沒有 |
-| 首爾悅榕庄俱樂部 | 80,000〜85,000 韓元 | 12/1 起預約 |
+| 首爾悅榕莊俱樂部 | 80,000〜85,000 韓元 | 12/1 起預約 |
 | 首爾東極鉑爾曼大使酒店 | 89,000〜120,000 韓元 | 到 11/30 為止的預約優惠已結束。販售期間報導中沒有 |
 | 首爾江南安達仕 | 200,000 韓元 | 到 12/27 |
 | 首爾明洞艾美 | 報導中沒有 | 到 12/28 |
@@ -384,6 +384,14 @@ R = [
   "- **首爾冬季慶典 12/11〜1/31:** 在光化門市集・首爾之光光化門・首爾燈籠節・首爾廣場溜冰場・首爾之光 DDP 這 5 處中的 3 處集章,可拿到在附近店家使用的消費券。鍾路區・中區夜間(17〜24 點)首爾愛商品券 5% 回饋是「計畫」(首爾市 2026-11-25)。"),
  ('<i class="ic ic-info" aria-hidden="true"></i>출처</summary>', '<i class="ic ic-info" aria-hidden="true"></i>Sources</summary>',
   '<i class="ic ic-info" aria-hidden="true"></i>出典</summary>', '<i class="ic ic-info" aria-hidden="true"></i>出處</summary>'),
+ ("매장에서 찾는 법(층·가격표·계산): [한국 다이소 쓰는 법](/ko/daiso/).",
+  "Finding things in the store (floors, price tags, paying): [Using Daiso in Korea](/daiso/).",
+  "店での探し方(階・値札・会計): [韓国ダイソーの使い方](/ja/daiso/)。",
+  "在門市怎麼找(樓層・價格標・結帳):[韓國大創怎麼逛](/zh-tw/daiso/)。"),
+ ("- **서울의 겨울:** 옷차림·눈·연말연시는 [서울의 겨울](/ko/winter/), 올겨울 옷 트렌드는 [올겨울 경량 패딩](/ko/winter-light-puffer/).",
+  "- **Seoul in winter:** what to wear, snow and New Year's Eve: [Seoul in winter](/winter/); this winter's clothing trend: [Lightweight puffers this winter](/winter-light-puffer/).",
+  "- **冬のソウル:** 服装・雪・年末年始は[冬のソウル旅行](/ja/winter/)、この冬の服のトレンドは[この冬の軽量ダウン](/ja/winter-light-puffer/)。",
+  "- **首爾的冬天:** 穿著・下雪・跨年看[首爾的冬天](/zh-tw/winter/),今年冬天的服裝趨勢看[今年冬天的輕羽絨](/zh-tw/winter-light-puffer/)。"),
 ]
 
 SEG = {  # text between links in the sources paragraph
