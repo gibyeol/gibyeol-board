@@ -3,6 +3,7 @@ title: 隱私權
 description: 你造訪時,Nadri 及其使用的服務會蒐集哪些資料。
 updated: 2026-11-30
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Nadri 蒐集的資料
 
@@ -18,7 +19,7 @@ Nadri 沒有帳號或電子報,也不會設定自己的 Cookie。
 - **造訪統計。** 我們使用 Cloudflare Web Analytics 統計頁面瀏覽量、來源網站和國家,不使用 Cookie,也不建立個人檔案。Nadri 只看得到總數。
 - **聯盟行銷連結指令碼。** 只有標示聯盟行銷說明的頁面(機場、eSIM、購物等 13 頁),而且要在 Cookie 提示中按下「同意」之後,才會載入 Travelpayouts(我們的旅遊聯盟行銷網路)的指令碼,它會把部分旅遊連結轉換成聯盟行銷連結,並計算這些連結的點擊次數。它可能會在你的瀏覽器中儲存一個小型識別碼,用來認列訂單。
 - **由你決定。** 上述聯盟腳本只有在你於 Cookie 說明中點「同意」後才會載入;拒絕或瀏覽器傳送 Global Privacy Control 訊號時不會載入。[重新選擇 Cookie 設定](#consent-reset)
-- **聯盟行銷合作夥伴。** 當你點擊聯盟行銷連結時,聯盟網路(例如 Awin、Travelpayouts)和合作夥伴網站(例如 Klook、Yesim、Stylevana)可能會記錄點擊並設定 Cookie 來認列轉介。進入對方網站後,即適用該網站自己的隱私權政策。
+- **聯盟行銷合作夥伴。** 當你點擊聯盟行銷連結時,聯盟網路(例如 Awin、Travelpayouts)和合作夥伴網站(例如 Klook、Yesim、Stylevana)可能會記錄點擊並設定 Cookie 來認列轉介。進入對方網站後,即適用該網站自己的隱私權政策。Nadri 和哪些夥伴合作,列在[Nadri 的收入來源](/zh-tw/disclosure/)。
 
 ## 聯絡我們
 

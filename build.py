@@ -675,6 +675,9 @@ def page(lang, meta, body_html, path, alternates):
     side = "" if meta.get("home") else toc(lang, body_html)
     if not meta.get("home"):
         body_html = desktop_pairs(body_html)
+    # The first picture in the body is usually on screen at load: load it at once, not lazily
+    # (largest-content paint; search-visitor goal [7eb4ec94#7115]). Later pictures stay lazy.
+    body_html = re.sub(r'(<img\b[^>]*?) loading="lazy"', r'\1 fetchpriority="high"', body_html, count=1)
     return f"""<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
@@ -812,7 +815,8 @@ def build():
     # AI training crawlers are asked to stay out; search and AI-search crawlers stay allowed (ops/content-protection.md, 2026-11-25)
     train = ["GPTBot", "CCBot", "Google-Extended", "anthropic-ai", "ClaudeBot", "Bytespider", "Applebot-Extended", "meta-externalagent", "cohere-training-data-crawler", "Diffbot", "omgili"]
     blocked = "".join(f"User-agent: {b}\nDisallow: /\n\n" for b in train)
-    (DIST / "robots.txt").write_text(f"{blocked}User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    extra = "".join(f"\n{x}\n" for x in SITE.get("robots_extra", []))  # search-console ownership lines that must sit at the end of robots.txt (Daum webmaster tool PIN, 2026-12-01)
+    (DIST / "robots.txt").write_text(f"{blocked}User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n{extra}", encoding="utf-8")
     if SITE.get("indexnow_key"):  # IndexNow ownership file at the site root (indexnow.org/documentation, Option 1; tools/indexnow.py)
         k = SITE["indexnow_key"]
         (DIST / f"{k}.txt").write_text(k, encoding="utf-8")

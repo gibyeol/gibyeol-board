@@ -56,6 +56,8 @@ Adult entry to either is ₩3,000. Visitors wearing hanbok get in free, and so d
 
 {{fig:first-trip-3|Closing days, November hours and the Bukchon window}}
 
+Type a name that means wisdom, like Sophia, into [our name tool](/name/) and its story leads all the way to Gyeongbokgung.
+
 **Late morning: Bukchon, quietly.** The hanok lanes between the two palaces are people's homes. In the red zones, visitors are allowed only from 10:00 to 17:00, so go after your palace, not before breakfast and not after dark. Keep your voice down and don't step into doorways.
 
 **Afternoon:** lunch around Insadong or Ikseon-dong, then go back to the hotel for an hour. That break is what makes the evening possible.
@@ -84,7 +86,7 @@ You get one full day and two half-days. Keep the palace morning and Bukchon on t
 
 ## 5 days?
 
-Don't add more sights. Add a slower version of day 3 in a second neighborhood, or a day with nothing booked. If you are thinking about Busan, it deserves its own nights: see [KTX to Busan](/ktx-busan/).
+Don't add more sights. Add a slower version of day 3 in a second neighborhood, or a day with nothing booked. If you are thinking about Busan, it deserves its own nights: see [KTX to Busan](/ktx-busan/). For Jeju, fly from Gimpo and book the flight the day you book your Seoul hotel: see [adding Jeju to a Korea trip](/jeju/).
 
 ## Sources
 

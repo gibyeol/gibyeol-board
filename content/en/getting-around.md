@@ -84,6 +84,8 @@ Decide how you get back before dinner, not at the platform.
 - **Last trains:** times differ by station and day, so check your station's last train in Naver Map on the day. For reference: in 2022 Seoul set weekday last trains to reach the end of the line around 1 a.m. In May 2025 it announced moving Lines 1–8 first and last trains 30 minutes earlier, from as early as August 2025 (Seoul Metropolitan Government, 27 May 2025). We could not confirm whether this has taken effect. If it has, we expect last trains to run about 30 minutes earlier than the 1 a.m. figure.
 - **Night buses:** Seoul runs **14 routes** whose numbers start with N, between 11 p.m. and 6 a.m., for ₩2,500 by card. The Climate Card covers them. Around holidays Seoul sometimes extends last trains; it did for Lunar New Year 2026.
 
+After a concert, thousands of people head for the same station at once. How to reach each venue, and the walk that avoids the crowded station after a KSPO Dome show, are in our [Seoul concert guide](/concert-trip/).
+
 ## Taxis
 
 A taxi is the plan B, and the price of plan B depends on the clock.

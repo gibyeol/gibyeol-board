@@ -5,6 +5,7 @@ lede: For most first trips, stay in Myeongdong, Hongdae or by Seoul Station. All
 section: seoul
 updated: 2026-11-26
 approved: 2026-12-01
+modified: 2026-12-01
 ---
 ## Arrival day and the last morning
 
@@ -74,7 +75,7 @@ Seongsu is the old shoe-making district, now full of pop-up stores and cafés, o
 
 ### Gangnam: for concerts, COEX and business
 
-Gangnam is the one area here south of the Han River. KSPO Dome, where many K-pop concerts happen, is in Songpa District on the same side. If your concert is at Gocheok Sky Dome (Guro District), Gangnam is the wrong side of the city.
+Gangnam is the one area here south of the Han River. KSPO Dome, where many K-pop concerts happen, is in Songpa District on the same side. If your concert is at Gocheok Sky Dome (Guro District), Gangnam is the wrong side of the city. Where to stay and how to get there for each venue, and how visitors from abroad buy tickets, are in our [Seoul concert guide](/concert-trip/).
 
 - **From the airport:** bus 6020, about 1 hr 20 min; by train about 1 hr 50 min with a change. Take the bus.
 - **Honest downside:** the farthest of these from the palaces, and the longest airport trip by rail.
@@ -87,7 +88,7 @@ Gangnam is the one area here south of the Han River. KSPO Dome, where many K-pop
 
 ## What we left out, and who doesn't need this
 
-We left out Itaewon, Yeouido, Jamsil and Sinchon. They're fine, but this page covers only the seven above. We don't compare hotel prices, because they change by date and we can't check them fairly. If your hotel is already booked, go straight to [Incheon Airport to Seoul](/airport-to-seoul/). Before you land, read up on [money](/money/).
+We left out Itaewon, Yeouido, Jamsil and Sinchon. They're fine, but this page covers only the seven above. We don't compare hotel prices, because they change by date and we can't check them fairly. If your hotel is already booked, go straight to [Incheon Airport to Seoul](/airport-to-seoul/). If this is your first Seoul trip, once the hotel is set, plan the days with [your first Seoul trip in 4 days](/first-trip/). Before you land, read up on [money](/money/).
 
 ## Sources
 

@@ -108,7 +108,7 @@ modified: 2026-12-01
 
 必須ではありません。交通カードは空港でも買えるので、事前予約はしなくても大丈夫です。着いてすぐ受け取りたい方は:
 
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="" width="499" height="316" loading="lazy" decoding="async"><p><b>T-moneyカード</b>を空港で受け取り。チャージは駅で現金です。 <span class="tr-credit">写真: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), ウィキメディア・コモンズ</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="T-money交通カード" width="499" height="316" loading="lazy" decoding="async"><p><b>T-moneyカード</b>を空港で受け取り。チャージは駅で現金です。 <span class="tr-credit">写真: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), ウィキメディア・コモンズ</span></p></div>
 
 {{aff:klook_tmoney|T-moneyカードを予約して空港で受け取る}}
 

@@ -108,7 +108,7 @@ No extra gate. Follow the signs with the next line's number. Up to 4 transfers (
 
 Not required: the airport shops sell transport cards, so pre-ordering is optional. If you want one waiting for you when you land:
 
-<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="" width="499" height="316" loading="lazy" decoding="async"><p><b>A T-money card</b>, ready to pick up at the airport. You still top it up with cash at a station. <span class="tr-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), Wikimedia Commons</span></p></div>
+<div class="tr-buy"><img src="/static/photo/tmoney-card.webp" alt="A T-money transit card" width="499" height="316" loading="lazy" decoding="async"><p><b>A T-money card</b>, ready to pick up at the airport. You still top it up with cash at a station. <span class="tr-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:T-money_card.jpg" rel="noopener" target="_blank">zisk</a>, Public domain (PD-self: released by the author), Wikimedia Commons</span></p></div>
 
 {{aff:klook_tmoney|Pre-order a T-money card to pick up at the airport}}
 

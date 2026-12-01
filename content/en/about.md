@@ -24,7 +24,7 @@ If something on Nadri is wrong or out of date, email **gibyeol.official@gmail.co
 
 A good day out, for everyone in it. The traveller should spend less time decoding and more time enjoying. The shop, the restaurant and the neighbourhood should get visitors who arrive knowing what to expect. And the people who live here should meet guests who understand the small rules. When a guide helps all three, we think it has done its job.
 
-So we hold ourselves to a few things: say what we think, not just what exists; show where every fact came from and when we checked it; and leave out what doesn't help you, even when it would earn us money.
+So we hold ourselves to a few things: say what we think, not just what exists; show where every fact came from and when we checked it; and leave out what doesn't help you, even when it would earn us money. Where Nadri earns commission, and what that commission does not change, is set out in [how Nadri makes money](/disclosure/).
 
 Korea comes first: shopping, travel essentials, food and culture. We will announce other destinations when they are decided.
 
