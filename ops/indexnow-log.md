@@ -449,3 +449,18 @@
 
 </details>
 
+| 2026-12-01 18:46 KST | https://www.bing.com/indexnow | 9 | HTTP 200 OK, URL submitted | /ko/e-arrival-card/ /e-arrival-card/ /ja/e-arrival-card/ /zh-tw/e-arrival-card/ /zh-cn/e-arrival-card/ /ko/essentials/ /essentials/ /ja/essentials/ /zh-tw/essentials/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/ko/e-arrival-card/
+- https://nadri.net/e-arrival-card/
+- https://nadri.net/ja/e-arrival-card/
+- https://nadri.net/zh-tw/e-arrival-card/
+- https://nadri.net/zh-cn/e-arrival-card/
+- https://nadri.net/ko/essentials/
+- https://nadri.net/essentials/
+- https://nadri.net/ja/essentials/
+- https://nadri.net/zh-tw/essentials/
+
+</details>
+
