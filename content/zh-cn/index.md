@@ -11,7 +11,7 @@ modified: 2026-12-01
 
 <div class="front-side">
 
-<section class="trend-now" aria-label="排行程"><p class="tn-k">排行程</p><a class="tn-go" href="/zh-cn/plan/"><span class="tn-num">5个问题</span><span class="tn-fact">回答后就能比较3种首尔行程</span><strong class="tn-title">排我的首尔行程&nbsp;→</strong></a></section>
+<section class="trend-now" aria-label="行程规划"><p class="tn-k">行程规划</p><a class="tn-go" href="/zh-cn/plan/"><span class="tn-num">5个问题</span><span class="tn-fact">回答后就能比较3种首尔行程</span><strong class="tn-title">排我的首尔行程&nbsp;→</strong></a></section>
 
 {{trending}}
 
