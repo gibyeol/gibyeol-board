@@ -3,6 +3,7 @@ title: 指南
 description: Nadri 简体中文版指南：韩国电子入境卡、退税、Olive Young。其他指南目前是繁体中文版。
 lede: 按地区分类的旅游指南。目前是韩国，按情境整理。
 updated: 2026-12-01
+approved: 2026-12-01
 report: no
 ---
 ## 韩国旅游指南

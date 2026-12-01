@@ -4,6 +4,7 @@ description: 韩国电子入境卡免费，抵达前 3 天开放，官网有简�
 lede: 免费，用手机填，抵达前 3 天开放。先填好，到了入境审查柜台，审查官的屏幕上已经有你的信息。
 section: essentials
 updated: 2026-12-01
+approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#我要填吗"><i class="ic ic-circle-help" aria-hidden="true"></i>我要填吗？</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">去官网填 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
 

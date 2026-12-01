@@ -4,6 +4,7 @@ description: 门店种类、找最近的门店、明洞和圣水大型店怎么�
 lede: 韩国最大的美妆药妆连锁。带护照正本，很多门店结账时就直接扣税。记住顺序，哪一家都一样好逛。
 section: oy
 updated: 2026-12-01
+approved: 2026-12-01
 disclosure: yes
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>怎么结账</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找最近的门店</a><a hreflang="zh-Hant" class="tr-btn" href="/zh-tw/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>下次特卖（繁体中文版）</a></div>

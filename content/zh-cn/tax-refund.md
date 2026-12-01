@@ -4,6 +4,7 @@ description: 韩国退税：在提供即时退税的店家结账时出示护照�
 lede: 在韩国旅行时，10% 增值税的一部分在结账时就直接扣掉。出示护照就好。大笔消费则拿退税单，到机场领回。
 section: tax
 updated: 2026-12-01
+approved: 2026-12-01
 disclosure: yes
 ---
 <div class="tr-cta"><a class="tr-btn" href="#我可以退税吗"><i class="ic ic-circle-help" aria-hidden="true"></i>我可以退税吗？</a><a class="tr-btn go" href="#在收银台退税"><i class="ic ic-receipt" aria-hidden="true"></i>怎么退</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>在机场</a></div>

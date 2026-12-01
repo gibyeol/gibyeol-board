@@ -2,6 +2,7 @@
 title: Nadri 的收入来源
 description: Nadri 的联盟营销合作与广告，以及它们会与不会如何影响我们的推荐。
 updated: 2026-12-01
+approved: 2026-12-01
 ---
 ## 联盟营销链接
 
