@@ -351,3 +351,45 @@
 
 </details>
 
+| 2026-12-01 14:41 KST | https://www.bing.com/indexnow | 36 | HTTP 200 OK, URL submitted | /about/ /airport-to-seoul/ /first-trip/ /getting-around/ /palaces/ /privacy/ /seoul-areas/ /seoul-subway/ /winter/ /ja/about/ /ja/airport-to-seoul/ /ja/first-trip/ /ja/getting-around/ /ja/palaces/ /ja/privacy/ /ja/seoul-areas/ /ja/seoul-subway/ /ja/winter/ /ko/about/ /ko/airport-to-seoul/ /ko/first-trip/ /ko/getting-around/ /ko/palaces/ /ko/privacy/ /ko/seoul-areas/ /ko/seoul-subway/ /ko/winter/ /zh-tw/about/ /zh-tw/airport-to-seoul/ /zh-tw/first-trip/ /zh-tw/getting-around/ /zh-tw/palaces/ /zh-tw/privacy/ /zh-tw/seoul-areas/ /zh-tw/seoul-subway/ /zh-tw/winter/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/about/
+- https://nadri.net/airport-to-seoul/
+- https://nadri.net/first-trip/
+- https://nadri.net/getting-around/
+- https://nadri.net/palaces/
+- https://nadri.net/privacy/
+- https://nadri.net/seoul-areas/
+- https://nadri.net/seoul-subway/
+- https://nadri.net/winter/
+- https://nadri.net/ja/about/
+- https://nadri.net/ja/airport-to-seoul/
+- https://nadri.net/ja/first-trip/
+- https://nadri.net/ja/getting-around/
+- https://nadri.net/ja/palaces/
+- https://nadri.net/ja/privacy/
+- https://nadri.net/ja/seoul-areas/
+- https://nadri.net/ja/seoul-subway/
+- https://nadri.net/ja/winter/
+- https://nadri.net/ko/about/
+- https://nadri.net/ko/airport-to-seoul/
+- https://nadri.net/ko/first-trip/
+- https://nadri.net/ko/getting-around/
+- https://nadri.net/ko/palaces/
+- https://nadri.net/ko/privacy/
+- https://nadri.net/ko/seoul-areas/
+- https://nadri.net/ko/seoul-subway/
+- https://nadri.net/ko/winter/
+- https://nadri.net/zh-tw/about/
+- https://nadri.net/zh-tw/airport-to-seoul/
+- https://nadri.net/zh-tw/first-trip/
+- https://nadri.net/zh-tw/getting-around/
+- https://nadri.net/zh-tw/palaces/
+- https://nadri.net/zh-tw/privacy/
+- https://nadri.net/zh-tw/seoul-areas/
+- https://nadri.net/zh-tw/seoul-subway/
+- https://nadri.net/zh-tw/winter/
+
+</details>
+
