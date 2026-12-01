@@ -57,6 +57,37 @@
 
 2차에 받았지만 쓰지 않은 것: 신세계그룹 뉴스룸 '이마트, 크리스마스 장식용품 최대 60% 할인'(**2020-12-13** 글, ssg-emart-60.txt) — 올해 것이 아님. 아시아경제 2026-11-06 백화점 기사(asiae-dept-foreign.txt)의 롯데 본점 지난 5년 행사 매출 증가율 — 크리스마스 품목 매출이 아니라 점포 매출이라 안 씀. 아주경제 2026-11-24 다이소 연 매출 5조 기사(ajunews-daiso.txt) — 크리스마스 품목 숫자 없음.
 
+## A3. 2026-12-01 다시 확인 (15:14~ KST, 서버 `TZ=Asia/Seoul date`)
+
+원두 "18. 가"(크리스마스 초안: 지금 검토 후 공개) [7eb4ec94#7307] 뒤 사실 갱신 하위 작업. 방법은 1·2차와 같음: 이 세션 네트워크에서 열리는 곳만 `curl`로 HTML을 받아 글자 그대로 읽음(헤드리스·내부 API 안 씀). 받은 원문 텍스트는 작업 공간 `scratchpad/xmas-raw-1201/`에만 있음(wondu-archive에는 아직 안 넣음 — 기사 저작권 때문에 공개 저장소에는 안 넣음). 아래 인용 34개를 그 텍스트와 기계 대조 → 불일치 0.
+
+| # | 출처 (id) | 날짜 | 가져온 것 (원문 그대로) | 원문 파일 | 페이지 위치 |
+|---|---|---|---|---|---|
+| S39 | VISIT SEOUL '2026 Gwanghwamun Market' https://english.visitseoul.net/eventsx/2026GwanghwamunMarket/ENP0rc1ic (visitseoul-gwm) | 12/1 다시 확인 | S6과 같음: "Dec 11, 2026 ~ Jan 10, 2027" / "Sunday - Thursday 17:30~22:00, Friday - Saturday 17:30~22:30" / "Free admission" / "Subway Line 5 Gwanghwamun Station Exit 9, 181m" / "Now in its fifth year"(올해 5년째) / Venue "Gwanghwamun Square and Sejongno Park area"(광화문광장·세종로공원 일대) | vs-gwm.txt | 마켓 표 광화문 줄(바뀐 것 없음), '광화문 마켓 5년째' 출처 표기 |
+| S40 | VISIT SEOUL 'Lotte World Mall' https://english.visitseoul.net/shopping/Second-Lotte-World/ENP015859 (vs-lwmall) | 수정일 2026-11-25 · 12/1 확인 | "Subway Lines 2/8  Jamsil Station  Exit 11,  84m"(2·8호선 잠실역 11번 출구 84m) — **롯데월드몰 주소(올림픽로 300) 기준**. 월드파크 잔디광장 이름은 이 페이지에 없음 | vs-lwmall.txt | 마켓 표 롯데 줄 '가는 길' |
+| S41 | VISIT SEOUL 'Ttukseom Hangang Park' https://english.visitseoul.net/nature/TtukseomHangngRiverpark_/43798 (vs-ttuk) | 수정일 2026-10-26 · 12/1 확인 | "Subway Line 7  Jayang Station  Exit 2,  438m"(7호선 자양역 2번 출구 438m) — 공원 주소(강변북로 139) 기준 | vs-ttuk.txt | 마켓 표 한강 줄 |
+| S42 | 서울문화포털 서울축제 '2026 로맨틱한강 크리스마스 마켓' https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415 (seoul-festa-hangang) | 12/1 확인 | 기간 "2026-12-24 ~ 2026-12-27" / 장소 "뚝섬한강공원 청담대교 하부 및 한강플플 1층". **운영 시간은 이 페이지에 없음**. 같은 포털 검색('크리스마스')에 2026년 마켓은 이것과 광화문 마켓뿐(나머지는 용산 크리스마스 아틀리에 12/11~20, 서울시향 별마당 공연 12/12 — 마켓 아님) | fs415.txt, fsearch.txt | 마켓 표 한강 줄 |
+| S43 | 한강공원(미래한강본부) '한강페스티벌 겨울' https://hangang.seoul.go.kr/www/contents/816.do?mid=733 | 수정일 2026-11-27 · 12/1 확인 | 로맨틱 한강 크리스마스 마켓 "축제기간 : 매년 12월", "60개 선물상점, 12m 대형트리, 푸드트럭 …" — **연도 구분 없는 일반 소개라 2026년 내용으로 쓰지 않음**. 2026 시간 없음. 공식 누리집 링크 hangangchristmas.co.kr는 이 세션에서 안 열림 | hg-816.txt | 안 씀(확인용) |
+| S44 | 신세계그룹 뉴스룸(신세계백화점 보도자료) '명동 밤하늘에 소원을…신세계百, 크리스마스 영상 6일 공개' https://www.shinsegaegroupnewsroom.com/shinsegae-christmas-reveals-landmark-square/ (ssg-dept-square) | 2026-11-05 | "지난달 30일 문을 연 강남점(12월 28일까지)에 이어 대전신세계 Art & Science(11월 13일~12월 29일), 본점(11월 24일~12월 31일), 센텀시티(11월 27일~12월 30일)에서 차례로 열린다" / 미디어파사드 "내년 1월 31일까지 매일 오후 5시부터 자정까지". **층·시간은 없음** | ssg-square.txt | 마켓 표 신세계 줄(끝나는 날 채움) |
+| S45 | 신세계그룹 뉴스룸(스타벅스 보도자료) '매장에 뜬 빨간 리본! 스타벅스, 헬로키티와 크리스마스 프로모션' https://www.shinsegaegroupnewsroom.com/starbucks-x-hello-kitty-christmas-promotion/ | 2026-11-16 | "오는 19일 머그, 텀블러, 트리 등 10종이 출시되며, 내달 2일에는 머그, 토트백 등 12종이 추가 출시될 예정이다. 해당 굿즈는 전국 매장과 스타벅스 앱, 온라인 스토어 등에서 만나볼 수 있다" | ssg-sbux-kitty.txt | '선물' 더 보기 캐릭터 굿즈 |
+| S46 | 신세계그룹 뉴스룸(스타벅스 보도자료) '스타벅스, 크리스마스 홀케이크 사전 예약 진행' https://www.shinsegaegroupnewsroom.com/starbucks-opens-christmas-cake-pre-orders/ | 2026-11-16 | "홀케이크 사전예약은 12월 11일까지 사이렌 오더를 통해 간편하게 가능하며, 케이크 수령은 12월 19일부터 12월 27일까지 예약 시 지정한 매장을 방문하면 된다". 값은 이 글에 없음. '리워드 회원 11월 26일까지 10% 할인'은 끝나서 안 씀 | ssg-sbux-cake.txt | 케이크 표 스타벅스 줄 |
+| S47 | VISIT SEOUL 'Korea Christmas Festival' https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55 | 12/1 확인 | "Nov 16, 2026 ~ Dec 31, 2026" / Venue "Seoul Plaza, Deoksugung Palace and Jeongdong-gil area" / "The tree is at its most beautiful once it is lit after sunset, so visit Seoul Plaza in the evening" / "Subway Line 1/2 City Hall Station Exit 5, 89m". 행사 내용 중 "Plans include …"(계획)과 "Last year, the 20m-tall tree …"(지난해)는 안 씀. 서울문화포털 이름 '2026 대한민국 성탄축제 [성탄트리 점등식]'(11/16, 서울광장) | vs-kcf.txt, fs415.txt | '사지 않아도 볼 것' |
+| S48 | VISIT SEOUL '2026 Gangnam Eyes Media Winter Festa' https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9 | 12/1 확인 | "Dec 03, 2026 ~ Dec 27, 2026" / "Plaza around the World Trade Center Seoul digital media area, Samseong Station Exit 5" / "12:00 ~ 22:00" / "media shows … run 14 times a day" / "Free admission (food trucks charged separately)" / "Subway Line 2 Samseong Station Exit 5". 12/24 사일런트 디스코는 "(tentative)"(잠정)이라 안 씀 | vs-gangnam.txt | '사지 않아도 볼 것' |
+| S49 | 헤럴드경제 롯데 잠실(herald-lotte) https://biz.heraldcorp.com/article/10942206 | 2026-11-19 · 12/1 다시 받음 | "이달 말까지 이용할 수 있는 주말 패스트패스 입장권은 30분 만에 매진됐다" / "첫 주말인 22일까지 방문객이 4만명을 넘을 것으로 추산했다". 12월 입장권 예약 일정은 이 기사·재게재(10943937)·전자신문 11/19(etnews 20261119000098) 어디에도 없음 | herald-lotte.txt, herald-lotte2.txt, etnews-1119.txt | 롯데 줄 '12월분 예약 일정은 연 출처에 없음', '왜 뜨나요' 4만 명 문장 |
+| S50 | 코리아헤럴드 호텔 케이크 https://www.koreaherald.com/article/10942858 | 2026-11-21 · 12/1 다시 받음 | 풀만 "promotional benefits available for reservations made by Nov. 30"(11/30까지 예약 혜택 → 끝남) / 반얀트리 "Reservations begin Dec. 1"(12/1 예약 시작 = 오늘) | kh-cake.txt | 케이크 표 풀만 줄 |
+| S51 | 신세계그룹 뉴스룸 이마트(ssg-emart)·까사미아(ssg-casamia) | 12/1 다시 받음 | 이마트 "11월 26일부터 12월 2일까지"(그대로), 트레이더스 "오는 29일(일)까지 삼성카드"(→ 끝남). 까사미아 "11월 23일부터 12월 24일까지"(그대로). 이마트 11/27자 같은 내용 재게재 https://www.shinsegaegroupnewsroom.com/e-mart-offers-discounts-on-trees-and-decorations/ (새 숫자 없음) | ssg-emart-now.txt, ssg-emart-old.txt, ssg-casamia-now.txt | 띠·상품 줄·할인 팁 |
+| S52 | VISIT SEOUL 'Namdaemun Market'(vs-namdaemun) | 수정일 2026-11-20 · 12/1 다시 확인 | "Holidays sunday" / "Days of Operation Mon–Sat" / "Subway Line 4, Hoehyeon Station, Exit 7,  17m" (그대로). 조화 상가 동·층은 없음. 남대문시장 공식 누리집(namdaemunmarket.co.kr)은 이 세션에서 안 열림 | vs-ndm.txt | 마켓 표 남대문 줄(바뀐 것 없음) |
+
+### 12/1에 뺀 것·끝남 처리 (데이터 파일 `ended`에 기록, 화면에는 안 나옴)
+- 띠: 11번가 '미리 만나는 크리스마스' 최대 20%(~11/29, S22) — 끝남.
+- 상품 줄: 트레이더스 LED 와이어전구(1000구) 49,800원(삼성카드 결제 시 ~11/29, S20) — 끝남.
+- 코어 할인 팁의 "트레이더스는 삼성카드로 결제(~11/29)" — 뺌.
+- 케이크 표 풀만 "11/30까지 예약하면 혜택" → "11/30까지였던 예약 혜택은 끝남".
+- 마켓 표 롯데 "11월 주말분 매진"은 사실 그대로 두되 "12월분 예약 일정은 연 출처에 없음"을 붙임.
+
+### 12/1에 못 연 곳 (프록시 거부 = curl 000 또는 WebFetch 이름 풀이 실패, 우회 안 함)
+다이소 공식(daiso.co.kr — S1 76개 숫자는 11/27 확인 그대로), 코리아타임스(세종 마켓·남대문·DDP·별마당 — 11/27 확인 그대로), 서울시 미디어허브·seoul.go.kr·culture.seoul.go.kr, 롯데쇼핑(lotteshopping.com, 공식 크리스마스 마켓 페이지 포함), 신세계백화점(shinsegae.com), 한강 크리스마스마켓 누리집(hangangchristmas.co.kr), 남대문시장 누리집, 네이버 블로그, 비즈워치, 브릿지경제(viva100)·테크M·세계일보·아주경제·이데일리·서울경제(이번엔 000 — 11/27 원문은 보관소에 있음), 연합·뉴시스·한경·매경 등. 검색 요약에 보인 '롯데 2차 입장권 11/21·3차 12/8 판매' 같은 말은 원문을 못 열어 쓰지 않음.
+
 ## B. 못 연 출처 · 확인 결과 (2차 반영, 2026-11-27 01:4x KST)
 
 우회하지 않았다(프록시 거부 = curl HTTP 000, 사이트 자체 거부 = 403 등). 검색 결과 요약에 보인 숫자는 원문을 열기 전에는 쓰지 않는다.
@@ -75,8 +106,8 @@
 |---|---|---|
 | 올해 크리스마스 상품 **판매 순위**(몇 위) | 연 출처 중 순위를 낸 곳 없음. 다이소몰 랭킹 `/ds/rank/C105`·크리스마스 마켓 `/ds/diy/C109`는 스크립트로만 그려짐(1차 확인) | 원두 휴대폰 화면(경량 패딩 때처럼) — 원두 결정 필요 |
 | 크리스마스 **할인 코드** | 연 공식 발표·기사 0개. 있는 건 조건부 할인(이마트 신세계포인트 적립, 트레이더스 삼성카드) | 각 앱 쿠폰함은 로그인 화면이라 이 세션에서 확인 불가 |
-| 롯데 잠실 마켓 가장 가까운 역·출구 | 연 기사(S26·S27·S28·S31)에 역·출구 없음. 롯데 공식(lotteshopping.com)은 이 세션에서 안 열림(000) | 롯데 공식 안내 또는 VISIT SEOUL 롯데월드타워 페이지(english.visitseoul.net, 이번엔 안 열림) |
-| 한강 크리스마스마켓 시간·출구 | 서울시 11/25(S5)·아주경제·아시아경제 모두 시간 없음 | 서울시 후속 발표 |
+| 롯데 잠실 마켓 가장 가까운 역·출구 | 12/1: VISIT SEOUL 롯데월드몰 페이지(S40)에 "잠실역 11번 출구 84m"(몰 기준) → 그 꼴로 씀. 월드파크 잔디광장 기준 출구는 여전히 없음. 롯데 공식(lotteshopping.com)은 12/1에도 안 열림 | 롯데 공식 안내 |
+| 한강 크리스마스마켓 시간·출구 | 12/1: 자리(청담대교 아래·한강플플 1층, S42)와 공원 기준 역·출구(자양역 2번 출구 438m, S41)는 채움. **시간은 여전히 없음**(S42·S43) | 서울시 후속 발표 / hangangchristmas.co.kr(이 세션에서 안 열림) |
 | 남대문 조화 상가 동·층 | 코리아타임스(S9) "꽃시장(E동 3층)에서 몇 블록" 뿐. 이데일리 사진 기사 4건 열어 봄 → 상가 이름 없음(보관 안 함) | 남대문시장 공식 안내도(미확인) |
 | 호텔 케이크 예약 링크 | 호텔 사이트(포시즌스·힐튼·반얀트리·아코르·하얏트·메리어트, 첫 화면 주소로 시험) 모두 000 | 원두 허용 또는 그대로 '각 호텔 앱' 안내 |
 | 이마트·11번가·까사미아·더현대·롯데 공식 상품 페이지 | 모두 000 → 상품 링크는 보도자료·기사로 연결함 | 허용 시 공식 판매 페이지로 교체 |
@@ -87,6 +118,9 @@
 | 위키미디어 공용 사진 추가 | 이번엔 시도 안 함(사진 범위 밖) | — |
 
 ## C. 상황판(data/deals.json)과 어긋나는 점 — 고치지 않음(라이브 데이터라서), 원두 확인 필요
+
+- **12/1 확인(content/christmas-2026-12-01 브랜치의 data/deals.json, 고치지 않음):** 아래 두 줄은 이미 `confirmed`로 바뀌어 있음 — `seoul-winter-market-2026` 2026-12-11~2027-01-10, `ttukseom-xmas` 2026-12-24~12-27(서울시 11/25 근거). 남은 차이: ① `ttukseom-xmas` 한국어 메모 "시간·출구는 아직 발표 전" → 출구는 공원 기준 "7호선 자양역 2번 출구 438m"(S41), 자리는 "청담대교 아래·한강플플 1층"(S42)로 채울 수 있음(시간은 여전히 발표 전). ② `lotte-jamsil-xmas-2026` 메모에 역·출구 없음 → "2·8호선 잠실역 11번 출구 84m(롯데월드몰 기준, VISIT SEOUL)"를 더할 수 있음. ③ `emart-xmas-2026`는 12/2에 끝남(끝난 뒤 자동 숨김 여부는 사이트 동작 — 이 작업에서 확인 안 함). ④ 맨 위 `checked`가 2026-11-24. 상황판에 없는 크리스마스 항목: 신세계 홀리데이 마켓(본점 ~12/31·강남점 ~12/28, S44), 스타벅스 홀케이크 사전예약(~12/11, S46).
+- (아래는 2026-11-27 기록, 12/1 기준 위 두 줄은 이미 반영됨)
 
 - `seoul-winter-market-2026`: 상황판은 2026-12-12~12-31 `expected`(작년 기준). 서울시 11/25 발표(S5)·VISIT SEOUL(S6)은 **12/11~2027-01-10**. → 확정으로 바꿀 근거 있음.
 - `ttukseom-xmas`: 상황판은 블로그 한 곳 근거 `expected`. 서울시 11/25 발표(S5)에 "로맨틱 한강 크리스마스마켓 (12.24.~12.27.)" → 확정 근거 있음.
