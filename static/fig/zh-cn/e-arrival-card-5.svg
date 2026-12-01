@@ -4,12 +4,12 @@
 <rect x="16" y="54" width="368" height="134" rx="10" fill="#e9e2d3" stroke="#e9e2d3" stroke-width="1"/>
 <text x="30" y="88" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">K-ETA</text>
 <text x="30" y="112" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">电子旅行许可</text>
-<text x="30" y="134" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">1 万韩元,出发前申请</text>
-<text x="30" y="156" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">台湾等 22 个国家和地区</text>
+<text x="30" y="134" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">1 万韩元，出发前申请</text>
+<text x="30" y="156" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">美国、日本等 22 个国家和地区</text>
 <text x="30" y="178" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">免申请到 2027 年 12 月 31 日</text>
 <rect x="16" y="198" width="368" height="90" rx="10" fill="#ffffff" stroke="#b8392f" stroke-width="2"/>
 <text x="30" y="232" font-size="17" font-weight="700" fill="#b8392f" text-anchor="start">电子入境卡</text>
 <text x="30" y="256" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">取代纸本入境卡</text>
-<text x="30" y="278" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">免费,抵达前 3 天内填</text>
+<text x="30" y="278" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">免费，抵达前 3 天内填</text>
 <text x="16" y="320" font-size="16" font-weight="700" fill="#16151a" text-anchor="start">持有效 K-ETA 就不用填入境卡。</text>
 </svg>

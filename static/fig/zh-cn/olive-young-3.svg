@@ -10,8 +10,8 @@
 <text x="28" y="146" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">价格</text>
 <rect x="100" y="134" width="110" height="16" rx="3" fill="#e9e2d3" stroke="none" stroke-width="0"/>
 <rect x="104" y="62" width="270" height="56" rx="8" fill="none" stroke="#b8392f" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="20" y="206" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">适用哪一件、哪一组?</text>
+<text x="20" y="206" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">适用哪一件、哪一组？</text>
 <text x="20" y="228" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">看这里确认</text>
-<text x="20" y="264" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">1+1:买一送一</text>
-<text x="20" y="286" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">2+1:买二送一</text>
+<text x="20" y="264" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">1+1：买一送一</text>
+<text x="20" y="286" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">2+1：买二送一</text>
 </svg>
