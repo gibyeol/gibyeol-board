@@ -7,6 +7,7 @@ lede: Eat by situation, not by bucket list: kimbap or a stew for a quick lunch, 
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## A BBQ evening
 

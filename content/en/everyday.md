@@ -6,6 +6,7 @@ lede: Korea is easy on first-timers: no tipping, eating alone is normal, and cri
 section: essentials
 updated: 2026-11-26
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## A dinner on your own
 

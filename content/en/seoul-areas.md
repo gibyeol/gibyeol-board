@@ -6,6 +6,7 @@ lede: For most first trips, stay in Myeongdong, Hongdae or by Seoul Station. All
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## Arrival day and the last morning
 

@@ -3,6 +3,7 @@ title: 隐私权
 description: 你访问时，Nadri 及其使用的服务会搜集哪些数据。
 updated: 2026-12-01
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## Nadri 搜集的数据
 

@@ -6,6 +6,7 @@ lede: Plan four days as two full days and two half-days, and give each full day 
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## The day this plan is built around
 

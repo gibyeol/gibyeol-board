@@ -6,6 +6,7 @@ lede: Puffers have gotten lighter. See it in numbers, plus size, color and label
 section: shopping
 updated: 2026-11-27
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 <link rel="stylesheet" href="/static/proto.css">
 

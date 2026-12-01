@@ -8,6 +8,7 @@ section: shopping
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-map-pin" aria-hidden="true"></i>Where to go</a><a class="tr-btn" href="#pay"><i class="ic ic-receipt" aria-hidden="true"></i>Paying, tax-free</a></div>
 

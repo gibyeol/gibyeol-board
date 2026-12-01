@@ -7,6 +7,7 @@ section: tax
 updated: 2026-11-26
 disclosure: yes
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 <div class="tr-cta"><a class="tr-btn" href="#나도-대상일까"><i class="ic ic-circle-help" aria-hidden="true"></i>나도 대상일까?</a><a class="tr-btn go" href="#계산대에서-받기"><i class="ic ic-receipt" aria-hidden="true"></i>받는 방법</a><a class="tr-btn" href="#airport"><i class="ic ic-plane" aria-hidden="true"></i>공항에서</a></div>
 

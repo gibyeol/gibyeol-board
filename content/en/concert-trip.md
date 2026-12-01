@@ -6,6 +6,7 @@ lede: Buy only on the global site the agency names, in your passport name, and n
 section: seoul
 updated: 2026-11-26
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 ## The one-line judgment
 
