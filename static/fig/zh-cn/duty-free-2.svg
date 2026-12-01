@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 406" role="img" aria-label="仁川机场提货处" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>仁川机场提货处</title>
+<rect width="400" height="406" fill="#f4f0e6"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#16151a" text-anchor="start">仁川机场提货处</text>
+<rect x="16" y="54" width="368" height="66" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<rect x="16" y="54" width="10" height="66" rx="3" fill="#16151a" stroke="none" stroke-width="0"/>
+<text x="40" y="81" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">第1航站楼西侧・4楼</text>
+<text x="40" y="105" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">43号登机门对面</text>
+<rect x="16" y="128" width="368" height="66" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<rect x="16" y="128" width="10" height="66" rx="3" fill="#16151a" stroke="none" stroke-width="0"/>
+<text x="40" y="155" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">第1航站楼登机楼・4楼</text>
+<text x="40" y="179" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">119号登机门附近，搭摆渡列车</text>
+<rect x="16" y="202" width="368" height="66" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<rect x="16" y="202" width="10" height="66" rx="3" fill="#b8392f" stroke="none" stroke-width="0"/>
+<text x="40" y="229" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">第2航站楼西侧・2楼</text>
+<text x="40" y="253" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">225号登机门附近，自动扶梯下楼</text>
+<rect x="16" y="276" width="368" height="66" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<rect x="16" y="276" width="10" height="66" rx="3" fill="#b8392f" stroke="none" stroke-width="0"/>
+<text x="40" y="303" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">第2航站楼东侧・2楼</text>
+<text x="40" y="327" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">往274号登机门，自动扶梯下楼</text>
+<text x="20" y="366" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">去哪个提货处，看提货单。</text>
+<text x="20" y="388" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">现代：至少起飞前1小时到</text>
+</svg>

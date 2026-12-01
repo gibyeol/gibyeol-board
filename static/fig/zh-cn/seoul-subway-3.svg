@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 630" role="img" aria-label="交通卡 vs 单程票（成人）" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>交通卡 vs 单程票（成人）</title>
+<rect width="400" height="630" rx="16" fill="#f4f0e6"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16151a"/></marker></defs>
+<text x="20" y="39" font-size="21" fill="#16151a" font-weight="bold" text-anchor="start">交通卡 vs 单程票（成人）</text>
+<rect x="16" y="61" width="368" height="551" rx="12" fill="#ffffff" stroke="#c9c1b2" stroke-width="2"/>
+<rect x="16" y="62" width="184" height="549" fill="#e9e2d3"/>
+<text x="108" y="89" font-size="17" fill="#b8392f" font-weight="bold" text-anchor="middle">T-money・</text>
+<text x="108" y="112" font-size="17" fill="#b8392f" font-weight="bold" text-anchor="middle">WOWPASS</text>
+<text x="292" y="89" font-size="17" fill="#5f5b55" font-weight="bold" text-anchor="middle">单程票</text>
+<line x1="16" y1="129" x2="384" y2="129" stroke="#c9c1b2" stroke-width="2"/>
+<text x="28" y="155" font-size="16" fill="#5f5b55" font-weight="bold" text-anchor="start">基本票价（10公里）</text>
+<text x="108" y="182" font-size="17" fill="#16151a" font-weight="bold" text-anchor="middle">1,550韩元</text>
+<text x="292" y="182" font-size="17" fill="#16151a" font-weight="bold" text-anchor="middle">1,650韩元</text>
+<line x1="16" y1="200" x2="384" y2="200" stroke="#c9c1b2" stroke-width="2"/>
+<text x="28" y="226" font-size="16" fill="#5f5b55" font-weight="bold" text-anchor="start">押金</text>
+<text x="108" y="252" font-size="16" fill="#16151a" text-anchor="middle">—</text>
+<text x="292" y="252" font-size="16" fill="#16151a" text-anchor="middle">500韩元，</text>
+<text x="292" y="274" font-size="16" fill="#16151a" text-anchor="middle">出站退还</text>
+<line x1="16" y1="292" x2="384" y2="292" stroke="#c9c1b2" stroke-width="2"/>
+<text x="28" y="318" font-size="16" fill="#5f5b55" font-weight="bold" text-anchor="start">公交车换乘优惠</text>
+<text x="108" y="344" font-size="16" fill="#16151a" text-anchor="middle">有</text>
+<text x="108" y="366" font-size="16" fill="#16151a" text-anchor="middle">（30分钟内）</text>
+<text x="292" y="344" font-size="16" fill="#16151a" text-anchor="middle">没有</text>
+<line x1="16" y1="384" x2="384" y2="384" stroke="#c9c1b2" stroke-width="2"/>
+<text x="28" y="410" font-size="16" fill="#5f5b55" font-weight="bold" text-anchor="start">可搭乘范围</text>
+<text x="108" y="436" font-size="16" fill="#16151a" text-anchor="middle">地铁、公交车</text>
+<text x="292" y="436" font-size="16" fill="#16151a" text-anchor="middle">只限首都圈</text>
+<text x="292" y="458" font-size="16" fill="#16151a" text-anchor="middle">铁路</text>
+<line x1="16" y1="476" x2="384" y2="476" stroke="#c9c1b2" stroke-width="2"/>
+<text x="28" y="502" font-size="16" fill="#5f5b55" font-weight="bold" text-anchor="start">充值</text>
+<text x="108" y="528" font-size="16" fill="#16151a" text-anchor="middle">车站充值机</text>
+<text x="108" y="550" font-size="16" fill="#16151a" text-anchor="middle">付现金</text>
+<text x="108" y="572" font-size="16" fill="#5f5b55" text-anchor="middle">（WOWPASS</text>
+<text x="108" y="594" font-size="16" fill="#5f5b55" text-anchor="middle">也可用App）</text>
+<text x="292" y="528" font-size="16" fill="#16151a" text-anchor="middle">每趟</text>
+<text x="292" y="550" font-size="16" fill="#16151a" text-anchor="middle">重新购买</text>
+<rect x="16" y="61" width="368" height="551" rx="12" fill="none" stroke="#c9c1b2" stroke-width="2"/>
+</svg>

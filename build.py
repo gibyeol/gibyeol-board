@@ -503,7 +503,7 @@ def trending(lang):
         if not t or (lang, slug) not in PAGES:
             continue
         title = PAGES[(lang, slug)][0].get("title", slug)
-        src = f'{DEAL_UI[lang]["source"]}: {html.escape(t["source"])}'
+        src = f'{DEAL_UI[lang]["source"]}{"：" if lang == "zh-cn" else ": "}{html.escape(t["source"])}'
         if it.get("source_url"):
             src = f'<a href="{html.escape(it["source_url"])}" rel="noopener" target="_blank">{src}</a>'
         out.append(f'<section class="trend-now" aria-label="{html.escape(t["label"])}"><p class="tn-k">{html.escape(t["label"])}</p>'

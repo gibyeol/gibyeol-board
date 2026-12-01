@@ -7,7 +7,7 @@ updated: 2026-12-01
 approved: 2026-12-01
 disclosure: yes
 ---
-<div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>怎么结账</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找最近的门店</a><a hreflang="zh-Hant" class="tr-btn" href="/zh-tw/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>下次特卖（繁体中文版）</a></div>
+<div class="tr-cta"><a class="tr-btn go" href="#pay"><i class="ic ic-credit-card" aria-hidden="true"></i>怎么结账</a><a class="tr-btn" href="#find"><i class="ic ic-map-pin" aria-hidden="true"></i>找最近的门店</a><a class="tr-btn" href="/zh-cn/deals/"><i class="ic ic-calendar-days" aria-hidden="true"></i>下次特卖</a></div>
 
 <figure class="tr-hero acc-hero"><img src="/static/photo/olive-young-1.webp" alt="夜晚的 Olive Young 门店入口,招牌写着 Olive Young Health and Beauty Store" width="780" height="500"><figcaption><b>Olive Young</b>，韩国最大的美妆药妆连锁。看到这个招牌，照这页的顺序走就好。<span class="tr-credit">照片：Pkccccj,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">CC BY-SA 4.0</a>，来自<a href="https://commons.wikimedia.org/wiki/File:OliveYoung_store.png" rel="noopener" target="_blank">维基共享资源</a>（自动调整亮度）。照片说明没有写是哪家分店。</span></figcaption></figure>
 
@@ -25,7 +25,7 @@ disclosure: yes
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-smartphone" aria-hidden="true"></i>在地图 App 搜索「올리브영」</h3>
 
-<ol class="steps"><li>打开 NAVER 地图或 KakaoMap。NAVER 地图有英文、日文、中文，KakaoMap 有英文。第一次用的话先看<a hreflang="zh-Hant" href="/zh-tw/seoul-subway/#map-app">首尔地铁 第1步：地图 App 怎么用（繁体中文版）</a>。</li><li>在搜索栏输入<b>올리브영</b>（或 Olive Young）。你附近的门店会以图钉显示在地图上。</li><li>看店名最后面。名字有 <b>Town(타운)</b>的（例如明洞 Town、弘大 Town）就是大型店。</li></ol>
+<ol class="steps"><li>打开 NAVER 地图或 KakaoMap。NAVER 地图有英文、日文、中文，KakaoMap 有英文。第一次用的话先看<a href="/zh-cn/seoul-subway/#map-app">首尔地铁 第1步：地图 App 怎么用</a>。</li><li>在搜索栏输入<b>올리브영</b>（或 Olive Young）。你附近的门店会以图钉显示在地图上。</li><li>看店名最后面。名字有 <b>Town(타운)</b>的（例如明洞 Town、弘大 Town）就是大型店。</li></ol>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-clock" aria-hidden="true"></i>确认营业时间</h3>
 
@@ -33,7 +33,7 @@ disclosure: yes
 
 <h3 class="tr-step"><span class="n">3</span><i class="ic ic-route" aria-hidden="true"></i>开始导航</h3>
 
-<ol class="steps"><li>在门店信息按路线（길찾기），设为目的地。出发地是你的位置。</li><li>搭地铁的话，App 会显示要下车的站和<b>出口号码</b>。从那个出口出去，路就走对一半了。出口号码怎么看：<a hreflang="zh-Hant" href="/zh-tw/seoul-subway/">首尔地铁 第6步（繁体中文版）</a>。</li><li>出站后切换成步行，跟着箭头走。</li></ol>
+<ol class="steps"><li>在门店信息按路线（길찾기），设为目的地。出发地是你的位置。</li><li>搭地铁的话，App 会显示要下车的站和<b>出口号码</b>。从那个出口出去，路就走对一半了。出口号码怎么看：<a href="/zh-cn/seoul-subway/">首尔地铁 第6步</a>。</li><li>出站后切换成步行，跟着箭头走。</li></ol>
 
 <h2 id="go">大型店怎么走：明洞和圣水</h2>
 
@@ -61,7 +61,7 @@ disclosure: yes
 
 {{fig:olive-young-3|1+1 价签要看什么}}
 
-在门店可以先试用再选（Visit Seoul）。先确认质地和香味，再买未拆封的。试用品怎么用、标签怎么看：[韩国美妆怎么挑（繁体中文版）](/zh-tw/kbeauty-how-to-choose/)。
+在门店可以先试用再选（Visit Seoul）。先确认质地和香味，再买未拆封的。试用品怎么用、标签怎么看：[韩国美妆怎么挑](/zh-cn/kbeauty-how-to-choose/)。
 
 <h3 class="tr-step"><span class="n">4</span><i class="ic ic-circle-help" aria-hidden="true"></i>找不到就问</h3>
 
@@ -89,7 +89,7 @@ disclosure: yes
 
 <aside class="tr-note"><i class="ic ic-triangle-alert" aria-hidden="true"></i><span>不同门店的收据不能合并。每张都要满 15,000 韩元，与其三家店各买一点，不如在一家店一次买齐。</span></aside>
 
-<ul class="tr-choose"><li><i class="ic ic-credit-card" aria-hidden="true"></i><b>卡刷不过时</b><span>改用另一张卡或现金。明洞 Town 也收微信支付、支付宝等移动支付。Olive Young 也办过银联、支付宝、微信支付、WOWPASS 付款折扣。卡片和现金准备：<a hreflang="zh-Hant" href="/zh-tw/money/">换钱与付款（繁体中文版）</a>。</span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><b>单张收据 1,000,000 韩元以上</b><span>收银台不会现场扣税。先付全额、拿<strong>退税单</strong>，到市区退税柜台或机场领回。<a href="/zh-cn/tax-refund/">退税怎么办</a></span></li><li><i class="ic ic-ban" aria-hidden="true"></i><b>这趟累计超过 5,000,000 韩元</b><span>现场退税每次入境累计上限 5,000,000 韩元。之后就拿退税单，到机场领回。</span></li><li><i class="ic ic-id-card" aria-hidden="true"></i><b>没带护照时</b><span>不能现场退税。照明洞 Town 的说明，拿退税单到机场退税柜台领即可。未在韩国关税厅登录、或停留超过 6 个月的人也一样（明洞 Town FAQ）。</span></li><li><i class="ic ic-circle-x" aria-hidden="true"></i><b>不扣税的商品</b><span>卫生用品、购物袋、果干类商品不在免税范围（明洞 Town）。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-credit-card" aria-hidden="true"></i><b>卡刷不过时</b><span>改用另一张卡或现金。明洞 Town 也收微信支付、支付宝等移动支付。Olive Young 也办过银联、支付宝、微信支付、WOWPASS 付款折扣。卡片和现金准备：<a href="/zh-cn/money/">换钱与付款</a>。</span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><b>单张收据 1,000,000 韩元以上</b><span>收银台不会现场扣税。先付全额、拿<strong>退税单</strong>，到市区退税柜台或机场领回。<a href="/zh-cn/tax-refund/">退税怎么办</a></span></li><li><i class="ic ic-ban" aria-hidden="true"></i><b>这趟累计超过 5,000,000 韩元</b><span>现场退税每次入境累计上限 5,000,000 韩元。之后就拿退税单，到机场领回。</span></li><li><i class="ic ic-id-card" aria-hidden="true"></i><b>没带护照时</b><span>不能现场退税。照明洞 Town 的说明，拿退税单到机场退税柜台领即可。未在韩国关税厅登录、或停留超过 6 个月的人也一样（明洞 Town FAQ）。</span></li><li><i class="ic ic-circle-x" aria-hidden="true"></i><b>不扣税的商品</b><span>卫生用品、购物袋、果干类商品不在免税范围（明洞 Town）。</span></li></ul>
 
 <h3 class="tr-step"><span class="n">4</span><i class="ic ic-shopping-basket" aria-hidden="true"></i>购物袋和礼品包装</h3>
 
@@ -135,7 +135,7 @@ Olive Young 的折扣分两种，真正值得配合行程的只有一种。
 
 <h2 id="members">会员和优惠券</h2>
 
-<ul class="tr-choose"><li><i class="ic ic-user-check" aria-hidden="true"></i><b>韩国会员（Olive Members）</b><span>要住在韩国、有本人名义的联系电话，才能加入并使用积分。会员特价也只限韩国账号会员。</span></li><li><i class="ic ic-globe" aria-hidden="true"></i><b>旅客：Global Mall 会员</b><span>外国籍顾客请加入 Olive Young Global Mall 会员。明洞 Town 2 楼 Global Service Lounge 有新会员礼。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>给旅客的优惠：期间限定</b><span>例如 2026 年 2–3 月的银联、支付宝、微信支付付款折扣，WOWPASS 付款 9.5 折（2 月 15–22 日）。现在的活动请看<a hreflang="zh-Hant" href="/zh-tw/deals/">优惠看板（繁体中文版）</a>。在韩国使用的 Olive Young 电子礼券，2025 年起也在 Klook 等旅游平台销售。</span></li></ul>
+<ul class="tr-choose"><li><i class="ic ic-user-check" aria-hidden="true"></i><b>韩国会员（Olive Members）</b><span>要住在韩国、有本人名义的联系电话，才能加入并使用积分。会员特价也只限韩国账号会员。</span></li><li><i class="ic ic-globe" aria-hidden="true"></i><b>旅客：Global Mall 会员</b><span>外国籍顾客请加入 Olive Young Global Mall 会员。明洞 Town 2 楼 Global Service Lounge 有新会员礼。</span></li><li><i class="ic ic-tag" aria-hidden="true"></i><b>给旅客的优惠：期间限定</b><span>例如 2026 年 2–3 月的银联、支付宝、微信支付付款折扣，WOWPASS 付款 9.5 折（2 月 15–22 日）。现在的活动请看<a href="/zh-cn/deals/">优惠看板</a>。在韩国使用的 Olive Young 电子礼券，2025 年起也在 Klook 等旅游平台销售。</span></li></ul>
 
 ## 常见错误
 
@@ -147,7 +147,7 @@ Olive Young 的折扣分两种，真正值得配合行程的只有一种。
 
 <ul class="tr-next"><li><a href="https://global.oliveyoung.com" rel="noopener" target="_blank"><i class="ic ic-globe" aria-hidden="true"></i>Olive Young Global<i class="ic ic-external-link" aria-hidden="true"></i></a></li><li><a href="https://us.oliveyoung.com" rel="noopener" target="_blank"><i class="ic ic-truck" aria-hidden="true"></i>住在美国：Olive Young US<i class="ic ic-external-link" aria-hidden="true"></i></a></li></ul>
 
-想比较运费、退货和收件时的税（各地）：[在家收韩国美妆（繁体中文版）](/zh-tw/buy-from-home/)
+想比较运费、退货和收件时的税（各地）：[在家收韩国美妆](/zh-cn/buy-from-home/)
 
 {{fig:olive-young-5|回国后要回购，去哪里买}}
 
@@ -170,4 +170,4 @@ Olive Young 的折扣分两种，真正值得配合行程的只有一种。
 
 ## 接着看
 
-<ul class="tr-next"><li><a href="/zh-cn/tax-refund/"><i class="ic ic-receipt" aria-hidden="true"></i>退税：谁能退、大笔消费、机场<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a hreflang="zh-Hant" href="/zh-tw/kbeauty-how-to-choose/"><i class="ic ic-droplets" aria-hidden="true"></i>韩国美妆标签怎么看、怎么挑（繁体中文版）<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a hreflang="zh-Hant" href="/zh-tw/deals/"><i class="ic ic-tag" aria-hidden="true"></i>优惠看板：特卖日期公布就更新（繁体中文版）<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>
+<ul class="tr-next"><li><a href="/zh-cn/tax-refund/"><i class="ic ic-receipt" aria-hidden="true"></i>退税：谁能退、大笔消费、机场<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/kbeauty-how-to-choose/"><i class="ic ic-droplets" aria-hidden="true"></i>韩国美妆标签怎么看、怎么挑<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/deals/"><i class="ic ic-tag" aria-hidden="true"></i>优惠看板：特卖日期公布就更新<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>

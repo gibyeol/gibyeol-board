@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 562" role="img" aria-label="卡刷不过？" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<rect width="400" height="562" fill="#f4f0e6"/>
+<text x="16" y="40" font-size="20" font-weight="700" fill="#16151a" text-anchor="start">卡刷不过？</text>
+<text x="16" y="62" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">先找你的情况</text>
+<rect x="16" y="76" width="368" height="68" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1"/>
+<text x="30" y="110" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">出租车</text>
+<text x="30" y="134" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">k.ride App 可用海外卡</text>
+<rect x="16" y="154" width="368" height="90" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1"/>
+<text x="30" y="188" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">外卖（外卖民族）</text>
+<text x="30" y="212" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">海外卡点餐，不需韩国号码</text>
+<text x="30" y="234" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">（2026 年 7 月起）</text>
+<rect x="16" y="254" width="368" height="90" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1"/>
+<text x="30" y="288" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">Naver Map 订座、点餐</text>
+<text x="30" y="312" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">用护照验证就能用</text>
+<text x="30" y="334" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">（2026 年 6 月起）</text>
+<rect x="16" y="354" width="368" height="90" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1"/>
+<text x="30" y="388" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">地铁：气候同行卡</text>
+<text x="30" y="412" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">1~8 号线 273 站新售票机</text>
+<text x="30" y="434" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">（海外卡手续费 3.7%）</text>
+<rect x="16" y="454" width="368" height="90" rx="10" fill="#e9e2d3" stroke="#e9e2d3" stroke-width="1"/>
+<text x="30" y="488" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">其他地方</text>
+<text x="30" y="512" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">换另一个卡组织的卡，</text>
+<text x="30" y="534" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">再不行用现金</text>
+</svg>

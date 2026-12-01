@@ -200,6 +200,6 @@ approved: 2026-12-01
 
 ## 下一步
 
-<a class="eac-nextcard" href="/zh-tw/airport-to-seoul/" hreflang="zh-Hant"><img src="/static/photo/airport-1.webp" alt="仁川机场第二航站楼入境大厅" loading="lazy" decoding="async"><span><b><i class="ic ic-plane" aria-hidden="true"></i>落地后：仁川机场到首尔（繁体中文版）</b>入境审查之后要决定的，就是哪种交通工具能把你送到离住处最近的地方。</span><small>Photo: AirportTerminalGuy, CC BY 4.0, via Wikimedia Commons (modified: light auto-contrast)</small></a>
+<a class="eac-nextcard" href="/zh-cn/airport-to-seoul/"><img src="/static/photo/airport-1.webp" alt="仁川机场第二航站楼入境大厅" loading="lazy" decoding="async"><span><b><i class="ic ic-plane" aria-hidden="true"></i>落地后：仁川机场到首尔</b>入境审查之后要决定的，就是哪种交通工具能把你送到离住处最近的地方。</span><small>Photo: AirportTerminalGuy, CC BY 4.0, via Wikimedia Commons (modified: light auto-contrast)</small></a>
 
-<ul class="eac-next"><li><a href="/zh-tw/essentials/" hreflang="zh-Hant"><i class="ic ic-list-checks" aria-hidden="true"></i><span>韩国自由行准备清单：出发前其他要准备的事（繁体中文版）</span><i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>
+<ul class="eac-next"><li><a href="/zh-cn/essentials/"><i class="ic ic-list-checks" aria-hidden="true"></i><span>韩国自由行准备清单：出发前其他要准备的事</span><i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>

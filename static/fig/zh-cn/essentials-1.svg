@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 634" role="img" aria-label="第一天检查清单" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>第一天检查清单</title>
+<rect width="400" height="634" fill="#f4f0e6"/>
+<text x="20" y="42" font-size="20" font-weight="700" fill="#16151a" text-anchor="start">第一天检查清单</text>
+<rect x="16" y="60" width="368" height="34" rx="8" fill="#16151a"/>
+<text x="30" y="83" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">出发前</text>
+<text x="52" y="123" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">电子入境卡</text>
+<text x="52" y="145" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">抵达前3天内。免费</text>
+<rect x="22" y="112" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 157 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="184" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">签证或 K-ETA</text>
+<text x="52" y="206" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">中国（大陆）护照：签证；其他看名单</text>
+<rect x="22" y="173" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 218 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="245" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">网络</text>
+<text x="52" y="267" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">先装好eSIM，或机场取SIM卡</text>
+<rect x="22" y="234" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 279 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="306" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">App（用Wi-Fi下载）</text>
+<text x="52" y="328" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">NAVER 地图、Kakao T、Papago</text>
+<rect x="22" y="295" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 340 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="367" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">护照照片页</text>
+<text x="52" y="389" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">手机里存一张照片</text>
+<rect x="22" y="356" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 401 H378" stroke="#c9c1b2" stroke-width="1"/>
+<rect x="16" y="413" width="368" height="34" rx="8" fill="#16151a"/>
+<text x="30" y="436" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">在机场</text>
+<text x="52" y="476" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">打开移动网络</text>
+<rect x="22" y="465" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 488 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="515" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">交通卡</text>
+<text x="52" y="537" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">T-money、WOWPASS或机场快线卡</text>
+<rect x="22" y="504" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 549 H378" stroke="#c9c1b2" stroke-width="1"/>
+<text x="52" y="576" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">一点韩元现金</text>
+<text x="52" y="598" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">T-money充值、市场小吃</text>
+<rect x="22" y="565" width="20" height="20" rx="4" fill="#ffffff" stroke="#16151a" stroke-width="2"/>
+<path d="M22 610 H378" stroke="#c9c1b2" stroke-width="1"/>
+</svg>

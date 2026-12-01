@@ -19,8 +19,7 @@
     "zh-cn": {
       "name": "简体中文",
       "hreflang": "zh-Hans",
-      "prefix": "/zh-cn",
-      "partial": true
+      "prefix": "/zh-cn"
     },
     "ko": {
       "name": "한국어",
@@ -308,6 +307,22 @@
         [
           "/guides/",
           "指南"
+        ],
+        [
+          "/shopping/",
+          "购物"
+        ],
+        [
+          "/deals/",
+          "优惠看板"
+        ],
+        [
+          "/updates/",
+          "消息"
+        ],
+        [
+          "/name/",
+          "好玩：名字"
         ]
       ],
       "nav_label": "主菜单",

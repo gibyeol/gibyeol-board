@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 546" role="img" aria-label="从第1航站楼进首尔" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>从第1航站楼进首尔</title>
+<rect width="400" height="546" fill="#f4f0e6"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#16151a" text-anchor="start">从第1航站楼进首尔</text>
+<rect x="16" y="54" width="368" height="92" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<text x="32" y="82" font-size="18" font-weight="700" fill="#16151a" text-anchor="start">机场铁路直达车</text>
+<text x="32" y="108" font-size="18" font-weight="700" fill="#b8392f" text-anchor="start">13,000韩元</text>
+<text x="32" y="132" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">不停站到首尔站43分钟</text>
+<rect x="16" y="156" width="368" height="114" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<text x="32" y="184" font-size="18" font-weight="700" fill="#16151a" text-anchor="start">机场铁路普通车</text>
+<text x="32" y="210" font-size="18" font-weight="700" fill="#b8392f" text-anchor="start">交通卡4,750韩元</text>
+<text x="32" y="234" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">到首尔站59分钟，</text>
+<text x="32" y="256" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">停弘大入口、孔德</text>
+<rect x="16" y="280" width="368" height="92" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<text x="32" y="308" font-size="18" font-weight="700" fill="#16151a" text-anchor="start">机场大巴</text>
+<text x="32" y="334" font-size="18" font-weight="700" fill="#b8392f" text-anchor="start">16,000〜18,000韩元</text>
+<text x="32" y="358" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">到酒店密集区约60〜80分钟</text>
+<rect x="16" y="382" width="368" height="114" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<text x="32" y="410" font-size="18" font-weight="700" fill="#16151a" text-anchor="start">外国人观光出租车</text>
+<text x="32" y="436" font-size="18" font-weight="700" fill="#b8392f" text-anchor="start">70,000〜95,000韩元</text>
+<text x="32" y="460" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">依首尔区域定额，</text>
+<text x="32" y="482" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">中型车、含过路费</text>
+<text x="20" y="528" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">成人票价，2026年11月26日确认</text>
+</svg>

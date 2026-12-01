@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 714" role="img" aria-label="依需求挑选" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>依需求挑选</title>
+<rect width="400" height="714" fill="#f4f0e6"/>
+<rect x="20" y="16" width="360" height="44" rx="22" fill="#16151a"/><text x="200" y="44" font-size="17" fill="#ffffff" font-weight="bold" text-anchor="middle">你希望这个产品做到什么？</text>
+<rect x="20" y="76" width="360" height="38" rx="8" fill="#e9e2d3"/><text x="36" y="105" font-size="17" fill="#16151a" font-weight="bold" text-anchor="start">防晒</text>
+<line x1="200" y1="114" x2="200" y2="126" stroke="#16151a" stroke-width="2"/><polygon points="193,124 207,124 200,134" fill="#16151a"/>
+<rect x="20" y="136" width="360" height="60" rx="8" fill="#ffffff" stroke="#c9c1b2" stroke-width="2"/><text x="36" y="164" font-size="16" fill="#16151a" font-weight="normal" text-anchor="start"><tspan x="36" dy="0">确认：盒上的 SPF・PA，</tspan><tspan x="36" dy="22">加上「기능성화장품」</tspan></text>
+<rect x="20" y="216" width="360" height="38" rx="8" fill="#e9e2d3"/><text x="36" y="245" font-size="17" fill="#16151a" font-weight="bold" text-anchor="start">美白、改善皱纹</text>
+<line x1="200" y1="254" x2="200" y2="266" stroke="#16151a" stroke-width="2"/><polygon points="193,264 207,264 200,274" fill="#16151a"/>
+<rect x="20" y="276" width="360" height="60" rx="8" fill="#ffffff" stroke="#c9c1b2" stroke-width="2"/><text x="36" y="304" font-size="16" fill="#16151a" font-weight="normal" text-anchor="start"><tspan x="36" dy="0">确认：「기능성화장품」加上</tspan><tspan x="36" dy="22">写明该功效的性能说明</tspan></text>
+<rect x="20" y="356" width="360" height="38" rx="8" fill="#e9e2d3"/><text x="36" y="385" font-size="17" fill="#16151a" font-weight="bold" text-anchor="start">对香料容易敏感</text>
+<line x1="200" y1="394" x2="200" y2="406" stroke="#16151a" stroke-width="2"/><polygon points="193,404 207,404 200,414" fill="#16151a"/>
+<rect x="20" y="416" width="360" height="60" rx="8" fill="#ffffff" stroke="#c9c1b2" stroke-width="2"/><text x="36" y="444" font-size="16" fill="#16151a" font-weight="normal" text-anchor="start"><tspan x="36" dy="0">确认：全成分的「향료（香料）」</tspan><tspan x="36" dy="22">和致敏成分名称</tspan></text>
+<rect x="20" y="496" width="360" height="60" rx="8" fill="#e9e2d3"/><text x="36" y="525" font-size="17" fill="#16151a" font-weight="bold" text-anchor="start"><tspan x="36" dy="0">广告写「细胞再生」「抗炎」</tspan><tspan x="36" dy="22">「涂抹式肉毒」</tspan></text>
+<line x1="200" y1="556" x2="200" y2="568" stroke="#b8392f" stroke-width="2"/><polygon points="193,566 207,566 200,576" fill="#b8392f"/>
+<rect x="20" y="578" width="360" height="60" rx="8" fill="#ffffff" stroke="#b8392f" stroke-width="2"/><text x="36" y="606" font-size="16" fill="#b8392f" font-weight="bold" text-anchor="start"><tspan x="36" dy="0">跳过。化妆品</tspan><tspan x="36" dy="22">不是药品</tspan></text>
+<text x="200" y="670" font-size="16" fill="#5f5b55" font-weight="normal" text-anchor="middle"><tspan x="200" dy="0">有皮肤疾病或在用处方药？</tspan><tspan x="200" dy="22">先问医师或药师。</tspan></text>
+</svg>

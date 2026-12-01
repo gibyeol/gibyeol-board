@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 646" role="img" aria-label="从仁川机场到各区" font-family="system-ui, -apple-system, &quot;Noto Sans KR&quot;, &quot;Noto Sans JP&quot;, &quot;Noto Sans SC&quot;, sans-serif">
+<title>从仁川机场到各区</title>
+<rect width="400" height="646" fill="#f4f0e6"/>
+<text x="20" y="34" font-size="20" font-weight="700" fill="#16151a" text-anchor="start">从仁川机场到各区</text>
+<rect x="20" y="62" width="360" height="36" rx="8" fill="#16151a" stroke="#16151a" stroke-width="1"/>
+<text x="36" y="86" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start">仁川机场</text>
+<text x="364" y="86" font-size="16" font-weight="700" fill="#ffffff" text-anchor="end">机场铁路</text>
+<line x1="36" y1="98" x2="36" y2="274" stroke="#b8392f" stroke-width="5"/>
+<circle cx="36" cy="122" r="9" fill="#ffffff" stroke="#b8392f" stroke-width="3"/>
+<text x="58" y="128" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">弘大入口</text>
+<text x="58" y="152" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">弘大・普通车约 1 小时、4,650 韩元</text>
+<text x="58" y="174" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">2 号线 → 圣水</text>
+<circle cx="36" cy="198" r="9" fill="#ffffff" stroke="#b8392f" stroke-width="3"/>
+<text x="58" y="204" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">孔德</text>
+<circle cx="36" cy="274" r="9" fill="#ffffff" stroke="#b8392f" stroke-width="3"/>
+<text x="58" y="280" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">首尔站</text>
+<text x="58" y="304" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">直达车不停站 43 分、13,000 韩元</text>
+<text x="58" y="326" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">4 号线 → 明洞</text>
+<text x="20" y="372" font-size="17" font-weight="700" fill="#16151a" text-anchor="start">没有铁路就搭机场巴士</text>
+<rect x="20" y="384" width="360" height="222" rx="10" fill="#ffffff" stroke="#c9c1b2" stroke-width="1.5"/>
+<text x="36" y="412" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6001</text>
+<text x="92" y="412" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">明洞、东大门</text>
+<text x="36" y="442" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6002</text>
+<text x="92" y="442" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">弘大、钟路</text>
+<text x="36" y="472" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6011</text>
+<text x="92" y="472" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">景福宫、昌德宫</text>
+<text x="36" y="502" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6701</text>
+<text x="92" y="502" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">光化门、市厅、乙支路</text>
+<text x="36" y="532" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6702</text>
+<text x="92" y="532" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">南山、东大门</text>
+<text x="36" y="562" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6013</text>
+<text x="92" y="562" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">圣水洞</text>
+<text x="36" y="592" font-size="16" font-weight="700" fill="#b8392f" text-anchor="start">6020</text>
+<text x="92" y="592" font-size="16" font-weight="400" fill="#16151a" text-anchor="start">江南</text>
+<text x="20" y="628" font-size="16" font-weight="400" fill="#5f5b55" text-anchor="start">2026 年 6 月的时间（Visit Seoul）</text>
+</svg>

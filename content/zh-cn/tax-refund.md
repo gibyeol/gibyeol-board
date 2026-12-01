@@ -163,4 +163,4 @@ Global Blue、Global Tax Free、Easy Tax Refund、CubeRefund 等退税公司会�
 
 ## 接着看
 
-<ul class="tr-next"><li><a href="/zh-cn/olive-young/"><i class="ic ic-shopping-basket" aria-hidden="true"></i>Olive Young：从找门店到结账<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a hreflang="zh-Hant" href="/zh-tw/departure-day/"><i class="ic ic-plane" aria-hidden="true"></i>出境那天的准备（繁体中文版）<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a hreflang="zh-Hant" href="/zh-tw/deals/"><i class="ic ic-tag" aria-hidden="true"></i>本周优惠看板（繁体中文版）<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>
+<ul class="tr-next"><li><a href="/zh-cn/olive-young/"><i class="ic ic-shopping-basket" aria-hidden="true"></i>Olive Young：从找门店到结账<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/departure-day/"><i class="ic ic-plane" aria-hidden="true"></i>出境那天的准备<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li><li><a href="/zh-cn/deals/"><i class="ic ic-tag" aria-hidden="true"></i>本周优惠看板<i class="ic ic-arrow-right" aria-hidden="true"></i></a></li></ul>
