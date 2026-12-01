@@ -17,7 +17,7 @@ modified: 2026-12-01
 
 ## 我要填嗎?
 
-<ul class="eac-who"><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>要填:臺灣護照短期旅遊,沒有 K-ETA</b>臺灣在 K-ETA 暫時免申請名單內(22 個國家和地區,到 2027 年底),入境申報就靠這張。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:韓國籍</b>雙重國籍用韓國護照入境,也不用填。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:持有效 K-ETA</b>官方 FAQ:有效 K-ETA 持有人免填。改到 <a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a> 更新入境目的和住宿。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:持韓國外國人登錄證</b>已登錄外國人不在申報對象內,什麼都不用做。</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>跟家人、朋友同行:1 人代表填全部人</b>手機一次最多 9 人。未滿 14 歲不能自己申請。</span></li></ul>
+<ul class="eac-who"><li class="yes"><i class="ic ic-user-check" aria-hidden="true"></i><span><b>要填:臺灣護照短期旅遊,沒有 K-ETA</b>臺灣在 K-ETA 暫時免申請名單內(到 2027 年底),入境申報就靠這張。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:韓國籍</b>雙重國籍用韓國護照入境,也不用填。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:持有效 K-ETA</b>官方 FAQ:有效 K-ETA 持有人免填。改到 <a href="https://www.k-eta.go.kr" rel="noopener" target="_blank">k-eta.go.kr</a> 更新入境目的和住宿。</span></li><li class="no"><i class="ic ic-user-x" aria-hidden="true"></i><span><b>不用填:持韓國外國人登錄證</b>已登錄外國人不在申報對象內,什麼都不用做。</span></li><li class="fam"><i class="ic ic-users" aria-hidden="true"></i><span><b>跟家人、朋友同行:1 人代表填全部人</b>手機一次最多 9 人。未滿 14 歲不能自己申請。</span></li></ul>
 
 <details class="more"><summary><i class="ic ic-info" aria-hidden="true"></i>詳細:完整判斷流程,以及這頁沒寫的</summary>
 
@@ -179,7 +179,7 @@ modified: 2026-12-01
 
 {{fig:e-arrival-card-5|K-ETA 與電子入境卡比一比}}
 
-- 臺灣在 K-ETA 暫時免申請的 22 個國家和地區內。法務部在 [2026 年 11 月 23 日的 K-ETA 公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)將免申請延長一年,期限到 **2027 年 12 月 31 日**。免申請期間就填電子入境卡。申請 K-ETA 時掃描免申請對象的護照資料頁,會顯示「K-ETA 免申請對象」提示。
+- 臺灣在 K-ETA 暫時免申請名單內。法務部在 [2026 年 11 月 23 日的 K-ETA 公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)將免申請延長一年,期限到 **2027 年 12 月 31 日**。免申請期間就填電子入境卡。申請 K-ETA 時掃描免申請對象的護照資料頁,會顯示「K-ETA 免申請對象」提示。
 - 免申請對象也可以自費申請 K-ETA,唯一好處是不用填入境卡。短期旅遊填免費的入境卡就夠了。已取得的 K-ETA 可用到效期結束,已付的費用不退。
 
 填了電子入境卡不代表可以走自動通關,也不能取代海關申報。

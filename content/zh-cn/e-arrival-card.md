@@ -4,6 +4,7 @@ description: 韩国电子入境卡免费，抵达前 3 天开放，官网有简�
 lede: 免费，用手机填，抵达前 3 天开放。先填好，到了入境审查柜台，审查官的屏幕上已经有你的信息。
 section: essentials
 updated: 2026-12-01
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 <div class="eac-cta"><a class="eac-btn" href="#我要填吗"><i class="ic ic-circle-help" aria-hidden="true"></i>我要填吗？</a><a class="eac-btn go" href="https://www.e-arrivalcard.go.kr" rel="noopener" target="_blank">去官网填 <i class="ic ic-arrow-right" aria-hidden="true"></i></a></div>
@@ -177,7 +178,7 @@ approved: 2026-12-01
 
 {{fig:e-arrival-card-5|K-ETA 与电子入境卡比一比}}
 
-- 美国、日本等 22 个国家和地区的短期访客，大多在 K-ETA 临时免申请名单内。法务部在 [2026 年 11 月 23 日的 K-ETA 公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)将免申请延长一年，期限到 **2027 年 12 月 31 日**。免申请期间就填电子入境卡。申请 K-ETA 时扫描免申请对象的护照信息页，会显示「K-ETA 免申请对象」提示。
+- 美国、日本等免申请国家和地区的短期访客，大多在 K-ETA 临时免申请名单内。法务部在 [2026 年 11 月 23 日的 K-ETA 公告](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883)将免申请延长一年，期限到 **2027 年 12 月 31 日**。免申请期间就填电子入境卡。申请 K-ETA 时扫描免申请对象的护照信息页，会显示「K-ETA 免申请对象」提示。
 - 免申请对象也可以自费申请 K-ETA，唯一好处是不用填入境卡。短期旅游填免费的入境卡就够了。已取得的 K-ETA 可用到效期结束，已付的费用不退。
 
 填了电子入境卡不代表可以走自动通关，也不能取代海关申报。

@@ -5,7 +5,7 @@ lede: Six things to settle before your flight, in the order you will need them. 
 section: essentials
 disclosure: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 ## Your first hour, if these are done
@@ -17,7 +17,7 @@ The arrival card was filed at home and its confirmation is on your phone. The eS
 | What | Do it when | Why it matters |
 |---|---|---|
 | e-Arrival Card | Within 3 days before you land | Required for most foreign visitors since 1 January 2026 |
-| K-ETA | Before booking, only if your passport needs it | The exemption for 22 countries and regions now runs to 31 December 2027 |
+| K-ETA | Before booking, only if your passport needs it | The temporary exemption now runs to 31 December 2027 |
 | Mobile data | Before you fly | Maps, taxis and translation all need it from the airport on |
 | Transport card | At the airport or first convenience store | Subway and bus fares are tap-only |
 | Map and taxi apps | At home, on wifi | Google Maps still cannot give full directions in Korea |
@@ -42,7 +42,7 @@ Foreign visitors file an electronic arrival card online, free, from three days b
 
 K-ETA is Korea's electronic travel authorization for visa-free visitors. It costs ₩10,000 and is valid for up to three years.
 
-On 23 November 2026 the Ministry of Justice [posted on the K-ETA site](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883) that the temporary exemption is extended by a year, to **31 December 2027**, for the countries already covered (22 countries and regions, including the United States, Japan, Taiwan, Hong Kong and Macau). When you scan your passport photo page in the K-ETA application, an exempt passport shows a "K-ETA exempt" notice.
+On 23 November 2026 the Ministry of Justice [posted on the K-ETA site](https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332883) that the temporary exemption is extended by a year, to **31 December 2027**, for the countries already covered (including the United States, Japan, Taiwan, Hong Kong and Macau). When you scan your passport photo page in the K-ETA application, an exempt passport shows a "K-ETA exempt" notice.
 
 Exempt travellers can still apply voluntarily. The benefit is skipping the arrival card, and the fee applies. A K-ETA you already hold stays valid until it expires, and its fee is not refunded.
 
