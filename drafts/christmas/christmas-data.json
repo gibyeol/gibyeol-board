@@ -256,6 +256,16 @@
     "url": "https://www.daiso.co.kr/brand/product/season/180",
     "src": "daiso-season",
     "src_word_src": "daiso-season"
+   },
+   {
+    "name": "케이크 '딸무크'(딸기·초콜릿)",
+    "store": "이마트 베이커리",
+    "price": "27,980원",
+    "cond": "11/26부터 · 지난해 크리스마스 직전 10일 하루 평균 약 1000개",
+    "src_word": "대표 상품",
+    "url": "https://www.news2day.co.kr/article/20261126500087",
+    "src": "n2d-emart",
+    "src_word_src": "n2d-emart"
    }
   ]
  },
@@ -449,20 +459,6 @@
    "end": "2026-12-02",
    "where": "picks",
    "ended_note": "2026-12-01 공개 준비 때 뺌: 이마트 할인은 12/2에 끝나고 공개는 12/3 이후일 수 있음(지시). 데이터 기록용"
-  }
- ],
- "moved_to_more": [
-  {
-   "name": "케이크 '딸무크'(딸기·초콜릿)",
-   "store": "이마트 베이커리",
-   "price": "27,980원",
-   "cond": "11/26부터 · 지난해 크리스마스 직전 10일 하루 평균 약 1000개",
-   "src_word": "대표 상품",
-   "url": "https://www.news2day.co.kr/article/20261126500087",
-   "src": "n2d-emart",
-   "src_word_src": "n2d-emart",
-   "where": "picks",
-   "moved_note": "원두 결정 2(가) '신세계그룹 줄 일부를 더 보기로' [7eb4ec94#7351] — 첫 화면 상품 줄에서 빼고 '케이크 예약 더 보기' 표에만 둠(2026-12-01)"
   }
  ],
  "removed_links": [

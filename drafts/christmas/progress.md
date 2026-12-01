@@ -34,3 +34,4 @@
 - [x] en·ja·zh-tw 번역(scratchpad/xshot/tr.py로 한국어판 조각 치환 — 링크·숫자 칸 그대로)
 - [x] 빌드·링크·스크린숏·PC 한 화면 측정·다른 페이지 dist 비교 → 보고 scratchpad/rev5/X2-christmas.md
 - 남은 일: 독립 검토, 원두 공개 승인(approved 줄은 승인 뒤)
+- [x] 2차 수정(부모 지시): 2(가)는 '일부' → 딸무크 상품 줄을 첫 화면에 되돌림(moved_to_more 해제), 4개 언어 반영, 넘친 en·ja는 번역 문구만 줄여 1280×800 안(ko 724·en 793·ja 789·zh 734px)
