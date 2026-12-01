@@ -771,3 +771,10 @@
 
 </details>
 
+| 2026-12-02 08:58 KST | https://www.bing.com/indexnow | 1 | HTTP 200 OK, URL submitted | /ko/deals/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/ko/deals/
+
+</details>
+
