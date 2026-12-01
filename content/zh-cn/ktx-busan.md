@@ -5,6 +5,7 @@ lede: 只是首尔、釜山来回的话，买两张一般车票比买通票便�
 section: transport
 disclosure: yes
 updated: 2026-11-27
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 从站台开始的釜山一日

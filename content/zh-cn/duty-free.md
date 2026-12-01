@@ -4,6 +4,7 @@ description: 在线、市区、机场免税店的购买步骤，护照与航班�
 lede: 免税品在搭机当天、过了出境审查后的提货处领取。只要护照和航班信息正确，在哪里买流程都一样。
 section: shopping
 updated: 2026-11-26
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---

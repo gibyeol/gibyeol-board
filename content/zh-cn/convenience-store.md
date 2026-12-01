@@ -4,6 +4,7 @@ description: 认得 CU、GS25、7-ELEVEN、emart24 招牌，找 24 小时营业�
 lede: 便利店是旅途中最常走进去的店：交通卡、暖宝宝和夜宵都在巷口。认得四个招牌，在哪个街区都能用同样的方法。
 section: shopping
 updated: 2026-11-26
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---

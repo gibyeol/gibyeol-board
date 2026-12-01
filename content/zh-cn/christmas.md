@@ -4,6 +4,7 @@ description: 首尔圣诞市集 6 处（光化门・乐天蚕室・世宗文化�
 lede: 圣诞市集・圣诞树小物・礼物・蛋糕，在哪里、多少钱。用数字看，买之前要知道的也一次看懂。
 section: shopping
 updated: 2026-12-01
+approved: 2026-12-01
 verified_note: 依官方公告与新闻报道
 modified: 2026-12-01
 ---

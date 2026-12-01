@@ -3,6 +3,7 @@ title: 著作权与引用
 description: 可以从 Nadri 引用什么、请不要整篇转载什么，以及发现抄袭时怎么告诉我们。
 lede: 我们希望 Nadri 被分享出去，只希望读的人最后能回到原文，因为那里的信息会一直保持最新。
 updated: 2026-11-25
+approved: 2026-12-01
 report: no
 byline: no
 modified: 2026-12-01

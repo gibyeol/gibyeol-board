@@ -4,6 +4,7 @@ description: 全部 500~5,000 韩元。怎么找最近的大创、看楼层指�
 lede: 大创没有超过 5,000 韩元的东西，旅途临时要用的、零食和小伴手礼、平价护肤品一次买齐。找店、选楼层、结账的顺序，每家店都一样。
 section: shopping
 updated: 2026-11-26
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---

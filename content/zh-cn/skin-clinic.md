@@ -4,6 +4,7 @@ description: 自己查询接待外国患者的医疗机构与中介政府登记�
 lede: 这页不推荐任何诊所或疗程。只依序整理付款前人人都能自己做的官方确认方法。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#check"><i class="ic ic-shield-check" aria-hidden="true"></i>预约前确认4件事</a><a class="tr-btn" href="#help"><i class="ic ic-circle-help" aria-hidden="true"></i>出问题时</a></div>

@@ -4,6 +4,7 @@ description: 今日轻羽绒趋势（MUSINSA 8 月销售 +718%、黑五品牌销
 lede: 羽绒外套变轻了。用数字看，尺寸、颜色、用语一次看懂。
 section: shopping
 updated: 2026-11-27
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">

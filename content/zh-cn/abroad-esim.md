@@ -5,6 +5,7 @@ lede: 如果你要从韩国飞往其他国家，上网通常用 eSIM 最方便�
 section: essentials
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 一眼判断

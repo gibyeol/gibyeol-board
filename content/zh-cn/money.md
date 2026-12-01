@@ -4,6 +4,7 @@ description: 卡能刷到什么程度、现金带多少、在哪里换钱，App 
 lede: 先讲结论：先刷卡，现金只留一点给市场小吃。换钱不在机场，到市区再换。
 section: essentials
 updated: 2026-11-26
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 一句话判断

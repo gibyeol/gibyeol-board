@@ -5,6 +5,7 @@ lede: 出发前要决定的 6 件事，依照用到的顺序排好。韩国入�
 section: essentials
 disclosure: yes
 updated: 2026-11-27
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 ## 这些先办好，落地后的第一个小时

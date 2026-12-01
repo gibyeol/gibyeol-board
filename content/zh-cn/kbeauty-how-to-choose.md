@@ -4,6 +4,7 @@ description: 韩国化妆品盒背面要看的四个地方（功能性化妆品�
 lede: 盒子背面比排行榜更有用。翻过来看四个地方，30 秒就好；不管在哪家店、哪个产品，都用同一个方法看。
 section: shopping
 updated: 2026-11-26
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---

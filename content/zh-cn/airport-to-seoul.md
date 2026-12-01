@@ -5,6 +5,7 @@ lede: 选能把你送到离酒店最近的那一个。搭列车或巴士，43〜
 section: essentials
 disclosure: yes
 updated: 2026-11-26
+approved: 2026-12-01
 modified: 2026-12-01
 ---
 <div class="tr-cta"><a class="tr-btn go" href="#pick"><i class="ic ic-hotel" aria-hidden="true"></i>我的酒店该搭什么？</a><a class="tr-btn" href="#late"><i class="ic ic-moon" aria-hidden="true"></i>晚上9点后落地？</a></div>

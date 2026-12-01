@@ -4,6 +4,7 @@ description: 值得配合行程的韩国特卖，依截止日期排序，附公�
 lede: 依截止日期排序，每一项都附来源，公开折扣码一键复制。只有预计日期的会标示「预计」。
 section: deals
 updated: 2026-11-24
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---

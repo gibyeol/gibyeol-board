@@ -4,6 +4,7 @@ description: 依想买的东西选首尔三个逛街区域，怎么找对地铁�
 lede: 美妆去明洞，新品牌和快闪店平日去圣水，年轻服饰傍晚去弘大。三区都有2号线车站，半天就能串两区。
 section: shopping
 updated: 2026-11-26
+approved: 2026-12-01
 disclosure: yes
 modified: 2026-12-01
 ---
