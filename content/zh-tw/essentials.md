@@ -136,7 +136,7 @@ iPhone 可用海外 Mastercard、Amex、銀聯為 Mobile T-money App 儲值(Visa
 
 ## 5. 出發前先下載的 App
 
-在家用 Wi-Fi 下載,先把語言設成中文。要學會的只有 Naver Map,其他是備用或只做一件事的 App。
+在家用 Wi-Fi 下載,先把語言設成中文。要學會的只有 Naver Map,其他是備用或只做一件事的 App。每個 App 能不能用海外號碼・海外卡、官方下載連結,整理在[韓國旅遊必備 App](/zh-tw/apps/)。
 
 {{fig:essentials-5|6 個 App,各自負責一件事}}
 

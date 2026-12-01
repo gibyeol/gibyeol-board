@@ -290,7 +290,7 @@ def autolink(body):
 # ---------- A-Z hub: every guide, grouped by the situation you are in ----------
 # Same groups in every language: no split by who the reader is, only by what they need right now.
 GUIDE_GROUPS = [
-    (["essentials", "e-arrival-card", "money", "first-trip", "health"],
+    (["essentials", "apps", "e-arrival-card", "money", "first-trip", "health"],
      {"en": "Before you go", "ko": "출발 전 준비", "ja": "出発前の準備", "zh-tw": "出發前準備"}),
     (["airport-to-seoul"],
      {"en": "Arriving", "ko": "도착했을 때", "ja": "到着したら", "zh-tw": "抵達時"}),

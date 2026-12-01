@@ -97,7 +97,7 @@ A taxi is the plan B, and the price of plan B depends on the clock.
 - **Deluxe (mobeom) and large:** ₩7,000 for the first 3 km; +20% from 10 p.m. to 4 a.m.
 - **International Taxi (for foreign visitors):** the meter plus up to 20%, or fixed fares between Incheon Airport and Seoul (₩70,000–95,000 by Seoul zone for mid-size; [airport page](/airport-to-seoul/)).
 
-**Which app?** Kakao Mobility makes two. **k.ride** is built for visitors: sign up by verifying your phone or with a social media account, register a credit or debit card (Alipay+ and WeChat Pay also work), and the fare is charged automatically when the ride ends. You can search for destinations and message drivers in 133 languages; the app itself is in English, Japanese, Simplified and Traditional Chinese. In Korea it calls Kakao T Blue, Venti, Black and deluxe taxis. If you have a Korean phone number and a Korean card, use Kakao T; if your foreign card keeps failing, use k.ride.
+**Which app?** Kakao Mobility makes two. **k.ride** is built for visitors: sign up by verifying your phone or with a social media account, register a credit or debit card (Alipay+ and WeChat Pay also work), and the fare is charged automatically when the ride ends. You can search for destinations and message drivers in 133 languages; the app itself is in English, Japanese, Simplified and Traditional Chinese. In Korea it calls Kakao T Blue, Venti, Black and deluxe taxis. If you have a Korean phone number and a Korean card, use Kakao T; if your foreign card keeps failing, use k.ride. Official download links for Kakao T, k.ride and Uber: [Korea travel apps](/apps/).
 
 {{fig:getting-around-7|How k.ride works for visitors}}
 

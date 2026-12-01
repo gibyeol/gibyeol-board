@@ -5,7 +5,7 @@ lede: Six things to settle before your flight, in the order you will need them. 
 section: essentials
 disclosure: yes
 updated: 2026-11-27
-modified: 2026-11-28
+modified: 2026-12-01
 approved: 2026-12-01
 ---
 ## Your first hour, if these are done
@@ -136,7 +136,7 @@ You don't have to buy ahead: the convenience store and card machines on the airp
 
 ## 5. Apps to download before you fly
 
-Download these on wifi at home and set the language first. Naver Map is the one to learn; the rest are backups and single jobs.
+Download these on wifi at home and set the language first. Naver Map is the one to learn; the rest are backups and single jobs. For each app, whether it works with a foreign number or card and the official download link: [Korea travel apps](/apps/).
 
 {{fig:essentials-5|The six apps, and the one job each does}}
 
