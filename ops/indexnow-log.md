@@ -423,3 +423,29 @@
 
 </details>
 
+| 2026-12-01 18:34 KST | https://www.bing.com/indexnow | 20 | HTTP 200 OK, URL submitted | /zh-cn/ /zh-cn/guides/ /zh-cn/e-arrival-card/ /zh-cn/tax-refund/ /zh-cn/olive-young/ /zh-cn/about/ /zh-cn/privacy/ /zh-cn/disclosure/ /e-arrival-card/ /tax-refund/ /olive-young/ /ko/e-arrival-card/ /ko/tax-refund/ /ko/olive-young/ /ja/e-arrival-card/ /ja/tax-refund/ /ja/olive-young/ /zh-tw/e-arrival-card/ /zh-tw/tax-refund/ /zh-tw/olive-young/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/zh-cn/
+- https://nadri.net/zh-cn/guides/
+- https://nadri.net/zh-cn/e-arrival-card/
+- https://nadri.net/zh-cn/tax-refund/
+- https://nadri.net/zh-cn/olive-young/
+- https://nadri.net/zh-cn/about/
+- https://nadri.net/zh-cn/privacy/
+- https://nadri.net/zh-cn/disclosure/
+- https://nadri.net/e-arrival-card/
+- https://nadri.net/tax-refund/
+- https://nadri.net/olive-young/
+- https://nadri.net/ko/e-arrival-card/
+- https://nadri.net/ko/tax-refund/
+- https://nadri.net/ko/olive-young/
+- https://nadri.net/ja/e-arrival-card/
+- https://nadri.net/ja/tax-refund/
+- https://nadri.net/ja/olive-young/
+- https://nadri.net/zh-tw/e-arrival-card/
+- https://nadri.net/zh-tw/tax-refund/
+- https://nadri.net/zh-tw/olive-young/
+
+</details>
+
