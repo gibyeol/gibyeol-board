@@ -10,6 +10,8 @@ modified: 2026-12-01
 
 <div class="front-side">
 
+<section class="trend-now" aria-label="여행 일정 짜기"><p class="tn-k">여행 일정 짜기</p><a class="tn-go" href="/ko/plan/"><span class="tn-num">질문 5개</span><span class="tn-fact">답하면 서울 일정 3개를 나란히 비교해요</span><strong class="tn-title">내 서울 일정 만들기&nbsp;→</strong></a></section>
+
 {{trending}}
 
 {{board:5}}

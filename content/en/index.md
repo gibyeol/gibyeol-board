@@ -10,6 +10,8 @@ modified: 2026-12-01
 
 <div class="front-side">
 
+<section class="trend-now" aria-label="Plan your days"><p class="tn-k">Plan your days</p><a class="tn-go" href="/plan/"><span class="tn-num">5 questions</span><span class="tn-fact">Answer 5 quick questions and compare 3 Seoul itineraries</span><strong class="tn-title">Make my Seoul plan&nbsp;→</strong></a></section>
+
 {{trending}}
 
 {{board:5}}

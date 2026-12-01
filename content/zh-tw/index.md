@@ -10,6 +10,8 @@ modified: 2026-12-01
 
 <div class="front-side">
 
+<section class="trend-now" aria-label="排行程"><p class="tn-k">排行程</p><a class="tn-go" href="/zh-tw/plan/"><span class="tn-num">5個問題</span><span class="tn-fact">回答後就能比較3種首爾行程</span><strong class="tn-title">排我的首爾行程&nbsp;→</strong></a></section>
+
 {{trending}}
 
 {{board:5}}

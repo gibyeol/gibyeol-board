@@ -10,6 +10,8 @@ modified: 2026-12-01
 
 <div class="front-side">
 
+<section class="trend-now" aria-label="旅程づくり"><p class="tn-k">旅程づくり</p><a class="tn-go" href="/ja/plan/"><span class="tn-num">質問5つ</span><span class="tn-fact">答えるだけでソウルの旅程を3つ比べられます</span><strong class="tn-title">わたしのソウル旅程をつくる&nbsp;→</strong></a></section>
+
 {{trending}}
 
 {{board:5}}
