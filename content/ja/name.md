@@ -7,6 +7,7 @@ report: no
 byline: no
 modified: 2026-12-02
 tool: yes
+approved: 2026-12-02
 ---
 <div id="namer" data-lang="ja"></div>
 <p class="namer-ex" data-ex="はなこ|田中 花子|Sophia"><span>例:</span></p>

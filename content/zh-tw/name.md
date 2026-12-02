@@ -7,6 +7,7 @@ report: no
 byline: no
 modified: 2026-12-02
 tool: yes
+approved: 2026-12-02
 ---
 <div id="namer" data-lang="zh-tw"></div>
 <p class="namer-ex" data-ex="陳怡婷|Sophia"><span>試試：</span></p>

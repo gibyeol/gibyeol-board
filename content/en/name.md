@@ -9,6 +9,7 @@ report: no
 byline: no
 modified: 2026-12-02
 tool: yes
+approved: 2026-12-02
 ---
 <div id="namer" data-lang="en"></div>
 <p class="namer-ex" data-ex="Sophia|James|田中 花子|김민지"><span>Try:</span></p>

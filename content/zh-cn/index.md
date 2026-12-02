@@ -4,6 +4,7 @@ description: 韩国旅行需要的入境文件、App、金钱、购物和特卖�
 home: yes
 updated: 2026-12-01
 modified: 2026-12-02
+approved: 2026-12-02
 ---
 {{hub}}
 
