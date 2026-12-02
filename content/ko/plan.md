@@ -6,7 +6,8 @@ report: no
 byline: no
 tool: yes
 ---
-<div class="peek"><p class="peek-cap">질문 5개 → 일정 3개 비교</p><ol class="peek-q"><li><i class="ic ic-calendar-days" aria-hidden="true"></i>며칠</li><li><i class="ic ic-users" aria-hidden="true"></i>누구와</li><li><i class="ic ic-route" aria-hidden="true"></i>몇 번째</li><li><i class="ic ic-sparkles" aria-hidden="true"></i>끌리는 것</li><li><i class="ic ic-map-pin" aria-hidden="true"></i>하루 몇 곳</li></ol><ul class="peek-plans"><li><img src="/static/photo/palace-1.webp" alt="" loading="eager" decoding="async"><span>관심 가득</span></li><li><img src="/static/photo/hongdae-1.webp" alt="" loading="eager" decoding="async"><span>이동 짧게</span></li><li><img src="/static/photo/food-1.webp" alt="" loading="eager" decoding="async"><span>새로운 것도</span></li></ul><p class="peek-credit">사진: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)</p></div>
+{{planpeek}}
+
 <div id="nplan" data-lang="ko"></div>
 <script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-ko.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261202" defer></script>
 

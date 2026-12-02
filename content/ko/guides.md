@@ -6,6 +6,6 @@ updated: 2026-11-26
 report: no
 approved: 2026-12-01
 ---
-## 한국 여행 가이드
+## 한국여행 가이드
 
 {{guides}}

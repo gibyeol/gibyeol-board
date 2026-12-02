@@ -8,7 +8,8 @@ byline: no
 modified: 2026-12-02
 tool: yes
 ---
-<div class="peek"><p class="peek-cap">5 questions → 3 plans to compare</p><ol class="peek-q"><li><i class="ic ic-calendar-days" aria-hidden="true"></i>How many days</li><li><i class="ic ic-users" aria-hidden="true"></i>Who with</li><li><i class="ic ic-route" aria-hidden="true"></i>Which visit</li><li><i class="ic ic-sparkles" aria-hidden="true"></i>What you like</li><li><i class="ic ic-map-pin" aria-hidden="true"></i>Places a day</li></ol><ul class="peek-plans"><li><img src="/static/photo/palace-1.webp" alt="" loading="eager" decoding="async"><span>Most of what you like</span></li><li><img src="/static/photo/hongdae-1.webp" alt="" loading="eager" decoding="async"><span>Less travel</span></li><li><img src="/static/photo/food-1.webp" alt="" loading="eager" decoding="async"><span>Something new</span></li></ul><p class="peek-credit">Photos: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)</p></div>
+{{planpeek}}
+
 <div id="nplan" data-lang="en"></div>
 <script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-en.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261202" defer></script>
 

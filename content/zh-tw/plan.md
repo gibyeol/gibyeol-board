@@ -6,7 +6,8 @@ report: no
 byline: no
 tool: yes
 ---
-<div class="peek"><p class="peek-cap">5個問題 → 比較3種行程</p><ol class="peek-q"><li><i class="ic ic-calendar-days" aria-hidden="true"></i>待幾天</li><li><i class="ic ic-users" aria-hidden="true"></i>跟誰去</li><li><i class="ic ic-route" aria-hidden="true"></i>第幾次</li><li><i class="ic ic-sparkles" aria-hidden="true"></i>想做什麼</li><li><i class="ic ic-map-pin" aria-hidden="true"></i>一天幾個地方</li></ol><ul class="peek-plans"><li><img src="/static/photo/palace-1.webp" alt="" loading="eager" decoding="async"><span>喜歡的最多</span></li><li><img src="/static/photo/hongdae-1.webp" alt="" loading="eager" decoding="async"><span>少移動</span></li><li><img src="/static/photo/food-1.webp" alt="" loading="eager" decoding="async"><span>也來點新的</span></li></ul><p class="peek-credit">照片: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)</p></div>
+{{planpeek}}
+
 <div id="nplan" data-lang="zh-tw"></div>
 <script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-zh-tw.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261202" defer></script>
 
