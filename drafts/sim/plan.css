@@ -44,3 +44,8 @@ details.more summary{font-weight:700;cursor:pointer}
 .conn a b{color:var(--acc)}.conn small{display:block;color:var(--sub)}
 .empty{color:var(--sub);font-size:14px}
 .foot{font-size:13px;color:var(--faint);margin:24px 0}.ms{font-weight:400;color:#5b6476}
+
+/* 2026-12-02 [7eb4ec94#8641]: what we could not check yet stays, folded so it does not read like a warning */
+.uvd{margin:6px 0;font-size:.86em;color:#6b6457}
+.uvd summary{cursor:pointer;text-decoration:underline dotted}
+.uvd ul{margin:4px 0 0 1.1em;padding:0}

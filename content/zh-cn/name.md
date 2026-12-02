@@ -3,12 +3,14 @@ title: 你的名字在各国：读音、意思，和它带你去的地方
 description: 输入名字，看它在韩文、日文、中文怎么念、是什么意思、世界各地同义的名字，以及它在世界和韩国会带你去的故事与地方。最后盖成印章。
 lede: 名字有意思。Sophia 是「智慧」：在伊斯坦堡，它连到圣索菲亚大教堂；在韩国，它连到创造韩文的世宗大王，和他聚集学者的集贤殿。输入你的名字，跟着走遍世界。
 updated: 2026-11-25
-approved: 2026-12-01
 report: no
 byline: no
-modified: 2026-12-01
+modified: 2026-12-02
+tool: yes
 ---
 <div id="namer" data-lang="zh-cn"></div>
+<p class="namer-ex" data-ex="陈怡婷|Sophia"><span>试试：</span></p>
+<script src="/static/name-ex.js" defer></script>
 <script src="/static/hanja-ko.js" defer></script><script src="/static/name-data.js" defer></script><script src="/static/name-en4.js" defer></script><script src="/static/name-btn.js" defer></script><script src="/static/name-i18n.js" defer></script><script src="/static/name-ko.js" defer></script><script src="/static/name-concepts.js" defer></script><script src="/static/name-world.js" defer></script><script src="/static/name-koread.js" defer></script><script src="/static/name-zhko.js" defer></script><script src="/static/name-l10n.js" defer></script><script src="/static/name-t2s.js" defer></script><script src="/static/name.js" defer></script>
 
 ## 怎么看

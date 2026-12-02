@@ -5,10 +5,12 @@ lede: 名字有意思。Sophia 是「智慧」：在伊斯坦堡，它連到聖�
 updated: 2026-11-25
 report: no
 byline: no
-modified: 2026-11-28
-approved: 2026-12-01
+modified: 2026-12-02
+tool: yes
 ---
 <div id="namer" data-lang="zh-tw"></div>
+<p class="namer-ex" data-ex="陳怡婷|Sophia"><span>試試：</span></p>
+<script src="/static/name-ex.js" defer></script>
 <script src="/static/hanja-ko.js" defer></script><script src="/static/name-data.js" defer></script><script src="/static/name-en4.js" defer></script><script src="/static/name-btn.js" defer></script><script src="/static/name-i18n.js" defer></script><script src="/static/name-ko.js" defer></script><script src="/static/name-concepts.js" defer></script><script src="/static/name-world.js" defer></script><script src="/static/name-koread.js" defer></script><script src="/static/name-zhko.js" defer></script><script src="/static/name-l10n.js" defer></script><script src="/static/name-t2s.js" defer></script><script src="/static/name.js" defer></script>
 
 ## 怎麼看

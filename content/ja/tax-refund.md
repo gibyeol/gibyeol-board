@@ -33,7 +33,7 @@ approved: 2026-12-02
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-store" aria-hidden="true"></i>「Tax Free」「Tax Refund」の表示を探す</h3>
 
-<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞のオリーブヤングのレジ上の表示の拡大:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>レジの表示の例(明洞のあるオリーブヤング)。買う前に加盟店か確かめるよう仁川空港も案内しています。表示が見当たらなければ、レジで「Tax refund?」と聞きましょう。<span class="tr-credit">写真:Sgroey、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>、<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">ウィキメディア・コモンズ</a>(切り抜き、明るさ自動補正)</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞のオリーブヤングのレジ上の表示の拡大:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="108"><figcaption>レジの表示の例(明洞のあるオリーブヤング)。買う前に加盟店か確かめるよう仁川空港も案内しています。表示が見当たらなければ、レジで「Tax refund?」と聞きましょう。<span class="tr-credit">写真:Sgroey、<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja" rel="noopener" target="_blank">CC BY-SA 4.0</a>、<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">ウィキメディア・コモンズ</a>(切り抜き、明るさ自動補正)</span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-id-card" aria-hidden="true"></i>支払い時にパスポートを出す</h3>
 

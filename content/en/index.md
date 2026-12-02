@@ -3,21 +3,14 @@ title: Nadri: plan your Korea trip without the guesswork
 description: Entry forms, apps, money, shopping and sale dates in Korea, checked against official sources and kept up to date.
 home: yes
 updated: 2026-11-27
-modified: 2026-12-01
+modified: 2026-12-02
 ---
-<section class="front">
-{{headline}}
+{{hub}}
 
-<div class="front-side">
-
-<section class="trend-now" aria-label="Trip planner"><p class="tn-k">Trip planner</p><a class="tn-go" href="/plan/"><span class="tn-num">5</span><span class="tn-fact">Answer 5 quick questions and compare 3 Seoul itineraries</span><strong class="tn-title">Make my Seoul plan&nbsp;→</strong></a></section>
-
-{{trending}}
-
+<section class="front-rest">
 {{board:5}}
 
-</div>
-
+{{trending:rest}}
 </section>
 
 {{dealcards:3}}

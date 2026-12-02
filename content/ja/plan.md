@@ -4,9 +4,11 @@ description: 何日、誰と、何回目、やりたいこと、1日に何か所
 updated: 2026-12-01
 report: no
 byline: no
+tool: yes
 ---
+<div class="peek"><p class="peek-cap">質問5つ → 旅程3つを比較</p><ol class="peek-q"><li><i class="ic ic-calendar-days" aria-hidden="true"></i>何日</li><li><i class="ic ic-users" aria-hidden="true"></i>誰と</li><li><i class="ic ic-route" aria-hidden="true"></i>何回目</li><li><i class="ic ic-sparkles" aria-hidden="true"></i>やりたいこと</li><li><i class="ic ic-map-pin" aria-hidden="true"></i>1日何か所</li></ol><ul class="peek-plans"><li><img src="/static/photo/palace-1.webp" alt="" loading="eager" decoding="async"><span>好きなこと多め</span></li><li><img src="/static/photo/hongdae-1.webp" alt="" loading="eager" decoding="async"><span>移動少なめ</span></li><li><img src="/static/photo/food-1.webp" alt="" loading="eager" decoding="async"><span>新しいことも</span></li></ul><p class="peek-credit">写真: Hschrijver, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · U0894629, CC BY-SA 4.0, via Wikimedia Commons (modified: light auto-contrast) · suksim (Flickr), CC BY 2.0, via Wikimedia Commons (modified: light auto-contrast)</p></div>
 <div id="nplan" data-lang="ja"></div>
-<script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-ja.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261201" defer></script>
+<script src="/static/plan/engine.js?v=20261201" defer></script><script src="/static/plan/data-ja.js?v=20261201" defer></script><script src="/static/plan/app.js?v=20261202" defer></script>
 
 ## こうやって組みます
 

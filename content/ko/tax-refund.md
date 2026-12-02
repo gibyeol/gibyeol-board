@@ -33,7 +33,7 @@ approved: 2026-12-02
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-store" aria-hidden="true"></i>“Tax Free”나 “Tax Refund” 표시 찾기</h3>
 
-<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="명동 올리브영 계산대 위 안내판 확대: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>계산대 표시의 예(명동의 한 올리브영). 사기 전에 가맹점인지 확인하라고 인천공항도 안내해요. 표시가 안 보이면 계산대에 "Tax refund?"라고 물어보세요.<span class="tr-credit">사진: Sgroey, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" rel="noopener" target="_blank">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">위키미디어 공용</a> (잘라 냄, 밝기 자동 보정)</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="명동 올리브영 계산대 위 안내판 확대: Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="108"><figcaption>계산대 표시의 예(명동의 한 올리브영). 사기 전에 가맹점인지 확인하라고 인천공항도 안내해요. 표시가 안 보이면 계산대에 "Tax refund?"라고 물어보세요.<span class="tr-credit">사진: Sgroey, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ko" rel="noopener" target="_blank">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">위키미디어 공용</a> (잘라 냄, 밝기 자동 보정)</span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-id-card" aria-hidden="true"></i>결제할 때 여권 내기</h3>
 

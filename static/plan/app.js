@@ -425,7 +425,7 @@ function renderResult(app) {
      + groups.map(function (g) { return '<div class="rg"><b>' + esc(g.title || '') + '</b>' + ol(g.steps || []) + '</div>'; }).join('')
      + ((r.landmark_ko || []).length ? '<div>' + esc(T.see + r.landmark_ko.join(' · ')) + '</div>' : '') + (r.arrive_ko ? '<div>' + esc(T.arrive + r.arrive_ko) + '</div>' : '')
      + ((r.old_years || []).length ? '<div class="uv">' + esc(f(T.old, {y: r.old_years.join('·')})) + '</div>' : '')
-     + ((r.unverified_ko || []).length ? '<div class="uv"><b>' + esc(T.unchecked) + '</b><ul>' + r.unverified_ko.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>' : '')
+     + ((r.unverified_ko || []).length ? '<details class="uvd"><summary>' + esc(T.unchecked) + ' (' + r.unverified_ko.length + ')</summary><ul>' + r.unverified_ko.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></details>' : '')
      + (srcs.length ? '<div class="src">' + esc(T.basis) + srcs.map(function (x) { return x.h; }).join(' · ') + '</div>' : '') + '</div>'; }
    if (m.map_q) h += '<div class="links"><a target="_blank" rel="noopener" href="' + esc(naver(m.map_q)) + '">' + esc(f(T.map_find, {q: m.map_q})) + '</a></div>';
    if (m.caution_ko) h += '<p>⚠️ ' + esc(m.caution_ko) + '</p>';

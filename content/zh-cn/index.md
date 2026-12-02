@@ -3,22 +3,14 @@ title: Nadri|韩国自由行准备与购物，一次规划好
 description: 韩国旅行需要的入境文件、App、金钱、购物和特卖时程，按官方资料确认，整理成最新状态。
 home: yes
 updated: 2026-12-01
-approved: 2026-12-01
-modified: 2026-12-01
+modified: 2026-12-02
 ---
-<section class="front">
-{{headline}}
+{{hub}}
 
-<div class="front-side">
-
-<section class="trend-now" aria-label="行程规划"><p class="tn-k">行程规划</p><a class="tn-go" href="/zh-cn/plan/"><span class="tn-num">5个问题</span><span class="tn-fact">回答后就能比较3种首尔行程</span><strong class="tn-title">排我的首尔行程&nbsp;→</strong></a></section>
-
-{{trending}}
-
+<section class="front-rest">
 {{board:5}}
 
-</div>
-
+{{trending:rest}}
 </section>
 
 {{dealcards:3}}

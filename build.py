@@ -64,7 +64,9 @@ def shortcode(line, lang):
     if kind == "codes":
         return codes_table(lang)
     if kind == "trending":
-        return trending(lang)
+        return trending(lang, skip=1 if key == "rest" else 0)
+    if kind == "hub":
+        return hub(lang)
     if kind == "headline":
         return headline(lang)
     if kind == "fig":
@@ -487,17 +489,101 @@ def headline(lang, n=12):
     return "".join(out)
 
 
+# Home first screen ("hub"): Korea travel guides, trip planner, name tool and shopping side by side, so all four are seen
+# without scrolling on a PC; on a phone a 2x2 quick panel comes first. Owner 2026-12-02 [7eb4ec94#8641][7eb4ec94#8657][7eb4ec94#8660].
+HUB_TILES = [("airport-to-seoul", "airport-1"), ("seoul-subway", "subway-1"), ("first-trip", "palace-1"),
+             ("seoul-areas", "hongdae-1"), ("food", "food-1"), ("tax-refund", "oy-myeongdong-passport-sign")]
+HUB_QUICK_PHOTO = {"guides": "palace-1", "plan": "palace-2", "shop": "myeongdong-1"}
+HUB_UI = {
+    "en": {"aria": "Start here", "guides": "Korea travel guides", "guides_s": "{n} guides", "plan_q": "Trip planner", "plan_s": "5 questions",
+           "name_q": "Your name", "name_s": "in Korean, Japanese, Chinese", "shop_q": "Shopping & sales", "shop_s": "Sales on now",
+           "all": "All {n} guides →", "plan_k": "Trip planner", "plan_f": "Answer 5 quick questions and compare 3 Seoul itineraries",
+           "plan_c": "Make my Seoul plan →", "name_k": "Fun: your name",
+           "name_f": "See your name in Korean, Japanese and Chinese, what it means and where it leads", "name_c": "Try your name →",
+           "shop_all": "Deals board →", "credit": "Photos",
+           "tiles": ["Airport → Seoul", "Seoul subway", "First trip: 4 days", "Where to stay", "What to eat", "Tax refund"]},
+    "ko": {"aria": "여기서 시작", "guides": "한국여행 가이드", "guides_s": "가이드 {n}개", "plan_q": "일정 짜기", "plan_s": "질문 5개",
+           "name_q": "내 이름", "name_s": "한·일·중 소리와 뜻", "shop_q": "쇼핑·세일", "shop_s": "지금 하는 세일",
+           "all": "가이드 {n}개 전체 →", "plan_k": "여행 일정 짜기", "plan_f": "답하면 서울 일정 3개를 나란히 비교해요",
+           "plan_c": "내 서울 일정 만들기 →", "name_k": "오락실: 내 이름",
+           "name_f": "내 이름이 한국어·일본어·중국어로 어떻게 읽히고 무슨 뜻인지, 어디로 이어지는지", "name_c": "내 이름 넣어 보기 →",
+           "shop_all": "할인 상황판 →", "credit": "사진",
+           "tiles": ["공항 → 서울", "서울 지하철", "첫 서울 4일", "어느 동네에 묵을까", "뭘 먹을까", "택스리펀드"]},
+    "ja": {"aria": "ここから", "guides": "韓国旅行ガイド", "guides_s": "ガイド{n}本", "plan_q": "旅程づくり", "plan_s": "質問5つ",
+           "name_q": "名前で遊ぶ", "name_s": "韓・日・中の音と意味", "shop_q": "ショッピング・セール", "shop_s": "開催中のセール",
+           "all": "ガイド{n}本すべて →", "plan_k": "旅程づくり", "plan_f": "答えるだけでソウルの旅程を3つ比べられます",
+           "plan_c": "わたしのソウル旅程をつくる →", "name_k": "遊び:名前",
+           "name_f": "名前が韓国語・日本語・中国語でどう読まれ、どんな意味で、どこにつながるか", "name_c": "名前を入れてみる →",
+           "shop_all": "セール情報 →", "credit": "写真",
+           "tiles": ["空港 → ソウル", "ソウルの地下鉄", "初めてのソウル4日間", "どこに泊まる", "何を食べる", "免税(タックスリファンド)"]},
+    "zh-tw": {"aria": "從這裡開始", "guides": "韓國旅遊指南", "guides_s": "{n} 篇指南", "plan_q": "排行程", "plan_s": "5 個問題",
+              "name_q": "好玩：名字", "name_s": "韓日中的讀音與意思", "shop_q": "購物・特賣", "shop_s": "正在進行的特賣",
+              "all": "全部 {n} 篇指南 →", "plan_k": "排行程", "plan_f": "回答後就能比較3種首爾行程",
+              "plan_c": "排我的首爾行程 →", "name_k": "好玩：名字",
+              "name_f": "看你的名字用韓文、日文、中文怎麼唸、是什麼意思、會帶你去哪裡", "name_c": "輸入名字試試 →",
+              "shop_all": "特賣看板 →", "credit": "照片",
+              "tiles": ["機場 → 首爾", "首爾地鐵", "第一次首爾4天", "住哪一區", "吃什麼", "退稅"]},
+    "zh-cn": {"aria": "从这里开始", "guides": "韩国旅游指南", "guides_s": "{n} 篇指南", "plan_q": "行程规划", "plan_s": "5 个问题",
+              "name_q": "好玩：名字", "name_s": "韩日中的读音与意思", "shop_q": "购物・优惠", "shop_s": "正在进行的特卖",
+              "all": "全部 {n} 篇指南 →", "plan_k": "行程规划", "plan_f": "回答后就能比较3种首尔行程",
+              "plan_c": "排我的首尔行程 →", "name_k": "好玩：名字",
+              "name_f": "看你的名字用韩文、日文、中文怎么念、是什么意思、会带你去哪里", "name_c": "输入名字试试 →",
+              "shop_all": "优惠看板 →", "credit": "照片",
+              "tiles": ["机场 → 首尔", "首尔地铁", "第一次首尔4天", "住哪一区", "吃什么", "退税"]},
+}
+
+
+def hub(lang):
+    u, L = HUB_UI[lang], SITE["languages"][lang]
+    pre = L["prefix"]
+    photos = {x["file"].split("/")[-1].rsplit(".", 1)[0]: x for x in json.loads((ROOT / "data" / "photos.json").read_text(encoding="utf-8"))}
+    n = COUNTS.get(lang, {}).get("guides", 0)
+    used = []
+
+    def img(key, alt):
+        used.append(key)
+        return f'<img src="/static/photo/{key}.webp" alt="{html.escape(alt)}" loading="eager" decoding="async">'
+
+    def qbg(key):
+        used.append(key)
+        return f' style="background-image:linear-gradient(rgba(17,20,42,.15),rgba(17,20,42,.85)),url(/static/photo/{key}.webp)"'
+    quick = (f'<nav class="hub-quick" aria-label="{html.escape(u["aria"])}">'
+             f'<a href="#hub-guides"{qbg(HUB_QUICK_PHOTO["guides"])}><b>{u["guides"]}</b><small>{u["guides_s"].format(n=n)}</small></a>'
+             f'<a href="{pre}/plan/"{qbg(HUB_QUICK_PHOTO["plan"])}><b>{u["plan_q"]}</b><small>{u["plan_s"]}</small></a>'
+             f'<a href="{pre}/name/" class="q-name"><b>{u["name_q"]}</b><small>{u["name_s"]}</small></a>'
+             f'<a href="#hub-shop"{qbg(HUB_QUICK_PHOTO["shop"])}><b>{u["shop_q"]}</b><small>{u["shop_s"]}</small></a></nav>')
+    tiles = "".join(f'<li><a href="{url_for(lang, slug)}">{img(ph, label)}<span>{label}</span></a></li>'
+                    for (slug, ph), label in zip(HUB_TILES, u["tiles"]) if (lang, slug) in PAGES)
+    guides = (f'<section id="hub-guides" class="hub-guides" aria-labelledby="hub-guides-h"><div class="hub-h"><h2 id="hub-guides-h">{u["guides"]}</h2>'
+              f'<a href="{pre}/guides/">{u["all"].format(n=n)}</a></div><ul class="hub-tiles">{tiles}</ul></section>')
+    plan = (f'<a class="hub-card hub-plan" href="{pre}/plan/">{img("palace-2", u["plan_k"])}<span class="k">{u["plan_k"]}</span>'
+            f'<strong>{u["plan_c"]}</strong><span class="f">{u["plan_f"]}</span></a>')
+    name = (f'<a class="hub-card hub-name" href="{pre}/name/"><span class="glyph" aria-hidden="true">이름<br>名前 · 名字<br>Name</span>'
+            f'<span class="k">{u["name_k"]}</span><strong>{u["name_c"]}</strong><span class="f">{u["name_f"]}</span></a>')
+    shop = (f'<section id="hub-shop" class="hub-shop" aria-labelledby="hub-shop-h"><div class="hub-h"><h2 id="hub-shop-h">{u["shop_q"]}</h2>'
+            f'<a href="{pre}/deals/">{u["shop_all"]}</a></div>{headline(lang)}{trending(lang)}</section>')
+    seen, cred = set(), []
+    for k in used:
+        if k in seen or k not in photos:
+            continue
+        seen.add(k)
+        cred.append(html.escape(photos[k]["attribution"].replace("Photo: ", "")))
+    credit = f'<p class="hub-credit">{u["credit"]}: ' + " · ".join(cred) + "</p>"
+    return (f'<section class="hub" aria-label="{html.escape(u["aria"])}">{quick}<div class="hub-grid">{guides}'
+            f'<div class="hub-side">{plan}{name}{shop}</div></div>{credit}</section>')
+
+
 def trend_items():
     """data/trending.json: the main slot plus `more` entries, each {page, source_url, text{lang:{label,num,fact,source}}}."""
     main = {k: TREND.get(k) for k in ("page", "source_url", "text")}
     return [x for x in [main] + TREND.get("more", []) if x.get("page")]
 
 
-def trending(lang):
+def trending(lang, skip=0):
     """'Trending now' cards: one headline fact per trend page (data/trending.json), each linked to its page.
     More than one page (2026-12-01, owner: "숨겨놓을거면 뭐하러 넣었어. 홈에서 바로 갈 수있게 띄워")."""
     out = []
-    for it in reversed(trend_items()):
+    for it in list(reversed(trend_items()))[skip:]:
         slug, t = it["page"], (it.get("text") or {}).get(lang)
         if not t or (lang, slug) not in PAGES:
             continue
@@ -726,7 +812,7 @@ def page(lang, meta, body_html, path, alternates):
     else:
         crumb = f'<p class="crumb"><a href="{L["prefix"]}/guides/">{ui["crumb_guides"]}</a> › <a href="{L["prefix"]}/guides/">{ui["crumb_country"]}</a></p>'
         crumbs = [(ui["crumb_guides"], f'{BASE}{L["prefix"]}/guides/')]
-    header_block = "" if meta.get("home") else f"<header class=\"page-head\">{crumb}<h1>{inline(title)}</h1>{lede}{byline}</header>"
+    header_block = "" if meta.get("home") else f"<header class=\"page-head{' tool-head' if meta.get('tool') else ''}\">{crumb}<h1>{inline(title)}</h1>{lede}{byline}</header>"
     side = "" if meta.get("home") else toc(lang, body_html)
     if not meta.get("home"):
         body_html = desktop_pairs(body_html)

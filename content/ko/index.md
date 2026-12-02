@@ -3,21 +3,14 @@ title: Nadri: 헤매지 않고 짜는 한국 여행
 description: 한국 여행에 필요한 입국 서류, 앱, 돈, 쇼핑, 세일 일정을 공식 출처로 확인하고 최신 상태로 정리했어요.
 home: yes
 updated: 2026-11-27
-modified: 2026-12-01
+modified: 2026-12-02
 ---
-<section class="front">
-{{headline}}
+{{hub}}
 
-<div class="front-side">
-
-<section class="trend-now" aria-label="여행 일정 짜기"><p class="tn-k">여행 일정 짜기</p><a class="tn-go" href="/ko/plan/"><span class="tn-num">질문 5개</span><span class="tn-fact">답하면 서울 일정 3개를 나란히 비교해요</span><strong class="tn-title">내 서울 일정 만들기&nbsp;→</strong></a></section>
-
-{{trending}}
-
+<section class="front-rest">
 {{board:5}}
 
-</div>
-
+{{trending:rest}}
 </section>
 
 {{dealcards:3}}

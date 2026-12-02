@@ -5,10 +5,12 @@ lede: 이름에는 뜻이 있어요. Sophia는 지혜예요. 이스탄불에서�
 updated: 2026-11-25
 report: no
 byline: no
-modified: 2026-11-28
-approved: 2026-12-01
+modified: 2026-12-02
+tool: yes
 ---
 <div id="namer" data-lang="ko"></div>
+<p class="namer-ex" data-ex="김민지|Sophia|田中 花子"><span>예시:</span></p>
+<script src="/static/name-ex.js" defer></script>
 <script src="/static/hanja-ko.js" defer></script><script src="/static/name-data.js" defer></script><script src="/static/name-en4.js" defer></script><script src="/static/name-btn.js" defer></script><script src="/static/name-i18n.js" defer></script><script src="/static/name-ko.js" defer></script><script src="/static/name-concepts.js" defer></script><script src="/static/name-world.js" defer></script><script src="/static/name-koread.js" defer></script><script src="/static/name-zhko.js" defer></script><script src="/static/name-l10n.js" defer></script><script src="/static/name-t2s.js" defer></script><script src="/static/name.js" defer></script>
 
 ## 이렇게 보여 줘요

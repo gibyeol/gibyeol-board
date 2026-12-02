@@ -32,7 +32,7 @@ approved: 2026-12-01
 
 <h3 class="tr-step"><span class="n">1</span><i class="ic ic-store" aria-hidden="true"></i>找「Tax Free」或「Tax Refund」標示</h3>
 
-<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示特寫:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="192"><figcaption>收銀台標示的例子（明洞一家 Olive Young）。仁川機場也提醒購買前先確認是否為加盟店。沒看到標示，就在收銀台問「Tax refund?」。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>，來自<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調整亮度）</span></figcaption></figure>
+<figure class="tr-photo"><img src="/static/photo/oy-myeongdong-sign-closeup.webp" alt="明洞 Olive Young 收銀台上方告示特寫:Please prepare your physical passport (for immediate tax refund)" loading="lazy" width="780" height="108"><figcaption>收銀台標示的例子（明洞一家 Olive Young）。仁川機場也提醒購買前先確認是否為加盟店。沒看到標示，就在收銀台問「Tax refund?」。<span class="tr-credit">照片：Sgroey,<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant" rel="noopener" target="_blank">CC BY-SA 4.0</a>，來自<a href="https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg" rel="noopener" target="_blank">維基共享資源</a>（裁切、自動調整亮度）</span></figcaption></figure>
 
 <h3 class="tr-step"><span class="n">2</span><i class="ic ic-id-card" aria-hidden="true"></i>結帳時遞上護照</h3>
 
