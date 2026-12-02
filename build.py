@@ -1039,7 +1039,34 @@ def build():
         out.parent.mkdir(parents=True, exist_ok=True)
         body = f'<p>{ui["nf_body"]}</p>' + (nf_switch if not pre else "")
         out.write_text(page(lang, {"title": ui["nf_title"], "noindex": "yes"}, body, f"{pre}/404", homes), encoding="utf-8")
+    bust_asset_cache()
     print(f"built {len(pages)} pages -> {DIST}")
+
+
+def bust_asset_cache():
+    """Add ?v=<content hash> to every /static/*.css|js reference in the built HTML.
+    Browsers keep /static files for hours (cache-control max-age=14400), so a page published with
+    new markup could show with the old stylesheet (2026-12-02 home broke for returning visitors).
+    The hash changes only when the file changes, so unchanged files stay cached."""
+    import hashlib
+    pat = re.compile(r'((?:src|href)=")(/static/[^"?#]+\.(?:css|js))(?:\?v=[^"#]*)?(")')
+    memo = {}
+
+    def ver(path):
+        if path not in memo:
+            f = ROOT / path.lstrip("/")
+            memo[path] = hashlib.sha256(f.read_bytes()).hexdigest()[:10] if f.is_file() else None
+        return memo[path]
+
+    def sub(m):
+        v = ver(m.group(2))
+        return f"{m.group(1)}{m.group(2)}?v={v}{m.group(3)}" if v else m.group(0)
+
+    for html_file in DIST.rglob("*.html"):
+        t = html_file.read_text(encoding="utf-8")
+        n = pat.sub(sub, t)
+        if n != t:
+            html_file.write_text(n, encoding="utf-8")
 
 
 if __name__ == "__main__":
