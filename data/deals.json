@@ -60,71 +60,6 @@
  },
  "items": [
   {
-   "id": "musinsa-offline-codes",
-   "start": "2026-11-20",
-   "end": "2026-12-02",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.musinsa.com/content/1566699932019111639",
-    "date": "2026-11"
-   },
-   "text": {
-    "ko": {
-     "title": "무신사 오프라인 매장 키워드 쿠폰",
-     "note": "무신사 앱 쿠폰함에 키워드를 입력하면 오프라인 전용 15% 쿠폰. MD's Pick 대상 상품만이라, 매장 가기 전에 앱에서 대상부터 확인하는 게 순서. 장바구니 10% 쿠폰(10만 원 이상, 최대 1만 원, ID당 1회)도 별도."
-    },
-    "en": {
-     "title": "Musinsa stores: keyword coupons",
-     "note": "Type a keyword into the coupon box in the Musinsa app for a 15% coupon that works in physical stores only, on MD's Pick items. Worth it if you are already planning Seongsu or Hongdae."
-    },
-    "ja": {
-     "title": "ムシンサ実店舗:キーワードクーポン",
-     "note": "ムシンサアプリのクーポン欄にキーワードを入れると、実店舗限定の15%クーポン。対象はMD's Pick商品のみ。聖水・弘大に行く予定があるなら使う価値あり。"
-    },
-    "zh-tw": {
-     "title": "MUSINSA 實體店：關鍵字折價券",
-     "note": "在 MUSINSA App 的折價券欄輸入關鍵字，可拿到實體店限定 15% 折價券，只限 MD's Pick 商品。本來就要去聖水、弘大的話很值得。"
-    },
-    "zh-cn": {
-     "title": "MUSINSA 实体店：关键词优惠券",
-     "note": "在 MUSINSA App 的优惠券栏输入关键词，可拿到实体店限定 15% 优惠券，只限 MD's Pick 商品。本来就要去圣水、弘大的话很值得。"
-    }
-   },
-   "code": [
-    {
-     "value": "퍼재킷다퍼줄게"
-    },
-    {
-     "value": "어그도무신사랑해"
-    }
-   ],
-   "hero": {
-    "kind": "pct",
-    "value": 15
-   },
-   "home_hide": [
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide": [
-    "ko",
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide_why": "차단 우회로 얻은 정보 — 원칙 위반 4번, 출처로 다시 확인 전까지 숨김 (2026-11-27, 원두 [7eb4ec94#2990]: 코드의 마지막 확인(11/26)이 헤드리스 브라우저 = curl 403 차단을 넘은 방식, drafts/fashion-progress.md:35). 이전 사유(en/ja/zh-tw): 무신사 앱 쿠폰함 쿠폰: 외국 방문객이 이 앱 회원으로 가입·쿠폰을 받을 수 있는지 출처로 확인 못 함(무신사 페이지 프록시 차단). 원두 [7eb4ec94#2954] 3 '실제로 쓸 수 있는 사용자'.",
-   "go": [
-    {
-     "url": "https://www.musinsa.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "oy-sale-2026-12",
    "start": "2026-11-29",
    "end": "2026-12-05",
@@ -316,57 +251,6 @@
    ]
   },
   {
-   "id": "zigzag-bf",
-   "start": "2026-11-16",
-   "end": "2026-12-02",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1439858",
-    "date": "2026-11-16"
-   },
-   "text": {
-    "ko": {
-     "title": "지그재그 겨울 직잭팟",
-     "note": "6천 개 브랜드 최대 99%. 최대 20% 쿠폰팩, 최대 4만 원 쿠폰, 중복 쿠폰."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 99
-   },
-   "go": [
-    {
-     "url": "https://zigzag.kr/",
-     "kind": "site",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "musinsa-bf",
-   "start": "2026-11-22",
-   "end": "2026-12-02",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.etnews.com/20261120000177",
-    "date": "2026-11-20"
-   },
-   "text": {
-    "ko": {
-     "title": "무신사 무진장 26 겨울 블프",
-     "note": "4,781개 브랜드(무신사 앱 화면, 11/26). 매일 두 번 '오픈런 뽑기'로 최대 80% 할인 쿠폰 등을 랜덤으로 줘요. 쿠폰 시간 알림을 켜 두면 편해요."
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.musinsa.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "jejuair-flex",
    "start": "2026-11-16",
    "end": "2026-12-16",
@@ -550,53 +434,6 @@
    "go": [
     {
      "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=415",
-     "kind": "event",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
-   "id": "emart-xmas-2026",
-   "start": "2026-11-26",
-   "end": "2026-12-02",
-   "status": "confirmed",
-   "category": "xmas",
-   "source": {
-    "url": "https://www.shinsegaegroupnewsroom.com/e-mart-sale-on-trees-and-decorations/",
-    "date": "2026-11-26"
-   },
-   "text": {
-    "ko": {
-     "title": "이마트 '미리 크리스마스'",
-     "note": "트리·장식·파티용품 최대 30%(신세계포인트 적립 시). 원터치 팝업트리(150cm) 9만9,000원 → 7만9,200원, 베이직 트리 3종은 20% 내려 모두 1만 원 미만."
-    },
-    "en": {
-     "title": "E-mart \"Early Christmas\" sale",
-     "note": "Trees, decorations and party supplies up to 30% off, for shoppers who collect Shinsegae Points. One-touch pop-up tree (150 cm) ₩99,000 → ₩79,200; three basic trees are 20% off, all under ₩10,000."
-    },
-    "ja": {
-     "title": "イーマート「ひと足早いクリスマス」",
-     "note": "ツリー・飾り・パーティー用品が最大30%オフ(新世界ポイントを貯める場合)。ワンタッチポップアップツリー(150cm)9万9,000ウォン→7万9,200ウォン、ベーシックツリー3種は20%オフでどれも1万ウォン未満。"
-    },
-    "zh-tw": {
-     "title": "E-mart「提早過聖誕」",
-     "note": "聖誕樹、裝飾、派對用品最低 7 折（最多 30% off），需累積新世界點數。一鍵彈開聖誕樹（150cm）99,000 韓元→79,200 韓元，3 款基本聖誕樹打 8 折，都不到 1 萬韓元。"
-    },
-    "zh-cn": {
-     "title": "E-mart「提早过圣诞」",
-     "note": "圣诞树、装饰、派对用品最低 7 折（最多 30% off），需累积新世界积分。一键弹开圣诞树（150cm）99,000 韩元→79,200 韩元，3 款基本圣诞树打 8 折，都不到 1 万韩元。"
-    }
-   },
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide_why": "대표 트리 할인은 신세계포인트 적립 시(원문). 방문객의 신세계포인트 가입 가능 여부, 포인트 없이 되는 품목 범위를 출처로 확인 못 함.",
-   "go": [
-    {
-     "url": "https://eapp.emart.com/leaflet/leafletView_EL.do",
      "kind": "event",
      "checked": "2026-11-28"
     }
