@@ -778,3 +778,50 @@
 
 </details>
 
+| 2026-12-02 10:01 KST | https://www.bing.com/indexnow | 41 | HTTP 200 OK, URL submitted | / /ja/ /ja/name/ /ja/plan/ /ja/tax-refund/ /ko/ /ko/abroad-esim/ /ko/airport-to-seoul/ /ko/concert-trip/ /ko/departure-day/ /ko/e-arrival-card/ /ko/emergency/ /ko/essentials/ /ko/everyday/ /ko/first-trip/ /ko/food/ /ko/getting-around/ /ko/guides/ /ko/health/ /ko/jeju/ /ko/ktx-busan/ /ko/money/ /ko/name/ /ko/palaces/ /ko/plan/ /ko/seoul-areas/ /ko/seoul-bus/ /ko/seoul-subway/ /ko/tax-refund/ /ko/winter/ /name/ /plan/ /tax-refund/ /zh-cn/ /zh-cn/name/ /zh-cn/plan/ /zh-cn/tax-refund/ /zh-tw/ /zh-tw/name/ /zh-tw/plan/ /zh-tw/tax-refund/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/
+- https://nadri.net/ja/
+- https://nadri.net/ja/name/
+- https://nadri.net/ja/plan/
+- https://nadri.net/ja/tax-refund/
+- https://nadri.net/ko/
+- https://nadri.net/ko/abroad-esim/
+- https://nadri.net/ko/airport-to-seoul/
+- https://nadri.net/ko/concert-trip/
+- https://nadri.net/ko/departure-day/
+- https://nadri.net/ko/e-arrival-card/
+- https://nadri.net/ko/emergency/
+- https://nadri.net/ko/essentials/
+- https://nadri.net/ko/everyday/
+- https://nadri.net/ko/first-trip/
+- https://nadri.net/ko/food/
+- https://nadri.net/ko/getting-around/
+- https://nadri.net/ko/guides/
+- https://nadri.net/ko/health/
+- https://nadri.net/ko/jeju/
+- https://nadri.net/ko/ktx-busan/
+- https://nadri.net/ko/money/
+- https://nadri.net/ko/name/
+- https://nadri.net/ko/palaces/
+- https://nadri.net/ko/plan/
+- https://nadri.net/ko/seoul-areas/
+- https://nadri.net/ko/seoul-bus/
+- https://nadri.net/ko/seoul-subway/
+- https://nadri.net/ko/tax-refund/
+- https://nadri.net/ko/winter/
+- https://nadri.net/name/
+- https://nadri.net/plan/
+- https://nadri.net/tax-refund/
+- https://nadri.net/zh-cn/
+- https://nadri.net/zh-cn/name/
+- https://nadri.net/zh-cn/plan/
+- https://nadri.net/zh-cn/tax-refund/
+- https://nadri.net/zh-tw/
+- https://nadri.net/zh-tw/name/
+- https://nadri.net/zh-tw/plan/
+- https://nadri.net/zh-tw/tax-refund/
+
+</details>
+
