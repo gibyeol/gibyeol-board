@@ -1,6 +1,6 @@
 ---
 title: 今年冬天的輕羽絨
-description: 今日輕羽絨趨勢（MUSINSA 8 月銷售 +718%、黑五品牌銷售排名、特賣倒數），以及買之前要看的基本資訊（怎麼量尺寸、報導中的配色、蓬鬆度・羽絨比例用語）。
+description: 今日輕羽絨趨勢（MUSINSA 8 月銷售 +718%、黑五品牌銷售排名），以及買之前要看的基本資訊（怎麼量尺寸、報導中的配色、蓬鬆度・羽絨比例用語）。
 lede: 羽絨外套變輕了。用數字看，尺寸、顏色、用語一次看懂。
 section: shopping
 updated: 2026-11-27
@@ -19,7 +19,7 @@ approved: 2026-12-01
 <p class="reading">Nadri 解讀（依畫面 12 件）：扣掉廣告的 10 件中，MUSINSA STANDARD 系列 4 件、絎縫外套 3 件</p>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>MUSINSA「MUJINJANG 26 冬季」黑五 品牌銷售額排名<span class="src">11/26 16:25・全商品・第2〜4名未列出・紅色=有輕羽絨售罄報導・金額為韓元</span></h3>
 <ol class="bars"><li class="lp"><b>#1</b><span>MUSINSA STANDARD</span><i style="width:100%"></i><em>104.7億</em></li><li><b>#5</b><span>adidas</span><i style="width:38%"></i><em>40.1億</em></li><li class="lp"><b>#6</b><span>The North Face</span><i style="width:36%"></i><em>38.0億</em></li></ol>
-<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">到 MUSINSA 首頁找黑五排名 →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">到 MUSINSA 首頁搜尋「경량 패딩」 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
+<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">到 MUSINSA 首頁 →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">到 MUSINSA 首頁搜尋「경량 패딩」 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
 <details class="cmpd"><summary><i class="ic ic-tag" aria-hidden="true"></i>官網規格 <span class="src">價格・填充物・版型・評分 · 11/27 確認</span></summary>
 <table class="cmp"><thead><tr><th>商品 → 官方頁面</th><th>價格</th><th>填充物</th><th>版型</th><th>評分</th><th>現在</th></tr></thead><tbody><tr><td><a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">始祖鳥 Cerium Hoody（美國）→</a><!-- aff-slot: i-arc-cerium --></td><td class="n">$400</td><td>850 FP・338g</td><td>合身版</td><td class="n">3.9 (279)</td><td>原價・不在美國黑五特賣（至 12/1）的折扣內</td></tr></tbody></table>
 </details>
@@ -42,7 +42,7 @@ approved: 2026-12-01
 - **成為主力商品：** 從換季・戶外用的備用外套 → 秋冬主力商品。今年是有腰線的立體輪廓、寬鬆的肩線、燕麥色・霧灰色（同一篇報導）。
 - **淺色：** 比起深的原色、黑、灰，更多人注意粉彩色（韓國先驅報 2026-11-23，沒有數字）。
 - **第一批貨賣光（10/20 報導）：** MUSINSA STANDARD City Leisure Hooded Light Down,Cloudy Blue 全尺寸。報導說銷售第 1，但沒說是哪個排名。New Balance Flying 77 上市一天內賣光。The North Face Ventus On:2025 年約 40 分鐘，2026 年 Real Black・Black 全尺寸。MLB Curve Air Shell 薰衣草色（部分補貨）。
-- **MUSINSA 黑五統計（11/26 16:25，即時統計會變）：** 累計 181,108,251,218 韓元、4,781 個品牌、約 79 萬 8,610 件商品。第 1 MUSINSA STANDARD 10,467,458,440 韓元・第 5 adidas 4,007,885,740 韓元・第 6 The North Face 3,801,693,790 韓元・第 7 디미트리블랙（Dimitri Black）・第 8 아웃스탠딩（Outstanding）・第 9 드로우핏（Draw Fit）・第 10 수아레（SUARE）。第 2〜4 名這裡沒有列出。上衣日・下身日「只有 3 天，最高現折 1 萬韓元」（譯；畫面上沒有日期）。
+- **MUSINSA 黑五統計（11/26 16:25 的數字，特賣已於 12/2 結束）：** 累計 181,108,251,218 韓元、4,781 個品牌、約 79 萬 8,610 件商品。第 1 MUSINSA STANDARD 10,467,458,440 韓元・第 5 adidas 4,007,885,740 韓元・第 6 The North Face 3,801,693,790 韓元・第 7 디미트리블랙（Dimitri Black）・第 8 아웃스탠딩（Outstanding）・第 9 드로우핏（Draw Fit）・第 10 수아레（SUARE）。第 2〜4 名這裡沒有列出。上衣日・下身日「只有 3 天，最高現折 1 萬韓元」（譯；畫面上沒有日期）。
 - **如果你已經有輕羽絨，**我們認為再買的理由大概只有顏色和款式。
 - **同一個冬天的聖誕節：** 裝飾・禮物・市集請看[首爾聖誕市集・裝飾・禮物 2026](/zh-tw/christmas/)。
 

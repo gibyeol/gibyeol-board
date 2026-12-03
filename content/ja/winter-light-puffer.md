@@ -1,6 +1,6 @@
 ---
 title: この冬の軽量ダウン
-description: 今日の軽量ダウンのトレンド(ムシンサ8月の売上+718%、ブラックフライデーのブランド売上順位、セールのD-day)と、買う前に見る基本情報(サイズの測り方、記事に出た色の組み合わせ、フィルパワー・ダウンの割合の用語)。
+description: 今日の軽量ダウンのトレンド(ムシンサ8月の売上+718%、ブラックフライデーのブランド売上順位)と、買う前に見る基本情報(サイズの測り方、記事に出た色の組み合わせ、フィルパワー・ダウンの割合の用語)。
 lede: ダウンが軽くなりました。数字で見て、サイズ・色・用語までまとめてどうぞ。
 section: shopping
 updated: 2026-11-27
@@ -19,7 +19,7 @@ approved: 2026-12-01
 <p class="reading">Nadriの読み(画面の12件から): 広告を除いた10件のうち、ムシンサ・スタンダード系が4件、キルティングジャケットが3件</p>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>ムシンサ「ムジンジャン26冬」ブラックフライデー ブランド別売上順位<span class="src">11/26 16:25・全商品・2〜4位は載せていません・赤=軽量ダウンの品切れ報道あり・金額はウォン</span></h3>
 <ol class="bars"><li class="lp"><b>1位</b><span>ムシンサ・スタンダード</span><i style="width:100%"></i><em>104.7億</em></li><li><b>5位</b><span>アディダス</span><i style="width:38%"></i><em>40.1億</em></li><li class="lp"><b>6位</b><span>ザ・ノース・フェイス</span><i style="width:36%"></i><em>38.0億</em></li></ol>
-<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで ブラックフライデーのランキングを探す →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで「경량 패딩」を検索 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
+<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップへ →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで「경량 패딩」を検索 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
 <details class="cmpd"><summary><i class="ic ic-tag" aria-hidden="true"></i>公式ストアの仕様 <span class="src">価格・中わた・フィット・評価 · 11/27確認</span></summary>
 <table class="cmp"><thead><tr><th>商品 → 公式ページ</th><th>価格</th><th>中わた</th><th>フィット</th><th>評価</th><th>今</th></tr></thead><tbody><tr><td><a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">アークテリクス セリウムフーディ(米国) →</a><!-- aff-slot: i-arc-cerium --></td><td class="n">$400</td><td>850フィル・338g</td><td>フィッテッド</td><td class="n">3.9 (279)</td><td>定価・米国ブラックフライデー(〜12/1)の割引対象外</td></tr></tbody></table>
 </details>
@@ -42,7 +42,7 @@ approved: 2026-12-01
 - **主力商品に:** 季節の変わり目・アウトドア用の補助アウター → 秋冬の主力商品に。今年はウエストラインのある立体的なシルエット、ゆったりした肩、オートミール・フォググレー(同じ記事)。
 - **淡い色:** 濃い原色・黒・グレーよりパステルに関心(コリアヘラルド 2026-11-23、数字なし)。
 - **最初の入荷分が品切れ(10/20の記事):** ムシンサ・スタンダード City Leisure Hooded Light Down、Cloudy Blueの全サイズ。記事は販売1位としていますが、どの順位表かは書かれていません。ニューバランス Flying 77は発売から1日で品切れ。ザ・ノース・フェイス Ventus On:2025年は約40分、2026年はReal Black・Blackの全サイズ。MLB Curve Air Shell ラベンダー(一部再入荷)。
-- **ムシンサ ブラックフライデー集計(11/26 16:25、リアルタイムなので変わります):** 累計181,108,251,218ウォン、4,781ブランド、約79万8,610商品。1位 ムシンサ・スタンダード 10,467,458,440ウォン・5位 アディダス 4,007,885,740ウォン・6位 ザ・ノース・フェイス 3,801,693,790ウォン・7位 디미트리블랙(Dimitri Black)・8位 아웃스탠딩(Outstanding)・9位 드로우핏(Draw Fit)・10位 수아레(SUARE)。2〜4位はここには載せていません。トップスデー・ボトムスデー「たった3日、最大1万ウォンその場で割引」(訳。日付は画面になし)。
+- **ムシンサ ブラックフライデー集計(11/26 16:25時点。セールは12/2に終了):** 累計181,108,251,218ウォン、4,781ブランド、約79万8,610商品。1位 ムシンサ・スタンダード 10,467,458,440ウォン・5位 アディダス 4,007,885,740ウォン・6位 ザ・ノース・フェイス 3,801,693,790ウォン・7位 디미트리블랙(Dimitri Black)・8位 아웃스탠딩(Outstanding)・9位 드로우핏(Draw Fit)・10位 수아레(SUARE)。2〜4位はここには載せていません。トップスデー・ボトムスデー「たった3日、最大1万ウォンその場で割引」(訳。日付は画面になし)。
 - **もう軽量ダウンを持っているなら、**新しく買う理由は色と形くらいだと私たちは考えます。
 - **同じ冬のクリスマス:** 飾り・ギフト・マーケットは[ソウルのクリスマスマーケット・飾り・ギフト 2026](/ja/christmas/)。
 

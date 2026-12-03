@@ -1,6 +1,6 @@
 ---
 title: Lightweight puffers this winter
-description: Today's lightweight puffer trend (Musinsa August sales +718%, Black Friday brand sales ranking, sale D-days) and the basics to check before you buy (how to measure for size, color pairings from the news, fill power and down ratio).
+description: Today's lightweight puffer trend (Musinsa August sales +718%, Black Friday brand sales ranking) and the basics to check before you buy (how to measure for size, color pairings from the news, fill power and down ratio).
 seo_description: Lightweight puffer trend (Musinsa August sales +718%, Black Friday brand ranking) and what to check before you buy: size, color pairings, fill power.
 lede: Puffers have gotten lighter. See it in numbers, plus size, color and label words, all in one place.
 section: shopping
@@ -20,7 +20,7 @@ approved: 2026-12-02
 <p class="reading">Nadri&#x27;s reading (12 items on the screen): of the 10 that are not ads, 4 are Musinsa Standard lines and 3 are quilted jackets</p>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>Musinsa &#x27;Mujinjang 26 Winter&#x27; Black Friday: brands by sales<span class="src">Nov 26 16:25 · all items · ranks 2–4 not shown · red = lightweight puffer sell-out in the news</span></h3>
 <ol class="bars"><li class="lp"><b>#1</b><span>Musinsa Standard</span><i style="width:100%"></i><em>₩10.47bn</em></li><li><b>#5</b><span>adidas</span><i style="width:38%"></i><em>₩4.01bn</em></li><li class="lp"><b>#6</b><span>The North Face</span><i style="width:36%"></i><em>₩3.80bn</em></li></ol>
-<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">Musinsa home: find the Black Friday ranking →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">Musinsa home: search 경량 패딩 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
+<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">Musinsa home →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">Musinsa home: search 경량 패딩 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
 <details class="cmpd"><summary><i class="ic ic-tag" aria-hidden="true"></i>Official store specs <span class="src">price · fill · fit · rating · checked Nov 27</span></summary>
 <table class="cmp"><thead><tr><th>Product → official page</th><th>Price</th><th>Fill</th><th>Fit</th><th>Rating</th><th>Now</th></tr></thead><tbody><tr><td><a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">Arc&#x27;teryx Cerium Hoody (US) →</a><!-- aff-slot: i-arc-cerium --></td><td class="n">$400</td><td>850 fill · 338 g</td><td>Fitted</td><td class="n">3.9 (279)</td><td>Full price · not in the US Black Friday sale (to Dec 1)</td></tr></tbody></table>
 </details>
@@ -43,7 +43,7 @@ approved: 2026-12-02
 - **Now a main item:** from an extra jacket for in-between seasons or the outdoors → a main fall and winter item. This year: shaped silhouettes with a waistline, roomy shoulders, oatmeal and fog gray (same article).
 - **Pale colors:** more interest in pastels than in strong primary colors, black or gray (Korea Herald 2026-11-23, no numbers).
 - **First stock sold out (Oct 20 article):** Musinsa Standard City Leisure Hooded Light Down, Cloudy Blue, all sizes. The article calls it No. 1 in sales but does not say which ranking. New Balance Flying 77 sold out within a day of launch. The North Face Ventus On: about 40 minutes in 2025; Real Black and Black, all sizes, in 2026. MLB Curve Air Shell in lavender (some restocked).
-- **Musinsa Black Friday tally (Nov 26 16:25; it is live, so it changes):** ₩181,108,251,218 in total, 4,781 brands, about 798,610 items. #1 Musinsa Standard ₩10,467,458,440 · #5 adidas ₩4,007,885,740 · #6 The North Face ₩3,801,693,790 · #7 디미트리블랙 (Dimitri Black) · #8 아웃스탠딩 (Outstanding) · #9 드로우핏 (Draw Fit) · #10 수아레 (SUARE). Ranks 2 to 4 are not shown here. Tops Day and Bottoms Day: "only 3 days, up to ₩10,000 off on the spot" (our translation; no dates on the screen).
+- **Musinsa Black Friday tally (Nov 26 16:25; the sale ended Dec 2):** ₩181,108,251,218 in total, 4,781 brands, about 798,610 items. #1 Musinsa Standard ₩10,467,458,440 · #5 adidas ₩4,007,885,740 · #6 The North Face ₩3,801,693,790 · #7 디미트리블랙 (Dimitri Black) · #8 아웃스탠딩 (Outstanding) · #9 드로우핏 (Draw Fit) · #10 수아레 (SUARE). Ranks 2 to 4 are not shown here. Tops Day and Bottoms Day: "only 3 days, up to ₩10,000 off on the spot" (our translation; no dates on the screen).
 - **If you already have a lightweight puffer,** we think color and shape are about the only reasons to buy a new one.
 - **Same winter, Christmas:** decorations, gifts and markets: [Seoul Christmas markets, decorations and gifts 2026](/christmas/).
 

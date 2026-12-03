@@ -1,6 +1,6 @@
 ---
 title: 올겨울 경량 패딩
-description: 오늘의 경량 패딩 트렌드(무신사 8월 매출 +718%, 블프 브랜드 판매 순위, 세일 D-day)와 사기 전에 볼 기본 정보(사이즈 재는 법, 기사에 나온 색 조합, 필파워·솜털 비율 용어).
+description: 오늘의 경량 패딩 트렌드(무신사 8월 매출 +718%, 블프 브랜드 판매 순위)와 사기 전에 볼 기본 정보(사이즈 재는 법, 기사에 나온 색 조합, 필파워·솜털 비율 용어).
 lede: 패딩이 가벼워졌어요. 숫자로 보고, 사이즈·색·용어까지 한 번에.
 section: shopping
 updated: 2026-11-27
@@ -19,7 +19,7 @@ approved: 2026-12-01
 <p class="reading">Nadri 읽기(화면 12개 기준): 광고 뺀 10개 중 무신사 스탠다드 계열 4개, 퀼팅 자켓 3개</p>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>무신사 무진장 26 겨울 블프 브랜드 판매 금액 순위<span class="src">11/26 16:25 · 전 상품 기준 · 2–4위는 싣지 않음 · 빨강=경량 패딩 품절 보도</span></h3>
 <ol class="bars"><li class="lp"><b>1위</b><span>무신사 스탠다드</span><i style="width:100%"></i><em>104.7억</em></li><li><b>5위</b><span>아디다스</span><i style="width:38%"></i><em>40.1억</em></li><li class="lp"><b>6위</b><span>노스페이스</span><i style="width:36%"></i><em>38.0억</em></li></ol>
-<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">무신사 홈에서 블프 랭킹 찾기 →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">무신사 홈에서 &#x27;경량 패딩&#x27; 검색 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
+<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">무신사 홈 →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">무신사 홈에서 &#x27;경량 패딩&#x27; 검색 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
 <details class="cmpd"><summary><i class="ic ic-tag" aria-hidden="true"></i>공식몰 사양 더 보기 <span class="src">가격·충전재·핏·평점 · 11/27 확인</span></summary>
 <table class="cmp"><thead><tr><th>제품 → 공식 페이지</th><th>가격</th><th>충전재</th><th>핏</th><th>평점</th><th>지금</th></tr></thead><tbody><tr><td><a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">아크테릭스 세륨 후디(미국) →</a><!-- aff-slot: i-arc-cerium --></td><td class="n">$400</td><td>850필 · 338g</td><td>피티드</td><td class="n">3.9 (279)</td><td>정가 · 미국 블프(~12/1) 할인 대상 아님</td></tr></tbody></table>
 </details>
@@ -42,7 +42,7 @@ approved: 2026-12-01
 - **핵심 상품이 됨:** 간절기·아웃도어 보조 외투 → 가을·겨울 핵심 상품. 올해는 허리선 있는 입체 실루엣, 넉넉한 어깨, 오트밀·포그 그레이(같은 기사).
 - **옅은 색:** 짙은 원색·검정·회색보다 파스텔에 관심(코리아헤럴드 2026-11-23, 수치 없음).
 - **첫 물량 품절(10/20 기사):** 무신사 스탠다드 시티 레저 후디드 라이트 다운, 클라우디 블루 전 사이즈. 기사는 판매 1위라고 했지만 어느 순위표인지는 적지 않았어요. 뉴발란스 플라잉 77은 출시 하루 만에 품절. 노스페이스 벤투스 온: 2025년 약 40분, 2026년 리얼블랙·블랙 전 사이즈. MLB 커브 에어 쉘 라벤더(일부 재입고).
-- **무신사 블프 집계(11/26 16:25, 실시간이라 바뀜):** 누적 181,108,251,218원, 4,781개 브랜드, 약 79만 8,610개 상품. 1위 무신사 스탠다드 10,467,458,440원 · 5위 아디다스 4,007,885,740원 · 6위 노스페이스 3,801,693,790원 · 7위 디미트리블랙 · 8위 아웃스탠딩 · 9위 드로우핏 · 10위 수아레. 2~4위는 여기 싣지 않았어요. 상의데이·하의데이 "단 3일, 최대 1만원 즉시 할인"(날짜는 화면에 없음).
+- **무신사 블프 집계(11/26 16:25 기준, 세일은 12/2에 끝남):** 누적 181,108,251,218원, 4,781개 브랜드, 약 79만 8,610개 상품. 1위 무신사 스탠다드 10,467,458,440원 · 5위 아디다스 4,007,885,740원 · 6위 노스페이스 3,801,693,790원 · 7위 디미트리블랙 · 8위 아웃스탠딩 · 9위 드로우핏 · 10위 수아레. 2~4위는 여기 싣지 않았어요. 상의데이·하의데이 "단 3일, 최대 1만원 즉시 할인"(날짜는 화면에 없음).
 - **이미 경량 패딩이 있다면** 새로 살 이유는 색과 모양 정도라고 봐요.
 - **같은 겨울, 크리스마스:** 장식·선물·마켓은 [서울 크리스마스 마켓·장식·선물 2026](/ko/christmas/).
 
