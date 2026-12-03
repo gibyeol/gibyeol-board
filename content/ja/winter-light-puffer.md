@@ -1,11 +1,11 @@
 ---
 title: この冬の軽量ダウン
-description: 今日の軽量ダウンのトレンド(ムシンサ8月の売上+718%、ブラックフライデーのブランド売上順位、セールのD-day)と、買う前に見る基本情報(サイズの測り方、記事に出た色の組み合わせ、フィルパワー・ダウンの割合の用語)。
+description: 今日の軽量ダウンのトレンド(ムシンサ8月の売上+718%、ブラックフライデーのブランド売上順位)と、買う前に見る基本情報(サイズの測り方、記事に出た色の組み合わせ、フィルパワー・ダウンの割合の用語)。
 lede: ダウンが軽くなりました。数字で見て、サイズ・色・用語までまとめてどうぞ。
 section: shopping
 updated: 2026-11-27
-approved: 2026-12-01
 modified: 2026-12-01
+approved: 2026-12-01
 ---
 <link rel="stylesheet" href="/static/proto.css">
 
@@ -14,12 +14,12 @@ modified: 2026-12-01
 <section class="tb" aria-label="今日のトレンド"><p class="tag tag-t"><i class="ic ic-timer" aria-hidden="true"></i>トレンド · 2026-11-26時点<span class="src">↗ = 日付が載った韓国語の記事が開きます</span></p>
 <table class="codes strip" role="presentation"><tbody><tr data-start="2026-11-22" data-end="2026-12-02"><td><a href="https://www.etnews.com/20261120000177" rel="noopener" target="_blank">ムシンサ ブラックフライデー <span class="dday" data-today="今日まで">D-6</span> ↗</a></td></tr></tbody></table>
 <div class="stats"><div class=hero><strong>+718%</strong><span>ムシンサの8月の軽量ダウン売上(前年比)</span><span class="src">コリアヘラルド 10/20</span></div><div><strong>★4.9・1万+</strong><span>レビュー数1位 YALE キルティングジャケット 49,800ウォン</span><span class="src">ムシンサ レビュー順 11/26 17:04</span></div><div><strong><b class="nw">104.7億</b><wbr><b class="nw">ウォン</b></strong><span>ブラックフライデー全商品のブランド売上1位 ムシンサ・スタンダード</span><span class="src">ムシンサ集計 11/26 16:25</span></div></div>
-<h3><i class="ic ic-users" aria-hidden="true"></i>レビューの多い軽量ダウン<span class="src">ムシンサ レビュー順 2026-11-26 17:04(運営者が確認した画面)・売上順位ではありません・広告と軽量でない商品は除外・名前はムシンサのトップへ(韓国語名で検索)</span></h3>
+<h3><i class="ic ic-users" aria-hidden="true"></i>レビューの多い軽量ダウン<span class="src">ムシンサ レビュー順 2026-11-26 17:04・売上順位ではありません・広告と軽量でない商品は除外・名前はムシンサのトップへ(韓国語名で検索)</span></h3>
 <ol class="rv"><li><b>1</b><span class="nm"><a href="https://www.musinsa.com/" rel="noopener" target="_blank" title="ムシンサで商品名を検索">YALE・Warm-up キルティングジャケット ブラック</a><!-- aff-slot: musinsa 예일 웜업 퀼팅자켓_블랙 --><small class="ko" lang="ko">예일 · 웜업 퀼팅자켓_블랙</small></span><span class="r">★4.9 (1万+)</span><span class="p">₩49,800 <small>50%↓</small></span></li><li><b>2</b><span class="nm"><a href="https://www.musinsa.com/" rel="noopener" target="_blank" title="ムシンサで商品名を検索">ムシンサ・スタンダード・トランスフォーム ラウンドネック ライトダウンジャケット ブラック</a><!-- aff-slot: musinsa 무신사 스탠다드 트랜스폼 라운드 넥 라이트 다운 재킷[블랙] --><small class="ko" lang="ko">무신사 스탠다드 · 트랜스폼 라운드 넥 라이트 다운 재킷[블랙]</small></span><span class="r">★4.8 (1万+)</span><span class="p">₩56,890 <small>5%↓</small></span></li><li><b>3</b><span class="nm"><a href="https://www.musinsa.com/" rel="noopener" target="_blank" title="ムシンサで商品名を検索">ムシンサ・スタンダード スポーツ・コア パディングジャケット(4色)</a><!-- aff-slot: musinsa 무신사 스탠다드 스포츠 코어 패딩자켓(4 colors) --><small class="ko" lang="ko">무신사 스탠다드 스포츠 · 코어 패딩자켓(4 colors)</small></span><span class="r">★4.9 (8千+)</span><span class="p">₩84,900 <small>15%↓</small></span></li><li><b>4</b><span class="nm"><a href="https://www.musinsa.com/" rel="noopener" target="_blank" title="ムシンサで商品名を検索">YALE・Warm-up キルティングジャケット アイボリー</a><!-- aff-slot: musinsa 예일 웜업 퀼팅자켓_아이보리 --><small class="ko" lang="ko">예일 · 웜업 퀼팅자켓_아이보리</small></span><span class="r">★4.8 (8千+)</span><span class="p">₩49,800 <small>50%↓</small></span></li><li><b>5</b><span class="nm"><a href="https://www.musinsa.com/" rel="noopener" target="_blank" title="ムシンサで商品名を検索">SUARE・ライト パディングジャンパー 6色(色追加)</a><!-- aff-slot: musinsa 수아레 (컬러 추가) 라이트 시어쉘 패딩 점퍼 - 6 COLOR --><small class="ko" lang="ko">수아레 · (컬러 추가) 라이트 시어쉘 패딩 점퍼 - 6 COLOR</small></span><span class="r">★4.9 (7千+)</span><span class="p">₩65,150 <small>61%↓</small></span></li></ol>
 <p class="reading">Nadriの読み(画面の12件から): 広告を除いた10件のうち、ムシンサ・スタンダード系が4件、キルティングジャケットが3件</p>
-<h3><i class="ic ic-list-checks" aria-hidden="true"></i>ムシンサ「ムジンジャン26冬」ブラックフライデー ブランド別売上順位<span class="src">11/26 16:25(運営者が確認した画面)・全商品・2〜4位は未確認・赤=軽量ダウンの品切れ報道あり・金額はウォン</span></h3>
+<h3><i class="ic ic-list-checks" aria-hidden="true"></i>ムシンサ「ムジンジャン26冬」ブラックフライデー ブランド別売上順位<span class="src">11/26 16:25・全商品・2〜4位は載せていません・赤=軽量ダウンの品切れ報道あり・金額はウォン</span></h3>
 <ol class="bars"><li class="lp"><b>1位</b><span>ムシンサ・スタンダード</span><i style="width:100%"></i><em>104.7億</em></li><li><b>5位</b><span>アディダス</span><i style="width:38%"></i><em>40.1億</em></li><li class="lp"><b>6位</b><span>ザ・ノース・フェイス</span><i style="width:36%"></i><em>38.0億</em></li></ol>
-<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで ブラックフライデーのランキングを探す →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで「경량 패딩」を検索 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
+<p class="links"><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップへ →</a><!-- aff-slot: p-musinsa ranking (정확한 랭킹 URL 미확인 → 홈으로 연결) --><a class="tb-go" href="https://www.musinsa.com/" rel="noopener" target="_blank">ムシンサのトップで「경량 패딩」を検索 →</a><!-- aff-slot: i-musinsa-std-cityleisure --></p>
 <details class="cmpd"><summary><i class="ic ic-tag" aria-hidden="true"></i>公式ストアの仕様 <span class="src">価格・中わた・フィット・評価 · 11/27確認</span></summary>
 <table class="cmp"><thead><tr><th>商品 → 公式ページ</th><th>価格</th><th>中わた</th><th>フィット</th><th>評価</th><th>今</th></tr></thead><tbody><tr><td><a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">アークテリクス セリウムフーディ(米国) →</a><!-- aff-slot: i-arc-cerium --></td><td class="n">$400</td><td>850フィル・338g</td><td>フィッテッド</td><td class="n">3.9 (279)</td><td>定価・米国ブラックフライデー(〜12/1)の割引対象外</td></tr></tbody></table>
 </details>
@@ -41,8 +41,8 @@ modified: 2026-12-01
 - **+718%:** ムシンサの「軽量ダウン」カテゴリーの2026年8月の売上、1年前の同じ月と比べて(ムシンサの資料、コリアヘラルド 2026-10-20)。取引量は8倍以上(ムシンサ関係者)。*Nadriの解釈: 寒くなる前の8月に、もうたくさん買われたという意味に読めます。*
 - **主力商品に:** 季節の変わり目・アウトドア用の補助アウター → 秋冬の主力商品に。今年はウエストラインのある立体的なシルエット、ゆったりした肩、オートミール・フォググレー(同じ記事)。
 - **淡い色:** 濃い原色・黒・グレーよりパステルに関心(コリアヘラルド 2026-11-23、数字なし)。
-- **最初の入荷分が品切れ(10/20の記事):** ムシンサ・スタンダード City Leisure Hooded Light Down(Cloudy Blueの全サイズ、販売1位。どの順位表かは記事に書かれていない)・ニューバランス Flying 77(発売から1日で)・ザ・ノース・フェイス Ventus On(2025年は約40分、2026年はReal Black・Blackの全サイズ)・MLB Curve Air Shell ラベンダー(一部再入荷)。
-- **ムシンサ ブラックフライデー集計(11/26 16:25、運営者が確認した画面、リアルタイムなので変わります):** 累計181,108,251,218ウォン、4,781ブランド、約79万8,610商品。1位 ムシンサ・スタンダード 10,467,458,440ウォン・5位 アディダス 4,007,885,740ウォン・6位 ザ・ノース・フェイス 3,801,693,790ウォン・7位 디미트리블랙(Dimitri Black)・8位 아웃스탠딩(Outstanding)・9位 드로우핏(Draw Fit)・10位 수아레(SUARE)。2〜4位は受け取った画面にありません。トップスデー・ボトムスデー「たった3日、最大1万ウォンその場で割引」(訳。日付は画面になし)。
+- **最初の入荷分が品切れ(10/20の記事):** ムシンサ・スタンダード City Leisure Hooded Light Down、Cloudy Blueの全サイズ。記事は販売1位としていますが、どの順位表かは書かれていません。ニューバランス Flying 77は発売から1日で品切れ。ザ・ノース・フェイス Ventus On:2025年は約40分、2026年はReal Black・Blackの全サイズ。MLB Curve Air Shell ラベンダー(一部再入荷)。
+- **ムシンサ ブラックフライデー集計(11/26 16:25時点。セールは12/2に終了):** 累計181,108,251,218ウォン、4,781ブランド、約79万8,610商品。1位 ムシンサ・スタンダード 10,467,458,440ウォン・5位 アディダス 4,007,885,740ウォン・6位 ザ・ノース・フェイス 3,801,693,790ウォン・7位 디미트리블랙(Dimitri Black)・8位 아웃스탠딩(Outstanding)・9位 드로우핏(Draw Fit)・10位 수아레(SUARE)。2〜4位はここには載せていません。トップスデー・ボトムスデー「たった3日、最大1万ウォンその場で割引」(訳。日付は画面になし)。
 - **もう軽量ダウンを持っているなら、**新しく買う理由は色と形くらいだと私たちは考えます。
 - **同じ冬のクリスマス:** 飾り・ギフト・マーケットは[ソウルのクリスマスマーケット・飾り・ギフト 2026](/ja/christmas/)。
 
@@ -75,7 +75,7 @@ modified: 2026-12-01
 </details>
 <details class="tr-more"><summary><i class="ic ic-info" aria-hidden="true"></i>出典</summary>
 
-<p class="sources">2026-11-26確認: コリアヘラルド <a href="https://www.koreaherald.com/article/10908829" rel="noopener" target="_blank">2026-10-20</a>・<a href="https://www.koreaherald.com/article/10946254" rel="noopener" target="_blank">2026-11-23</a>(数字なし)、<a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">アークテリクス米国公式商品ページ</a>(2026-11-27、通常のアクセスで確認)、ウィキペディア <a href="https://en.wikipedia.org/wiki/Fill_power" rel="noopener" target="_blank">Fill power</a>。ムシンサ「ムジンジャン26冬」ブラックフライデー集計、2026-11-26 16:25時点(運営者が確認した画面、リアルタイム集計)。セール期間・割引率: <a href="/ja/deals/">セール情報</a>(電子新聞 <a href="https://www.etnews.com/20261120000177" rel="noopener" target="_blank">11-20</a>、エスクァイア・コリア <a href="https://www.esquirekorea.co.kr/article/1913174" rel="noopener" target="_blank">11-18</a>、ZDNet Korea <a href="https://zdnet.co.kr/view?no=20261110090057" rel="noopener" target="_blank">11-10</a>)。聖水の店: <a href="/ja/shopping-streets/#seongsu">明洞・聖水・弘大</a>のページの出典。アフィリエイトリンクなし(承認待ち、場所だけ表示)。</p>
+<p class="sources">2026-11-26確認: コリアヘラルド <a href="https://www.koreaherald.com/article/10908829" rel="noopener" target="_blank">2026-10-20</a>・<a href="https://www.koreaherald.com/article/10946254" rel="noopener" target="_blank">2026-11-23</a>(数字なし)、<a href="https://arcteryx.com/us/en/shop/mens/cerium-hoody-0521" rel="noopener" target="_blank">アークテリクス米国公式商品ページ</a>(2026-11-27、通常のアクセスで確認)、ウィキペディア <a href="https://en.wikipedia.org/wiki/Fill_power" rel="noopener" target="_blank">Fill power</a>。ムシンサ「ムジンジャン26冬」ブラックフライデー集計、2026-11-26 16:25時点(リアルタイム集計)。セール期間・割引率: <a href="/ja/deals/">セール情報</a>(電子新聞 <a href="https://www.etnews.com/20261120000177" rel="noopener" target="_blank">11-20</a>、エスクァイア・コリア <a href="https://www.esquirekorea.co.kr/article/1913174" rel="noopener" target="_blank">11-18</a>、ZDNet Korea <a href="https://zdnet.co.kr/view?no=20261110090057" rel="noopener" target="_blank">11-10</a>)。聖水の店: <a href="/ja/shopping-streets/#seongsu">明洞・聖水・弘大</a>のページの出典。アフィリエイトリンクなし(承認待ち、場所だけ表示)。</p>
 
 </details>
 </div>

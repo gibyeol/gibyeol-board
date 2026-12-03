@@ -224,33 +224,6 @@
    ]
   },
   {
-   "id": "ably-bf",
-   "start": "2026-11-16",
-   "end": "2026-12-03",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1439858",
-    "date": "2026-11-16"
-   },
-   "text": {
-    "ko": {
-     "title": "에이블리 에블프",
-     "note": "최대 93%. 전 상품에 쓰는 최대 20% 쿠폰 4종, 인기 마켓 대상 최대 12% 중복 쿠폰."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 93
-   },
-   "go": [
-    {
-     "url": "https://m.a-bly.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "jejuair-flex",
    "start": "2026-11-16",
    "end": "2026-12-16",
