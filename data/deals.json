@@ -60,45 +60,6 @@
  },
  "items": [
   {
-   "id": "oy-sale-2026-12",
-   "start": "2026-11-29",
-   "end": "2026-12-05",
-   "status": "confirmed",
-   "category": "beauty",
-   "source": {
-    "url": "https://corp.oliveyoung.com/ko/newsroom/press/386",
-    "date": "2026-11-29"
-   },
-   "text": {
-    "ko": {
-     "title": "12월 올영세일 (연말결산)",
-     "note": "올리브영 공식 발표(2026-11-29): 11/29(일)~12/5(토) 7일간, 매장과 온라인 모두."
-    },
-    "en": {
-     "title": "Olive Young Sale, December edition",
-     "note": "Official Olive Young announcement (29 Nov 2026): Sun 29 Nov–Sat 5 Dec, 7 days, in stores and online."
-    },
-    "ja": {
-     "title": "オリーブヤングセール(12月)",
-     "note": "オリーブヤング公式発表(2026年11月29日):11/29(日)〜12/5(土)の7日間、店舗とオンライン両方。"
-    },
-    "zh-tw": {
-     "title": "Olive Young Sale 年末場",
-     "note": "Olive Young 官方公布（2026 年 11 月 29 日）：11/29（日）–12/5（六）共 7 天，門市與線上都有。"
-    },
-    "zh-cn": {
-     "title": "Olive Young Sale 年末场",
-     "note": "Olive Young 官方公布（2026 年 11 月 29 日）：11/29（日）–12/5（六）共 7 天，门店与网上都有。"
-    }
-   },
-   "go": [
-    {
-     "url": "https://www.oliveyoung.co.kr/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "korea-grand-sale-2027",
    "start": "2026-12-23",
    "end": "2027-02-13",
