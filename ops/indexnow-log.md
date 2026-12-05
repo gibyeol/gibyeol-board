@@ -789,3 +789,19 @@
 
 </details>
 
+| 2026-12-06 08:51 KST | https://www.bing.com/indexnow | 10 | HTTP 200 OK, URL submitted | /winter-light-puffer/ /ko/winter-light-puffer/ /ja/winter-light-puffer/ /zh-tw/winter-light-puffer/ /zh-cn/winter-light-puffer/ /deals/ /ko/deals/ /ja/deals/ /zh-tw/deals/ /zh-cn/deals/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/winter-light-puffer/
+- https://nadri.net/ko/winter-light-puffer/
+- https://nadri.net/ja/winter-light-puffer/
+- https://nadri.net/zh-tw/winter-light-puffer/
+- https://nadri.net/zh-cn/winter-light-puffer/
+- https://nadri.net/deals/
+- https://nadri.net/ko/deals/
+- https://nadri.net/ja/deals/
+- https://nadri.net/zh-tw/deals/
+- https://nadri.net/zh-cn/deals/
+
+</details>
+
