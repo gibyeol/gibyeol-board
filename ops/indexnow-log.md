@@ -805,3 +805,14 @@
 
 </details>
 
+| 2026-12-08 19:00 KST | https://www.bing.com/indexnow | 5 | HTTP 200 OK, URL submitted | /olive-young/ /ko/olive-young/ /ja/olive-young/ /zh-tw/olive-young/ /zh-cn/olive-young/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/olive-young/
+- https://nadri.net/ko/olive-young/
+- https://nadri.net/ja/olive-young/
+- https://nadri.net/zh-tw/olive-young/
+- https://nadri.net/zh-cn/olive-young/
+
+</details>
+
