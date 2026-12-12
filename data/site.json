@@ -16,6 +16,11 @@
       "hreflang": "zh-Hant-TW",
       "prefix": "/zh-tw"
     },
+    "zh-cn": {
+      "name": "简体中文",
+      "hreflang": "zh-Hans",
+      "prefix": "/zh-cn"
+    },
     "ko": {
       "name": "한국어",
       "hreflang": "ko",
@@ -40,7 +45,11 @@
         ],
         [
           "/updates/",
-          "News"
+          "Updates"
+        ],
+        [
+          "/plan/",
+          "Trip planner"
         ],
         [
           "/name/",
@@ -50,12 +59,14 @@
       "nav_label": "Main",
       "lang_label": "Language",
       "skip": "Skip to content",
-      "byline": "Researched with AI, checked against official sources on {date}, approved by a Nadri editor.",
-      "byline_pending": "Researched with AI and checked against official sources on {date}. Not yet reviewed by a Nadri editor.",
+      "byline": "Built with vibe coding. Checked against official sources on {date}, approved by a Nadri editor.",
+      "byline_pending": "Built with vibe coding. Checked against official sources on {date}. Not yet reviewed by a Nadri editor.",
+      "byline_nodate": "Built with vibe coding. The source and its date are on each entry. Approved by a Nadri editor.",
+      "byline_pending_nodate": "Built with vibe coding. The source and its date are on each entry. Not yet reviewed by a Nadri editor.",
       "disclosure_inline": "Some links on this page are affiliate links. If you book or buy through them, Nadri may earn a commission at no extra cost to you.",
       "aff_link": "Affiliate link",
       "deals_empty": "No deals on the board right now. Check back soon.",
-      "deals_checked": "Board last checked {date} (KST). Dates marked expected follow past years and change when the store announces them.",
+      "deals_checked": "Each entry shows its source and the source date. Dates marked expected follow past years and change when the store announces them.",
       "deal_confirmed": "Confirmed",
       "deal_expected": "Expected",
       "deal_go": "See the offer",
@@ -89,6 +100,9 @@
       "report_mail": "Page: {url}\n\nWhat has changed:\n\nWhere you saw it (link or place), if you can share it:\n",
       "updates": "Updates",
       "catch": "Less hassle, more joy.",
+      "brand_label": "Nadri home",
+      "nf_title": "Page not found",
+      "nf_body": "This page does not exist. Start from the <a href=\"/\">Nadri home page</a>.",
       "crumb_country": "Korea travel guides",
       "crumb_guides": "Guides",
       "consent_text": "We use affiliate cookies (Travelpayouts) to credit bookings and purchases made through our links. They load only if you accept.",
@@ -131,7 +145,11 @@
         ],
         [
           "/updates/",
-          "お知らせ"
+          "更新履歴"
+        ],
+        [
+          "/plan/",
+          "旅程づくり"
         ],
         [
           "/name/",
@@ -141,12 +159,14 @@
       "nav_label": "メイン",
       "lang_label": "言語",
       "skip": "本文へ移動",
-      "byline": "AIで調べ、{date}に公式情報で確認し、Nadri編集部が承認。",
-      "byline_pending": "AIで調べ、{date}に公式情報で確認。Nadri編集部の確認前です。",
+      "byline": "バイブコーディングで制作。{date}に公式情報で確認し、Nadri編集部が承認。",
+      "byline_pending": "バイブコーディングで制作。{date}に公式情報で確認。Nadri編集部の確認前です。",
+      "byline_nodate": "バイブコーディングで制作。出典と日付は項目ごとに記載し、Nadri編集部が承認。",
+      "byline_pending_nodate": "バイブコーディングで制作。出典と日付は項目ごとに記載。Nadri編集部の確認前です。",
       "disclosure_inline": "このページには広告(アフィリエイト)リンクが含まれます。リンク経由で予約・購入された場合、Nadriが紹介料を受け取ることがあります(お客様の負担は変わりません)。",
       "aff_link": "PR",
       "deals_empty": "現在掲載中のセール情報はありません。",
-      "deals_checked": "最終確認:{date}(韓国時間)。「予定」は例年の傾向に基づくもので、公式発表で更新します。",
+      "deals_checked": "出典と出典の日付は項目ごとに記載しています。「予定」は例年の傾向に基づくもので、公式発表で更新します。",
       "deal_confirmed": "確定",
       "deal_expected": "予定",
       "deal_go": "詳細を見る",
@@ -180,6 +200,9 @@
       "report_mail": "ページ: {url}\n\n変わっていた点:\n\n確認した場所やリンク(わかれば):\n",
       "updates": "更新履歴",
       "catch": "迷わず、もっと楽しく。",
+      "brand_label": "Nadriホーム",
+      "nf_title": "ページが見つかりません",
+      "nf_body": "このページはありません。<a href=\"/ja/\">Nadriのホーム</a>から探してください。",
       "crumb_country": "韓国旅行ガイド",
       "crumb_guides": "ガイド",
       "consent_text": "リンク経由の予約・購入を記録するため、提携クッキー(Travelpayouts)を使います。同意された場合のみ読み込みます。",
@@ -206,7 +229,7 @@
       "fb_mail": "メールで送る"
     },
     "zh-tw": {
-      "tagline": "讓韓國旅行更好規劃。旅遊、購物與文化資訊,確認過才寫給你。",
+      "tagline": "讓韓國旅行更好規劃。旅遊、購物與文化資訊，確認過才寫給你。",
       "nav": [
         [
           "/guides/",
@@ -222,22 +245,28 @@
         ],
         [
           "/updates/",
-          "消息"
+          "更新紀錄"
+        ],
+        [
+          "/plan/",
+          "排行程"
         ],
         [
           "/name/",
-          "好玩:名字"
+          "好玩：名字"
         ]
       ],
       "nav_label": "主選單",
       "lang_label": "語言",
       "skip": "跳到內容",
-      "byline": "以 AI 調查,{date} 依官方資料確認,Nadri 編輯部核准。",
-      "byline_pending": "以 AI 調查,{date} 依官方資料確認。尚未經 Nadri 編輯部審核。",
-      "disclosure_inline": "本頁含有聯盟行銷(廣告)連結。透過連結預訂或購買時,Nadri 可能獲得佣金,你支付的價格不會因此改變。",
+      "byline": "以 Vibe Coding 製作，{date} 依官方資料確認，Nadri 編輯部核准。",
+      "byline_pending": "以 Vibe Coding 製作，{date} 依官方資料確認。尚未經 Nadri 編輯部審核。",
+      "byline_nodate": "以 Vibe Coding 製作，來源與日期標在每一項，Nadri 編輯部核准。",
+      "byline_pending_nodate": "以 Vibe Coding 製作，來源與日期標在每一項。尚未經 Nadri 編輯部審核。",
+      "disclosure_inline": "本頁含有聯盟行銷（廣告）連結。透過連結預訂或購買時，Nadri 可能獲得佣金，你支付的價格不會因此改變。",
       "aff_link": "廣告連結",
       "deals_empty": "目前沒有上架的優惠資訊。",
-      "deals_checked": "最後確認:{date}(韓國時間)。標示「預計」的日期依往年慣例推估,官方公布後會更新。",
+      "deals_checked": "每一項都標出來源和來源日期。標示「預計」的日期依往年慣例推估，官方公布後會更新。",
       "deal_confirmed": "已確認",
       "deal_expected": "預計",
       "deal_go": "查看優惠",
@@ -263,38 +292,141 @@
           "著作權與引用"
         ]
       ],
-      "foot_note": "Nadri 是獨立的旅遊指南。入境與退稅規定可能變動,請以各篇指南附上的官方連結為準。 © 2026 Nadri。歡迎引用一兩句並附上連結,請勿整篇轉載。",
-      "report_title": "發現資訊過時了嗎?",
-      "report_body": "韓國的入境、退稅和交通規定常常改變。這篇指南最後確認日期是 {date}。如果和你實際看到的不一樣,請告訴我們,我們會再依官方資料確認。",
+      "foot_note": "Nadri 是獨立的旅遊指南。入境與退稅規定可能變動，請以各篇指南附上的官方連結為準。 © 2026 Nadri。歡迎引用一兩句並附上連結，請勿整篇轉載。",
+      "report_title": "發現資訊過時了嗎？",
+      "report_body": "韓國的入境、退稅和交通規定常常改變。這篇指南最後確認日期是 {date}。如果和你實際看到的不一樣，請告訴我們，我們會再依官方資料確認。",
       "report_cta": "回報需要更新",
       "report_subject": "Nadri 更新回報",
-      "report_mail": "頁面: {url}\n\n哪裡不一樣了:\n\n在哪裡看到的(連結或地點,方便的話):\n",
+      "report_mail": "頁面：{url}\n\n哪裡不一樣了：\n\n在哪裡看到的（連結或地點，方便的話）：\n",
       "updates": "更新紀錄",
       "catch": "少點麻煩，多點快樂。",
+      "brand_label": "Nadri 首頁",
+      "nf_title": "找不到頁面",
+      "nf_body": "這個頁面不存在。請從 <a href=\"/zh-tw/\">Nadri 首頁</a>開始。",
       "crumb_country": "韓國旅遊指南",
       "crumb_guides": "指南",
-      "consent_text": "我們使用聯盟 Cookie(Travelpayouts)記錄經由連結的預訂與購買,只有在你同意後才會載入。",
+      "consent_text": "我們使用聯盟 Cookie（Travelpayouts）記錄經由連結的預訂與購買，只有在你同意後才會載入。",
       "consent_accept": "同意",
       "consent_reject": "拒絕",
       "consent_more": "詳細",
-      "fb_title": "這一頁有錯誤或缺少的資訊嗎?",
-      "fb_date": "最後確認日期是 {date}。告訴我們,我們會再依官方資料確認。",
+      "fb_title": "這一頁有錯誤或缺少的資訊嗎？",
+      "fb_date": "最後確認日期是 {date}。告訴我們，我們會再依官方資料確認。",
       "fb_open": "告訴我們",
-      "fb_kind": "是哪一類問題?",
+      "fb_kind": "是哪一類問題？",
       "fb_kinds": [
         "資訊有誤",
         "缺少資訊",
         "其他"
       ],
       "fb_body": "內容",
-      "fb_ph": "例如:不是 2 號出口,是 3 號出口",
+      "fb_ph": "例如：不是 2 號出口，是 3 號出口",
       "fb_send": "送出",
       "fb_note": "系統會自動附上你所在的頁面。不需要姓名或電子郵件。",
       "fb_sending": "送出中…",
-      "fb_ok": "已收到,謝謝你!我們會確認。",
+      "fb_ok": "已收到，謝謝你！我們會確認。",
       "fb_fail": "沒有送出成功。請稍後再試一次。",
       "fb_check": "請先完成「送出」按鈕上方的驗證。",
       "fb_mail": "改用電子郵件寄送"
+    },
+    "zh-cn": {
+      "tagline": "让韩国旅行更好规划。旅游、购物与文化信息，确认过才写给你。",
+      "nav": [
+        [
+          "/guides/",
+          "指南"
+        ],
+        [
+          "/shopping/",
+          "购物"
+        ],
+        [
+          "/deals/",
+          "优惠看板"
+        ],
+        [
+          "/updates/",
+          "更新记录"
+        ],
+        [
+          "/plan/",
+          "行程规划"
+        ],
+        [
+          "/name/",
+          "好玩：名字"
+        ]
+      ],
+      "nav_label": "主菜单",
+      "lang_label": "语言",
+      "skip": "跳到正文",
+      "byline": "以 Vibe Coding 制作，{date} 依官方资料确认，经 Nadri 编辑部审核通过。",
+      "byline_pending": "以 Vibe Coding 制作，{date} 依官方资料确认。尚未经 Nadri 编辑部审核。",
+      "byline_nodate": "以 Vibe Coding 制作，来源与日期标在每一项，经 Nadri 编辑部审核通过。",
+      "byline_pending_nodate": "以 Vibe Coding 制作，来源与日期标在每一项。尚未经 Nadri 编辑部审核。",
+      "disclosure_inline": "本页含有联盟营销（广告）链接。通过链接预订或购买时，Nadri 可能获得佣金，你支付的价格不会因此改变。",
+      "aff_link": "广告链接",
+      "deals_empty": "目前没有上架的优惠信息。",
+      "deals_checked": "每一项都标出来源和来源日期。标示「预计」的日期按往年惯例推估，官方公布后会更新。",
+      "deal_confirmed": "已确认",
+      "deal_expected": "预计",
+      "deal_go": "查看优惠",
+      "foot": [
+        [
+          "/about/",
+          "关于 Nadri"
+        ],
+        [
+          "/disclosure/",
+          "收入来源"
+        ],
+        [
+          "/privacy/",
+          "隐私政策"
+        ],
+        [
+          "/updates/",
+          "更新记录"
+        ],
+        [
+          "/reuse/",
+          "著作权与引用"
+        ]
+      ],
+      "foot_note": "Nadri 是独立的旅游指南。入境与退税规定可能变动，请以各篇指南附上的官方链接为准。 © 2026 Nadri。欢迎引用一两句并附上链接，请勿整篇转载。",
+      "report_title": "发现信息过时了吗？",
+      "report_body": "韩国的入境、退税和交通规定经常变化。这篇指南最后确认日期是 {date}。如果和你实际看到的不一样，请告诉我们，我们会再按官方资料确认。",
+      "report_cta": "反馈需要更新",
+      "report_subject": "Nadri 更新反馈",
+      "report_mail": "页面：{url}\n\n哪里不一样了：\n\n在哪里看到的（链接或地点，方便的话）：\n",
+      "updates": "更新记录",
+      "catch": "少点麻烦，多点快乐。",
+      "brand_label": "Nadri 首页",
+      "nf_title": "找不到页面",
+      "nf_body": "这个页面不存在。请从 <a href=\"/zh-cn/\">Nadri 首页</a>开始。",
+      "crumb_country": "韩国旅游指南",
+      "crumb_guides": "指南",
+      "consent_text": "我们使用联盟 Cookie（Travelpayouts）记录经由链接的预订与购买，只有在你同意后才会加载。",
+      "consent_accept": "同意",
+      "consent_reject": "拒绝",
+      "consent_more": "详细",
+      "fb_title": "这一页有错误或缺少的信息吗？",
+      "fb_date": "最后确认日期是 {date}。告诉我们，我们会再按官方资料确认。",
+      "fb_open": "告诉我们",
+      "fb_kind": "是哪一类问题？",
+      "fb_kinds": [
+        "信息有误",
+        "缺少信息",
+        "其他"
+      ],
+      "fb_body": "内容",
+      "fb_ph": "例如：不是 2 号出口，是 3 号出口",
+      "fb_send": "提交",
+      "fb_note": "系统会自动附上你所在的页面。不需要姓名或电子邮箱。",
+      "fb_sending": "提交中…",
+      "fb_ok": "已收到，谢谢你！我们会确认。",
+      "fb_fail": "没有提交成功。请稍后再试一次。",
+      "fb_check": "请先完成「提交」按钮上方的验证。",
+      "fb_mail": "改用电子邮件发送"
     },
     "ko": {
       "tagline": "한국 여행을 더 쉽게. 확인한 정보로 여행·쇼핑·문화를 안내해요.",
@@ -313,7 +445,11 @@
         ],
         [
           "/updates/",
-          "소식"
+          "업데이트 기록"
+        ],
+        [
+          "/plan/",
+          "일정 짜기"
         ],
         [
           "/name/",
@@ -323,12 +459,14 @@
       "nav_label": "메뉴",
       "lang_label": "언어",
       "skip": "본문으로",
-      "byline": "AI로 조사하고, {date} 공식 정보로 확인하고, Nadri 에디터가 승인했어요.",
-      "byline_pending": "AI로 조사하고 {date} 공식 정보로 확인했어요. 아직 Nadri 에디터 검토 전이에요.",
+      "byline": "바이브코딩으로 만들고, {date} 공식 정보로 확인하고, Nadri 에디터가 승인했어요.",
+      "byline_pending": "바이브코딩으로 만들고 {date} 공식 정보로 확인했어요. 아직 Nadri 에디터 검토 전이에요.",
+      "byline_nodate": "바이브코딩으로 만들고, 출처와 날짜는 항목마다 달았고, Nadri 에디터가 승인했어요.",
+      "byline_pending_nodate": "바이브코딩으로 만들었고 출처와 날짜는 항목마다 달았어요. 아직 Nadri 에디터 검토 전이에요.",
       "disclosure_inline": "이 페이지의 일부 링크는 제휴(광고) 링크예요. 이 링크로 예약하거나 구매하면 Nadri가 수수료를 받을 수 있고, 이용자가 내는 금액은 달라지지 않아요.",
       "aff_link": "광고 링크",
       "deals_empty": "지금 올라온 할인 정보가 없어요.",
-      "deals_checked": "마지막 확인: {date}. '예정'은 예년 일정 기준이며 공식 발표가 나오면 바로 고칩니다.",
+      "deals_checked": "출처와 출처 날짜는 항목마다 달았어요. '예정'은 예년 일정 기준이며 공식 발표가 나오면 바로 고칩니다.",
       "deal_confirmed": "확정",
       "deal_expected": "예정",
       "deal_go": "바로 가기",
@@ -362,7 +500,10 @@
       "report_mail": "페이지: {url}\n\n바뀐 내용:\n\n확인한 곳(링크나 장소, 가능하면):\n",
       "updates": "업데이트 기록",
       "catch": "덜 헤매고, 더 즐겁게",
-      "crumb_country": "한국 여행 가이드",
+      "brand_label": "Nadri 홈",
+      "nf_title": "페이지를 찾을 수 없어요",
+      "nf_body": "없는 페이지예요. <a href=\"/ko/\">Nadri 홈</a>에서 다시 찾아 주세요.",
+      "crumb_country": "한국여행 가이드",
       "crumb_guides": "가이드",
       "consent_text": "예약·구매가 우리 링크에서 왔는지 기록하려고 제휴 쿠키(Travelpayouts)를 써요. 동의하실 때만 불러와요.",
       "consent_accept": "동의",
@@ -394,11 +535,19 @@
     "<meta name='fo-verify' content='b6521a31-7ad2-4ef6-9fd9-4d67e4f588b6'>",
     "<meta name='verification' content='30116497ee3cdec7449f094347847efb'>",
     "<meta name='naver-site-verification' content='56e91c0503c36c9637c7f6344a9b6e6fa3421d46'>",
-    "<meta name='p:domain_verify' content='f2ab6ce3863a38c41533308e1f6eea9d'>"
+    "<meta name='p:domain_verify' content='f2ab6ce3863a38c41533308e1f6eea9d'>",
+    "<meta name='google-adsense-account' content='ca-pub-1998672358261093'>"
   ],
   "robots_extra": [
     "#DaumWebMasterTool:1508f6a4881f10f39516408cf462ed8879261c0d9d3e842b8798186ef56aa8c9:dg3XDx8Pc5Fvb2DGKcFnyg=="
   ],
+  "adsense": {
+    "_why": "Manual display ads (owner [7eb4ec94#10191]; rule n=2 [7eb4ec94#7037] = principles doc line 232: at most 2 per page, one per screen (measured up to 1440px-tall screens), never over the text, off on crisis pages). Empty slot = no ad code anywhere. Slot comes from the AdSense account (Ads > By ad unit > Display ads).",
+    "client": "ca-pub-1998672358261093",
+    "slot": "7352591306",
+    "off": ["emergency", "health", "plan", "name", "deals", "updates", "disclosure", "reuse", "privacy", "about", "guides", "e-arrival-card"],
+    "label": {"ko": "광고", "en": "Advertisements", "ja": "広告", "zh-tw": "廣告", "zh-cn": "广告"}
+  },
   "contact_email": "gibyeol.official@gmail.com",
   "defer_scripts": {
     "all": [],

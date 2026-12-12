@@ -29,8 +29,8 @@ h1,h2,h3{text-wrap:balance}
 .site-head[data-phase="dawn"]{background:linear-gradient(180deg,#1c1d48,#4a3f6a 55%,#a7685f)}
 .site-head[data-phase="day"]{background:linear-gradient(180deg,#173d73,#24589a 60%,#3a72ae)}
 .site-head[data-phase="dusk"]{background:linear-gradient(180deg,#151838,#3b2f58 55%,#9c4d3a)}
-.site-head[data-phase="day"] #stars{opacity:0}
-.site-head[data-phase="dawn"] #stars,.site-head[data-phase="dusk"] #stars{opacity:.35}
+.site-head[data-phase="day"] #sky-stars{opacity:0}
+.site-head[data-phase="dawn"] #sky-stars,.site-head[data-phase="dusk"] #sky-stars{opacity:.35}
 .sky{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:max(100%,960px);height:auto;pointer-events:none}
 .site-head .wrap{position:relative}
 .dateline{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font:500 .76rem/1.4 var(--mono);letter-spacing:.03em;color:var(--sky-muted);padding-block:12px 10px;border-bottom:1px solid rgba(239,233,221,.22)}
@@ -103,6 +103,7 @@ code{font:600 .86rem var(--mono);border:1px solid var(--ink);padding:0 5px;backg
 .tn-k{margin:0 0 6px;font:600 .76rem/1 var(--mono);letter-spacing:.12em;color:var(--red)}
 .tn-go{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center;text-decoration:none}
 .tn-num{grid-row:span 2;font:600 2.5rem/1 var(--mono);letter-spacing:-.04em;color:var(--red);font-variant-numeric:tabular-nums}
+.tn-when{display:block;margin-top:5px;font:600 .74rem/1.2 var(--mono);letter-spacing:0;color:var(--ink)}
 .tn-fact{font-size:.88rem;line-height:1.4;color:var(--muted)}
 .tn-title{font:400 1.2rem/1.3 var(--head);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .tn-go:hover .tn-title{color:var(--red)}
@@ -216,7 +217,7 @@ th{font:500 .74rem var(--mono);letter-spacing:.06em;color:var(--muted);border-bo
   .deal{grid-template-columns:1fr;gap:.3rem}
   .codes thead{display:none}.codes tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--hair)}
   .codes td{border:0;padding:0}.codes td:nth-child(n+3){grid-column:1}.codes td:last-child{grid-column:2;grid-row:1/3;text-align:right}
-  #sun,#moon{opacity:.55}
+  #sky-sun,#sky-moon{opacity:.55}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 /* show-a-stranger phrase cards (emergency guide) */
@@ -558,6 +559,7 @@ main:has(.tr-hero) .disclosure{font-size:.76rem;line-height:1.45;padding:.35rem 
   main.has-toc .body>.disclosure:first-child{font-size:.8rem;line-height:1.5;padding:.4rem 0;margin-top:0}
   main.has-toc .page-head h1{max-width:20em}
   main.has-toc .body{max-width:none}
+  main.has-toc .ad{margin-right:100px}
   /* readable line length for running text (gov.uk keeps ~630px); everything else uses the whole column */
   .body>p,.body>ul:not([class]),.body>ol:not([class]),.body>.disclosure,.body>.sources,.body>h3,
   details.tr-more>p,details.tr-more>ul:not([class]),details.more>p{max-width:46rem}
@@ -627,3 +629,96 @@ main:has(.tr-hero) .disclosure{font-size:.76rem;line-height:1.45;padding:.35rem 
 .fb-status.bad{color:#a4161a}
 .fb-status.good{color:#1b5e20}
 .fb-form button.report-btn[disabled]{opacity:.6;cursor:wait}
+/* 2026-12-01 audit: tax-refund hero on phones — crop away the front sign's cut-off English ("…IATE TAX REFUND)")
+   so the complete line "PLEASE PREPARE YOUR PHYSICAL PASSPORT (FOR IMMEDIATE TAX REFUND)" is the readable one, a bit larger */
+@media (max-width:699px){.tr-hero img[src$="oy-myeongdong-passport-sign.webp"]{aspect-ratio:3/2;object-fit:cover;object-position:100% 50%}}
+.swipe-hint{position:sticky;left:0;margin:0 0 8px;padding:6px 10px;border-radius:8px;background:var(--ink);color:#fff;font-size:.84rem;font-weight:600;text-align:center}
+/* 2026-12-01 audit [7eb4ec94#1114] "PC로 보면 여백이 너무많아서": list and tool pages without a table of contents
+   ended at 60% of a 1280 screen. Wide screens now use the width: guide lists and the deals board in two columns,
+   the updates log at full width, the name tool and trip planner beside their "how it works" notes.
+   Running text keeps its readable line length (the 46rem rule above). Phones are unchanged. */
+@media (min-width:1024px){
+  .p-guides .body,.p-shopping .body,.p-deals .body,.p-updates .body,.p-name .body,.p-plan .body{max-width:none}
+  .p-guides .az ol,.p-shopping .az ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+  .p-shopping .body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;align-items:start}
+  .p-shopping .body>*{grid-column:1/-1}
+  .p-shopping .body>.trend-now{grid-column:auto}
+  .p-deals .deals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}
+  .p-name .body,.p-plan .body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:56px;align-items:start}
+  .p-name .body>*,.p-plan .body>*{grid-column:2}
+  .p-name .body>#namer,.p-plan .body>#nplan{grid-column:1;grid-row:1/span 40}
+  .p-name .body>h2:first-of-type,.p-plan .body>h2:first-of-type{margin-top:0}
+}
+
+/* Home first screen "hub" (2026-12-02, owner [7eb4ec94#8641][7eb4ec94#8660]): Korea travel guides, trip planner, name and shopping all seen at once */
+.hub{margin:6px 0 26px;padding-bottom:16px;border-bottom:3px double var(--ink)}
+.hub-quick{display:none}
+.hub-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px;align-items:start}
+.hub-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 8px}
+.hub-h h2{font:400 1.4rem/1.2 var(--head);margin:0}
+.hub-h a{font-size:.84rem;white-space:nowrap}
+.hub-tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.hub-tiles li{margin:0}
+.hub-tiles a{position:relative;display:block;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--ink);text-decoration:none;color:#fff;background:var(--night)}
+.hub-tiles img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.hub-tiles a:hover img,.hub-tiles a:focus-visible img{transform:scale(1.05)}
+.hub-tiles span{position:absolute;left:0;right:0;bottom:0;padding:26px 10px 8px;font:600 1rem/1.25 var(--text);background:linear-gradient(rgba(17,20,42,0),rgba(17,20,42,.88))}
+.hub-side{display:grid;gap:10px}
+.hub-card{display:grid;grid-template-columns:92px minmax(0,1fr);grid-template-rows:auto auto 1fr;column-gap:12px;align-items:start;border:1px solid var(--ink);background:var(--card) url(/static/hanji.jpg) 0 0/420px;padding:9px 12px;text-decoration:none;color:var(--ink)}
+.hub-card img,.hub-card .glyph{grid-row:1/4;width:92px;height:70px;object-fit:cover;align-self:center}
+.hub-card .k{font:600 .7rem/1.4 var(--mono);letter-spacing:.08em;color:var(--red)}
+.hub-card strong{font:600 1.04rem/1.3 var(--head);text-decoration:underline;text-underline-offset:3px}
+.hub-card .f{font-size:.8rem;line-height:1.4;color:var(--muted)}
+.hub-card:hover strong{color:var(--red)}
+.hub-name .glyph{display:grid;place-items:center;background:var(--night);color:#f4f0e6;font:600 .82rem/1.35 var(--head);text-align:center}
+.hub-shop{border:1px solid var(--ink);padding:9px 12px;background:#fffdf8}
+.hub-shop .hub-h h2{font-size:1.1rem}
+.hub-shop .lead{padding:0;border:0}
+.hub-shop .lead .kicker{display:none}
+.hub-shop .lead h2{font:600 1.02rem/1.3 var(--head);margin:0 0 .15rem}
+.hub-shop .lead .first{font-size:.8rem;line-height:1.4;margin:0 0 .2rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hub-shop .lead .src{font-size:.7rem;margin:0}
+.hub-shop .trend-now{margin:8px 0 0;padding:8px 0 0;border:0;border-top:1px solid var(--hair);background:none}
+.hub-shop .trend-now~.trend-now{display:none}
+.hub-shop .tn-num{font-size:1.5rem}
+.hub-shop .tn-src{display:none}
+.hub-credit{font-size:.66rem;line-height:1.4;color:var(--muted);margin:10px 0 0}
+.front-rest{margin:0 0 10px}
+.front-rest .trend-now{margin:14px 0 0}
+@media (max-width:899px){
+  .hub-quick{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 20px}
+  .hub-quick a{display:flex;flex-direction:column;justify-content:flex-end;min-height:96px;padding:10px;border:1px solid var(--ink);text-decoration:none;color:#fff;background:var(--night) center/cover no-repeat}
+  .hub-quick b{font:600 1.02rem/1.2 var(--text)}
+  .hub-quick small{font-size:.74rem;opacity:.92;margin-top:2px}
+  .hub-quick .q-name{background:var(--night)}
+  .hub-quick .q-name::before{content:"이름 · 名前 · Name";font:600 .78rem var(--head);opacity:.75;margin-bottom:auto}
+  .hub-grid{grid-template-columns:1fr}
+  .hub-tiles{grid-template-columns:1fr 1fr}
+}
+
+/* Tool pages (name, planner): smaller title so the tool shows on the first screen (2026-12-02, owner [7eb4ec94#8641]) */
+.tool-head h1{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.2;max-width:none}
+.tool-head .lede{font-size:.95rem;line-height:1.55;max-width:60em}
+.namer-form{background:var(--night);padding:14px;border:1px solid var(--ink)}
+.namer-form input{font-size:1.1rem}
+.namer-ex{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0 4px}
+.namer-ex span{font:600 .78rem var(--mono);color:var(--muted);margin-right:2px}
+.namer-ex button{border:1px solid var(--ink);background:#fffdf8;border-radius:999px;padding:4px 12px;font:600 .9rem var(--text);cursor:pointer}
+.namer-ex button:hover{background:var(--ink);color:#fff}
+.peek{margin:0 0 18px}
+.peek-cap{font:600 .78rem var(--mono);letter-spacing:.06em;color:var(--red);margin:0 0 8px}
+.peek-q{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.peek-q li{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ink);background:#fffdf8;padding:4px 10px;border-radius:999px;font-size:.86rem;margin:0}
+.peek-q .ic{width:1em;height:1em;color:var(--red)}
+.peek-plans{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.peek-plans li{position:relative;margin:0;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--ink)}
+.peek-plans img{width:100%;height:100%;object-fit:cover;display:block}
+.peek-plans span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;color:#fff;font:600 .9rem/1.2 var(--text);background:linear-gradient(rgba(17,20,42,0),rgba(17,20,42,.88))}
+.peek-credit{font-size:.64rem;color:var(--muted);margin:6px 0 0}
+
+/* Display ads (2026-12-12): clearly labelled, set apart from the text, never sticky or over the text (principles doc line 232).
+   An unfilled unit is hidden with its label (AdSense help 10762946, data-ad-status="unfilled"). */
+.ad{margin:3.5rem 0;padding:.5rem 0 .75rem;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.ad-label{margin:0 0 .4rem;font:500 .72rem/1.4 var(--mono);color:var(--muted);letter-spacing:.04em}
+.ad:has(ins.adsbygoogle[data-ad-status="unfilled"]){display:none}
+ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}

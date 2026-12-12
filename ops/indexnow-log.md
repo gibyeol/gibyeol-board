@@ -816,3 +816,19 @@
 
 </details>
 
+| 2026-12-12 18:59 KST | https://www.bing.com/indexnow | 10 | HTTP 200 OK, URL submitted | /privacy/ /ko/privacy/ /ja/privacy/ /zh-tw/privacy/ /zh-cn/privacy/ /disclosure/ /ko/disclosure/ /ja/disclosure/ /zh-tw/disclosure/ /zh-cn/disclosure/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/privacy/
+- https://nadri.net/ko/privacy/
+- https://nadri.net/ja/privacy/
+- https://nadri.net/zh-tw/privacy/
+- https://nadri.net/zh-cn/privacy/
+- https://nadri.net/disclosure/
+- https://nadri.net/ko/disclosure/
+- https://nadri.net/ja/disclosure/
+- https://nadri.net/zh-tw/disclosure/
+- https://nadri.net/zh-cn/disclosure/
+
+</details>
+
