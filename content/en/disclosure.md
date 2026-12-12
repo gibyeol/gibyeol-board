@@ -3,6 +3,7 @@ title: How Nadri makes money
 description: Nadri's affiliate partnerships and advertising, and how they do and do not affect what we recommend.
 updated: 2026-12-12
 modified: 2026-12-12
+approved: 2026-12-12
 ---
 ## Affiliate links
 
