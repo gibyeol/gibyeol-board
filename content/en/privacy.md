@@ -22,7 +22,7 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 
 ## Ads (Google AdSense)
 
-Nadri shows ads from Google AdSense. They sit between sections or at the end of a page, are labelled "Advertisement", and there are no more than two on a page; there are no pop-up or full-screen ads. Emergency and health pages, the home page, and tool, list and notice pages carry no ads. For these ads, this applies:
+Nadri shows ads from Google AdSense. They sit between sections or at the end of a page, are labelled "Advertisements", and there are no more than two on a page; there are no pop-up or full-screen ads. Emergency and health pages, the home page, and tool, list and notice pages carry no ads. For these ads, this applies:
 
 - **Google ad cookies.** Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to Nadri and/or other sites on the internet.
 - **Turning off personalized ads.** You can opt out of personalized advertising in Google's [Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](http://www.aboutads.info/choices/).

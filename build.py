@@ -781,7 +781,7 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
 # Owner [7eb4ec94#10191] (start), rule n=2 [7eb4ec94#7037] = principles doc line 232: no pop-up or full-screen ads,
 # only ads that do not cover the text, at most 2 per page, one per screen; crisis/emergency pages get none
 # (strategy doc line 416). Pages with little of their own text (tools, lists, notices) get none either: AdSense
-# does not allow ads on screens without publisher content. Label "광고"/"Advertisement" is allowed by AdSense policy.
+# does not allow ads on screens without publisher content. Label "광고"/"Advertisements" is allowed by AdSense policy.
 AD = SITE.get("adsense", {})
 AD_MIN_TEXT = 800    # visible characters a page needs before it carries even one ad
 AD_GAP_TEXT = 1500   # visible characters on each side of the middle ad, so two ads never share one screen
@@ -801,19 +801,23 @@ def ad_unit(lang):
             f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></aside>')
 
 
-AD_CLEAR = 600  # raw HTML characters around an ad that must hold no link, button or opener (AdSense 1346295 accidental clicks)
+AD_CLEAR_TEXT = 120  # visible characters an ad keeps from any link, button or opener on either side (AdSense 1346295)
+CLICK_OPEN = re.compile(r"<a\b|<button\b|<summary\b|<details\b|<input\b|<select\b|<label\b")
+CLICK_END = re.compile(r"</a>|</button>|</summary>|</details>|<input\b[^>]*>|</select>|</label>")
 
 
-AD_CLEAR_LINK = 200  # a plain text link may sit a short paragraph away, never right against the ad
+def _clear_before(h):
+    """Visible characters between the last clickable thing in `h` and its end (a closed <details> counts as
+    clickable: its summary is the button)."""
+    last = None
+    for last in CLICK_END.finditer(h):
+        pass
+    return _visible_len(h[last.end():] if last else h)
 
 
-def _clickable(h, side):
-    """True if `h` (HTML just before the ad when side < 0, just after when side > 0) puts a button,
-    affiliate link, opener or form control within AD_CLEAR characters, or any link within AD_CLEAR_LINK."""
-    if re.search(r'<button\b|<summary\b|<input\b|<select\b|rel="[^"]*sponsored|class="[^"]*(btn|button|cta)', h):
-        return True
-    near = h[-AD_CLEAR_LINK:] if side < 0 else h[:AD_CLEAR_LINK]
-    return re.search(r"<a\b", near) is not None
+def _clear_after(h):
+    m = CLICK_OPEN.search(h)
+    return _visible_len(h[:m.start()] if m else h)
 
 
 def place_ads(lang, meta, slug, body):
@@ -828,14 +832,14 @@ def place_ads(lang, meta, slug, body):
         # only between top-level sections: never inside a folded <details> or a layout <div>
         if before.count("<details") != before.count("</details>") or before.count("<div") != before.count("</div>"):
             continue
-        if _clickable(before[-AD_CLEAR:], -1) or _clickable(body[m.start():m.start() + AD_CLEAR], 1):
+        if _clear_before(before) < AD_CLEAR_TEXT or _clear_after(body[m.start():]) < AD_CLEAR_TEXT:
             continue  # a link or button right next to the ad invites accidental clicks
         spots.append((m.start(), _visible_len(before)))
     mids = [sp for sp in spots if sp[1] >= AD_GAP_TEXT and total - sp[1] >= AD_GAP_TEXT]
     best = min(mids, key=lambda sp: abs(sp[1] - total / 2)) if mids else None
-    floor = (best[1] if best else 0) + AD_GAP_TEXT
+    floor = best[1] + AD_GAP_TEXT if best else AD_MIN_TEXT
     unit = ad_unit(lang)
-    if not _clickable(body[-AD_CLEAR:], -1) and total >= floor:
+    if _clear_before(body) >= AD_CLEAR_TEXT and total >= floor:
         end = (len(body), total)  # page ends on text: last ad after it
     else:  # page ends on links or a button (sources, partner buttons): last ad before the last such section
         late = [sp for sp in spots if sp[1] >= floor]
