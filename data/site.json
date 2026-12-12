@@ -546,7 +546,7 @@
     "client": "ca-pub-1998672358261093",
     "slot": "",
     "off": ["emergency", "health", "plan", "name", "deals", "updates", "disclosure", "reuse", "privacy", "about", "guides"],
-    "label": {"ko": "광고", "en": "Advertisement", "ja": "広告", "zh-tw": "廣告", "zh-cn": "广告"}
+    "label": {"ko": "광고", "en": "Advertisements", "ja": "広告", "zh-tw": "廣告", "zh-cn": "广告"}
   },
   "contact_email": "gibyeol.official@gmail.com",
   "defer_scripts": {

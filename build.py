@@ -801,27 +801,49 @@ def ad_unit(lang):
             f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></aside>')
 
 
+AD_CLEAR = 600  # raw HTML characters around an ad that must hold no link, button or opener (AdSense 1346295 accidental clicks)
+
+
+AD_CLEAR_LINK = 200  # a plain text link may sit a short paragraph away, never right against the ad
+
+
+def _clickable(h, side):
+    """True if `h` (HTML just before the ad when side < 0, just after when side > 0) puts a button,
+    affiliate link, opener or form control within AD_CLEAR characters, or any link within AD_CLEAR_LINK."""
+    if re.search(r'<button\b|<summary\b|<input\b|<select\b|rel="[^"]*sponsored|class="[^"]*(btn|button|cta)', h):
+        return True
+    near = h[-AD_CLEAR_LINK:] if side < 0 else h[:AD_CLEAR_LINK]
+    return re.search(r"<a\b", near) is not None
+
+
 def place_ads(lang, meta, slug, body):
     """Return (body with ads, head script). No slot, home, not-found, listed or short pages: unchanged."""
     if (not AD.get("slot") or meta.get("home") or meta.get("noindex") == "yes" or meta.get("ads") == "no"
             or slug in AD.get("off", []) or _visible_len(body) < AD_MIN_TEXT):
         return body, ""
     total = _visible_len(body)
-    best = None
+    spots = []  # (position, visible characters before it) of top-level h2s with nothing clickable right around
     for m in re.finditer(r"<h2\b", body):
         before = body[:m.start()]
         # only between top-level sections: never inside a folded <details> or a layout <div>
         if before.count("<details") != before.count("</details>") or before.count("<div") != before.count("</div>"):
             continue
-        left = _visible_len(before)
-        if left < AD_GAP_TEXT or total - left < AD_GAP_TEXT:
-            continue
-        if best is None or abs(left - total / 2) < abs(best[1] - total / 2):
-            best = (m.start(), left)
+        if _clickable(before[-AD_CLEAR:], -1) or _clickable(body[m.start():m.start() + AD_CLEAR], 1):
+            continue  # a link or button right next to the ad invites accidental clicks
+        spots.append((m.start(), _visible_len(before)))
+    mids = [sp for sp in spots if sp[1] >= AD_GAP_TEXT and total - sp[1] >= AD_GAP_TEXT]
+    best = min(mids, key=lambda sp: abs(sp[1] - total / 2)) if mids else None
+    floor = (best[1] if best else 0) + AD_GAP_TEXT
     unit = ad_unit(lang)
-    if best:
-        body = body[:best[0]] + unit + "\n" + body[best[0]:]
-    body += "\n" + unit
+    if not _clickable(body[-AD_CLEAR:], -1) and total >= floor:
+        end = (len(body), total)  # page ends on text: last ad after it
+    else:  # page ends on links or a button (sources, partner buttons): last ad before the last such section
+        late = [sp for sp in spots if sp[1] >= floor]
+        end = late[-1] if late else None
+    for pos, _ in sorted([sp for sp in (best, end) if sp], reverse=True):
+        body = body[:pos] + ("\n" + unit if pos == len(body) else unit + "\n") + body[pos:]
+    if unit not in body:
+        return body, ""
     head = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={AD["client"]}" '
             'crossorigin="anonymous"></script>')
     return body, head
