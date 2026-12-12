@@ -784,7 +784,7 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
 # does not allow ads on screens without publisher content. Label "광고"/"Advertisements" is allowed by AdSense policy.
 AD = SITE.get("adsense", {})
 AD_MIN_TEXT = 800    # visible characters a page needs before it carries even one ad
-AD_GAP_TEXT = 1700   # visible characters on each side of the middle ad, so two ads never share one screen
+AD_GAP_TEXT = 1700   # visible characters on each side of the middle ad (text, not pixels: a very tall screen can still show both)
 
 
 def _visible_len(h):
