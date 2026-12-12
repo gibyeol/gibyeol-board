@@ -38,6 +38,6 @@
   else if (v !== 'no') { if (navigator.globalPrivacyControl) { try { localStorage.setItem(KEY, 'no'); } catch (e) {} } else if (need) show(); }
   document.addEventListener('click', function (e) {
     var t = e.target.closest && e.target.closest('a[href="#consent-reset"]');
-    if (!t) return; e.preventDefault(); try { localStorage.removeItem(KEY); } catch (e2) {} show();
+    if (!t) return; e.preventDefault(); try { localStorage.removeItem(KEY); } catch (e2) {} show(); if (box) { box.scrollIntoView(); var f = box.querySelector("button"); if (f) f.focus(); }
   });
 })();
