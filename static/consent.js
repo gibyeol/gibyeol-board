@@ -16,7 +16,9 @@
     if (box || !cfg) return;
     box = document.createElement('div');
     box.setAttribute('role', 'dialog'); box.setAttribute('aria-live', 'polite');
-    box.style.cssText = 'position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:720px;margin:0 auto;background:#fff;color:#1f2328;border:1px solid #c9ccd1;border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.15);padding:14px 16px;font-size:14px;line-height:1.5;display:flex;flex-wrap:wrap;gap:10px;align-items:center';
+    // A band at the very top of the page, in the normal flow: it never floats over the text or an ad (AdSense
+    // 1346295 accidental clicks; owner chose the top band 2026-12-12 [7eb4ec94#10428]).
+    box.style.cssText = 'position:relative;margin:0;background:#fff;color:#1f2328;border-bottom:1px solid #c9ccd1;padding:12px max(16px, calc((100% - 720px) / 2));font-size:14px;line-height:1.5;display:flex;flex-wrap:wrap;gap:10px;align-items:center';
     var p = document.createElement('p'); p.style.cssText = 'margin:0;flex:1 1 280px';
     p.textContent = cfg.dataset.text + ' ';
     var a = document.createElement('a'); a.href = cfg.dataset.privacy; a.textContent = cfg.dataset.more; p.appendChild(a);
@@ -27,7 +29,7 @@
       b.addEventListener('click', function () { choose(v); }); return b;
     }
     box.appendChild(p); box.appendChild(btn(cfg.dataset.reject, 'no', false)); box.appendChild(btn(cfg.dataset.accept, 'yes', true));
-    document.body.appendChild(box);
+    document.body.insertBefore(box, document.body.firstChild);
   }
   var v = null; try { v = localStorage.getItem(KEY); } catch (e) {}
   // Nothing to load on this page (privacy page, kept for the reset link): no box until the reader asks for it.
