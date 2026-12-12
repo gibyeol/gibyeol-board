@@ -777,6 +777,56 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
     data = {"@context": "https://schema.org", "@graph": items}
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
+# ---------- display ads ----------
+# Owner [7eb4ec94#10191] (start), rule n=2 [7eb4ec94#7037] = principles doc line 232: no pop-up or full-screen ads,
+# only ads that do not cover the text, at most 2 per page, one per screen; crisis/emergency pages get none
+# (strategy doc line 416). Pages with little of their own text (tools, lists, notices) get none either: AdSense
+# does not allow ads on screens without publisher content. Label "광고"/"Advertisement" is allowed by AdSense policy.
+AD = SITE.get("adsense", {})
+AD_MIN_TEXT = 800    # visible characters a page needs before it carries even one ad
+AD_GAP_TEXT = 1500   # visible characters on each side of the middle ad, so two ads never share one screen
+
+
+def _visible_len(h):
+    # text a reader sees without opening anything: folded <details> (sources, extra steps) count as their <summary> only
+    h = re.sub(r"<details\b[^>]*>\s*(<summary\b.*?</summary>)?.*?</details>", lambda m: m.group(1) or "", h, flags=re.S)
+    return len(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", h)).strip())
+
+
+def ad_unit(lang):
+    label = html.escape(AD["label"][lang])
+    return (f'<aside class="ad" aria-label="{label}"><p class="ad-label">{label}</p>'
+            f'<ins class="adsbygoogle" style="display:block" data-ad-client="{AD["client"]}" data-ad-slot="{AD["slot"]}" '
+            f'data-ad-format="auto" data-full-width-responsive="true"></ins>'
+            f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></aside>')
+
+
+def place_ads(lang, meta, slug, body):
+    """Return (body with ads, head script). No slot, home, not-found, listed or short pages: unchanged."""
+    if (not AD.get("slot") or meta.get("home") or meta.get("noindex") == "yes" or meta.get("ads") == "no"
+            or slug in AD.get("off", []) or _visible_len(body) < AD_MIN_TEXT):
+        return body, ""
+    total = _visible_len(body)
+    best = None
+    for m in re.finditer(r"<h2\b", body):
+        before = body[:m.start()]
+        # only between top-level sections: never inside a folded <details> or a layout <div>
+        if before.count("<details") != before.count("</details>") or before.count("<div") != before.count("</div>"):
+            continue
+        left = _visible_len(before)
+        if left < AD_GAP_TEXT or total - left < AD_GAP_TEXT:
+            continue
+        if best is None or abs(left - total / 2) < abs(best[1] - total / 2):
+            best = (m.start(), left)
+    unit = ad_unit(lang)
+    if best:
+        body = body[:best[0]] + unit + "\n" + body[best[0]:]
+    body += "\n" + unit
+    head = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={AD["client"]}" '
+            'crossorigin="anonymous"></script>')
+    return body, head
+
+
 # Byline words that `verified_note:` replaces (must match data/site.json ui.byline and ui.byline_pending exactly once).
 VERIFIED_DEFAULT = {"ko": "공식 정보로", "en": "official sources", "ja": "公式情報で", "zh-tw": "依官方資料", "zh-cn": "依官方资料"}
 
@@ -870,6 +920,8 @@ def page(lang, meta, body_html, path, alternates):
         before = body_html[:m.start()]
         if before.count("<details") == before.count("</details>") and before.count("<h2") <= 1:
             body_html = body_html[:m.start()] + m.group(0).replace(' loading="lazy"', ' fetchpriority="high"', 1) + body_html[m.end():]
+    body_html, ad_head = place_ads(lang, meta, slug, body_html)
+    head_extra += ad_head
     return f"""<!doctype html>
 <html lang="{L['hreflang']}">
 <head>
@@ -1019,6 +1071,8 @@ def build():
     blocked = "".join(f"User-agent: {b}\nDisallow: /\n\n" for b in train)
     extra = "".join(f"\n{x}\n" for x in SITE.get("robots_extra", []))  # search-console ownership lines that must sit at the end of robots.txt (Daum webmaster tool PIN, 2026-12-01)
     (DIST / "robots.txt").write_text(f"{blocked}User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n{extra}", encoding="utf-8")
+    if AD.get("client"):  # ads.txt at the site root: AdSense help 12171612 format, "google.com, pub-…, DIRECT, f08c47fec0942fa0"
+        (DIST / "ads.txt").write_text(f'google.com, {AD["client"].replace("ca-pub-", "pub-")}, DIRECT, f08c47fec0942fa0\n', encoding="utf-8")
     if SITE.get("indexnow_key"):  # IndexNow ownership file at the site root (indexnow.org/documentation, Option 1; tools/indexnow.py)
         k = SITE["indexnow_key"]
         (DIST / f"{k}.txt").write_text(k, encoding="utf-8")

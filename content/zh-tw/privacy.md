@@ -1,9 +1,8 @@
 ---
 title: 隱私權
 description: 你造訪時，Nadri 及其使用的服務會蒐集哪些資料。
-updated: 2026-11-30
-modified: 2026-12-02
-approved: 2026-12-02
+updated: 2026-12-12
+modified: 2026-12-12
 ---
 ## Nadri 蒐集的資料
 
@@ -23,14 +22,14 @@ Nadri 沒有帳號或電子報，也不會設定自己的 Cookie。
 
 ## 廣告（Google AdSense）
 
-Nadri 正在準備放上 Google AdSense 廣告，目前還沒有顯示廣告。Google 核准本站、開始顯示廣告後，適用以下內容：
+Nadri 會顯示 Google AdSense 廣告。廣告放在段落之間或頁面最後，標示「廣告」，每頁最多兩則，沒有彈出式或全螢幕廣告。緊急・健康頁面，以及首頁、工具、列表、公告頁面不放廣告。廣告適用以下內容：
 
 - **Google 廣告 Cookie。** 包括 Google 在內的第三方供應商會使用 Cookie，根據你過去造訪本站或其他網站的紀錄放送廣告。Google 使用廣告 Cookie，讓 Google 及其合作夥伴能根據你造訪 Nadri 和／或網路上其他網站的紀錄，向你放送廣告。
 - **關閉個人化廣告。** 你可以在 Google 的[廣告設定](https://www.google.com/settings/ads)關閉個人化廣告。部分第三方供應商用於個人化廣告的 Cookie，可以在 [www.aboutads.info](http://www.aboutads.info/choices/)（英文）關閉。
-- **其他廣告聯播網。** Nadri 除了 Google 之外沒有使用其他廣告聯播網。如果有變動，會在那些廣告出現之前，把每個聯播網的名稱和退出頁面連結寫在這裡。
+- **其他廣告供應商。** 透過 AdSense，經 Google 認證的其他廣告供應商和廣告聯播網，也可能在這些廣告版位放送廣告，並可能以同樣方式使用 Cookie。是哪些業者，可以在 Google 的[具備第三方廣告資格的服務供應商](https://support.google.com/adsense/answer/94149?hl=zh-Hant)查看。參與業者用於個人化廣告的 Cookie，可以在 [www.aboutads.info](http://www.aboutads.info/choices/)（英文）關閉。
 
 ## 聯絡我們
 
 隱私權相關問題：**gibyeol.official@gmail.com**。
 
-上面的造訪統計已經在使用中。在加入其他分析工具或廣告聯播網之前，我們會先更新本頁，並說明有哪些變更。最近一次變更：新增「廣告（Google AdSense）」一節（2026-12-02）。之前：寫明造訪統計已在使用中（2026-12-01）；將載入聯盟行銷連結指令碼的頁數由 12 頁更正為 13 頁（2026-11-30）；移除 Skimlinks 購物聯盟腳本（2026-11-29）。
+上面的造訪統計和 Google AdSense 廣告已經在使用中。在加入其他分析工具或廣告服務之前，我們會先更新本頁，並說明有哪些變更。最近一次變更：開始顯示廣告，並依實際做法修改「廣告（Google AdSense）」一節（2026-12-12）。之前：新增「廣告（Google AdSense）」一節（2026-12-02）；寫明造訪統計已在使用中（2026-12-01）；將載入聯盟行銷連結指令碼的頁數由 12 頁更正為 13 頁（2026-11-30）；移除 Skimlinks 購物聯盟腳本（2026-11-29）。

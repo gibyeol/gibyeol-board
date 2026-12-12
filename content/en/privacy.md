@@ -1,9 +1,8 @@
 ---
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
-updated: 2026-11-30
-modified: 2026-12-02
-approved: 2026-12-02
+updated: 2026-12-12
+modified: 2026-12-12
 ---
 ## What Nadri collects
 
@@ -23,14 +22,14 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 
 ## Ads (Google AdSense)
 
-Nadri is preparing to show ads from Google AdSense. No ads are shown yet. Once Google approves the site and ads appear, this applies:
+Nadri shows ads from Google AdSense. They sit between sections or at the end of a page, are labelled "Advertisement", and there are no more than two on a page; there are no pop-up or full-screen ads. Emergency and health pages, the home page, and tool, list and notice pages carry no ads. For these ads, this applies:
 
 - **Google ad cookies.** Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to Nadri and/or other sites on the internet.
 - **Turning off personalized ads.** You can opt out of personalized advertising in Google's [Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](http://www.aboutads.info/choices/).
-- **Other ad networks.** Nadri uses no ad network other than Google. If that changes, we will list each network here, with a link to its opt-out page, before its ads appear.
+- **Other ad vendors.** Through AdSense, other ad vendors and networks certified by Google can also show ads in these spaces, and they may use cookies in the same way. Google lists them in [Vendors that are certified for third-party ads](https://support.google.com/adsense/answer/94149?hl=en). You can opt out of participating vendors' cookies for personalized advertising at [www.aboutads.info](http://www.aboutads.info/choices/).
 
 ## Contact
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-The visit statistics above are already in use. We will update this page before adding any other analytics tool or ad network, and say what changes. Last change: added the Ads (Google AdSense) section (2026-12-02). Before that: made clear that the visit statistics are already in use (2026-12-01); corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).
+The visit statistics and Google AdSense ads above are already in use. We will update this page before adding any other analytics tool or ad service, and say what changes. Last change: started showing ads and updated the Ads (Google AdSense) section to match (2026-12-12). Before that: added the Ads (Google AdSense) section (2026-12-02); made clear that the visit statistics are already in use (2026-12-01); corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).

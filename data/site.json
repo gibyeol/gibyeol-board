@@ -541,6 +541,13 @@
   "robots_extra": [
     "#DaumWebMasterTool:1508f6a4881f10f39516408cf462ed8879261c0d9d3e842b8798186ef56aa8c9:dg3XDx8Pc5Fvb2DGKcFnyg=="
   ],
+  "adsense": {
+    "_why": "Manual display ads (owner [7eb4ec94#10191]; rule n=2 [7eb4ec94#7037] = principles doc line 232: at most 2 per page, one per screen, never over the text, off on crisis pages). Empty slot = no ad code anywhere. Slot comes from the AdSense account (Ads > By ad unit > Display ads).",
+    "client": "ca-pub-1998672358261093",
+    "slot": "",
+    "off": ["emergency", "health", "plan", "name", "deals", "updates", "disclosure", "reuse", "privacy", "about", "guides"],
+    "label": {"ko": "광고", "en": "Advertisement", "ja": "広告", "zh-tw": "廣告", "zh-cn": "广告"}
+  },
   "contact_email": "gibyeol.official@gmail.com",
   "defer_scripts": {
     "all": [],

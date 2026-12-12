@@ -1,8 +1,8 @@
 ---
 title: How Nadri makes money
 description: Nadri's affiliate partnerships and advertising, and how they do and do not affect what we recommend.
-updated: 2026-11-29
-approved: 2026-12-01
+updated: 2026-12-12
+modified: 2026-12-12
 ---
 ## Affiliate links
 
@@ -18,4 +18,11 @@ The affiliate links on the site today are Klook and Yesim links through the trav
 
 ## Advertising
 
-Nadri may show advertising in the future. Ads will be clearly separated from guide content.
+Nadri shows Google AdSense ads. What we write and what we recommend is decided without regard to ads.
+
+- **No more than two per page.** Only between sections or at the end, spaced so that two ads never appear on one screen.
+- **Labelled "Advertisement".** Each ad has that label above it so it can't be mistaken for guide content.
+- **No pop-up or full-screen ads.** No ad covers the text.
+- **Pages with no ads.** Emergency and health pages, the home page, and tool, list and notice pages.
+
+The cookies these ads use are described on the [Privacy](/privacy/) page.
