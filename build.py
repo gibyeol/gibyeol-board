@@ -779,7 +779,8 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
 
 # ---------- display ads ----------
 # Owner [7eb4ec94#10191] (start), rule n=2 [7eb4ec94#7037] = principles doc line 232: no pop-up or full-screen ads,
-# only ads that do not cover the text, at most 2 per page, one per screen; crisis/emergency pages get none
+# only ads that do not cover the text, at most 2 per page, one per screen (met on screens up to 1440px tall, measured
+# 2026-12-12; a 2160px-tall screen at 100% zoom can show both on 3 pages); crisis/emergency pages get none
 # (strategy doc line 416). Pages with little of their own text (tools, lists, notices) get none either: AdSense
 # does not allow ads on screens without publisher content. Label "광고"/"Advertisements" is allowed by AdSense policy.
 AD = SITE.get("adsense", {})

@@ -28,8 +28,13 @@
       b.style.cssText = 'font:inherit;padding:8px 14px;border-radius:8px;cursor:pointer;border:1px solid #1f2328;background:#fff;color:#1f2328;min-width:84px';
       b.addEventListener('click', function () { choose(v); }); return b;
     }
-    box.appendChild(p); box.appendChild(btn(cfg.dataset.reject, 'no', false)); box.appendChild(btn(cfg.dataset.accept, 'yes', true));
-    document.body.insertBefore(box, document.body.firstChild);
+    // Both buttons in one group so they wrap together on a phone (never one beside the text, one below).
+    var g = document.createElement('div'); g.style.cssText = 'display:flex;gap:10px;flex-wrap:wrap';
+    g.appendChild(btn(cfg.dataset.reject, 'no', false)); g.appendChild(btn(cfg.dataset.accept, 'yes', true));
+    box.appendChild(p); box.appendChild(g);
+    // After the "skip to content" link, so that link stays the first thing the Tab key reaches.
+    var skip = document.querySelector('body > a.skip');
+    document.body.insertBefore(box, skip ? skip.nextSibling : document.body.firstChild);
   }
   var v = null; try { v = localStorage.getItem(KEY); } catch (e) {}
   // Nothing to load on this page (privacy page, kept for the reset link): no box until the reader asks for it.
