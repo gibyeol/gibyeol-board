@@ -22,7 +22,7 @@ Nadri 沒有帳號或電子報，也不會設定自己的 Cookie。
 
 ## 廣告（Google AdSense）
 
-Nadri 會顯示 Google AdSense 廣告。廣告放在段落之間或頁面最後，標示「廣告」，每頁最多兩則，沒有彈出式或全螢幕廣告。緊急、健康頁面，以及首頁、工具、列表、公告頁面不放廣告。廣告適用以下內容：
+Nadri 會顯示 Google AdSense 廣告。廣告放在段落之間，標示「廣告」，每頁最多兩則，沒有彈出式或全螢幕廣告。緊急、健康頁面，以及首頁、工具、列表、公告頁面不放廣告。廣告適用以下內容：
 
 - **Google 廣告 Cookie。** 包括 Google 在內的第三方供應商會使用 Cookie，根據你過去造訪本站或其他網站的紀錄放送廣告。Google 使用廣告 Cookie，讓 Google 及其合作夥伴能根據你造訪 Nadri 和／或網路上其他網站的紀錄，向你放送廣告。
 - **關閉個人化廣告。** 你可以在 Google 的[廣告設定](https://www.google.com/settings/ads)關閉個人化廣告。部分第三方供應商用於個人化廣告的 Cookie，可以在 [www.aboutads.info](http://www.aboutads.info/choices/)（英文）關閉。

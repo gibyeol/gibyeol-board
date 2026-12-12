@@ -784,7 +784,7 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
 # does not allow ads on screens without publisher content. Label "광고"/"Advertisements" is allowed by AdSense policy.
 AD = SITE.get("adsense", {})
 AD_MIN_TEXT = 800    # visible characters a page needs before it carries even one ad
-AD_GAP_TEXT = 1500   # visible characters on each side of the middle ad, so two ads never share one screen
+AD_GAP_TEXT = 1700   # visible characters on each side of the middle ad, so two ads never share one screen
 
 
 def _visible_len(h):
@@ -839,13 +839,12 @@ def place_ads(lang, meta, slug, body):
     best = min(mids, key=lambda sp: abs(sp[1] - total / 2)) if mids else None
     floor = best[1] + AD_GAP_TEXT if best else AD_MIN_TEXT
     unit = ad_unit(lang)
-    if _clear_before(body) >= AD_CLEAR_TEXT and total >= floor:
-        end = (len(body), total)  # page ends on text: last ad after it
-    else:  # page ends on links or a button (sources, partner buttons): last ad before the last such section
-        late = [sp for sp in spots if sp[1] >= floor]
-        end = late[-1] if late else None
+    # The last ad also sits between sections, never after the page's end: pages end on sources (a list of links
+    # under a "Sources" heading, AdSense 1346295 misleading headings) and the report box with its button follows.
+    late = [sp for sp in spots if sp[1] >= floor]
+    end = late[-1] if late else None
     for pos, _ in sorted([sp for sp in (best, end) if sp], reverse=True):
-        body = body[:pos] + ("\n" + unit if pos == len(body) else unit + "\n") + body[pos:]
+        body = body[:pos] + unit + "\n" + body[pos:]
     if unit not in body:
         return body, ""
     head = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={AD["client"]}" '

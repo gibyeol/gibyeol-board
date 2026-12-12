@@ -545,7 +545,7 @@
     "_why": "Manual display ads (owner [7eb4ec94#10191]; rule n=2 [7eb4ec94#7037] = principles doc line 232: at most 2 per page, one per screen, never over the text, off on crisis pages). Empty slot = no ad code anywhere. Slot comes from the AdSense account (Ads > By ad unit > Display ads).",
     "client": "ca-pub-1998672358261093",
     "slot": "7352591306",
-    "off": ["emergency", "health", "plan", "name", "deals", "updates", "disclosure", "reuse", "privacy", "about", "guides"],
+    "off": ["emergency", "health", "plan", "name", "deals", "updates", "disclosure", "reuse", "privacy", "about", "guides", "e-arrival-card"],
     "label": {"ko": "광고", "en": "Advertisements", "ja": "広告", "zh-tw": "廣告", "zh-cn": "广告"}
   },
   "contact_email": "gibyeol.official@gmail.com",
