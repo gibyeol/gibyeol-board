@@ -87,9 +87,8 @@ Finding things in the store (floors, price tags, paying): [Using Daiso in Korea]
 | Pullman Ambassador Seoul Eastpole | ₩89,000–120,000 | — |
 | Andaz Seoul Gangnam | ₩200,000 | To Dec 27 |
 | Le Méridien Seoul Myeongdong | — | To Dec 28 |
-| Starbucks whole cake (pre-order with Siren Order) | — | Book by Dec 11, pick up Dec 19–27 at the store you chose when booking |
 
-Sources: hotels from Korea Herald 2026-11-21 (prices as written in the article); Tous les Jours from a CJ Foodville press release 2026-11-11; Ttalmuk from News2Day 2026-11-26 (last year, about 1000 sold a day on average in the 10 days before Christmas). Tous les Jours pre-orders are made in the Tous les Jours app (CJ Foodville press release). Starbucks pre-orders are made with Siren Order (Starbucks press release 2026-11-16, Shinsegae Group newsroom). For hotel cakes, ask each hotel how to book.
+Sources: hotels from Korea Herald 2026-11-21 (prices as written in the article); Tous les Jours from a CJ Foodville press release 2026-11-11; Ttalmuk from News2Day 2026-11-26 (last year, about 1000 sold a day on average in the 10 days before Christmas). Tous les Jours pre-orders are made in the Tous les Jours app (CJ Foodville press release). For hotel cakes, ask each hotel how to book.
 
 **Last year's most-sent gift:** from Christmas Eve to Christmas Day 2025, the best seller on 'Giftishow Biz', a mobile gift voucher service for companies, was the Paris Baguette Christmas cake: about 20% of sales, and more than 20% more sent than Starbucks, usually No. 1 (KT Alpha, Edaily 2026-01-14).
 
