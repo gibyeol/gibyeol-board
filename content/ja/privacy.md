@@ -3,6 +3,7 @@ title: プライバシー
 description: サイトを訪れたときに、Nadriと、Nadriが利用するサービスが収集するデータ。
 updated: 2026-12-13
 modified: 2026-12-13
+approved: 2026-12-14
 ---
 ## Nadriが収集するもの
 
