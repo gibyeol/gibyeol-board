@@ -804,7 +804,10 @@ def ad_unit(lang):
             f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></aside>')
 
 
-AD_CLEAR_TEXT = 120  # visible characters an ad keeps from any link, button or opener on either side (AdSense 1346295)
+AD_CLEAR_TEXT = 120  # visible characters an ad keeps from any link, button or opener above it (AdSense 1346295). Below
+# it, the section heading the ad sits on stands between the ad and the section's first link, so that link may come
+# right after the heading (owner [7eb4ec94#10685]; measured 204px from the ad on PC and phone, 2026-12-13). A heading
+# that is itself a link or holds a button does not count.
 CLICK_OPEN = re.compile(r"<a\b|<button\b|<summary\b|<details\b|<input\b|<select\b|<label\b")
 CLICK_END = re.compile(r"</a>|</button>|</summary>|</details>|<input\b[^>]*>|</select>|</label>")
 
@@ -815,12 +818,20 @@ def _clear_before(h):
     last = None
     for last in CLICK_END.finditer(h):
         pass
+    # A side-by-side layout block (<div>, e.g. a picture beside key facts) right above the ad: its columns end at
+    # the same height, so a link anywhere in it (a picture credit) sits right above the ad on screen whatever text
+    # follows it in the source. Measured 56px on /ko/shopping-streets/ (2026-12-13).
+    tail = h.rstrip()
+    if last and tail.endswith("</div>"):
+        depth, i = 0, len(tail)
+        for m in reversed(list(re.finditer(r"<div\b|</div>", tail))):
+            depth += 1 if m.group(0) == "</div>" else -1
+            if depth == 0:
+                i = m.start()
+                break
+        if last.start() >= i:
+            return 0
     return _visible_len(h[last.end():] if last else h)
-
-
-def _clear_after(h):
-    m = CLICK_OPEN.search(h)
-    return _visible_len(h[:m.start()] if m else h)
 
 
 def place_ads(lang, meta, slug, body):
@@ -830,13 +841,13 @@ def place_ads(lang, meta, slug, body):
         return body, ""
     total = _visible_len(body)
     spots = []  # (position, visible characters before it) of top-level h2s with nothing clickable right around
-    for m in re.finditer(r"<h2\b", body):
+    for m in re.finditer(r"<h2\b.*?</h2>", body, flags=re.S):
         before = body[:m.start()]
         # only between top-level sections: never inside a folded <details> or a layout <div>
         if before.count("<details") != before.count("</details>") or before.count("<div") != before.count("</div>"):
             continue
-        if _clear_before(before) < AD_CLEAR_TEXT or _clear_after(body[m.start():]) < AD_CLEAR_TEXT:
-            continue  # a link or button right next to the ad invites accidental clicks
+        if _clear_before(before) < AD_CLEAR_TEXT or CLICK_OPEN.search(m.group(0)):
+            continue  # a link or button right above the ad, or inside the heading under it, invites accidental clicks
         spots.append((m.start(), _visible_len(before)))
     # 1) early: the first section break with at least AD_EARLY_TEXT of the page's own text above it.
     early = next((sp for sp in spots if sp[1] >= AD_EARLY_TEXT), None)
