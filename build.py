@@ -822,6 +822,10 @@ def _clear_before(h):
     # the same height, so a link anywhere in it (a picture credit) sits right above the ad on screen whatever text
     # follows it in the source. Measured 56px on /ko/shopping-streets/ (2026-12-13).
     tail = h.rstrip()
+    # The key-facts cards at the top of a guide (ul.tr-facts) are kept clear of ads like a button row: owner's two
+    # options both kept ads off "shortcut buttons and summary cards" (2026-12-13, [7eb4ec94#10645]).
+    if re.search(r'<ul class="tr-facts[^"]*">(?:(?!<ul\b).)*?</ul>$', tail, flags=re.S):
+        return 0
     if last and tail.endswith("</div>"):
         depth, i = 0, len(tail)
         for m in reversed(list(re.finditer(r"<div\b|</div>", tail))):
