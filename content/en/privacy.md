@@ -1,9 +1,8 @@
 ---
 title: Privacy
 description: What data Nadri and the services it uses collect when you visit.
-updated: 2026-12-12
-modified: 2026-12-12
-approved: 2026-12-12
+updated: 2026-12-13
+modified: 2026-12-13
 ---
 ## What Nadri collects
 
@@ -23,7 +22,7 @@ Nadri has no accounts or newsletter, and sets no cookies of its own.
 
 ## Ads (Google AdSense)
 
-Nadri shows ads from Google AdSense. They sit between sections of a page, are labelled "Advertisements", and there are no more than two on a page; there are no pop-up or full-screen ads. Emergency and health pages, the home page, and tool, list and notice pages carry no ads. For these ads, this applies:
+Nadri shows ads from Google AdSense. They sit between sections of a page, are labelled "Advertisements", and there are no more than three on a page; there are no pop-up or full-screen ads. Emergency and health pages, the home page, and tool, list and notice pages carry no ads. For these ads, this applies:
 
 - **Google ad cookies.** Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to Nadri and/or other sites on the internet.
 - **Turning off personalized ads.** You can opt out of personalized advertising in Google's [Ads Settings](https://www.google.com/settings/ads). You can also opt out of some third-party vendors' use of cookies for personalized advertising at [www.aboutads.info](http://www.aboutads.info/choices/).
@@ -33,4 +32,4 @@ Nadri shows ads from Google AdSense. They sit between sections of a page, are la
 
 Questions about privacy: **gibyeol.official@gmail.com**.
 
-The visit statistics and Google AdSense ads above are already in use. We will update this page before adding any other analytics tool or ad service, and say what changes. Last change: started showing ads and updated the Ads (Google AdSense) section to match (2026-12-12). Before that: added the Ads (Google AdSense) section (2026-12-02); made clear that the visit statistics are already in use (2026-12-01); corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).
+The visit statistics and Google AdSense ads above are already in use. We will update this page before adding any other analytics tool or ad service, and say what changes. Last change: raised the number of ads on a page from two to no more than three (2026-12-13). Before that: started showing ads and updated the Ads (Google AdSense) section to match (2026-12-12); added the Ads (Google AdSense) section (2026-12-02); made clear that the visit statistics are already in use (2026-12-01); corrected the number of pages that load the affiliate link script from 12 to 13 (2026-11-30); removed the Skimlinks shopping affiliate script (2026-11-29).

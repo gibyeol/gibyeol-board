@@ -778,14 +778,16 @@ def json_ld(lang, meta, path, title, desc, canonical, crumbs):
     return '\n<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 # ---------- display ads ----------
-# Owner [7eb4ec94#10191] (start), rule n=2 [7eb4ec94#7037] = principles doc line 232: no pop-up or full-screen ads,
-# only ads that do not cover the text, at most 2 per page, one per screen (met on screens up to 1440px tall, measured
-# 2026-12-12; a 2160px-tall screen at 100% zoom can show both on 3 pages); crisis/emergency pages get none
+# Owner [7eb4ec94#10191] (start), rule n=3 [7eb4ec94#10645] (was n=2 [7eb4ec94#7037]) = principles doc line 232: no
+# pop-up or full-screen ads, only ads that do not cover the text, at most 3 per page (an early one after the opening
+# section, owner [7eb4ec94#10636], then middle and end), one per screen (1,700 visible characters between neighbours;
+# met on screens up to 1440px tall when measured 2026-12-12); crisis/emergency pages get none
 # (strategy doc line 416). Pages with little of their own text (tools, lists, notices) get none either: AdSense
 # does not allow ads on screens without publisher content. Label "광고"/"Advertisements" is allowed by AdSense policy.
 AD = SITE.get("adsense", {})
 AD_MIN_TEXT = 800    # visible characters a page needs before it carries even one ad
-AD_GAP_TEXT = 1700   # visible characters on each side of the middle ad (text, not pixels: a very tall screen can still show both)
+AD_GAP_TEXT = 1700   # visible characters between two neighbouring ads (text, not pixels: a very tall screen can still show two)
+AD_EARLY_TEXT = 300  # visible characters of the page's own text above the early ad (content first, never an ad on top)
 
 
 def _visible_len(h):
@@ -836,15 +838,20 @@ def place_ads(lang, meta, slug, body):
         if _clear_before(before) < AD_CLEAR_TEXT or _clear_after(body[m.start():]) < AD_CLEAR_TEXT:
             continue  # a link or button right next to the ad invites accidental clicks
         spots.append((m.start(), _visible_len(before)))
-    mids = [sp for sp in spots if sp[1] >= AD_GAP_TEXT and total - sp[1] >= AD_GAP_TEXT]
-    best = min(mids, key=lambda sp: abs(sp[1] - total / 2)) if mids else None
-    floor = best[1] + AD_GAP_TEXT if best else AD_MIN_TEXT
-    unit = ad_unit(lang)
-    # The last ad also sits between sections, never after the page's end: pages end on sources (a list of links
-    # under a "Sources" heading, AdSense 1346295 misleading headings) and the report box with its button follows.
-    late = [sp for sp in spots if sp[1] >= floor]
+    # 1) early: the first section break with at least AD_EARLY_TEXT of the page's own text above it.
+    early = next((sp for sp in spots if sp[1] >= AD_EARLY_TEXT), None)
+    if not early:
+        return body, ""
+    # 2) end: the last section break at least AD_GAP_TEXT after the early ad. It also sits between sections, never
+    # after the page's end: pages end on sources (a list of links under a "Sources" heading, AdSense 1346295
+    # misleading headings) and the report box with its button follows.
+    late = [sp for sp in spots if sp[1] >= early[1] + AD_GAP_TEXT]
     end = late[-1] if late else None
-    for pos, _ in sorted([sp for sp in (best, end) if sp], reverse=True):
+    # 3) middle: AD_GAP_TEXT away from both, as close as possible to halfway between them.
+    mids = [sp for sp in spots if end and sp[1] >= early[1] + AD_GAP_TEXT and end[1] - sp[1] >= AD_GAP_TEXT]
+    mid = min(mids, key=lambda sp: abs(sp[1] - (early[1] + end[1]) / 2)) if mids else None
+    unit = ad_unit(lang)
+    for pos, _ in sorted([sp for sp in (early, mid, end) if sp], reverse=True):
         body = body[:pos] + unit + "\n" + body[pos:]
     if unit not in body:
         return body, ""
