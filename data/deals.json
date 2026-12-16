@@ -185,59 +185,6 @@
    ]
   },
   {
-   "id": "jejuair-flex",
-   "start": "2026-11-16",
-   "end": "2026-12-16",
-   "status": "confirmed",
-   "category": "travel",
-   "source": {
-    "url": "https://economist.co.kr/article/view/ecn202611190028",
-    "date": "2026-11-19"
-   },
-   "text": {
-    "ko": {
-     "title": "제주항공 수능 수험생 국내선 FLEX 운임 20%",
-     "note": "2027학년도 수능 수험생 본인과 동반인 1명. 예매 12/16까지, 탑승 2027.2.25까지(성수기 제외), 국내선 전 노선. 탑승 당일 공항 카운터에서 수험표 등 서류 확인."
-    },
-    "en": {
-     "title": "Jeju Air: 20% off domestic FLEX fares for Korean exam students",
-     "note": "Only for 2027 Korean college entrance exam (Suneung) takers and one companion; the exam ticket is checked at the airport counter. Book by 16 December, fly by 25 February 2027 (peak days excluded)."
-    },
-    "ja": {
-     "title": "チェジュ航空 修能受験生向け 国内線FLEX運賃20%オフ",
-     "note": "2027年度韓国大学修学能力試験(修能)の受験生本人と同伴者1名のみ。搭乗当日に空港カウンターで受験票などを確認。12月16日までの予約で2027年2月25日までの搭乗(繁忙期除く)。"
-    },
-    "zh-tw": {
-     "title": "濟州航空 韓國修能考生國內線 FLEX 票價 8 折",
-     "note": "只限 2027 學年度韓國大學修學能力考試（修能）考生本人與同行 1 人，搭乘當天在機場櫃台查驗准考證等文件。12 月 16 日前訂票，搭乘至 2027 年 2 月 25 日（旺季除外）。"
-    },
-    "zh-cn": {
-     "title": "济州航空 韩国修能考生国内线 FLEX 票价 8 折",
-     "note": "只限 2027 学年度韩国大学修学能力考试（修能）考生本人与同行 1 人，搭乘当天在机场柜台查验准考证等证件。12 月 16 日前订票，搭乘至 2027 年 2 月 25 日（旺季除外）。"
-    }
-   },
-   "open_start": true,
-   "hero": {
-    "kind": "pct",
-    "value": 20
-   },
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide_why": "수능 수험생 본인·동반인 1명 전용 할인(이코노미스트 2026-11-19, 원문 사본 raw2/economist-ecn202611190028.txt:261~266) → 외국 방문객은 쓸 수 없음. 원두 [7eb4ec94#2954] 3.",
-   "go": [
-    {
-     "url": "https://www.jejuair.net/ko/event/event.do",
-     "kind": "list",
-     "checked": "2026-11-28",
-     "note": "원두 화면 2026-11-28: 이벤트 목록 \"27학년도 수험생 혜택 · 수험생도 동반자도 모두 20% 할인! · 2026.11.16 ~ 2026.12.16\""
-    }
-   ]
-  },
-  {
    "id": "jejuair-time2jeju",
    "start": "2026-11-16",
    "end": "2026-12-20",
