@@ -881,3 +881,14 @@
 
 </details>
 
+| 2026-12-18 08:53 KST | https://www.bing.com/indexnow | 5 | HTTP 200 OK, URL submitted | /deals/ /ko/deals/ /ja/deals/ /zh-tw/deals/ /zh-cn/deals/ |
+<details><summary>보낸 주소</summary>
+
+- https://nadri.net/deals/
+- https://nadri.net/ko/deals/
+- https://nadri.net/ja/deals/
+- https://nadri.net/zh-tw/deals/
+- https://nadri.net/zh-cn/deals/
+
+</details>
+

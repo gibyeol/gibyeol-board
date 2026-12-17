@@ -250,37 +250,6 @@
    ]
   },
   {
-   "id": "musinsa-archive",
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "status": "confirmed",
-   "category": "fashion",
-   "source": {
-    "url": "https://www.musinsa.com/content/1566699932019111639",
-    "date": "2026-11"
-   },
-   "text": {
-    "ko": {
-     "title": "무신사 아카이브 세일",
-     "note": "최대 70%. 블프에서 놓친 거 2차 기회."
-    }
-   },
-   "hero": {
-    "kind": "pct",
-    "value": 70
-   },
-   "board_hide": [
-    "ko"
-   ],
-   "board_hide_why": "날짜가 출처와 어긋남: 상황판 12/3~12/17 vs 무신사 페이지(11/26 읽은 기록) 오프라인 5개 매장 11/20~12/17. 지금 열 수 있는 출처로 확인 불가 → 불확실해서 내림(drafts/prototype/held-musinsa.md:62~65).",
-   "go": [
-    {
-     "url": "https://www.musinsa.com/",
-     "kind": "site"
-    }
-   ]
-  },
-  {
    "id": "ttukseom-xmas",
    "start": "2026-12-24",
    "end": "2026-12-27",
