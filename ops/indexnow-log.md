@@ -892,3 +892,11 @@
 
 </details>
 
+| 2026-12-19 10:12 KST | https://www.bing.com/indexnow | 5 | HTTP 200 OK, URL submitted | /christmas/ /ja/christmas/ /ko/christmas/ /zh-tw/christmas/ /zh-cn/christmas/ |
+<details><summary>보낸 주소</summary>
+- https://nadri.net/christmas/
+- https://nadri.net/ja/christmas/
+- https://nadri.net/ko/christmas/
+- https://nadri.net/zh-tw/christmas/
+- https://nadri.net/zh-cn/christmas/
+</details>
