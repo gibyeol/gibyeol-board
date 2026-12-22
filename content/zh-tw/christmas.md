@@ -13,7 +13,7 @@ approved: 2026-12-01
 <div class="story top">
 <!-- trend:start -->
 <section class="tb" aria-label="今日趨勢"><p class="tag tag-t"><i class="ic ic-timer" aria-hidden="true"></i>趨勢 · 截至 2026-12-01<span class="src">↗ = 開啟韓文頁面</span></p>
-<table class="codes strip" role="presentation"><tbody><tr data-start="2026-11-11" data-end="2026-12-22"><td><a href="https://cjnews.cj.net/%eb%9a%9c%eb%a0%88%ec%a5%ac%eb%a5%b4-%ec%9d%b4%eb%8f%84%ed%98%84%ea%b3%bc-%ed%95%a8%ea%bb%98%ed%95%9c-%ed%99%80%eb%a6%ac%eb%8d%b0%ec%9d%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ec%98%81%ec%83%81-%ea%b3%b5/" rel="noopener" target="_blank">多樂之日 蛋糕預購 <b>最高 30%</b> <span class="dday" data-today="今天截止">D-21</span> ↗</a></td></tr><tr data-start="2026-11-23" data-end="2026-12-24"><td><a href="https://www.shinsegaegroupnewsroom.com/casamia-unveils-christmas-home-decor-picks/" rel="noopener" target="_blank">Casamia 線上「HAPPY HOLIDAY」 <b>最高 50%</b> <span class="dday" data-today="今天截止">D-23</span> ↗</a></td></tr><tr data-start="2026-11-19" data-end="2027-01-03"><td><a href="https://biz.heraldcorp.com/article/10942206" rel="noopener" target="_blank">樂天蠶室聖誕市集 <span class="dday" data-today="今天截止">D-33</span> ↗</a></td></tr><tr data-start="2026-12-11" data-end="2027-01-10"><td><a href="https://english.visitseoul.net/eventsx/2026GwanghwamunMarket/ENP0rc1ic" rel="noopener" target="_blank">光化門市集 <span class="dday" data-today="今天截止">12/11 開始</span></a></td></tr><tr data-start="2026-12-24" data-end="2026-12-27"><td><a href="https://mediahub.seoul.go.kr/archives/2020167" rel="noopener" target="_blank">漢江聖誕市集 <span class="dday" data-today="今天截止">12/24 開始</span> ↗</a></td></tr></tbody></table>
+<table class="codes strip" role="presentation"><tbody><tr data-start="2026-11-23" data-end="2026-12-24"><td><a href="https://www.shinsegaegroupnewsroom.com/casamia-unveils-christmas-home-decor-picks/" rel="noopener" target="_blank">Casamia 線上「HAPPY HOLIDAY」 <b>最高 50%</b> <span class="dday" data-today="今天截止">D-23</span> ↗</a></td></tr><tr data-start="2026-11-19" data-end="2027-01-03"><td><a href="https://biz.heraldcorp.com/article/10942206" rel="noopener" target="_blank">樂天蠶室聖誕市集 <span class="dday" data-today="今天截止">D-33</span> ↗</a></td></tr><tr data-start="2026-12-11" data-end="2027-01-10"><td><a href="https://english.visitseoul.net/eventsx/2026GwanghwamunMarket/ENP0rc1ic" rel="noopener" target="_blank">光化門市集 <span class="dday" data-today="今天截止">12/11 開始</span></a></td></tr><tr data-start="2026-12-24" data-end="2026-12-27"><td><a href="https://mediahub.seoul.go.kr/archives/2020167" rel="noopener" target="_blank">漢江聖誕市集 <span class="dday" data-today="今天截止">12/24 開始</span> ↗</a></td></tr></tbody></table>
 <div class="stats"><div class=hero><strong>3.7 倍</strong><span>Casamia 線上商城聖誕商品銷售額（11/1〜20，和 10 月同期比）</span><span class="src">新世界 Casa 公布 11/23</span></div><div><strong>+102%</strong><span>11街「크리스마스 소품」（聖誕小物）搜尋量（11/13〜22，和前 10 天比）</span><span class="src">11街公布，Bridge經濟 11/25</span></div><div><strong>1萬6千+</strong><span>樂天蠶室市集 11/9 開放預約時的同時上線人數</span><span class="src">樂天百貨公布，Herald經濟 11/19</span></div></div>
 <h3><i class="ic ic-store" aria-hidden="true"></i>店家主打的商品與價格<span class="src">店家公布・「出處：」後面是出處對該商品的稱呼・不是銷售排名</span></h3>
 <ol class="rv norank"><li><span class="nm"><a href="https://www.daiso.co.kr/brand/product/season/180" rel="noopener" target="_blank">房子造型降臨曆（24 格）</a><small class="ko" lang="ko">집모양 어드벤트 캘린더(24칸)</small> <small>出處：「代表商品」・有商品編號</small></span><span class="r">大創 1081347</span><span class="p">₩5,000</span></li><li><span class="nm"><a href="https://www.daiso.co.kr/brand/product/season/180" rel="noopener" target="_blank">迷你水晶球</a> <span lang="ko">워터볼 미니</span></span><span class="r">大創 1081499</span><span class="p">₩1,000</span></li><li><span class="nm"><a href="https://www.news2day.co.kr/article/20261126500087" rel="noopener" target="_blank">蛋糕「<span lang="ko">딸무크</span>」（草莓・巧克力）</a> <small>出處：「代表商品」・11/26 起・去年聖誕節前 10 天平均一天約 1000 個</small></span><span class="r">E-mart 烘焙坊</span><span class="p">₩27,980</span></li></ol>
@@ -32,13 +32,13 @@ approved: 2026-12-01
 <h3><i class="ic ic-calendar-days" aria-hidden="true"></i>降臨曆 = 從 12 月 1 日起每天一格<span class="src">維基百科「Advent calendar」・大創</span></h3>
 <div class="adv" aria-label="從 12 月 1 日到 24 日,每天一格"><span class="on">1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span class="end">24</span></div>
 <p class="adv-k">抽屜型：自己放巧克力・小紙條再送人・拼圖型：每天拼一片，24 日完成・書本造型是 14 格</p>
-<h3><i class="ic ic-banknote" aria-hidden="true"></i>大概多少錢<span class="src">大創官方・CJ Foodville 11/11・韓國先驅報 11/21</span></h3>
-<div class="price3"><div><b>1千〜5千韓元</b><span>大創聖誕小物 76 件</span></div><div><b>最高 30%↓</b><span>多樂之日蛋糕，用 App 預購（〜12/22）</span></div><div><b>2.5萬〜20萬韓元</b><span>報導中的飯店聖誕蛋糕</span></div></div>
+<h3><i class="ic ic-banknote" aria-hidden="true"></i>大概多少錢<span class="src">大創官方・韓國先驅報 11/21</span></h3>
+<div class="price3"><div><b>1千〜5千韓元</b><span>大創聖誕小物 76 件</span></div><div><b>2.5萬〜20萬韓元</b><span>報導中的飯店聖誕蛋糕</span></div></div>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>挑聖誕樹：4 種<span class="src">11街・E-mart 公布（News2Day 11/26・新世界集團新聞室 11/26）</span></h3>
 <div class="terms"><div><b>沒有裝飾的樹</b><span>掛上自己挑的裝飾</span></div><div><b>全套</b><span>附裝飾・LED 燈串等</span></div><div><b>一拉即開</b><span>展開就能立起來。E-mart 150cm 款 5 秒，含裝飾・燈・緞帶</span></div><div><b>掛牆聖誕樹</b><span>地板空間小的時候</span></div></div>
 <h3><i class="ic ic-list-checks" aria-hidden="true"></i>名稱的意思<span class="src">維基百科</span></h3>
 <div class="terms"><div><b>降臨曆</b><span>倒數到聖誕節的日曆。每天打開一格</span></div><div><b>聖誕市集</b><span>聖誕節前 4 週舉辦的街頭市集。起源於德國</span></div><div><b>垂掛花環（Garland）</b><span>把花・葉・紙等串起來掛著的裝飾</span></div><div><b>音樂盒</b><span>轉動的圓筒上的針撥動金屬梳片，發出曲子的盒子</span></div><div><b>水晶球（雪花球）</b><span>裝了水的透明球。搖一搖，雪花會慢慢落下</span></div><div><b>花圈（Wreath）</b><span>把花・葉・樹枝等編成圓環的裝飾</span></div></div>
-<ul class="tips"><li><i class="ic ic-store" aria-hidden="true"></i><span>門市有貨嗎？每家門市庫存不同。打大創客服 1522-4400（平日 09:00~18:00），告訴商品編號和名稱，會告訴你附近有庫存的店（提供哪些語言未確認）。<a href="/zh-tw/daiso/#找不到想要的東西時">更多大創指南</a></span></li><li><i class="ic ic-plane" aria-hidden="true"></i><span>要搭飛機的話，水晶球放託運行李。機內液體每個容器 100ml 以內，託運行李可以（仁川機場，沒有特別寫到水晶球）</span></li><li><i class="ic ic-banknote" aria-hidden="true"></i><span>南大門市場週日公休。花市顧客的建議：準備現金或銀行轉帳。花市的店家下午 3〜4 點左右開始關門</span></li><li><i class="ic ic-percent" aria-hidden="true"></i><span>折扣有條件：多樂之日最高 30% 限多樂之日 App 預購（〜12/22），Casamia 最高 50% 限線上企劃展（〜12/24）。官方公告中沒找到聖誕折扣「代碼」</span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><span>單張收據 1 萬 5 千韓元以上，<a href="/zh-tw/tax-refund/">看看能不能退稅</a></span></li></ul>
+<ul class="tips"><li><i class="ic ic-store" aria-hidden="true"></i><span>門市有貨嗎？每家門市庫存不同。打大創客服 1522-4400（平日 09:00~18:00），告訴商品編號和名稱，會告訴你附近有庫存的店（提供哪些語言未確認）。<a href="/zh-tw/daiso/#找不到想要的東西時">更多大創指南</a></span></li><li><i class="ic ic-plane" aria-hidden="true"></i><span>要搭飛機的話，水晶球放託運行李。機內液體每個容器 100ml 以內，託運行李可以（仁川機場，沒有特別寫到水晶球）</span></li><li><i class="ic ic-banknote" aria-hidden="true"></i><span>南大門市場週日公休。花市顧客的建議：準備現金或銀行轉帳。花市的店家下午 3〜4 點左右開始關門</span></li><li><i class="ic ic-percent" aria-hidden="true"></i><span>折扣有條件：Casamia 最高 50% 限線上企劃展（〜12/24）。官方公告中沒找到聖誕折扣「代碼」</span></li><li><i class="ic ic-receipt" aria-hidden="true"></i><span>單張收據 1 萬 5 千韓元以上，<a href="/zh-tw/tax-refund/">看看能不能退稅</a></span></li></ul>
 </section>
 </div>
 
@@ -78,7 +78,6 @@ approved: 2026-12-01
 
 | 哪裡 | 價格 | 預約・販售 |
 |---|---|---|
-| 多樂之日（App 預購）| 35 款節日商品最高 30% 折扣 | 〜12/22 預約，12/18〜25 到門市取 |
 | E-mart 內的烘焙坊（新世界 Food）「딸무크」 | 27,980 韓元 | 11/26 起門市販售 |
 | 首爾康萊德 | 25,000〜135,000 韓元 | — |
 | 首爾四季 | 78,000・99,000・150,000 韓元 | — |
@@ -87,7 +86,7 @@ approved: 2026-12-01
 | 首爾江南安達仕 | 200,000 韓元 | 到 12/27 |
 | 首爾明洞艾美 | — | 到 12/28 |
 
-出處：飯店來自韓國先驅報 2026-11-21（價格照報導寫的），多樂之日來自 CJ Foodville 新聞稿 2026-11-11，딸무크來自 News2Day 2026-11-26（去年聖誕節前 10 天平均一天約賣 1000 個）。多樂之日在多樂之日 App 預購（CJ Foodville 新聞稿）。飯店蛋糕的預約方式請直接問各飯店。
+出處：飯店來自韓國先驅報 2026-11-21（價格照報導寫的），딸무크來自 News2Day 2026-11-26（去年聖誕節前 10 天平均一天約賣 1000 個）。飯店蛋糕的預約方式請直接問各飯店。
 
 **去年送最多的禮物：** 2025 年聖誕夜到聖誕節當天，企業用行動禮券服務「Giftishow Biz」賣最多的是巴黎貝甜聖誕蛋糕。約占銷售額 20%，寄送量比平常第 1 名的星巴克多 20% 以上（KT Alpha 公布，Edaily 2026-01-14）。
 

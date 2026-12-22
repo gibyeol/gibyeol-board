@@ -253,54 +253,6 @@
    ]
   },
   {
-   "id": "tlj-xmas-cake-2026",
-   "start": "2026-11-11",
-   "end": "2026-12-22",
-   "status": "confirmed",
-   "category": "xmas",
-   "source": {
-    "url": "https://cjnews.cj.net/%eb%9a%9c%eb%a0%88%ec%a5%ac%eb%a5%b4-%ec%9d%b4%eb%8f%84%ed%98%84%ea%b3%bc-%ed%95%a8%ea%bb%98%ed%95%9c-%ed%99%80%eb%a6%ac%eb%8d%b0%ec%9d%b4-%ec%ba%a0%ed%8e%98%ec%9d%b8-%ec%98%81%ec%83%81-%ea%b3%b5/",
-    "date": "2026-11-11"
-   },
-   "text": {
-    "ko": {
-     "title": "뚜레쥬르 크리스마스 케이크 사전예약",
-     "note": "뚜레쥬르 앱에서 사전예약하면 홀리데이 제품 35종 최대 30%. 예약은 12/22까지, 매장 픽업은 12/18~25."
-    },
-    "en": {
-     "title": "Tous les Jours: Christmas cake pre-order",
-     "note": "Pre-order in the Tous les Jours app for up to 30% off 35 holiday items. Order by Dec 22, pick up in store Dec 18–25."
-    },
-    "ja": {
-     "title": "トゥレジュール クリスマスケーキ事前予約",
-     "note": "トゥレジュールのアプリで事前予約するとホリデー商品35種が最大30%オフ。予約は12/22まで、店舗受け取りは12/18〜25。"
-    },
-    "zh-tw": {
-     "title": "多樂之日 聖誕蛋糕預購",
-     "note": "用多樂之日 App 預購，35 款節慶商品最低 7 折（最多 30% off）。預購到 12/22,12/18–25 到門市取貨。"
-    },
-    "zh-cn": {
-     "title": "多乐之日 圣诞蛋糕预购",
-     "note": "用多乐之日 App 预购，35 款节庆商品最低 7 折（最多 30% off）。预购到 12/22，12/18–25 到门店取货。"
-    }
-   },
-   "open_start": true,
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide_why": "뚜레쥬르 앱 사전예약 할인: 방문객의 앱 회원 가입 가능 여부 출처로 확인 못 함.",
-   "go": [
-    {
-     "url": "https://www.tlj.co.kr/",
-     "kind": "site",
-     "checked": "2026-11-28"
-    }
-   ]
-  },
-  {
    "id": "casamia-holiday-2026",
    "start": "2026-11-23",
    "end": "2026-12-24",

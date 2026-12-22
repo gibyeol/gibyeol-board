@@ -908,3 +908,16 @@
 - https://nadri.net/zh-tw/deals/
 - https://nadri.net/zh-cn/deals/
 </details>
+| 2026-12-23 08:54 KST | https://www.bing.com/indexnow | 10 | HTTP 200 OK, URL submitted | /christmas/ /ja/christmas/ /ko/christmas/ /zh-tw/christmas/ /zh-cn/christmas/ /deals/ /ja/deals/ /ko/deals/ /zh-tw/deals/ /zh-cn/deals/ |
+<details><summary>보낸 주소</summary>
+- https://nadri.net/christmas/
+- https://nadri.net/ja/christmas/
+- https://nadri.net/ko/christmas/
+- https://nadri.net/zh-tw/christmas/
+- https://nadri.net/zh-cn/christmas/
+- https://nadri.net/deals/
+- https://nadri.net/ja/deals/
+- https://nadri.net/ko/deals/
+- https://nadri.net/zh-tw/deals/
+- https://nadri.net/zh-cn/deals/
+</details>
