@@ -253,59 +253,6 @@
    ]
   },
   {
-   "id": "casamia-holiday-2026",
-   "start": "2026-11-23",
-   "end": "2026-12-24",
-   "status": "confirmed",
-   "category": "xmas",
-   "source": {
-    "url": "https://www.shinsegaegroupnewsroom.com/casamia-unveils-christmas-home-decor-picks/",
-    "date": "2026-11-23"
-   },
-   "text": {
-    "ko": {
-     "title": "까사미아 'HAPPY HOLIDAY' 기획전",
-     "note": "까사미아 온라인몰에서 크리스마스 홈데코 최대 50%, 12/24까지. 크리스마스 장식 소품은 매장·온라인 모두 12/31까지 30%."
-    },
-    "en": {
-     "title": "Casamia \"HAPPY HOLIDAY\" sale",
-     "note": "Up to 50% off Christmas home decor on the Casamia online store, until Dec 24. Christmas ornaments and small decor are also 30% off in stores and online until Dec 31."
-    },
-    "ja": {
-     "title": "カサミア「HAPPY HOLIDAY」企画展",
-     "note": "カサミアのオンラインモールでクリスマスのホームデコが最大50%オフ、12/24まで。クリスマスの飾り小物は店舗・オンラインとも12/31まで30%オフ。"
-    },
-    "zh-tw": {
-     "title": "Casamia「HAPPY HOLIDAY」特賣",
-     "note": "Casamia 線上商城聖誕居家佈置最低 5 折（最多 50% off），到 12/24。聖誕裝飾小物門市、線上都打 7 折，到 12/31。"
-    },
-    "zh-cn": {
-     "title": "Casamia「HAPPY HOLIDAY」特卖",
-     "note": "Casamia 网上商城圣诞居家布置最低 5 折（最多 50% off），到 12/24。圣诞装饰小物门店、网上都打 7 折，到 12/31。"
-    }
-   },
-   "board_hide": [
-    "en",
-    "ja",
-    "zh-tw",
-    "zh-cn"
-   ],
-   "board_hide_why": "기획전(최대 50%)은 까사미아 온라인몰 전용(원문) → 방문객 가입·결제·배송 확인 못 함. 매장 30%(장식 소품, 12/31까지)는 방문객도 쓸 수 있을 수 있으나 별도 항목 후보로 남김(원두 결정).",
-   "go": [
-    {
-     "url": "https://www.guud.com/",
-     "kind": "site",
-     "name": {
-      "ko": "신세계까사",
-      "en": "Shinsegae Casa",
-      "ja": "新世界カーサ",
-      "zh-tw": "新世界Casa",
-      "zh-cn": "新世界Casa"
-     }
-    }
-   ]
-  },
-  {
    "id": "lotte-jamsil-xmas-2026",
    "start": "2026-11-19",
    "end": "2027-01-03",
